@@ -390745,6 +390745,30 @@
       47.191807
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14431232501",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Sporrengasse 3a",
+    "description": "Im Notfall läuten oder anrufen für Herausgabe des AED",
+    "email": "helios@net-grafix.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Privatperson",
+    "phone": "+41 77 230 22 88",
+    "id": "node/14431232501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8873705,
+      47.5886371
+    ]
+  }
 }
 ]
 }
