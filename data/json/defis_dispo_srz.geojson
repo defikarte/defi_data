@@ -107622,6 +107622,24 @@
       47.5213572
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14430168801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Pfarreizentrum",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "id": "node/14430168801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8514073,
+      47.191807
+    ]
+  }
 }
 ]
 }
