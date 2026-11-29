@@ -137,5 +137,27 @@
       }
     ],
     "detected_at": "2026-11-27T23:49:28.191622+00:00"
+  },
+  {
+    "key": "node/7399515464",
+    "name": "Schulanlage Schönau",
+    "has_name": false,
+    "detail": "An der Aussenwand",
+    "address": "Schönaustrasse 33, 3600 Thun",
+    "lon": 7.6137057,
+    "lat": 46.7526378,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": null,
+        "new": "An der Aussenwand"
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "no"
+      }
+    ],
+    "detected_at": "2026-11-29T19:50:20.881296+00:00"
   }
 ]
