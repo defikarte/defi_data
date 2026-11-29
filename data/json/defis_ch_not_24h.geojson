@@ -223386,6 +223386,29 @@
       47.5213572
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14429962201",
+  "properties": {
+    "defibrillator:location": "Schloss Foyer Haupteingang(Nord)",
+    "description": "Im Schloss",
+    "email": "bau@schloss-glarisegg.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Schloss Glarisegg AG",
+    "phone": "+41 76 344 05 37",
+    "id": "node/14429962201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9566011,
+      47.6549051
+    ]
+  }
 }
 ]
 }
