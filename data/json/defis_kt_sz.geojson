@@ -9223,6 +9223,8 @@
     "access": "yes",
     "defibrillator:location": "Pfarreizentrum",
     "emergency": "defibrillator",
+    "image": "https://back.openaedmap.org/api/v1/photos/view/oFnjUMs15QILZRG4rzEJhA.webp",
+    "image:license": "CC0",
     "indoor": "no",
     "id": "node/14430168801"
   },
