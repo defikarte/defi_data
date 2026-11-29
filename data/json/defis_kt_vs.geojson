@@ -7475,6 +7475,25 @@
       46.0946589
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14431334901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "DAR extérieur de l’école",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "operator": "commune de Bourg-St-Pierre",
+    "id": "node/14431334901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2078031,
+      45.9518682
+    ]
+  }
 }
 ]
 }
