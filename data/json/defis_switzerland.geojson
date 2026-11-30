@@ -233806,8 +233806,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5878911,
-      47.1363675
+      8.5878908,
+      47.1363673
     ]
   }
 },
@@ -288138,8 +288138,9 @@
   "id": "node/12073565570",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Heizwerk Rain",
+    "defibrillator:location": "Heizzentrale Rain / Im Moment in der Wartung",
     "description": "24/7",
+    "email": "gregor.inderwildi@unteraegeri.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -390831,6 +390832,29 @@
     "coordinates": [
       8.3053575,
       47.0133029
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14433561002",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Grande salle sédeilles",
+    "description": "Dehors à l entrée",
+    "email": "infrastrcuctures@villarzel.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "operator": "Municipalité",
+    "id": "node/14433561002"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9320848,
+      46.7482695
     ]
   }
 }

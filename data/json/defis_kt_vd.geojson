@@ -15191,6 +15191,29 @@
       46.3198592
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14433561002",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Grande salle sédeilles",
+    "description": "Dehors à l entrée",
+    "email": "infrastrcuctures@villarzel.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "operator": "Municipalité",
+    "id": "node/14433561002"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9320848,
+      46.7482695
+    ]
+  }
 }
 ]
 }
