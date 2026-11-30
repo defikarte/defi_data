@@ -167312,6 +167312,30 @@
       46.7974016
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14433375701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Technikumstrasse 21",
+    "description": "Schrank mit Alarm, öffentlich zugänglich",
+    "email": "hd.horw@hslu.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Hochschule Luzern",
+    "phone": "+41 41 349 32 09",
+    "id": "node/14433375701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3053575,
+      47.0133029
+    ]
+  }
 }
 ]
 }

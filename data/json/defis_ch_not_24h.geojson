@@ -28639,7 +28639,7 @@
   "type": "Feature",
   "id": "node/7637818890",
   "properties": {
-    "access": "private",
+    "access": "permissive",
     "defibrillator:location": "Ebenaustrasse 20",
     "description": "beim Eingang Treppenhaus beim Lift",
     "emergency": "defibrillator",
