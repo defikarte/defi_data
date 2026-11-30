@@ -1,1 +1,39 @@
-[]
+[
+  {
+    "key": "node/8151999644",
+    "name": "Evolon AG",
+    "has_name": false,
+    "detail": "Neben dem Eingang vom Shop",
+    "address": null,
+    "lon": 7.3022043,
+    "lat": 47.0721495,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Energie Seeland AG",
+        "new": "Evolon AG"
+      },
+      {
+        "label": "Strasse",
+        "old": "Beundengasse",
+        "new": null
+      },
+      {
+        "label": "Hausnummer",
+        "old": "1",
+        "new": null
+      },
+      {
+        "label": "PLZ",
+        "old": "3250",
+        "new": null
+      },
+      {
+        "label": "Ort",
+        "old": "Lyss",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-11-30T09:49:43.018155+00:00"
+  }
+]
