@@ -79301,24 +79301,20 @@
   "id": "node/8151999644",
   "properties": {
     "access": "yes",
-    "addr:city": "Lyss",
-    "addr:housenumber": "1",
-    "addr:postcode": "3250",
-    "addr:street": "Beundengasse",
     "defibrillator:location": "Neben dem Eingang vom Shop",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "opening_hours": "24/7",
-    "operator": "Energie Seeland AG",
+    "operator": "Evolon AG",
     "phone": "+41 79 932 16 98",
     "id": "node/8151999644"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3021919,
-      47.0721632
+      7.3022043,
+      47.0721495
     ]
   }
 },
