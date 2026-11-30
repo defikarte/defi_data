@@ -580,7 +580,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:country,addr:housenumber,addr:plac
 9437164340,node,47.3831344,9.2176621,,,,,,,,,,,Sozialgebäude,,,,,,defibrillator,144,node/9437164340,,,yes,,,,,,,während Öffnungszeiten verfügbar,"Mo-Fr 07:00-11:50, 13:00-16:45",Grob Kies AG,,,+41 71 372 80 20,,,,,,
 9437222237,node,47.0146368,9.5068055,,,,,,,,,,,Einfahrt/Anmeldung,,,,,,defibrillator,144,node/9437222237,,,yes,,,,,,,,Mo-Fr 07:00-17:00,Alois Wildhaber,,,+41 81 553 50 24,,,,,,
 9437224079,node,47.1192627,9.302845,,,,,,,,,,,Werkhof,,,,,,defibrillator,144,node/9437224079,,,yes,,,,,,,,Mo-Fr 07:00-17:00,Livia Gurzeler,,,+41 81 720 30 63,,,,,,
-9447120717,node,47.121641,9.3140488,,,,,,,,,,,Escherfeldstrasse 11,,,,,,defibrillator,144,node/9447120717,,,yes,,,,,,,,24/7,Gemeinnützige AG,,,+41 81 720 21 31,,,,,,
+9447120717,node,47.1239555,9.31085,,,,,,,,,,,Escherfeldstrasse 11,,,,,,defibrillator,144,node/9447120717,,,yes,,,,,,,,24/7,Gemeinnützige AG,,,+41 81 720 21 31,,,,,,
 9455429844,node,47.5006013,9.4275718,yes,,,,,,,,,,Eingang Treppenturm,,,,,,defibrillator,144,node/9455429844,,,yes,,,,,,,,Mo-Fr 06:45-17:00,"Abwasserverband Morgental, Marco Käser",,,+41 71 447 12 80,,,,,,
 9455429845,node,47.5023761,9.4281229,yes,,,,,,,,,,An der Wand im Windfang beim Haupteingang des Verwaltungsgebäudes.,,,,,,defibrillator,144,node/9455429845,,,yes,,,,,,,,Mo-Fr 06:45-17:00,"Abwasserverband Morgental, Marco Käser",,,+41 71 447 12 80,,,,,,
 9455441319,node,47.3979977,9.5835549,yes,,,,,,,,,,In der 24h Zone beim Bankeingang (immer erreichbar),,,,,,defibrillator,144,node/9455441319,,,yes,,,,,,,,24/7,Orbitron Medical GmbH / Kontaktperson Mitarbeiter unserer Bank - Remo Eggenberger,,,+41 71 770 07 77,,,,,,
