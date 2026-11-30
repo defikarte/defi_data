@@ -15214,6 +15214,29 @@
       46.7482695
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14433566601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Collège Villarzel",
+    "description": "Dans la cage d escaliers",
+    "email": "infrastrcuctures@villarzel.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Municipalité",
+    "id": "node/14433566601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9126407,
+      46.7489545
+    ]
+  }
 }
 ]
 }

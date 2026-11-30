@@ -349463,20 +349463,21 @@
     "access": "permissive",
     "defibrillator:location": "Sekundarschule Steig, Eingang Turnhalle",
     "description": "Während den Öffnungszeiten",
+    "email": "info@rorschacherberg.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
     "opening_hours": "Mo-Fr 07:00-16:30",
-    "operator": "Schule Rorschacherberg",
-    "phone": "+41 79 386 63 80",
+    "operator": "Gemeinde Rorschacherberg",
+    "phone": "+41 71 858 78 00",
     "id": "node/13434113701"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.5063581,
-      47.4706963
+      9.5063579,
+      47.4706964
     ]
   }
 },
@@ -390855,6 +390856,29 @@
     "coordinates": [
       6.9320848,
       46.7482695
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14433566601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Collège Villarzel",
+    "description": "Dans la cage d escaliers",
+    "email": "infrastrcuctures@villarzel.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Municipalité",
+    "id": "node/14433566601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9126407,
+      46.7489545
     ]
   }
 }
