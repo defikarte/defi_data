@@ -107642,6 +107642,31 @@
       47.191807
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14432621001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Walchestrasse 21",
+    "description": "Schrank mit Alarm",
+    "email": "martin.stuerm@vsa.zh.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Mo - Fr 08:00 - 17:00",
+    "operator": "Bildungsdirektion Kanton Zürich, Volksschulamt",
+    "phone": "+41 79 686 60 48",
+    "id": "node/14432621001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.541723,
+      47.380729
+    ]
+  }
 }
 ]
 }
