@@ -15665,6 +15665,28 @@
       47.4811362
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14435794501",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Fischmarkt 10",
+    "description": "Kasten mit Alarm",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "5",
+    "operator": "Defibrillator.ch",
+    "id": "node/14435794501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5863548,
+      47.559119
+    ]
+  }
 }
 ]
 }
