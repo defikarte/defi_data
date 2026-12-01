@@ -167362,6 +167362,30 @@
       47.2354908
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14436904301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Suter Pumpen AG, Schwettistrasse 6, 6042 Dietwil",
+    "description": "Schrank außen am Gebäude bei Tor 1",
+    "email": "info@suterpumpen.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Privat",
+    "phone": "+41 41 787 17 60",
+    "id": "node/14436904301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3951461,
+      47.1514649
+    ]
+  }
 }
 ]
 }
