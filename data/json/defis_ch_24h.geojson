@@ -12969,6 +12969,7 @@
     "addr:housenumber": "1",
     "addr:postcode": "3636",
     "addr:street": "Dittligegg",
+    "check_date": "2026-12-01",
     "defibrillator:location": "24h. Eingang Turnhalle.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
