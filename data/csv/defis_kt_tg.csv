@@ -122,7 +122,7 @@ osm_id,osm_type,lat,lon,access,access:conditional,addr:city,addr:housenumber,add
 8849773211,node,47.5663638,9.0966248,customers,,,,,,,,,Entrance hall left side / Eingangshalle links,,,,defibrillator,144,,node/8849773211,,,yes,,0,,,,,"Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su,PH closed",Coop,,,,,,,yes,
 8862717118,node,47.5023053,9.2372834,,,,,,,,,,Bischofstell,während den Öffnungszeiten,,,defibrillator,144,,node/8862717118,,,yes,,,,,,,24/7,Naturex AG,+41795469704,,,,,,,
 8868356210,node,47.5259696,9.4190956,permissive,,,,,,,,,Links nach Kasse beim Zugang WC,während Öffnungszeiten,,fsl@arbon.ch,defibrillator,144,,node/8868356210,,,yes,,0,,,,,,Stadt Arbon - FSL,+41 71 447 14 50,,,,,,limited,
-8894546238,node,47.5146754,9.0316763,yes,,,,,,,,,Beim Eingang zum Mittelstufenschulhaus,,,,defibrillator,144,,node/8894546238,,,no,,,,,,,24/7,Gemeinde Tobel-Tägerschen,+41 58 346 01 00,,,,,,,
+8894546238,node,47.5143389,9.0309151,yes,,,,,,,,,Beim Eingang zum Mittelstufenschulhaus,,,,defibrillator,144,,node/8894546238,,,no,,,,,,,24/7,Gemeinde Tobel-Tägerschen,+41 58 346 01 00,,,,,,,
 8894546239,node,47.5077421,9.0291712,yes,,,,,,,,,Beim ehemaligen Feuerwehrdepot Tägerschen,,,,defibrillator,144,,node/8894546239,,,no,,,,,,,24/7,Gemeinde Tobel-Tägerschen,+41583460100,,,,,,,
 8918652517,node,47.5371314,8.8780411,yes,,,,,,,,,"""Milchhüsli"" Teuschenstrasse 8, 8500 Gerlikon",immer verfügbar,,,defibrillator,144,,node/8918652517,https://live.staticflickr.com/65535/51621093433_a521de5a63_b.jpg,,no,,,,,,,24/7,Stadt Frauenfeld / Dorfverein Gerlikon,+41 52 724 51 11,,,,,,,
 8987986418,node,47.5561245,9.0802844,,,,,,,,,,Alterzentrum Bussnang,Beim Eingang von Restaurant im Gang,,,defibrillator,144,,node/8987986418,,,yes,,,,,,,08:00-19:00,Alterszentrum,+41 71 627 65 50,,,,,,,
