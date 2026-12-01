@@ -83437,6 +83437,31 @@
       47.2354908
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14436870701",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Kirchgemeindehaus Erdgeschoss, Eingang rechts",
+    "description": "An Feiertagen und Schulferien geschlossen.",
+    "email": "administration.kk.zwoelf@reformiert-zuerich.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "operator": "Evangelisch-reformierte Kirchgemeinde Zürich, Kirchenkreis zwölf",
+    "phone": "+41 44 321 60 70",
+    "id": "node/14436870701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.54503,
+      47.408438
+    ]
+  }
 }
 ]
 }
