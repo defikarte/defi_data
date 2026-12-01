@@ -83412,6 +83412,31 @@
       47.380729
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14436280901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Scheunenwand",
+    "description": "grüner Wandschrank",
+    "email": "gemeinde@knonau.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Politische Gemeinde Knonau",
+    "phone": "+41 44 768 50 50",
+    "id": "node/14436280901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4452584,
+      47.2354908
+    ]
+  }
 }
 ]
 }

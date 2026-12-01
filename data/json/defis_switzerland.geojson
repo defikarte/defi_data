@@ -390843,7 +390843,7 @@
     "access": "yes",
     "defibrillator:location": "Grande salle sédeilles",
     "description": "Dehors à l entrée",
-    "email": "infrastrcuctures@villarzel.ch",
+    "email": "instruction@villarzel.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -390854,7 +390854,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9320848,
+      6.9320849,
       46.7482695
     ]
   }
@@ -390901,6 +390901,31 @@
     "coordinates": [
       7.5863548,
       47.559119
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14436280901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Scheunenwand",
+    "description": "grüner Wandschrank",
+    "email": "gemeinde@knonau.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Politische Gemeinde Knonau",
+    "phone": "+41 44 768 50 50",
+    "id": "node/14436280901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4452584,
+      47.2354908
     ]
   }
 }
