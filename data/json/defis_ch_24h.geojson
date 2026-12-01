@@ -30158,27 +30158,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7658083159",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Seite Landstrasse / Aussen Haupteingang",
-    "description": "löst keinen Alarm 144 aus",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "level": "0",
-    "opening_hours": "24/7",
-    "id": "node/7658083159"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.8829237,
-      46.8684271
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7660699268",
   "properties": {
     "access": "yes",
@@ -43600,7 +43579,6 @@
   "type": "Feature",
   "id": "node/8483212888",
   "properties": {
-    "defibrillator:location": "Next to parking",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -43610,8 +43588,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.585232,
-      46.3088969
+      8.5852359,
+      46.3090089
     ]
   }
 },
@@ -158881,21 +158859,24 @@
   "type": "Feature",
   "id": "node/13905551001",
   "properties": {
-    "defibrillator:location": "Kunz Heizung Lüftung Sanitär, Eingang Treppenhaus",
-    "description": "Immer Verfügbar",
+    "access": "yes",
+    "defibrillator:location": "Kunz Heizung Lüftung Sanitär, Eingang Treppenhaus, links vom Showroom",
+    "description": "Privat aber immer verfügbar",
+    "email": "mk@kunz.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
     "opening_hours": "24/7",
     "operator": "Kunz AG",
+    "phone": "+41 81 410 22 00",
     "id": "node/13905551001"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.8788939,
-      46.8824223
+      9.8788936,
+      46.8824224
     ]
   }
 },

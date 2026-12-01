@@ -1836,7 +1836,6 @@
   "type": "Feature",
   "id": "node/8483212888",
   "properties": {
-    "defibrillator:location": "Next to parking",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -1846,8 +1845,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.585232,
-      46.3088969
+      8.5852359,
+      46.3090089
     ]
   }
 },

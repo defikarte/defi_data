@@ -32473,6 +32473,31 @@
 },
 {
   "type": "Feature",
+  "id": "node/7658083159",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Landstrasse 170, in der Arztpraxis beim Empfang",
+    "description": "Donnerstag Nachmittag geschlossen",
+    "email": "klosters@arzt-team.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 08:00-16:00, Sa-Su 12:00-17:00",
+    "operator": "Arztpraxis \"ArztTeam\"",
+    "phone": "+41 81 511 55 44",
+    "id": "node/7658083159"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.8829237,
+      46.8684271
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/7667048297",
   "properties": {
     "access": "yes",
