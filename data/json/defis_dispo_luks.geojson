@@ -471,9 +471,15 @@
   "type": "Feature",
   "id": "node/5890735756",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Neben Ticketautomat Parkhaus",
+    "email": "info@samariter-luzern-srk.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Samariter Luzern SRK",
+    "phone": "+41 78 884 37 40",
     "id": "node/5890735756"
   },
   "geometry": {

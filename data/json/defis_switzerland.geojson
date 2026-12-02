@@ -7768,9 +7768,15 @@
   "type": "Feature",
   "id": "node/5890735756",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Neben Ticketautomat Parkhaus",
+    "email": "info@samariter-luzern-srk.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Samariter Luzern SRK",
+    "phone": "+41 78 884 37 40",
     "id": "node/5890735756"
   },
   "geometry": {
@@ -391031,6 +391037,230 @@
     "coordinates": [
       8.1199999,
       46.75
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442053801",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Murtenstrasse 31, 3008 Bern",
+    "description": "Eingang zum CAF",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "7:30-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442053801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.12,
+      46.75
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442066801",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Güterstrasse 24/26",
+    "description": "Eingang EG",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "7:30-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442066801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4173938,
+      46.9471298
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442070001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Murtenstrasse 31, 3008 Bern",
+    "description": "Eingang zum CAF",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "7:30-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442070001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4253614,
+      46.9492566
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442075801",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Bremgartenstrasse 109, 3008 Bern",
+    "description": "Nutztierklinik",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "07:45-12:00, 13:00-17:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442075801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4255713,
+      46.9574107
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442080301",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Lerchenweg 32, 3012 Bern",
+    "description": "Platanenhof-SUB-Hüsli",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "11:00-17:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442080301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.429675,
+      46.95392
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442082601",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Murtenstrasse 28, 3008 Bern",
+    "description": "beim Monitor",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "08:00-17:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442082601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4261927,
+      46.9492551
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442089701",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Gesellschaftsstrasse 49, 3012 Bern",
+    "description": "Praxisstelle",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Tu-Fr 08:30-12:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442089701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.433373,
+      46.9542997
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442103201",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Fabrikstrasse 2, 3012 Bern",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Mo-Fr 7:30-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442103201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4224897,
+      46.9521192
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442115501",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Morillonstrasse 78, 3007 Bern",
+    "description": "EG",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 8:00-19:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442115501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4350741,
+      46.9316428
     ]
   }
 }
