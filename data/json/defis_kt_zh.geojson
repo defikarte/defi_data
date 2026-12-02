@@ -83463,6 +83463,81 @@
       47.408438
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14442427801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Unter Vordach Küblerscheune, Gemeindehausplatz",
+    "description": "Aussenschrank gut zugänglich",
+    "email": "gemeindeverwaltung@ossingen.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Ossingen",
+    "phone": "+41 52 317 14 63",
+    "id": "node/14442427801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7258759,
+      47.6123629
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442430501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Haupteingang Primarschulhaus Ossingen, Guntibachstrasse 12",
+    "description": "Aussenschrank, frei zugänglich",
+    "email": "gemeindeverwaltung@ossingen.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Ossingen",
+    "phone": "+41 52 317 14 63",
+    "id": "node/14442430501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7295762,
+      47.6122505
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442432802",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "öffentliches WC, Mesmerhaus, Hausen 18",
+    "description": "Innenbereich öffentliches WC, Eingangstüre ist nie verriegelt",
+    "email": "gemeindeverwaltung@ossingen.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Ossingen",
+    "phone": "+41 52 317 14 63",
+    "id": "node/14442432802"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7144781,
+      47.606327
+    ]
+  }
 }
 ]
 }

@@ -391608,6 +391608,256 @@
       46.9621383
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14442313001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Bremgartenstrasse 145b",
+    "description": "Kraftraum",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 6:45-22:30; Sa 7:45-17:15; Su 8:45-17:15",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442313001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4321822,
+      46.9617758
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442315601",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Altenbergrain 21, 3013 Bern",
+    "description": "Birrlihus, EG Raum 004",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 7:30-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442315601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4453179,
+      46.9536097
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442317501",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Baltzerstrasse 6, 3112 Bern",
+    "description": "D099 Eingang/Treppenhaus",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 7:50-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442317501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4280711,
+      46.9520704
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442325401",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Mittelstrasse 45, 3012 Bern",
+    "description": "Nische",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "3",
+    "opening_hours": "Mo-Fr 7:00-18:30",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442325401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4356264,
+      46.9557576
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442331301",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Mittelstrasse 43, 3012 Bern",
+    "description": "Nische",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 7:00-18:30",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442331301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4357203,
+      46.9557796
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442427801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Unter Vordach Küblerscheune, Gemeindehausplatz",
+    "description": "Aussenschrank gut zugänglich",
+    "email": "gemeindeverwaltung@ossingen.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Ossingen",
+    "phone": "+41 52 317 14 63",
+    "id": "node/14442427801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7258759,
+      47.6123629
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442430501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Haupteingang Primarschulhaus Ossingen, Guntibachstrasse 12",
+    "description": "Aussenschrank, frei zugänglich",
+    "email": "gemeindeverwaltung@ossingen.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Ossingen",
+    "phone": "+41 52 317 14 63",
+    "id": "node/14442430501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7295762,
+      47.6122505
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442432802",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "öffentliches WC, Mesmerhaus, Hausen 18",
+    "description": "Innenbereich öffentliches WC, Eingangstüre ist nie verriegelt",
+    "email": "gemeindeverwaltung@ossingen.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Ossingen",
+    "phone": "+41 52 317 14 63",
+    "id": "node/14442432802"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7144781,
+      47.606327
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442441201",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Murtenstrasse 11, 3008 Bern",
+    "description": "neben Feuerlöscher",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "2",
+    "opening_hours": "Mo-Fr 7:30-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442441201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4265742,
+      46.9485458
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442445601",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Hochschulstrasse 6, 3012 Bern",
+    "description": "Eingang",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 7:00-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442445601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4369705,
+      46.9501035
+    ]
+  }
 }
 ]
 }
