@@ -315,5 +315,37 @@
       }
     ],
     "detected_at": "2026-12-02T19:48:48.422419+00:00"
+  },
+  {
+    "key": "node/6654824960",
+    "name": "Schulanlage Wyden II",
+    "has_name": false,
+    "detail": "Bei Sporthallen Eingang",
+    "address": "Wydenstrasse 36, 3076 Worb",
+    "lon": 7.5689586,
+    "lat": 46.9257991,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Beim Haupteingang",
+        "new": "Bei Sporthallen Eingang"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Neuer Standort bei Turnhalleneingang"
+      },
+      {
+        "label": "Stockwerk",
+        "old": null,
+        "new": "0"
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "no"
+      }
+    ],
+    "detected_at": "2026-12-02T20:49:45.764342+00:00"
   }
 ]
