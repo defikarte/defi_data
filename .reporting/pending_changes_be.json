@@ -281,5 +281,39 @@
       }
     ],
     "detected_at": "2026-12-02T17:09:58.138363+00:00"
+  },
+  {
+    "key": "node/14308413199",
+    "name": "Zürcherholz GmbH",
+    "has_name": true,
+    "detail": "Zürcherholz GmbH Korridor Zimmerei-Schreinerei",
+    "address": "Waldheimstrasse 15, 3072 Ostermundigen",
+    "lon": 7.4880497,
+    "lat": 46.9512652,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": "MO - FR 07.00-12.00 / 13.00-17.00",
+        "new": "Mo-Fr 07:00-12:00,13:00-17:00"
+      }
+    ],
+    "detected_at": "2026-12-02T19:48:48.422419+00:00"
+  },
+  {
+    "key": "node/14308418799",
+    "name": "Auto Lemp",
+    "has_name": true,
+    "detail": "Auto Lemp AG Eingang Werkstatt bei Tankstelle",
+    "address": "Solothurnstrasse 21, 4536 Attiswil",
+    "lon": 7.6099246,
+    "lat": 47.2466923,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": "Mo-Do 07:30-12:00 13:30-17:45 Fr 07:30-12:00 13:30-17:00 Sa 08:00-11:30",
+        "new": "Mo-Th 07:30-12:00, 13:30-17:45, Fr 07:30-12:00, 13:30-17:00, Sa 08:00-11:30"
+      }
+    ],
+    "detected_at": "2026-12-02T19:48:48.422419+00:00"
   }
 ]
