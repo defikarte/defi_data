@@ -167496,6 +167496,30 @@
       47.606327
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14442751401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Längassstrasse 124b, 3012 Bern",
+    "description": "Notfall, Pferdeklinik",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442751401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4259379,
+      46.9566864
+    ]
+  }
 }
 ]
 }
