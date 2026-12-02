@@ -35,5 +35,89 @@
       }
     ],
     "detected_at": "2026-11-30T09:49:43.018155+00:00"
+  },
+  {
+    "key": "node/4753150756",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Murtenstrasse 31, 3008 Bern",
+    "address": null,
+    "lon": 7.4256065,
+    "lat": 46.949144,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Universität Bern"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 684 81 11"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Mo-Fr 8:00-12:00; 13:00-17:30"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "EG, Sekretariat",
+        "new": "Murtenstrasse 31, 3008 Bern"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "EG, Sekretariat"
+      }
+    ],
+    "detected_at": "2026-12-02T13:49:08.056314+00:00"
+  },
+  {
+    "key": "node/4753150763",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Sidlerstrasse 5, 3012 Bern",
+    "address": null,
+    "lon": 7.4384718,
+    "lat": 46.9513338,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Universität Bern"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 684 81 11"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Mo-Fr 6:00-20:00"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "vor Raum C33",
+        "new": "Sidlerstrasse 5, 3012 Bern"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "vor Raum C33"
+      }
+    ],
+    "detected_at": "2026-12-02T13:49:08.056314+00:00"
   }
 ]
