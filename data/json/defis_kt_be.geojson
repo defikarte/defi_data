@@ -67331,6 +67331,106 @@
       46.9316428
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14442122601",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Gesellschaftsstrasse 2, 3012 Bern",
+    "description": "Treppe Mensa, Richtung UG",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Th 8:30-16:00, Fr 8:30-15:30",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442122601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4381713,
+      46.951829
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442133001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Gertrud-Woker-Strasse 5, 3012 Bern",
+    "description": "vor Eingang Turnhalle",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 7:30-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442133001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4293163,
+      46.9521384
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442138601",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Muesmattstrasse 27, 3012 Bern",
+    "description": "Hochparterre",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 7:00-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442138601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4283503,
+      46.9525382
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442145501",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Fabrikstrasse 6, 3012 Bern",
+    "description": "Automatenraum bei Foyer",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 7:30-21:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442145501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4227013,
+      46.9526171
+    ]
+  }
 }
 ]
 }

@@ -11836,6 +11836,7 @@
   "type": "Feature",
   "id": "node/11733811269",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Vivo Training",
     "description": "während den Öffnungszeiten",
     "emergency": "defibrillator",

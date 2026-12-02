@@ -10902,6 +10902,29 @@
       47.4811362
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14442144601",
+  "properties": {
+    "defibrillator:location": "Im Waaghaus Deponieanlage Elbisgraben",
+    "description": "Eingang Rechts an der Wand",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 07:00-16:00",
+    "operator": "Amt für Industrielle Betriebe BL",
+    "phone": "+41 61 552 30 70",
+    "id": "node/14442144601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7491178,
+      47.4985139
+    ]
+  }
 }
 ]
 }
