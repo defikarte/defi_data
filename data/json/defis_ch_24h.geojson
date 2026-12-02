@@ -167520,6 +167520,31 @@
       46.9566864
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14443332101",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Bündelti bei der Bushaltestelle",
+    "description": "Schrank neben Notrufsäule",
+    "email": "gemeindepolizei@gemeindeklosters.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "phone": "+41 81 423 36 80",
+    "id": "node/14443332101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.9088685,
+      46.8625982
+    ]
+  }
 }
 ]
 }
