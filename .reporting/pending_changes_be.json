@@ -220,5 +220,66 @@
       }
     ],
     "detected_at": "2026-12-02T14:50:32.380982+00:00"
+  },
+  {
+    "key": "node/13651593001",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Sidlerstrasse 5, 3012 Bern",
+    "address": null,
+    "lon": 7.4385455,
+    "lat": 46.9513628,
+    "changes": [
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 684 81 11"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "ExWi",
+        "new": "Sidlerstrasse 5, 3012 Bern"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "vis-a-vis von Raum 001 (Eingang Sidler-Strasse), neben Lift",
+        "new": "Haupeingang, neben Personenlift und Sanitätszimmer"
+      }
+    ],
+    "detected_at": "2026-12-02T17:09:58.138363+00:00"
+  },
+  {
+    "key": "node/14442298901",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Schanzeneckstrasse 1, 3012 Bern",
+    "address": null,
+    "lon": 7.4358294,
+    "lat": 46.9501762,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": "Haupteeingang",
+        "new": "Haupteingang"
+      }
+    ],
+    "detected_at": "2026-12-02T17:09:58.138363+00:00"
+  },
+  {
+    "key": "node/14442468301",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Wohlenstrasse 50a, 3032 Bern",
+    "address": null,
+    "lon": 7.3975925,
+    "lat": 46.9670903,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Wohlenstrasse 50a",
+        "new": "Wohlenstrasse 50a, 3032 Bern"
+      }
+    ],
+    "detected_at": "2026-12-02T17:09:58.138363+00:00"
   }
 ]
