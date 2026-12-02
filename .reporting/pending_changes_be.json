@@ -119,5 +119,106 @@
       }
     ],
     "detected_at": "2026-12-02T13:49:08.056314+00:00"
+  },
+  {
+    "key": "node/14442066801",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Güterstrasse 24/26, 3008 Bern",
+    "address": null,
+    "lon": 7.4173937,
+    "lat": 46.9471298,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Güterstrasse 24/26",
+        "new": "Güterstrasse 24/26, 3008 Bern"
+      }
+    ],
+    "detected_at": "2026-12-02T14:50:32.380982+00:00"
+  },
+  {
+    "key": "node/4753150753",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Längassstrasse 122, 3012 Bern",
+    "address": null,
+    "lon": 7.4272983,
+    "lat": 46.9569438,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Universität Bern"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 684 81 11"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Mo-Fr 7:30-18:00"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingangshalle",
+        "new": "Längassstrasse 122, 3012 Bern"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Eingangshalle"
+      }
+    ],
+    "detected_at": "2026-12-02T14:50:32.380982+00:00"
+  },
+  {
+    "key": "node/9315256905",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Längassstrasse 128, 3012 Bern",
+    "address": null,
+    "lon": 7.4250776,
+    "lat": 46.9567359,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Universität Bern"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 684 81 11"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Mo-Fr 7:30-18:00"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingangshalle rechts",
+        "new": "Längassstrasse 128, 3012 Bern"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Eingang"
+      }
+    ],
+    "detected_at": "2026-12-02T14:50:32.380982+00:00"
   }
 ]
