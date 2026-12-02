@@ -17774,9 +17774,12 @@
     "addr:housenumber": "36",
     "addr:postcode": "3076",
     "addr:street": "Wydenstrasse",
-    "defibrillator:location": "Beim Haupteingang",
+    "defibrillator:location": "Bei Sporthallen Eingang",
+    "description": "Neuer Standort bei Turnhalleneingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
     "opening_hours": "24/7",
     "operator": "Schulanlage Wyden II",
     "phone": "+41 79 568 23 15",
@@ -68356,6 +68359,31 @@
     "coordinates": [
       7.569847,
       46.7985641
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14443735501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "UPDATE Fitness",
+    "description": "Bei Eingang in Erstehilfeschrank rechts",
+    "email": "worb@update-fitness.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "2",
+    "opening_hours": "24/7",
+    "operator": "Update Fitness",
+    "phone": "+41 31 506 91 34",
+    "id": "node/14443735501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5606704,
+      46.9335322
     ]
   }
 }
