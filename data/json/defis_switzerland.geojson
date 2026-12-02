@@ -391410,6 +391410,204 @@
       47.6645897
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14442220301",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "SYTEC Bausysteme",
+    "email": "silvia.bernhard@sytec.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "Mo-Fr 07:30-17:00",
+    "operator": "SYTEC Bausysteme",
+    "phone": "+41 31 980 14 14",
+    "id": "node/14442220301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.290313,
+      46.8947636
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442248201",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Fabrikstrasse 8, 3012 Bern",
+    "description": "Fitness, Sport",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "-1",
+    "opening_hours": "Mo-Fr 07:00-20:30; Sa 07:30-17:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442248201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4228994,
+      46.953088
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442274301",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Bremgartenstrasse 109a, 3012 Bern",
+    "description": "Treppenhaus",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 7:30-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442274301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.426035,
+      46.9578562
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442285101",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Münstergasse 61-63, 3011 Bern",
+    "description": "Raum 011, Medienausleihe",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 8:00-21:00; Sa-Su 8:00-17:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442285101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4490183,
+      46.9473868
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442289001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Längassstrasse 49, 3012 Bern",
+    "description": "Eingangsbereich (Lg49a/51)",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 8:00-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442289001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4300649,
+      46.9545404
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442292401",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Längassstrasse 49, 3012 Bern",
+    "description": "SanZimmer, B043",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 8:00-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442292401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4303412,
+      46.9540442
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442298901",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Schanzeneckstrasse 1, 3012 Bern",
+    "description": "Haupteeingang",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Th 7:00-19:15; Fr 7:00-18:30",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442298901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4358294,
+      46.9501762
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442306701",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Bremgartenstrasse 145a, 3012 Bern",
+    "description": "LOGE EG, Raum A 027",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 6:45-22:30; Sa 7:45-17:15; Su 8:45-17:15",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442306701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4316404,
+      46.9621383
+    ]
+  }
 }
 ]
 }
