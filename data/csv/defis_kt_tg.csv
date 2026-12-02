@@ -135,7 +135,7 @@ osm_id,osm_type,lat,lon,access,access:conditional,addr:city,addr:housenumber,add
 9041488817,node,47.5615652,9.098149,yes,,,,,,,,,Model Shop Weinfelden,"während Öffnungszeiten Verfügbar, im Eingangsbereich",,,defibrillator,144,,node/9041488817,,,yes,,,,,,,"Mo-Fr 07:30-12:00,13:30-17:00",Model AG Weinfelden,+41 842 626 626,,,,,,,
 9042509748,node,47.577063,8.939675,permissive,wenn die Schule offen hat,,,,,,,,Im Eingangsbereich,,,,defibrillator,144,,node/9042509748,,,yes,,0,,,,,Mo-Fr 07:15-17:00; SH closed,Schule Frauenfeld,,,,,,,limited,
 9042533119,node,47.450847,8.9332488,yes,,,,,,,,,School,,,,defibrillator,144,,node/9042533119,,,,,0,,,,,,,,,,,,,,
-9045480881,node,47.6675265,9.0874462,yes,,,,,,,,,An der Hauswand,,,,defibrillator,144,,node/9045480881,,,no,,,,,,,24/7,Feuerwehrdepot Ermatingen,,,,,,,,
+9045480881,node,47.6675318,9.0874188,yes,,,,,,,,,An der Hauswand,,,,defibrillator,144,,node/9045480881,,,no,,,,,,,24/7,Feuerwehrdepot Ermatingen,,,,,,,,
 9048731818,node,47.4469441,9.035815,yes,,,,,,,,,"Schulhaus Aegelsee, links vor Eingang",in Kasten erreichbar,,,defibrillator,144,,node/9048731818,,,no,,,,,,,24/7,,,,,,,,,
 9083837617,node,47.4522502,9.0327251,no,,,,,,,,,Kirchgemeindehause Wilen,"im  Gebäude, nur wenn offen erreichbar",,,defibrillator,144,,node/9083837617,,,yes,,,,,,,,kath. Kirche Wil,,,,,,,,
 9084175133,node,47.6420264,9.2131593,,,,,,,,2026-05-25,,Am Toilettenhaus aussen,,,,defibrillator,144,,node/9084175133,,,no,,,,,,,,,,,,,,,,

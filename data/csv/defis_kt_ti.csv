@@ -96,7 +96,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 8220574317,node,46.1741956,8.7584953,,,,,,,,,,,,,defibrillator,144,,node/8220574317,,,,,,,24/7,,,,,,
 8446568017,node,46.5286567,8.5861489,,,,,,,,"Kaserne Bedrina, Haupteingang in der Mitte",,,,,defibrillator,144,,node/8446568017,,yes,,,,,24/7,Militär,+41 79 330 46 72,,,,
 8479519264,node,46.2107328,8.7455099,,,,,,,,,,,,,defibrillator,144,,node/8479519264,,no,,,,,24/7,,,,,,
-8483212888,node,46.3088969,8.585232,,,,,,,,Next to parking,,,,,defibrillator,144,,node/8483212888,,no,,,,,24/7,,,,,,
+8483212888,node,46.3090089,8.5852359,,,,,,,,,,,,,defibrillator,144,,node/8483212888,,no,,,,,24/7,,,,,,
 8483212900,node,46.3086237,8.5463303,,,,,,,,,,,,,defibrillator,144,,node/8483212900,,,,,,,24/7,,,,,,
 8485766400,node,46.4435938,8.6644827,,,,,,2026-04-04,,,,,,,defibrillator,144,,node/8485766400,,no,,,,,24/7,,,,,,
 8486598185,node,46.1697693,8.7951374,yes,,,,,,,all'esterno sul muro ,,,,,defibrillator,144,,node/8486598185,,no,,,,,24/7,,,,,,yes
