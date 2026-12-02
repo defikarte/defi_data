@@ -67082,6 +67082,31 @@
       47.0302886
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14442028701",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Hochschulstrasse 6, 3012 Bern",
+    "description": "Eingang Foyer",
+    "email": "sicherheit@unibe.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "07:00-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
+    "id": "node/14442028701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1199999,
+      46.75
+    ]
+  }
 }
 ]
 }

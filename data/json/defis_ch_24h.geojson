@@ -167367,6 +167367,31 @@
       47.1514649
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14441964601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Tertianum Le Martagon Rue de La Prairie 17 Réception entrée",
+    "description": "Pour la nuit de 20h00 à 6h00 il faut sonner pour avoir accès au DAE",
+    "email": "info@healthspot.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Health Spot",
+    "phone": "+41 61 511 92 82",
+    "id": "node/14441964601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.73085,
+      46.997274
+    ]
+  }
 }
 ]
 }
