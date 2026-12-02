@@ -204326,14 +204326,16 @@
   "id": "node/13651593001",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "ExWi",
-    "description": "vis-a-vis von Raum 001 (Eingang Sidler-Strasse), neben Lift",
+    "defibrillator:location": "Sidlerstrasse 5, 3012 Bern",
+    "description": "Haupeingang, neben Personenlift und Sanitätszimmer",
+    "email": "sicherheit@unibe.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
     "opening_hours": "Mo-Fr 06:00-20:00",
     "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
     "id": "node/13651593001"
   },
   "geometry": {
@@ -224168,7 +224170,7 @@
   "properties": {
     "access": "permissive",
     "defibrillator:location": "Schanzeneckstrasse 1, 3012 Bern",
-    "description": "Haupteeingang",
+    "description": "Haupteingang",
     "email": "sicherheit@unibe.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -224441,7 +224443,7 @@
   "id": "node/14442468301",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "Wohlenstrasse 50a",
+    "defibrillator:location": "Wohlenstrasse 50a, 3032 Bern",
     "description": "Eingangsbereich",
     "email": "sicherheit@unibe.ch",
     "emergency": "defibrillator",
@@ -224456,7 +224458,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3975924,
+      7.3975925,
       46.9670903
     ]
   }
@@ -224869,6 +224871,25 @@
     "coordinates": [
       7.4453754,
       46.9536006
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442941301",
+  "properties": {
+    "defibrillator:location": "M.Burkhard AG",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "id": "node/14442941301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.569847,
+      46.7985641
     ]
   }
 }
