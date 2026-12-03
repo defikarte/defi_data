@@ -7311,6 +7311,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "An der Aussenwand der Turnhalle bei Eingang.",
+    "email": "materialwart@ilef.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -7322,8 +7323,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.744196,
-      47.4555246
+      8.7441958,
+      47.4555248
     ]
   }
 },
@@ -7334,6 +7335,7 @@
     "access": "yes",
     "defibrillator:location": "links vom Haupteingang der Stadtverwaltung",
     "description": "Der Defi ist 24/7 verfügbar. Die Öffnungszeiten sagen aus, wann das Gebäude der Stadtverwaltung betreten werden kann. Beim Empfang gibt es Erste-Hilfe-Material",
+    "email": "materialwart@ilef.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -7357,6 +7359,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "An der Aussenwand neben dem Eingang",
+    "email": "materialwart@ilef.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -7369,7 +7372,7 @@
     "type": "Point",
     "coordinates": [
       8.6846696,
-      47.4308356
+      47.4308358
     ]
   }
 },
@@ -7379,16 +7382,19 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Unter dem Vordach an der Wand",
+    "email": "materialwart@ilef.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Stadt Illnau - Effretikon",
+    "phone": "+41 52 354 24 24",
     "id": "node/8142589129"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7228653,
+      8.7228656,
       47.4264342
     ]
   }
@@ -7399,16 +7405,19 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "An der Wand beim Saal. Seite Parkplatz",
+    "email": "materialwart@ilef.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Stadt Illnau-Effretikon",
+    "phone": "+41 52 354 24 24",
     "id": "node/8142589130"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7265728,
+      8.7265727,
       47.4085323
     ]
   }
@@ -7419,6 +7428,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Beim Seiteneingang zu der Turnhalle an der Aussenwand",
+    "email": "materialwart@ilef.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -7430,7 +7440,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7204512,
+      8.7204509,
       47.4093781
     ]
   }
@@ -7441,6 +7451,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Beim Eingang zu der Turnhalle an der Aussenwand",
+    "email": "materialwart@ilef.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -7452,8 +7463,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7012263,
-      47.4226726
+      8.7012269,
+      47.4226724
     ]
   }
 },
@@ -7463,6 +7474,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Beim Turnhalleneingang bei der Treppe",
+    "email": "materialwart@ilef.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -7474,8 +7486,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.6940649,
-      47.4286985
+      8.6940647,
+      47.4286983
     ]
   }
 },
@@ -48966,11 +48978,13 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "An der Aussenwand",
+    "email": "materialwart@ilef.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Stadt Illnau Effretikon",
+    "phone": "+41 52 354 24 24",
     "id": "node/11380833321"
   },
   "geometry": {

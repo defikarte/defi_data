@@ -40991,6 +40991,7 @@
     "access": "yes",
     "defibrillator:location": "links vom Haupteingang der Stadtverwaltung",
     "description": "Der Defi ist 24/7 verfügbar. Die Öffnungszeiten sagen aus, wann das Gebäude der Stadtverwaltung betreten werden kann. Beim Empfang gibt es Erste-Hilfe-Material",
+    "email": "materialwart@ilef.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
