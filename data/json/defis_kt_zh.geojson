@@ -83575,6 +83575,29 @@
       47.4125763
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14447965901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bei der Bushaltestelle",
+    "email": "materialwart@ilef.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Stadt Illnau - Effretikon",
+    "phone": "+41 52 354 24 24",
+    "id": "node/14447965901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7437772,
+      47.412297
+    ]
+  }
 }
 ]
 }
