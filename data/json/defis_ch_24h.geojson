@@ -167658,6 +167658,30 @@
       47.412297
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14448488601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Laubengang bei der reformierten Kirche Hüttwilen unter Glockenturm",
+    "email": "ernst.forrer@ref-huettwilen-nussbaumen.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Reformierte Kirche Hüttwilen",
+    "phone": "+41 79 468 96 83",
+    "id": "node/14448488601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8709785,
+      47.6088634
+    ]
+  }
 }
 ]
 }
