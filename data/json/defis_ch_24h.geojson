@@ -118670,6 +118670,7 @@
     "level": "-1",
     "opening_hours": "24/7",
     "operator": "Siedlung",
+    "wikimedia_commons": "File:Defi_Siedlung_Lindhalde.jpg",
     "id": "node/11884842470"
   },
   "geometry": {
@@ -167564,6 +167565,7 @@
     "opening_hours": "24/7",
     "operator": "Update Fitness",
     "phone": "+41 31 506 91 34",
+    "wikimedia_commons": "File:Defi_UpdateFitness_Worb.jpg",
     "id": "node/14443735501"
   },
   "geometry": {
@@ -167571,6 +167573,30 @@
     "coordinates": [
       7.5606704,
       46.9335322
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14444618501",
+  "properties": {
+    "defibrillator:location": "MCH Süd West offene Garage",
+    "description": "Schrank mit Alarm",
+    "email": "ecole@ecole.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Internat Ecole d'Humanité",
+    "phone": "+41 33 972 92 92",
+    "id": "node/14444618501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1975867,
+      46.7398488
     ]
   }
 }
