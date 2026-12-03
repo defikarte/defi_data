@@ -542,7 +542,7 @@ Hofseitig
 1341LTS",,,Grüner Kasten /  Koffer Orange,,defibrillator,144,,,node/11704203671,no,,,,,,,24/7,Lifetec Ag Schweiz,+41444342040,,,"local_knowledge, defikarte.ch",,,,,
 11716085268,node,47.3674248,8.5381509,private,,,,,,,,,Büro Empfang im 6. OG. Im Garderobenschrank. 1183LTM,,,Oranger Koffer,,defibrillator,144,,,node/11716085268,yes,,6,,,CMS von Erlach Partners AG,,Mo-Fr 08:00-19:00,Lifetec AG Schweiz,+41 800 122 144,,1183LTM,,,,,,
 11730979670,node,47.3805208,8.5368919,,,,,,,,,,"FHGR, Limmatstrasse 21",,,Während Öffnungszeiten verfügbar,,defibrillator,144,,,node/11730979670,yes,,0,,,,,Mo-Fr 07:00 - 17:00,FHGR,+41812862424,,,"local_knowledge, defikarte.ch",,,,,
-11733811269,node,47.358513,8.5857997,,,,,,,,,,Vivo Training,,,während den Öffnungszeiten,,defibrillator,144,,,node/11733811269,yes,,2,,,,,07:30-19:00,Vivo Training,,,,,,,,,
+11733811269,node,47.358513,8.5857997,permissive,,,,,,,,,Vivo Training,,,während den Öffnungszeiten,,defibrillator,144,,,node/11733811269,yes,,2,,,,,07:30-19:00,Vivo Training,,,,,,,,,
 11734149743,node,47.36679,8.5375811,private,,,,,,,,,VZ Corporate Services AG 1.OG Eingang links 1270LTM,,,Oranger Koffer,,defibrillator,144,,,node/11734149743,yes,,1,,,,,Mo-Fr 08:00-18:00,lifetec AG Schweiz,+41 800 122 144,,,,,,,,
 11734167168,node,47.3664613,8.5372748,private,,,,,,,,,VZ Corporate Services AG EG Post Eingang unter Treppe 1267LTM,,,Oranger Koffer,,defibrillator,144,,,node/11734167168,yes,,0,,,,,Mo-Fr 08:00-18:00,Lifetec AG Schweiz,+41 800 122 144,,,,,,,,
 11734169453,node,47.366837,8.5376296,private,,,,,,,,,"VZ Corporate Services AG , 4.OG Eingang Links",,,Oranger Koffer,,defibrillator,144,,,node/11734169453,yes,,4,,,,,Mo-Fr 08:00-18:00,Lifetec AG Schweiz,+41 800 122 144,,1268LTM,,,,,,
