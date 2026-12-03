@@ -107854,6 +107854,28 @@
       47.412297
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14449119201",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Im Gebäude bei der TReppe",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "operator": "Immo Zürich",
+    "id": "node/14449119201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5407815,
+      47.3757714
+    ]
+  }
 }
 ]
 }
