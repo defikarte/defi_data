@@ -67912,20 +67912,22 @@
   "id": "node/9277808617",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Eingangsbereich Stadthaus, Erdgeschoss",
+    "defibrillator:location": "Eingangsbereich Stadthaus, Erdgeschoss (neben dem Personenlift)",
     "description": "Während Öffnungszeiten verfügbar",
+    "email": "mirco.keller@chur.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo 08:30-17:00; Tu,Th 08:30-11:30; We,Fr 08:30-11:30,14:00-16:30",
-    "operator": "Stadt Chur",
+    "opening_hours": "Mo 08:30-17:00; Tu 08:30-11:30; We-Fr 08:30-11:30,14:00-16:30",
+    "operator": "Stadt Chur, Immobilien und Hochbau, Reichsgasse 60, 7000 Chur",
+    "phone": "+41 81 254 43 97",
     "id": "node/9277808617"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.5345961,
+      9.5345962,
       46.8517538
     ]
   }
@@ -224913,6 +224915,26 @@
     "coordinates": [
       8.5407815,
       47.3757714
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14452242801",
+  "properties": {
+    "defibrillator:location": "Eingang Rosengarten",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "06:00-18:00",
+    "id": "node/14452242801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7292303,
+      47.3461477
     ]
   }
 }

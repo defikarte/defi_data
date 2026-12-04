@@ -83620,6 +83620,26 @@
       47.3757714
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14452242801",
+  "properties": {
+    "defibrillator:location": "Eingang Rosengarten",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "06:00-18:00",
+    "id": "node/14452242801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7292303,
+      47.3461477
+    ]
+  }
 }
 ]
 }

@@ -88943,11 +88943,16 @@
   "id": "node/8504955350",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Auf der Terasse",
+    "defibrillator:location": "Vor dem Haupteingang rechts an der Wand",
+    "description": "Schrank mit Alarm",
+    "email": "mirco.keller@chur.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "level": "0",
     "opening_hours": "24/7",
+    "operator": "Stadt Chur, Immobilien und Hochbau, Reichsgasse 60, 7000 Chur",
+    "phone": "+41 81 254 43 97",
     "id": "node/8504955350"
   },
   "geometry": {
@@ -104304,19 +104309,20 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Migros Verteilbetriebe, Velounterstand",
+    "email": "sonja.burkhalter@mvn.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Migros Verteilbetriebe",
-    "phone": "+41623887111",
+    "phone": "+41 58 565 61 11",
     "id": "node/8764958917"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7849898,
-      47.3080058
+      7.7854771,
+      47.3082197
     ]
   }
 },
@@ -106765,20 +106771,23 @@
   "id": "node/8838711518",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Gemeinehaus in Praden ( in der ehemaligen Telefonkabine)",
+    "defibrillator:location": "Gemeinehaus in Praden (neben dem Briefkasten /rechts vor dem Haupteingang)",
+    "description": "Schrank mit Alarm",
+    "email": "mirco.keller@chur.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "level": "0",
     "opening_hours": "24/7",
-    "operator": "Samariterverein Tschiertschen-Praden, Michaela Copes",
-    "phone": "+41 79 385 59 16",
+    "operator": "Stadt Chur, Immobilien und Hochbau, Reichsgasse 60, 7000 Chur",
+    "phone": "+41 81 254 43 97",
     "id": "node/8838711518"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.5810816,
-      46.8243652
+      9.5810813,
+      46.8243639
     ]
   }
 },
@@ -120633,14 +120642,16 @@
   "type": "Feature",
   "id": "node/9045287518",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Stadtpolizei Chur",
     "description": "während Öffnungszeiten am Schalter verlangen und ausserhalb Öffnungszeiten am Haupteingang Seite Kornplatz läuten",
+    "email": "mirco.keller@chur.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "no",
+    "indoor": "yes",
     "opening_hours": "24/7",
-    "operator": "Stadtpolizei Chur",
-    "phone": "+41812545300",
+    "operator": "Stadt Chur, Immobilien und Hochbau, Reichsgasse 60, 7000 Chur",
+    "phone": "+41 81 254 43 97",
     "id": "node/9045287518"
   },
   "geometry": {
@@ -134172,20 +134183,22 @@
   "id": "node/9277808617",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Eingangsbereich Stadthaus, Erdgeschoss",
+    "defibrillator:location": "Eingangsbereich Stadthaus, Erdgeschoss (neben dem Personenlift)",
     "description": "Während Öffnungszeiten verfügbar",
+    "email": "mirco.keller@chur.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo 08:30-17:00; Tu,Th 08:30-11:30; We,Fr 08:30-11:30,14:00-16:30",
-    "operator": "Stadt Chur",
+    "opening_hours": "Mo 08:30-17:00; Tu 08:30-11:30; We-Fr 08:30-11:30,14:00-16:30",
+    "operator": "Stadt Chur, Immobilien und Hochbau, Reichsgasse 60, 7000 Chur",
+    "phone": "+41 81 254 43 97",
     "id": "node/9277808617"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.5345961,
+      9.5345962,
       46.8517538
     ]
   }
@@ -392595,6 +392608,26 @@
     "coordinates": [
       8.5407815,
       47.3757714
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14452242801",
+  "properties": {
+    "defibrillator:location": "Eingang Rosengarten",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "06:00-18:00",
+    "id": "node/14452242801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7292303,
+      47.3461477
     ]
   }
 }
