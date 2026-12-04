@@ -68412,6 +68412,26 @@
       46.7398488
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14453013201",
+  "properties": {
+    "defibrillator:location": "schuhlhaus grenschel aula",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Mo-Fr 7:30-16:30",
+    "id": "node/14453013201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3115257,
+      47.0785199
+    ]
+  }
 }
 ]
 }

@@ -1414,9 +1414,10 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo 08:00-11:30,14:00-18:00; Tu 08:00-11:30,14:00-17:00; Th 08:00-11:30,14:00-17:00; Fr 08:00-16:00",
+    "opening_hours": "Mo 08:00-11:30,14:00-18:00; Tu 14:00-17:00; We 08:00-11:30,14:00-17:00; Th 08:00-11:30; Fr 08:00-16:00",
     "operator": "Gemeinde Herisau",
     "phone": "+41 71 354 54 54",
+    "source": "aed-source",
     "id": "node/10108177466"
   },
   "geometry": {

@@ -178808,9 +178808,10 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo 08:00-11:30,14:00-18:00; Tu 08:00-11:30,14:00-17:00; Th 08:00-11:30,14:00-17:00; Fr 08:00-16:00",
+    "opening_hours": "Mo 08:00-11:30,14:00-18:00; Tu 14:00-17:00; We 08:00-11:30,14:00-17:00; Th 08:00-11:30; Fr 08:00-16:00",
     "operator": "Gemeinde Herisau",
     "phone": "+41 71 354 54 54",
+    "source": "aed-source",
     "id": "node/10108177466"
   },
   "geometry": {
@@ -392642,6 +392643,26 @@
     "coordinates": [
       8.7292303,
       47.3461477
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14453013201",
+  "properties": {
+    "defibrillator:location": "schuhlhaus grenschel aula",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Mo-Fr 7:30-16:30",
+    "id": "node/14453013201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3115257,
+      47.0785199
     ]
   }
 }
