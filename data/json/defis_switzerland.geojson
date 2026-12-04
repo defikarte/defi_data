@@ -105728,20 +105728,28 @@
   "id": "node/8811225265",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Rechts neben dem Eingang zur Zahnklinik",
+    "addr:city": "Waltalingen",
+    "addr:housenumber": "26",
+    "addr:postcode": "8468",
+    "addr:street": "Mülibachstrasse",
+    "defibrillator:location": "Gemeinde Stammheim Rechts neben dem Eingang zur Zahnklinik",
+    "description": "Grüner Kasten Gelber Koffer",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "level": "0",
+    "name": "Gemeinde Stammheim",
     "opening_hours": "24/7",
-    "operator": "Gemeinde Stammheim",
-    "phone": "+41 52 744 55 11",
+    "operator": "Lifetec AG",
+    "phone": "0800122144",
+    "ref": "0434lts",
     "id": "node/8811225265"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7786696,
-      47.6227763
+      8.7786342,
+      47.6227113
     ]
   }
 },
@@ -105772,13 +105780,19 @@
   "id": "node/8811225267",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "An der Aussenfassade des Clubhauses, Parkplatzseitig, neben der Infotafel",
+    "addr:city": "Oberstammheim",
+    "addr:postcode": "8477",
+    "defibrillator:location": "Gemeinde Stammheim An der Aussenfassade des Clubhauses, Parkplatzseitig, neben der Infotafel",
+    "description": "Grüner Kasten Gelber Koffer",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "level": "0",
+    "name": "Gemeinde Stammheim",
     "opening_hours": "24/7",
-    "operator": "Gemeinde Stammheim",
-    "phone": "+41 52 744 55 11",
+    "operator": "Lifetec AG",
+    "phone": "0800122144",
+    "ref": "0436LTS",
     "id": "node/8811225267"
   },
   "geometry": {
