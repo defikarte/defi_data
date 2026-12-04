@@ -45,7 +45,7 @@
       "name": "Solothurn",
       "geojson_file": "defis_kt_so.geojson",
       "mail_recipient_secret": "MAIL_RECIPIENT_SO",
-      "use_cc": true,
+      "use_cc": false,
       "reporting_mode": "immediate",
       "language": "de",
       "coordinates_always": true
@@ -55,7 +55,7 @@
       "name": "Bern",
       "geojson_file": "defis_kt_be.geojson",
       "mail_recipient_secret": "MAIL_RECIPIENT_BE",
-      "use_cc": true,
+      "use_cc": false,
       "reporting_mode": "immediate_new_deleted_weekly_changed",
       "language": "de",
       "coordinates_always": true
