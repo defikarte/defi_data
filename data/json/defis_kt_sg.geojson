@@ -14662,6 +14662,7 @@
   "id": "node/9917845100",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-04",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
