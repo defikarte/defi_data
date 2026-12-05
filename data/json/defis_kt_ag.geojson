@@ -29062,6 +29062,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "phone": "+41 62 867 40 40",
     "id": "node/13344236501"
@@ -29069,8 +29070,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0845505,
-      47.4761967
+      8.0845428,
+      47.4762018
     ]
   }
 },
@@ -29226,15 +29227,15 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "\"01.00 - 23.00\"",
+    "opening_hours": "24/7",
     "operator": "24/7",
     "id": "node/13377776501"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.047571,
-      47.534162
+      8.0475712,
+      47.5341616
     ]
   }
 },
@@ -30583,6 +30584,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Kaisten",
     "phone": "+41628691300",
     "id": "node/13819967401"
@@ -30590,8 +30592,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0615136,
-      47.5183461
+      8.0615133,
+      47.5183455
     ]
   }
 },

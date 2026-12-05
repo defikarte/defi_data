@@ -14412,6 +14412,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Schinyge Platte-Bahn",
     "phone": "+41 33 828 79 36",
     "id": "node/6566220010"
@@ -14419,8 +14420,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9112005,
-      46.6522969
+      7.9112023,
+      46.6522974
     ]
   }
 },
@@ -254846,6 +254847,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "ERB Brüterei",
     "phone": "+41 31 771 11 53",
     "source": "local_knowledge, defikarte.ch",
@@ -263993,6 +263995,8 @@
     "defibrillator:location": "Bahnhof Lütschental, neben Ticketautomat",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Berner Oberland Bahnen",
     "phone": "+41 33 828 79 36",
     "id": "node/11618927569"
@@ -264000,8 +264004,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9496163,
-      46.6373182
+      7.9496169,
+      46.6373121
     ]
   }
 },
@@ -319775,6 +319779,7 @@
     "defibrillator:location": "Eingangsbereich Mobiliar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "opening_hours": "Mo-Th 07:45-12:00,13:15-17:15; Fr 07:45-12:00,13:15-17:00",
     "id": "node/12712992447"
   },
@@ -336866,16 +336871,19 @@
   "type": "Feature",
   "id": "node/13116821960",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Rechts neben Eingangstüre, außen",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13116821960"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4255091,
-      46.9325966
+      7.4255092,
+      46.9325967
     ]
   }
 },
@@ -346220,6 +346228,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "phone": "+41 62 867 40 40",
     "id": "node/13344236501"
@@ -346227,8 +346236,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0845505,
-      47.4761967
+      8.0845428,
+      47.4762018
     ]
   }
 },
@@ -347930,15 +347939,15 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "\"01.00 - 23.00\"",
+    "opening_hours": "24/7",
     "operator": "24/7",
     "id": "node/13377776501"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.047571,
-      47.534162
+      8.0475712,
+      47.5341616
     ]
   }
 },
@@ -366527,6 +366536,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Kaisten",
     "phone": "+41628691300",
     "id": "node/13819967401"
@@ -366534,8 +366544,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0615136,
-      47.5183461
+      8.0615133,
+      47.5183455
     ]
   }
 },

@@ -7008,6 +7008,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Schinyge Platte-Bahn",
     "phone": "+41 33 828 79 36",
     "id": "node/6566220010"
@@ -7015,8 +7016,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9112005,
-      46.6522969
+      7.9112023,
+      46.6522974
     ]
   }
 },
@@ -49306,6 +49307,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "ERB Brüterei",
     "phone": "+41 31 771 11 53",
     "source": "local_knowledge, defikarte.ch",
@@ -50809,6 +50811,8 @@
     "defibrillator:location": "Bahnhof Lütschental, neben Ticketautomat",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Berner Oberland Bahnen",
     "phone": "+41 33 828 79 36",
     "id": "node/11618927569"
@@ -50816,8 +50820,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9496163,
-      46.6373182
+      7.9496169,
+      46.6373121
     ]
   }
 },
@@ -57792,6 +57796,7 @@
     "defibrillator:location": "Eingangsbereich Mobiliar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "opening_hours": "Mo-Th 07:45-12:00,13:15-17:15; Fr 07:45-12:00,13:15-17:00",
     "id": "node/12712992447"
   },
@@ -59798,16 +59803,19 @@
   "type": "Feature",
   "id": "node/13116821960",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Rechts neben Eingangstüre, außen",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13116821960"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4255091,
-      46.9325966
+      7.4255092,
+      46.9325967
     ]
   }
 },

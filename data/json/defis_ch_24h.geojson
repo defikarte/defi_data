@@ -6607,6 +6607,32 @@
 },
 {
   "type": "Feature",
+  "id": "node/6566220010",
+  "properties": {
+    "access": "yes",
+    "access:note": "In den Sommermonaten während den Betriebszeiten zugänglich.",
+    "addr:city": "Schinyge-Platte",
+    "addr:postcode": "3812",
+    "addr:street": "Bahnstation",
+    "defibrillator:location": "Am Bahnhofgebäude, Gleis 1",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Schinyge Platte-Bahn",
+    "phone": "+41 33 828 79 36",
+    "id": "node/6566220010"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.9112023,
+      46.6522974
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/6566220011",
   "properties": {
     "access": "yes",
@@ -109463,6 +109489,30 @@
 },
 {
   "type": "Feature",
+  "id": "node/11387487669",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schlossstrasse 109, 3672 Oberdiessbach",
+    "description": "Ist ausserhalb des Gebäudes bei dem Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "ERB Brüterei",
+    "phone": "+41 31 771 11 53",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11387487669"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6360238,
+      46.8389853
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11387821969",
   "properties": {
     "access": "yes",
@@ -113935,6 +113985,28 @@
     "coordinates": [
       7.1502864,
       47.1463314
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11618927569",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bahnhof Lütschental, neben Ticketautomat",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Berner Oberland Bahnen",
+    "phone": "+41 33 828 79 36",
+    "id": "node/11618927569"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.9496169,
+      46.6373121
     ]
   }
 },
@@ -145059,6 +145131,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/13116821960",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Rechts neben Eingangstüre, außen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13116821960"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4255092,
+      46.9325967
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13118793901",
   "properties": {
     "access": "yes",
@@ -148921,6 +149013,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/13344236501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindehaus",
+    "description": "Öffentlich links neben Haupteingang.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "phone": "+41 62 867 40 40",
+    "id": "node/13344236501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0845428,
+      47.4762018
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13344417401",
   "properties": {
     "access": "yes",
@@ -149468,6 +149583,28 @@
     "coordinates": [
       6.8350083,
       46.8315785
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13377776501",
+  "properties": {
+    "defibrillator:location": "Breitenstrasse 12+14, Einfahrt Tiefgarage",
+    "description": "EG, vor der Einfahrt Tiefgarage",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "24/7",
+    "id": "node/13377776501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0475712,
+      47.5341616
     ]
   }
 },
@@ -157880,6 +158017,30 @@
     "coordinates": [
       8.1583317,
       46.7872552
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13819967401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mehrzweckgebäude Stalden",
+    "description": "öffentlich zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Kaisten",
+    "phone": "+41628691300",
+    "id": "node/13819967401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0615133,
+      47.5183455
     ]
   }
 },
