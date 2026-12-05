@@ -694,7 +694,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:country,addr:housenumber,addr:plac
 9917845080,node,47.4167859,9.6343305,yes,,,,,,,,,,Verkaufsfläche LIDL,,,während Öffnungszeiten verfügbar,,,defibrillator,144,node/9917845080,,,yes,,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
 9917845089,node,47.3878223,9.560838,yes,,,,,,,,,,Verkaufsfläche LIDL,,,während Öffnungszeiten verfügbar,,,defibrillator,144,node/9917845089,,,yes,,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
 9917845099,node,47.4635952,9.3937317,yes,,,,,,,,,,Verkaufsfläche LIDL,,,während Öffnungszeiten verfügbar,,,defibrillator,144,node/9917845099,,,yes,,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
-9917845100,node,47.4131196,9.3395772,yes,,,,,,,,,,Verkaufsfläche LIDL,,,während Öffnungszeiten verfügbar,,,defibrillator,144,node/9917845100,,,yes,,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
+9917845100,node,47.4131196,9.3395772,yes,,,,,,,,2026-12-04,,Verkaufsfläche LIDL,,,während Öffnungszeiten verfügbar,,,defibrillator,144,node/9917845100,,,yes,,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
 9917845107,node,47.442609,9.1463334,yes,,,,,,,,,,Verkaufsfläche LIDL,,,während Öffnungszeiten verfügbar,,,defibrillator,144,node/9917845107,,,yes,,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
 9920464723,node,47.4460758,9.1491068,,,,,,,,,,,Im Treppenhaus zum 1. OG,,,Während Öffnungszeiten Geschäftshaus Augarten ist Eingangstüre offen.,,,defibrillator,144,node/9920464723,,,yes,,,,,,,,,Zahnarztpraxis Augarten,,,,,,,,,
 9937543543,node,47.2403341,8.8160408,no,,,,,,,,,,In der Wohnung,,,telefonisch erreichbar,,,defibrillator,144,node/9937543543,,,yes,,,,,,,,,Familie Suter,,,+41 79 309 12 06,,,,,,

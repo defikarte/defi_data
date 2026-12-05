@@ -65,7 +65,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:place,addr:postco
 9917845021,node,47.3866338,9.2745886,yes,,,,,,Verkaufsfläche LIDL,während Öffnungszeiten verfügbar,,defibrillator,144,node/9917845021,yes,,,,,,,,LIDL Schweiz,+41716278074,,,
 10048432426,node,47.3883486,9.2864616,yes,,,,,,,,,defibrillator,144,node/10048432426,no,,,,,,24/7,,,,,,
 10099461617,node,47.3882785,9.2810131,,,,,,,Zeughaus Herisau / Polizeiposten,,,defibrillator,144,node/10099461617,yes,,,,,,24/7,,Kantonale Verwaltung AR,+41 71 343 66 66,,,
-10108177466,node,47.3851233,9.2777563,yes,,,,,,Eingang rechts,,,defibrillator,144,node/10108177466,yes,,,,,,"Mo 08:00-11:30,14:00-18:00; Tu 08:00-11:30,14:00-17:00; Th 08:00-11:30,14:00-17:00; Fr 08:00-16:00",,Gemeinde Herisau,+41 71 354 54 54,,,
+10108177466,node,47.3851233,9.2777563,yes,,,,,,Eingang rechts,,,defibrillator,144,node/10108177466,yes,,,,,,"Mo 08:00-11:30,14:00-18:00; Tu 14:00-17:00; We 08:00-11:30,14:00-17:00; Th 08:00-11:30; Fr 08:00-16:00",,Gemeinde Herisau,+41 71 354 54 54,aed-source,,
 10118325587,node,47.3908649,9.2768329,,,,,,,"Im Fabrikgebäude VC999 Verpackungssysteme AG, 1.OG",,,defibrillator,144,node/10118325587,yes,,1,,,,Mo-Fr 08:00-17:00,,VC999 Verpackungssysteme AG,+41 713535900,,,
 10257884309,node,47.3831135,9.3882926,no,,,,,,Stiftung Waldheim,"Wochentags geöffnet, sonst Tagesverantwortung anrufen",,defibrillator,144,node/10257884309,yes,,0,,,,,,Wohnheim,,,,
 10271036609,node,47.4515605,9.5475835,,,,,,,Luchten  75 Empfang,Während Arbeitszeit verfügbar,,defibrillator,144,node/10271036609,yes,,,,,,Mo-Fr 07:00-17:00,,Firma,+41718985060,,,
