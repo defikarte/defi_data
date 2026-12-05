@@ -224785,6 +224785,28 @@
       46.9315247
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14455991601",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Limmat-Club",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Limmat-Club",
+    "phone": "+41 44 211 02 55",
+    "id": "node/14455991601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5418073,
+      47.3728588
+    ]
+  }
 }
 ]
 }
