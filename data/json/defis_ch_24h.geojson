@@ -107644,6 +107644,30 @@
 },
 {
   "type": "Feature",
+  "id": "node/11306685169",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Alters- und Pflegeheim Ergolz",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "4",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "phone": "+41619859888",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11306685169"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8718436,
+      47.4698671
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11307013969",
   "properties": {
     "access": "yes",
@@ -153249,6 +153273,26 @@
     "coordinates": [
       7.4841342,
       46.973437
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13641972301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bushaltestelle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13641972301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.9046524,
+      47.4835507
     ]
   }
 },

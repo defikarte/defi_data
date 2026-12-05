@@ -5793,6 +5793,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "4",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "phone": "+41619859888",
     "source": "local_knowledge, defikarte.ch",
@@ -7245,7 +7246,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "\"Mo-Fr: 06.30-17.30\"",
+    "opening_hours": "Mo-Fr 06:30-17:30",
     "operator": "Basellandschaftliche Gebäudeversicherung",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12073401569"
@@ -7253,7 +7254,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7440826,
+      7.7440833,
       47.4755745
     ]
   }
@@ -8920,17 +8921,19 @@
   "type": "Feature",
   "id": "node/13641972301",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Bushaltestelle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13641972301"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9046519,
-      47.4835504
+      7.9046524,
+      47.4835507
     ]
   }
 },

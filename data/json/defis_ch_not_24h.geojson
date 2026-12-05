@@ -143418,29 +143418,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11306685169",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Alters- und Pflegeheim Ergolz",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "4",
-    "operator": "Gemeinde",
-    "phone": "+41619859888",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11306685169"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.8718436,
-      47.4698671
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11306730369",
   "properties": {
     "access": "yes",
@@ -164448,7 +164425,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "\"Mo-Fr: 06.30-17.30\"",
+    "opening_hours": "Mo-Fr 06:30-17:30",
     "operator": "Basellandschaftliche Gebäudeversicherung",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12073401569"
@@ -164456,7 +164433,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7440826,
+      7.7440833,
       47.4755745
     ]
   }
@@ -204027,24 +204004,6 @@
     "coordinates": [
       7.5447938,
       47.5526593
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13641972301",
-  "properties": {
-    "defibrillator:location": "Bushaltestelle",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/13641972301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.9046519,
-      47.4835504
     ]
   }
 },
