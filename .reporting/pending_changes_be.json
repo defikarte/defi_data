@@ -347,5 +347,100 @@
       }
     ],
     "detected_at": "2026-12-02T20:49:45.764342+00:00"
+  },
+  {
+    "key": "node/11387487669",
+    "name": "ERB Brüterei",
+    "has_name": false,
+    "detail": "Schlossstrasse 109, 3672 Oberdiessbach",
+    "address": null,
+    "lon": 7.6360238,
+    "lat": 46.8389853,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-05T10:50:18.343186+00:00"
+  },
+  {
+    "key": "node/11618927569",
+    "name": "Berner Oberland Bahnen",
+    "has_name": false,
+    "detail": "Bahnhof Lütschental, neben Ticketautomat",
+    "address": null,
+    "lon": 7.9496169,
+    "lat": 46.6373121,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "no"
+      }
+    ],
+    "detected_at": "2026-12-05T10:50:18.343186+00:00"
+  },
+  {
+    "key": "node/12712992447",
+    "name": "Eingangsbereich Mobiliar",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4179741,
+    "lat": 46.9264662,
+    "changes": [
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-05T10:50:18.343186+00:00"
+  },
+  {
+    "key": "node/13116821960",
+    "name": "Rechts neben Eingangstüre, außen",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4255092,
+    "lat": 46.9325967,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-05T10:50:18.343186+00:00"
+  },
+  {
+    "key": "node/6566220010",
+    "name": "Schinyge Platte-Bahn",
+    "has_name": false,
+    "detail": "Am Bahnhofgebäude, Gleis 1",
+    "address": "Bahnstation, 3812 Schinyge-Platte",
+    "lon": 7.9112023,
+    "lat": 46.6522974,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-05T10:50:18.343186+00:00"
   }
 ]
