@@ -318774,7 +318774,9 @@
   "id": "node/12696298766",
   "properties": {
     "access": "yes",
+    "addr:city": "Lengwil",
     "addr:housenumber": "7",
+    "addr:postcode": "8574",
     "addr:street": "Industriestrasse",
     "defibrillator:location": "Eingang bei Empfang",
     "description": "Gelber Koffer",
@@ -318785,7 +318787,6 @@
     "opening_hours": "Mo-Th 08:00 - 17:00; Fr 08:00-15:00",
     "operator": "Lifetec AG",
     "phone": "+41800122144",
-    "postal_code": "8574",
     "ref": "1541LTM",
     "id": "node/12696298766"
   },
