@@ -17826,6 +17826,24 @@
       46.8625982
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14454694184",
+  "properties": {
+    "defibrillator:location": "An der Rezeption des AMERON Hotels, an der Holzsäule hinter dem Tresen.",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "manufacturer": "ZOLL",
+    "id": "node/14454694184"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.8342345,
+      46.8022323
+    ]
+  }
 }
 ]
 }
