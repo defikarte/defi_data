@@ -195958,10 +195958,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Dans l'entrée côté parc",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "Mo-Fr 08:30-11:30, 13:30-16:30",
     "id": "node/13283052313"
   },
   "geometry": {
