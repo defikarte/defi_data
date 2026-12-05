@@ -392697,6 +392697,24 @@
       46.8022323
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14454984983",
+  "properties": {
+    "defibrillator:location": "Nach Eingang links an Wand",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "wheelchair": "no",
+    "id": "node/14454984983"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5060772,
+      46.9315247
+    ]
+  }
 }
 ]
 }
