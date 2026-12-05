@@ -4566,6 +4566,7 @@
     "defibrillator:location": "Hofgeschoss, Sanitätszimmer, 006",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "id": "node/4753150764"
   },
   "geometry": {
@@ -181963,15 +181964,16 @@
   "type": "Feature",
   "id": "node/10175173858",
   "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Im Untergeschoss, links vom Herren WC an der Wand befestigt",
-    "description": "während Öffnungszeiten verfügbar",
+    "access": "yes",
+    "defibrillator:location": "Am Haupteingang rechts an der Hauswand",
+    "description": "immer verfügbar",
+    "email": "LANDGASTHOF@HALBINSELAU.COM",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "yes",
+    "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
-    "operator": "Manuel Widmer",
+    "operator": "Niggi Rüedi",
     "phone": "+41 44 782 01 01",
     "wheelchair": "limited",
     "id": "node/10175173858"
@@ -181979,8 +181981,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.646666,
-      47.249198
+      8.6466654,
+      47.2491976
     ]
   }
 },
@@ -290895,6 +290897,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/12126084501"
   },
   "geometry": {

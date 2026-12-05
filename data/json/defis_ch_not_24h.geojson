@@ -2585,6 +2585,7 @@
     "defibrillator:location": "Hofgeschoss, Sanitätszimmer, 006",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "id": "node/4753150764"
   },
   "geometry": {
@@ -165914,26 +165915,6 @@
     "coordinates": [
       8.4918715,
       47.3978184
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12126084501",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Trafostation Sunnenhof",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "id": "node/12126084501"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3525437,
-      47.3531589
     ]
   }
 },

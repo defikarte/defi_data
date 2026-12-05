@@ -1423,6 +1423,7 @@
     "defibrillator:location": "Hofgeschoss, Sanitätszimmer, 006",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "id": "node/4753150764"
   },
   "geometry": {
