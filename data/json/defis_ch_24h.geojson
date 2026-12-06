@@ -167996,6 +167996,28 @@
       46.9092648
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14458357701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Locarno",
+    "emergency": "defibrillator",
+    "image": "https://back.openaedmap.org/api/v1/photos/view/3kF-NqRS0zy7en_oLOGyXQ.webp",
+    "image:license": "CC0",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "phone": "0789673325",
+    "id": "node/14458357701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8367552,
+      46.1865432
+    ]
+  }
 }
 ]
 }
