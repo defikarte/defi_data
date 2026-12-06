@@ -68459,6 +68459,29 @@
       46.9315247
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14457308501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "rechts neben Haupteingang neben der Notfalltreppe",
+    "email": "info@lindenhoflangenthal.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Stiftung Lindenhof Langenthal",
+    "phone": "+41 62 916 00 30",
+    "id": "node/14457308501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7821932,
+      47.2128883
+    ]
+  }
 }
 ]
 }
