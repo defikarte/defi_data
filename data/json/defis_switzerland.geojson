@@ -289576,7 +289576,7 @@
   "type": "Feature",
   "id": "node/12103149740",
   "properties": {
-    "defibrillator:location": "am Eingang der Schule",
+    "defibrillator:location": "Nei pressi della scuola elementare lato rivolto verso la rotonda",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
