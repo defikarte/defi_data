@@ -25016,6 +25016,24 @@
       47.0133029
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14458959001",
+  "properties": {
+    "defibrillator:location": "Eingang Beachvolley Felder",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "id": "node/14458959001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2855587,
+      47.0302419
+    ]
+  }
 }
 ]
 }
