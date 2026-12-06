@@ -167934,6 +167934,26 @@
       47.6088634
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14457151001",
+  "properties": {
+    "defibrillator:location": "Talstation Scalottas",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Lenzerheide Bergbahnen AG",
+    "id": "node/14457151001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.5306306,
+      46.7219132
+    ]
+  }
 }
 ]
 }

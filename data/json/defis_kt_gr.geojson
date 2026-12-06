@@ -408,18 +408,18 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Rothorn-Gipfel (Patrolleur-Station)",
+    "description": "nur im Winter während der offiziellen Betriebszeiten im SOS vorhanden",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "sunrise-sunset",
     "operator": "Lenzerheide Bergbahnen AG",
     "id": "node/6794926988"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.5974653,
-      46.7425876
+      9.5974655,
+      46.7425874
     ]
   }
 },
@@ -7041,18 +7041,21 @@
   "type": "Feature",
   "id": "node/9919862167",
   "properties": {
-    "defibrillator:location": "Verwaltungsgebäude Canols (Patrouilleur-Station)",
+    "defibrillator:location": "Verwaltungsgebäude Canols",
+    "description": "Schrank befindet sich auf der Ebene des Einstieges der Rothornbahn erste Sektion, neben dem Whiteboard Richtung Umkleide",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Mo-Fr 07:30-17:00",
     "operator": "Lenzerheide Bergbahnen AG",
     "id": "node/9919862167"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.5563475,
-      46.7402488
+      9.5563486,
+      46.7402484
     ]
   }
 },
@@ -7124,10 +7127,13 @@
   "id": "node/9999285418",
   "properties": {
     "defibrillator:location": "Restaurant Portal",
+    "description": "Schrank mit Alarm",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "level": "1",
     "opening_hours": "Mo-Su 08:00-22:00",
+    "operator": "Lenzerheide Bergbahn AG",
     "phone": "+41813562039",
     "id": "node/9999285418"
   },
@@ -17842,6 +17848,26 @@
     "coordinates": [
       9.8342345,
       46.8022323
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14457151001",
+  "properties": {
+    "defibrillator:location": "Talstation Scalottas",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Lenzerheide Bergbahnen AG",
+    "id": "node/14457151001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.5306306,
+      46.7219132
     ]
   }
 }
