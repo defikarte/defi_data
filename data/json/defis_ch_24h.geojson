@@ -167977,6 +167977,25 @@
       47.2128883
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14457587001",
+  "properties": {
+    "defibrillator:location": "Klubhaus Lopperhütte",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14457587001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3493619,
+      46.9092648
+    ]
+  }
 }
 ]
 }

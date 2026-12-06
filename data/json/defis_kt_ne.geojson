@@ -225,17 +225,19 @@
   "id": "node/8979541576",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "A gauche devant la porte d'entrée",
+    "description": "Disponible 24/24h",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "yes",
+    "indoor": "no",
     "level": "0",
     "id": "node/8979541576"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.8443339,
-      47.1057622
+      6.8443336,
+      47.105762
     ]
   }
 },
