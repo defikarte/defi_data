@@ -14481,6 +14481,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Kanton GR",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12539156001"
@@ -15085,14 +15086,15 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Privatperson",
     "id": "node/12745287901"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.5623507,
-      46.9025464
+      9.5623514,
+      46.9025462
     ]
   }
 },
@@ -16770,14 +16772,15 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Domat/Ens",
     "id": "node/13890966601"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.4662504,
-      46.8396983
+      9.4662505,
+      46.839699
     ]
   }
 },

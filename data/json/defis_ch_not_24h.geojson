@@ -177018,28 +177018,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12539156001",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "TUI Reisebüro, beim Eingang",
-    "description": "24/7 verfügbar, vor Eingang",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Kanton GR",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12539156001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.5330054,
-      46.8524911
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12539173701",
   "properties": {
     "access": "permissive",
@@ -182855,28 +182833,6 @@
     "coordinates": [
       8.2818991,
       47.1635085
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12745287901",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Gargällis Nr. 2",
-    "description": "vor Eingangstüre links",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Privatperson",
-    "id": "node/12745287901"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.5623507,
-      46.9025464
     ]
   }
 },
@@ -209173,27 +209129,6 @@
     "coordinates": [
       8.1061096,
       47.1789307
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13890966601",
-  "properties": {
-    "defibrillator:location": "Recyclingplatz Domat/Ems",
-    "email": "werkhof@domat-ems.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Gemeinde Domat/Ens",
-    "id": "node/13890966601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.4662504,
-      46.8396983
     ]
   }
 },
