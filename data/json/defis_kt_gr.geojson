@@ -17878,6 +17878,29 @@
       46.7219132
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14461011101",
+  "properties": {
+    "defibrillator:location": "Rossbodenstrasse 47",
+    "description": "Schrank im Büro",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "3",
+    "opening_hours": "Mo-Fr 7:30 - 17:00",
+    "operator": "Meier Tobler",
+    "phone": "+41 81 720 41 41",
+    "id": "node/14461011101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.5047876,
+      46.8533166
+    ]
+  }
 }
 ]
 }
