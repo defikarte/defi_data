@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "key": "node/6518992270",
+    "name": "Schule Niederbipp",
+    "has_name": false,
+    "detail": "Turnhalle, EG, Saniraum, beschildert im Treppenhaus",
+    "address": "Doktorsträssli 3a, 4704 Niederbipp",
+    "lon": 7.6933621,
+    "lat": 47.2714675,
+    "changes": [
+      {
+        "label": "PLZ",
+        "old": "4707",
+        "new": "4704"
+      }
+    ],
+    "detected_at": "2026-12-07T15:49:09.812557+00:00"
+  },
+  {
+    "key": "node/7001070908",
+    "name": "Einwohnergemeinde",
+    "has_name": false,
+    "detail": "Eingangsbereich Gemeindeverwaltung",
+    "address": "Dorfstrasse 19, 4704 Niederbipp",
+    "lon": 7.6957952,
+    "lat": 47.2664448,
+    "changes": [
+      {
+        "label": "Ort",
+        "old": "NIederbipp",
+        "new": "Niederbipp"
+      }
+    ],
+    "detected_at": "2026-12-07T15:49:09.812557+00:00"
+  }
+]
