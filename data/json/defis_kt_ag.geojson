@@ -642,15 +642,22 @@
   "type": "Feature",
   "id": "node/7195543125",
   "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Oberstufenschulhaus MZH",
+    "description": "Nur zu Schulzeiten",
+    "email": "hauswart@unterkulm.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 7:15-17:00",
+    "operator": "Gemeinde",
     "id": "node/7195543125"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.1155797,
+      8.1155799,
       47.3114985
     ]
   }
@@ -31120,6 +31127,8 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Unterkulm",
     "phone": "+41 62 768 82 40",
     "id": "node/13942648002"
@@ -31128,7 +31137,7 @@
     "type": "Point",
     "coordinates": [
       8.1156301,
-      47.3102753
+      47.3102754
     ]
   }
 },

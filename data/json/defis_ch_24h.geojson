@@ -160250,6 +160250,31 @@
 },
 {
   "type": "Feature",
+  "id": "node/13942648002",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Haupteingang Gemeindehaus",
+    "description": "öffentlich zugänglich",
+    "email": "gemeinde@unterkulm.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Unterkulm",
+    "phone": "+41 62 768 82 40",
+    "id": "node/13942648002"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1156301,
+      47.3102754
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13943112701",
   "properties": {
     "defibrillator:location": "Bezirksgebäude, Rebhaldenstrasse 15",
