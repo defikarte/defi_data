@@ -119256,6 +119256,31 @@
 },
 {
   "type": "Feature",
+  "id": "node/11896492169",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Haldenstein Turnhalle",
+    "description": "Beim Eingang der Turnhalle",
+    "email": "mirco.keller@chur.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Stadt Chur, Immobilien und Hochbau, Reichsgasse 60, 7000 Chur",
+    "phone": "+41 81 254 43 97",
+    "id": "node/11896492169"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.5250897,
+      46.8772951
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11896529569",
   "properties": {
     "access": "yes",

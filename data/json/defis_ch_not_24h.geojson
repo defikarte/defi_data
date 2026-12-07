@@ -159060,27 +159060,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11896492169",
-  "properties": {
-    "access": "no",
-    "defibrillator:location": "Schulhaus Haldenstein Turnhalle",
-    "description": "Beim Eingang der Turnhalle",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "id": "node/11896492169"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.5250897,
-      46.8772951
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11896695969",
   "properties": {
     "access": "permissive",
