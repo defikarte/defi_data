@@ -4425,25 +4425,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6159959285",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Sede patriziale",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/6159959285"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.0040582,
-      46.281189
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6215955524",
   "properties": {
     "defibrillator:location": "2. Stock",
@@ -78114,22 +78095,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9599350327",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/9599350327"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.1080786,
-      46.2383829
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9599908317",
   "properties": {
     "access": "permissive",
@@ -83609,26 +83574,6 @@
     "coordinates": [
       8.2460734,
       47.3089642
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9770749617",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Coop Claro",
-    "description": "Rechts vom Eingang, neben den Einkaufswagen",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9770749617"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.0227872,
-      46.2529886
     ]
   }
 },
@@ -91551,25 +91496,6 @@
     "coordinates": [
       8.5127255,
       47.3534496
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9951740164",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "When approaching the Lido San Domenico, underneath the text \"Lido San Domenico\" written on the wall, left of the door that leads to the bar.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9951740164"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9888283,
-      46.0021394
     ]
   }
 },
@@ -168967,25 +168893,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12243696701",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Gemeindehaus im Eingang",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12243696701"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.115009,
-      46.3011416
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12244231601",
   "properties": {
     "access": "permissive",
@@ -209256,24 +209163,6 @@
     "coordinates": [
       7.7851816,
       47.5511316
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13906569203",
-  "properties": {
-    "defibrillator:location": "Campeggio San Bernardino",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/13906569203"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.1877465,
-      46.4674551
     ]
   }
 },

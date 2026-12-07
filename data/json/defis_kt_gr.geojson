@@ -6002,8 +6002,12 @@
   "type": "Feature",
   "id": "node/9599350327",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Fermata San Vittore Posta",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9599350327"
   },
   "geometry": {
@@ -13903,13 +13907,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12243696701"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.115009,
-      46.3011416
+      9.1150086,
+      46.3011412
     ]
   }
 },
@@ -16933,13 +16938,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13906569203"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.1877465,
-      46.4674551
+      9.187746,
+      46.467455
     ]
   }
 },

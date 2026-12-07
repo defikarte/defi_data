@@ -1472,13 +1472,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/6159959285"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.0040582,
-      46.281189
+      9.0040576,
+      46.2811894
     ]
   }
 },
@@ -3509,13 +3510,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9770749617"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.0227872,
-      46.2529886
+      9.0227875,
+      46.2529888
     ]
   }
 },
@@ -4185,13 +4187,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9951740164"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9888283,
-      46.0021394
+      8.9888281,
+      46.0021377
     ]
   }
 },
