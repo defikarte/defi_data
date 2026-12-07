@@ -4375,7 +4375,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/4753150753"
@@ -4417,7 +4417,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 8:00-12:00; 13:00-17:30",
+    "opening_hours": "Mo-Fr 08:00-12:00; 13:00-17:30",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/4753150756"
@@ -4546,7 +4546,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 6:00-20:00",
+    "opening_hours": "Mo-Fr 06:00-20:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/4753150763"
@@ -136213,7 +136213,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/9315256905"
@@ -391160,7 +391160,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "7:30-18:00",
+    "opening_hours": "07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442053801"
@@ -391185,7 +391185,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
-    "opening_hours": "7:30-18:00",
+    "opening_hours": "07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442066801"
@@ -391210,7 +391210,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "7:30-18:00",
+    "opening_hours": "07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442070001"
@@ -391334,7 +391334,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442103201"
@@ -391359,7 +391359,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 8:00-19:00",
+    "opening_hours": "Mo-Fr 08:00-19:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442115501"
@@ -391384,7 +391384,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Th 8:30-16:00, Fr 8:30-15:30",
+    "opening_hours": "Mo-Th 08:30-16:00, Fr 08:30-15:30",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442122601"
@@ -391409,7 +391409,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442133001"
@@ -391434,7 +391434,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:00-18:00",
+    "opening_hours": "Mo-Fr 07:00-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442138601"
@@ -391482,7 +391482,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:30-21:00",
+    "opening_hours": "Mo-Fr 07:30-21:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442145501"
@@ -391578,7 +391578,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442274301"
@@ -391603,7 +391603,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 8:00-21:00; Sa-Su 8:00-17:00",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 08:00-17:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442285101"
@@ -391628,7 +391628,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 8:00-18:00",
+    "opening_hours": "Mo-Fr 08:00-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442289001"
@@ -391653,7 +391653,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 8:00-18:00",
+    "opening_hours": "Mo-Fr 08:00-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442292401"
@@ -391678,7 +391678,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Th 7:00-19:15; Fr 7:00-18:30",
+    "opening_hours": "Mo-Th 07:00-19:15; Fr 07:00-18:30",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442298901"
@@ -391703,7 +391703,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 6:45-22:30; Sa 7:45-17:15; Su 8:45-17:15",
+    "opening_hours": "Mo-Fr 06:45-22:30; Sa 07:45-17:15; Su 08:45-17:15",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442306701"
@@ -391728,7 +391728,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 6:45-22:30; Sa 7:45-17:15; Su 8:45-17:15",
+    "opening_hours": "Mo-Fr 06:45-22:30; Sa 07:45-17:15; Su 08:45-17:15",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442313001"
@@ -391753,7 +391753,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442315601"
@@ -391778,7 +391778,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:50-18:00",
+    "opening_hours": "Mo-Fr 07:50-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442317501"
@@ -391803,7 +391803,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "3",
-    "opening_hours": "Mo-Fr 7:00-18:30",
+    "opening_hours": "Mo-Fr 07:00-18:30",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442325401"
@@ -391828,7 +391828,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:00-18:30",
+    "opening_hours": "Mo-Fr 07:00-18:30",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442331301"
@@ -391928,7 +391928,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "2",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442441201"
@@ -391953,7 +391953,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:00-18:00",
+    "opening_hours": "Mo-Fr 07:00-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442445601"
@@ -391978,7 +391978,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442450701"
@@ -392002,7 +392002,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442464601"
@@ -392027,7 +392027,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442468301"
@@ -392051,7 +392051,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442489601"
@@ -392075,7 +392075,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442527302"
@@ -392098,7 +392098,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 8:00-12:00; 13:00-17:00; Su 9:00-12:00",
+    "opening_hours": "Mo-Fr 08:00-12:00; 13:00-17:00; Su 09:00-12:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442536001"
@@ -392122,7 +392122,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442546601"
@@ -392146,7 +392146,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442567701"
@@ -392170,7 +392170,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442585501"
@@ -392194,7 +392194,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 7:00-20:30; Sa 7:00-17:00",
+    "opening_hours": "Mo-Fr 07:00-20:30; Sa 07:00-17:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442594101"
@@ -392219,7 +392219,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "3",
-    "opening_hours": "Mo-Fr 7:00-20:30; Sa 7:00-17:00",
+    "opening_hours": "Mo-Fr 07:00-20:30; Sa 07:00-17:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442596601"
@@ -392243,7 +392243,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442602101"
@@ -392268,7 +392268,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:30-18:30",
+    "opening_hours": "Mo-Fr 07:30-18:30",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442624501"
@@ -392293,7 +392293,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442630401"
@@ -392317,7 +392317,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "6",
-    "opening_hours": "Mo-Fr 8:00-17:00",
+    "opening_hours": "Mo-Fr 08:00-17:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442630402"
@@ -392341,7 +392341,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 8:00-17:00",
+    "opening_hours": "Mo-Fr 08:00-17:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442635501"
@@ -392365,7 +392365,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 8:00-17:00",
+    "opening_hours": "Mo-Fr 08:00-17:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442638301"
@@ -392389,7 +392389,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442657601"
@@ -392414,7 +392414,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:30-18:00",
+    "opening_hours": "Mo-Fr 07:30-18:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442661501"
@@ -392438,7 +392438,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 8:00-17:00",
+    "opening_hours": "Mo-Fr 08:00-17:00",
     "operator": "Universität Bern",
     "phone": "+41 31 684 81 11",
     "id": "node/14442688901"
@@ -392685,12 +392685,13 @@
   "type": "Feature",
   "id": "node/14453013201",
   "properties": {
-    "defibrillator:location": "schuhlhaus grenschel aula",
+    "access": "permissive",
+    "defibrillator:location": "Schulhaus Grenschel in der Aula",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
-    "opening_hours": "Mo-Fr 7:30-16:30",
+    "opening_hours": "Mo-Fr 07:30-16:30",
     "id": "node/14453013201"
   },
   "geometry": {
@@ -392705,10 +392706,14 @@
   "type": "Feature",
   "id": "node/14454694184",
   "properties": {
+    "access": "private",
     "defibrillator:location": "An der Rezeption des AMERON Hotels, an der Holzsäule hinter dem Tresen.",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "yes",
+    "level": "0",
     "manufacturer": "ZOLL",
+    "operator": "Ameron Hotel",
     "id": "node/14454694184"
   },
   "geometry": {

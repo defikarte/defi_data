@@ -17837,10 +17837,14 @@
   "type": "Feature",
   "id": "node/14454694184",
   "properties": {
+    "access": "private",
     "defibrillator:location": "An der Rezeption des AMERON Hotels, an der Holzsäule hinter dem Tresen.",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "yes",
+    "level": "0",
     "manufacturer": "ZOLL",
+    "operator": "Ameron Hotel",
     "id": "node/14454694184"
   },
   "geometry": {
