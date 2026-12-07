@@ -168043,6 +168043,27 @@
       46.1865432
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14460474211",
+  "properties": {
+    "defibrillator:location": "Portier",
+    "description": "Beim Eingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14460474211"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5573379,
+      47.4329965
+    ]
+  }
 }
 ]
 }
