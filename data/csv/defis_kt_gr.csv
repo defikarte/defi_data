@@ -17,7 +17,7 @@ osm_id,osm_type,lat,lon,access,access:conditional,access:note,addr:city,addr:cou
 6651312612,node,46.7494628,9.4422178,yes,,,,,,,,,,,,Beim Denner,,,,,defibrillator,,144,,,node/6651312612,,,no,,,,,,24/7,Gemeinde Domleschg,,,+41 81 650 13 13,,,,,
 6780438488,node,46.803085,9.8365178,customers,,,,,,,,,,,,Next to stairwell inside hotel.,,,,,defibrillator,,144,,,node/6780438488,,,yes,,0,,,,,,,,,,,,,no
 6794746185,node,46.7463346,9.555387,yes,,,,,,,,,,,,SPAR Einkaufsladen Valbella,,,Immer zugänglich,,defibrillator,,144,,,node/6794746185,,,no,,0,,,,24/7,Gemeinde Vaz/Obervaz,,,,,,,,
-6794926988,node,46.7425876,9.5974653,yes,,,,,,,,,,,,Rothorn-Gipfel (Patrolleur-Station),,,,,defibrillator,,144,,,node/6794926988,,,yes,,,,,,sunrise-sunset,Lenzerheide Bergbahnen AG,,,,,,,,
+6794926988,node,46.7425874,9.5974655,yes,,,,,,,,,,,,Rothorn-Gipfel (Patrolleur-Station),,,nur im Winter während der offiziellen Betriebszeiten im SOS vorhanden,,defibrillator,,144,,,node/6794926988,,,yes,,,,,,,Lenzerheide Bergbahnen AG,,,,,,,,
 6795952885,node,46.7427882,9.5730509,yes,,,,,,,,,,,,In der Station Scharmoin im grünen Kasten an der Betonwand beim Fenster im Übergangsbereich zwischen den beiden Bahnen.,,,,,defibrillator,,144,,,node/6795952885,,,yes,,0,,,,sunrise-sunset,Lenzerheide Bergbahnen AG,,,,,,,,yes
 7176803090,node,46.754925,9.0560605,yes,,,,,,,,,,,,Beim Eingang Volg (aussen),,,,,defibrillator,,144,,,node/7176803090,,,no,,,,,,24/7,Danis,,,,,,,,yes
 7180807273,node,46.7676988,9.0623214,yes,,,,,,,,,,,,Wand Schulhaus,,,,,defibrillator,,144,,,node/7180807273,,,no,,,,,,24/7,Brigels,,,,,,,,limited
@@ -330,11 +330,11 @@ Outside on the wall.",,,,,defibrillator,,144,,,node/9890606668,,,no,,,,,,24/7,,,
 9917843315,node,46.8536257,9.5146567,yes,,,,,,,,,,,,Verkaufsfläche LIDL,,,während Öffnungszeiten verfügbar,,defibrillator,,144,,,node/9917843315,,,yes,,,,,,,LIDL Schweiz,,,+41716278074,,,,,
 9917845045,node,46.7102796,9.435764,yes,,,,,,,,,,,,Verkaufsfläche LIDL,,,während Öffnungszeiten verfügbar,,defibrillator,,144,,,node/9917845045,,,yes,,,,,,,LIDL Schweiz,,,+41716278074,,,,,
 9917845055,node,46.9688936,9.5695096,yes,,,,,,,,,,,,Verkaufsfläche LIDL,,,während Öffnungszeiten verfügbar,,defibrillator,,144,,,node/9917845055,,,yes,,,,,,,LIDL Schweiz,,,+41716278074,,,,,
-9919862167,node,46.7402488,9.5563475,,,,,,,,,,,,,Verwaltungsgebäude Canols (Patrouilleur-Station),,,,,defibrillator,,144,,,node/9919862167,,,yes,,,,,,,Lenzerheide Bergbahnen AG,,,,,,,,
+9919862167,node,46.7402484,9.5563486,,,,,,,,,,,,,Verwaltungsgebäude Canols,,,"Schrank befindet sich auf der Ebene des Einstieges der Rothornbahn erste Sektion, neben dem Whiteboard Richtung Umkleide",,defibrillator,,144,,,node/9919862167,,,yes,,1,,,,Mo-Fr 07:30-17:00,Lenzerheide Bergbahnen AG,,,,,,,,
 9937522011,node,46.9625613,9.5625204,yes,,,,,,,,,,,,Am Haupteingang Ost Verwaltungsgebäude auf der Fussgängerbrücke die ins Verwaltungsgebäude zum Empfang führt.,,,,,defibrillator,,144,,,node/9937522011,,,yes,,,,,,24/7,Plantahof,,,+41812576122,,,,,
 9965925517,node,46.8239057,9.3545082,no,,,,,,,,,,,,trim ,,,,,defibrillator,,144,,,node/9965925517,,,no,,,,,,,,,,,,,,,
 9999025092,node,46.596862,9.5696709,yes,,,,,,,,,,,,An der Trafostation im Holzschopf montiert.,,,,,defibrillator,,144,,,node/9999025092,,,yes,,,,,,24/7,"Bunafè SA, Stradung 34, 7460 Savognin, Herr Patric Vincenz",,,+41816842128,,,,,
-9999285418,node,46.7772048,9.5416025,,,,,,,,,,,,,Restaurant Portal,,,,,defibrillator,,144,,,node/9999285418,,,yes,,,,,,Mo-Su 08:00-22:00,,,,+41813562039,,,,,
+9999285418,node,46.7772048,9.5416025,,,,,,,,,,,,,Restaurant Portal,,,Schrank mit Alarm,,defibrillator,,144,,,node/9999285418,,,yes,,1,,,,Mo-Su 08:00-22:00,Lenzerheide Bergbahn AG,,,+41813562039,,,,,
 10006427852,node,46.8476273,9.5099276,,,,,,,,,,,,,"3.Stock, Siemens Schweiz AG, Raum 513",,,,,defibrillator,,144,,,node/10006427852,,,yes,,3,,,,"Mo-Fr 07:30-12:00, 13:30-17:00",Siemens Schweiz AG,,,+41 585 58 67 11,,,,,
 10015439517,node,46.8183405,9.2634821,no,,,,,,,,,,,,Baumwipfelpfad Eingang Rutschbahn,,,,,defibrillator,,144,,,node/10015439517,,,no,,,,,,,,,,,,,,,
 10018919417,node,46.8541801,9.5104503,customers,,,,,,,,,,,,Calanda Logistik AG Aufenthaltsraum,,,Nur während Öffnungszeiten Verfügbar,,defibrillator,,144,,,node/10018919417,,,yes,,,,,,Mo-Fr 07:30-17:30,Calanda Logistik AG,,,+41812570202,,,,,
@@ -818,3 +818,4 @@ Furtschellas Talstation
 14419535101,node,46.8683189,9.8845169,yes,,,,,,,,,,,,"Talstrasse 10, beim Haupteingang des Office 10",,,,gemeindepolizei@gemeindeklosters.ch,defibrillator,,144,,,node/14419535101,,,no,,,,,,24/7,Gemeinde,,,+41 81 423 36 80,,,,,
 14443332101,node,46.8625982,9.9088685,yes,,,,,,,,,,,,Schulhaus Bündelti bei der Bushaltestelle,,,Schrank neben Notrufsäule,gemeindepolizei@gemeindeklosters.ch,defibrillator,,144,,,node/14443332101,,,no,,0,,,,24/7,Gemeinde,,,+41 81 423 36 80,,,,,
 14454694184,node,46.8022323,9.8342345,,,,,,,,,,,,,"An der Rezeption des AMERON Hotels, an der Holzsäule hinter dem Tresen.",,,,,defibrillator,,,,,node/14454694184,,,yes,,,,ZOLL,,,,,,,,,,,
+14457151001,node,46.7219132,9.5306306,,,,,,,,,,,,,Talstation Scalottas,,,,,defibrillator,,144,,,node/14457151001,,,no,,,,,,24/7,Lenzerheide Bergbahnen AG,,,,,,,,

@@ -10,7 +10,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 8979541297,node,47.1049426,6.8274331,yes,,,,,,,,,,,defibrillator,144,node/8979541297,yes,,,,,,,,,,,,yes
 8979541306,node,47.0956596,6.828895,yes,,,,,,,Devant les caisses,,,,defibrillator,144,node/8979541306,,,,24/7,,,,,,,,,yes
 8979541308,node,47.1078084,6.8242892,yes,,,,,,,Dans le hall,,,,defibrillator,144,node/8979541308,yes,,,,,,,,,,,,
-8979541576,node,47.1057622,6.8443339,yes,,,,,,,,,,,defibrillator,144,node/8979541576,yes,0,,,,,,,,,,,
+8979541576,node,47.105762,6.8443336,yes,,,,,,,A gauche devant la porte d'entrée,,Disponible 24/24h,,defibrillator,144,node/8979541576,no,0,,,,,,,,,,,
 8983936354,node,47.1058524,6.8224252,yes,,,,,,,,,,,defibrillator,144,node/8983936354,,,,,swiss defibrillator,,,,,,,,
 8983936386,node,47.1040548,6.8295643,,,,,,,,,,,,defibrillator,144,node/8983936386,yes,0,,,,,,,,,,,
 8985498716,node,47.1043314,6.8262736,yes,,,,,,,A gauche de la porte d'entrée,,,,defibrillator,144,node/8985498716,,0,,,,,,,,,,,yes
