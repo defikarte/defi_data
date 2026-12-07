@@ -8025,18 +8025,22 @@
   "type": "Feature",
   "id": "node/6604730799",
   "properties": {
+    "defibrillator:location": "am Praxis-Empfang",
     "description": "AED ist nur bei offener Praxis verfügbar",
+    "email": "praxis.robak@hin.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 07:30-12:00, 13:30-18:00",
-    "operator": "Praxis Dr. Gmür AG",
+    "level": "2",
+    "opening_hours": "Mo-Fr 07:30-12:00, 13:30-17:00",
+    "operator": "Hausarztpraxis Robak AG",
+    "phone": "+41 55 293 35 00",
     "id": "node/6604730799"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.0266542,
+      9.0266543,
       47.2129088
     ]
   }
@@ -46260,28 +46264,6 @@
     "coordinates": [
       8.7012389,
       47.255516
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8557197996",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "links vor dem Haupteingang zum Oberstufenschulhaus",
-    "description": "24h verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeindeverwaltung Russikon",
-    "phone": "+41 43 355 61 41",
-    "id": "node/8557197996"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.7757775,
-      47.3968495
     ]
   }
 },

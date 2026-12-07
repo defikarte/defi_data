@@ -21153,6 +21153,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeindeverwaltung Russikon",
     "phone": "+41 43 355 61 41",
     "id": "node/8557197996"

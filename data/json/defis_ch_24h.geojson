@@ -45744,6 +45744,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/8557197996",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "links vor dem Haupteingang zum Oberstufenschulhaus",
+    "description": "24h verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeindeverwaltung Russikon",
+    "phone": "+41 43 355 61 41",
+    "id": "node/8557197996"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7757775,
+      47.3968495
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8557197997",
   "properties": {
     "access": "yes",
@@ -168058,7 +168081,7 @@
     "image:license": "CC0",
     "indoor": "no",
     "opening_hours": "24/7",
-    "phone": "0789673325",
+    "phone": "+41 78 967 33 25",
     "id": "node/14458357701"
   },
   "geometry": {
