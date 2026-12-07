@@ -3655,7 +3655,7 @@
     "access": "permissive",
     "addr:city": "Niederbipp",
     "addr:housenumber": "3a",
-    "addr:postcode": "4707",
+    "addr:postcode": "4704",
     "addr:street": "Doktorsträssli",
     "defibrillator:location": "Turnhalle, EG, Saniraum, beschildert im Treppenhaus",
     "emergency": "defibrillator",
@@ -25893,7 +25893,7 @@
   "id": "node/7001070908",
   "properties": {
     "access": "yes",
-    "addr:city": "NIederbipp",
+    "addr:city": "Niederbipp",
     "addr:housenumber": "19",
     "addr:postcode": "4704",
     "addr:street": "Dorfstrasse",

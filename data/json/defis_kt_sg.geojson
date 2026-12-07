@@ -33424,6 +33424,98 @@
       47.1663086
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14460946501",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Treppenhaus EG",
+    "description": "Am Empfang melden",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 8:00-12:00, 13:00-17:00",
+    "operator": "medmix Switzerland AG",
+    "phone": "+41 81 414 70 00",
+    "id": "node/14460946501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.4917393,
+      47.2046266
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14460948301",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "medmix Werk 1, UG vor dem Pausenraum",
+    "description": "nur für Mitarbeiter zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "-1",
+    "operator": "medmix Switzerland AG",
+    "phone": "+41 81 414 70 00",
+    "id": "node/14460948301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.4925575,
+      47.205068
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14460949901",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "medmix Werk 4, Produktion Safety Point",
+    "description": "Nur für Mitarbeiter zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "medmix Switzerland AG",
+    "phone": "+41 81 414 70 00",
+    "id": "node/14460949901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.4917822,
+      47.2049966
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14460950402",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "medmix Werk 2, Eingangsbereich Süd",
+    "description": "Nur für Mitarbeiter zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "phone": "+41 81 414 70 00",
+    "id": "node/14460950402"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.4913253,
+      47.2043025
+    ]
+  }
 }
 ]
 }
