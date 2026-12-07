@@ -1355,14 +1355,15 @@
     "defibrillator:location": "An der Außenwand",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "yes",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/5074133017"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8380043,
-      46.2594277
+      8.837986,
+      46.2594372
     ]
   }
 },
@@ -1374,13 +1375,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/5165146502"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5459473,
-      46.3077345
+      8.5459471,
+      46.3077344
     ]
   }
 },
@@ -1389,15 +1391,18 @@
   "id": "node/5193587098",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Aussen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/5193587098"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8025666,
-      46.3397326
+      8.8025674,
+      46.3397322
     ]
   }
 },
@@ -1442,15 +1447,19 @@
   "type": "Feature",
   "id": "node/5813154990",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Recyclingstelle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/5813154990"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.6090775,
-      46.2043343
+      8.6090755,
+      46.204332
     ]
   }
 },
@@ -3077,13 +3086,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/8998079692"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9235798,
-      46.4564697
+      8.9235806,
+      46.456471
     ]
   }
 },
@@ -4288,14 +4298,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "scuola dell’infanzia",
     "id": "node/10079597718"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9659382,
-      46.3665654
+      8.9659381,
+      46.3665648
     ]
   }
 },
@@ -4411,15 +4422,17 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "öffentliches WC neben der Kirche",
+    "email": "grandwi82@gmail.com",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10199732617"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7904609,
+      8.7904606,
       46.2973103
     ]
   }
@@ -5374,16 +5387,18 @@
   "type": "Feature",
   "id": "node/11232627681",
   "properties": {
+    "defibrillator:location": "Aussenwand",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11232627681"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.0232554,
-      46.3820993
+      9.0232569,
+      46.3820985
     ]
   }
 },
@@ -5934,7 +5949,9 @@
     "defibrillator:location": "Under the roof right in front of the entrance.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "wheelchair": "yes",
     "id": "node/12185790310"
   },
@@ -5942,7 +5959,7 @@
     "type": "Point",
     "coordinates": [
       8.8586038,
-      46.2223012
+      46.2223013
     ]
   }
 },
@@ -6389,13 +6406,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12864765016"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.699555,
-      46.1764624
+      8.6995518,
+      46.1764651
     ]
   }
 },
@@ -6848,13 +6866,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "24/7",
     "id": "node/13427410701"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.6877024,
-      46.5099942
+      8.6876965,
+      46.510001
     ]
   }
 },
@@ -6866,13 +6885,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13436270601"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9970277,
-      46.13424
+      8.9970303,
+      46.134237
     ]
   }
 },
@@ -6960,15 +6980,18 @@
   "type": "Feature",
   "id": "node/13705688989",
   "properties": {
+    "defibrillator:location": "Aussenwand",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13705688989"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       8.6871278,
-      46.260957
+      46.2609578
     ]
   }
 },

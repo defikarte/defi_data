@@ -2438,6 +2438,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/5074133017",
+  "properties": {
+    "defibrillator:location": "An der Außenwand",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/5074133017"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.837986,
+      46.2594372
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/5077323995",
   "properties": {
     "access": "yes",
@@ -2550,6 +2569,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/5165146502",
+  "properties": {
+    "defibrillator:location": "On the building exterior wall",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/5165146502"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5459471,
+      46.3077344
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/5169234913",
   "properties": {
     "access": "yes",
@@ -2607,6 +2645,26 @@
     "coordinates": [
       6.2354064,
       46.478108
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/5193587098",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Aussen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/5193587098"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8025674,
+      46.3397322
     ]
   }
 },
@@ -3432,6 +3490,26 @@
     "coordinates": [
       8.9521133,
       46.1492479
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/5813154990",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Recyclingstelle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/5813154990"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.6090755,
+      46.204332
     ]
   }
 },
@@ -56864,6 +56942,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/8934970117",
+  "properties": {
+    "access": "yes",
+    "amenity": "toilets",
+    "defibrillator:location": "Receptiongebäude Campingplatz",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/8934970117"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8530278,
+      46.6972355
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8935584915",
   "properties": {
     "access": "yes",
@@ -58396,6 +58495,25 @@
     "coordinates": [
       8.4752388,
       47.1050818
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/8998079692",
+  "properties": {
+    "defibrillator:location": "On the wall, next to the door",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/8998079692"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9235806,
+      46.456471
     ]
   }
 },
@@ -82208,6 +82326,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/10079597718",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "scuola dell’infanzia",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "scuola dell’infanzia",
+    "id": "node/10079597718"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9659381,
+      46.3665648
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10081628189",
   "properties": {
     "access": "yes",
@@ -84071,6 +84210,27 @@
     "coordinates": [
       7.2090027,
       46.8230608
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10199732617",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "öffentliches WC neben der Kirche",
+    "email": "grandwi82@gmail.com",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10199732617"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7904606,
+      46.2973103
     ]
   }
 },
@@ -105952,6 +106112,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/11232627681",
+  "properties": {
+    "defibrillator:location": "Aussenwand",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11232627681"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.0232569,
+      46.3820985
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11233196219",
   "properties": {
     "access": "private",
@@ -126322,6 +126501,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/12185790310",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Under the roof right in front of the entrance.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "wheelchair": "yes",
+    "id": "node/12185790310"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8586038,
+      46.2223013
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12185876001",
   "properties": {
     "access": "yes",
@@ -140452,6 +140653,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/12864765016",
+  "properties": {
+    "defibrillator:location": "In front of the building.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12864765016"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.6995518,
+      46.1764651
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12864887001",
   "properties": {
     "access": "yes",
@@ -150570,6 +150790,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/13427410701",
+  "properties": {
+    "defibrillator:location": "Scuola media Ambrì, ingesso principale",
+    "description": "Sempre",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/13427410701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.6876965,
+      46.510001
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13434043701",
   "properties": {
     "access": "yes",
@@ -150588,6 +150828,25 @@
     "coordinates": [
       9.4940222,
       47.4694791
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13436270601",
+  "properties": {
+    "defibrillator:location": "caserma",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13436270601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9970303,
+      46.134237
     ]
   }
 },
@@ -155172,6 +155431,25 @@
     "coordinates": [
       7.6587957,
       47.4760665
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13705688989",
+  "properties": {
+    "defibrillator:location": "Aussenwand",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13705688989"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.6871278,
+      46.2609578
     ]
   }
 },
@@ -162005,6 +162283,27 @@
     "coordinates": [
       8.4056405,
       47.4000226
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14028169801",
+  "properties": {
+    "defibrillator:location": "neben Eingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Surses",
+    "phone": "+41 81 659 11 67",
+    "id": "node/14028169801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.593695,
+      46.5955907
     ]
   }
 },

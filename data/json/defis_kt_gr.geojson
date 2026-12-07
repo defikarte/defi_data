@@ -3347,13 +3347,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/8934970117"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8530263,
-      46.6972372
+      8.8530278,
+      46.6972355
     ]
   }
 },
@@ -12824,10 +12825,11 @@
   "properties": {
     "access": "permissive",
     "defibrillator:location": "Druckereigebäude",
-    "description": "Während Öffnungszeiten verfügbar. Mo.-Fr. 08.00-12.00 / 13.00-17.00",
+    "description": "Während Öffnungszeiten verfügbar.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "Mo-Fr 08:00-12:00 ; 13:00-17:00",
     "operator": "Communicaziun.ch AG",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/11930405270"
@@ -17280,6 +17282,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Surses",
     "phone": "+41 81 659 11 67",
     "id": "node/14028169801"
@@ -17287,7 +17290,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.5936947,
+      9.593695,
       46.5955907
     ]
   }
