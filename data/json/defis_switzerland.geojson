@@ -3,113 +3,6 @@
 "features": [
 {
   "type": "Feature",
-  "id": "way/57011854",
-  "properties": {
-    "access": "permissive",
-    "addr:city": "Deitingen",
-    "addr:housenumber": "26",
-    "addr:postcode": "4543",
-    "addr:street": "Grabmattstrasse",
-    "building": "yes",
-    "defibrillator:location": "Im Clubhaus des FC Deitingen",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "opening_hours": "unknown",
-    "operator": "Einwohnergemeinde Deitingen",
-    "id": "way/57011854"
-  },
-  "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-      [
-        [
-          7.6118981,
-          47.2163867
-        ],
-        [
-          7.6119834,
-          47.2163822
-        ],
-        [
-          7.6119868,
-          47.2164086
-        ],
-        [
-          7.6119012,
-          47.2164132
-        ],
-        [
-          7.6118981,
-          47.2163867
-        ]
-      ]
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "way/57012030",
-  "properties": {
-    "access": "permissive",
-    "addr:city": "Deitingen",
-    "addr:housenumber": "22",
-    "addr:postcode": "4543",
-    "addr:street": "Grabmattstrasse",
-    "building": "yes",
-    "defibrillator:location": "Clubhaus FC Deitingen, nur während des Trainings und der Spiele verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "operator": "Einwohnergemeinde Deitingen / Im Clubhaus des FC Deitingen",
-    "phone": "+41 76 570 1579",
-    "id": "way/57012030"
-  },
-  "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-      [
-        [
-          7.6128898,
-          47.2163143
-        ],
-        [
-          7.6129034,
-          47.2162518
-        ],
-        [
-          7.6130668,
-          47.2162681
-        ],
-        [
-          7.6130454,
-          47.2163663
-        ],
-        [
-          7.6130016,
-          47.2163618
-        ],
-        [
-          7.6130021,
-          47.2163597
-        ],
-        [
-          7.6128865,
-          47.216348
-        ],
-        [
-          7.6128937,
-          47.2163147
-        ],
-        [
-          7.6128898,
-          47.2163143
-        ]
-      ]
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/256171559",
   "properties": {
     "access": "yes",
@@ -11327,31 +11220,6 @@
     "coordinates": [
       7.6098072,
       47.1962282
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6532311692",
-  "properties": {
-    "access": "permissive",
-    "addr:city": "Deitingen",
-    "addr:housenumber": "22",
-    "addr:postcode": "4543",
-    "addr:street": "Grabmattstrasse",
-    "defibrillator:location": "Im Clubhaus des FC Deitingen",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "opening_hours": "unknown",
-    "operator": "Einwohnergemeinde Deitingen",
-    "id": "node/6532311692"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6119556,
-      47.2163944
     ]
   }
 },
@@ -393209,6 +393077,55 @@
     "coordinates": [
       8.5208753,
       47.3719155
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14466040722",
+  "properties": {
+    "access": "permissive",
+    "addr:city": "Deitingen",
+    "addr:housenumber": "22",
+    "addr:postcode": "4543",
+    "addr:street": "Grabmattstrasse",
+    "defibrillator:location": "Clubhaus FC Deitingen, nur während des Trainings und der Spiele verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "operator": "Einwohnergemeinde Deitingen / Im Clubhaus des FC Deitingen",
+    "phone": "+41 76 570 1579",
+    "id": "node/14466040722"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6129757,
+      47.216308
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14466045798",
+  "properties": {
+    "access": "permissive",
+    "addr:city": "Deitingen",
+    "addr:housenumber": "26",
+    "addr:postcode": "4543",
+    "addr:street": "Grabmattstrasse",
+    "defibrillator:location": "Im Clubhaus des FC Deitingen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "unknown",
+    "operator": "Einwohnergemeinde Deitingen",
+    "id": "node/14466045798"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6119424,
+      47.2163977
     ]
   }
 }
