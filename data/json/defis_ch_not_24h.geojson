@@ -1645,24 +1645,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/4393108726",
-  "properties": {
-    "defibrillator:location": "Neben der Kasse",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/4393108726"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7743446,
-      46.4111655
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/4540248425",
   "properties": {
     "access": "permissive",
@@ -2966,22 +2948,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/5038382252",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/5038382252"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7906659,
-      46.3105658
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/5049932224",
   "properties": {
     "emergency": "defibrillator",
@@ -3478,26 +3444,6 @@
     "coordinates": [
       6.6603753,
       46.5099091
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/5484264049",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Rechts von Türe/Eingang Betten Dorf Bahn",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "panoramax": "84c85e0c-0230-42c0-9b7f-57b8c9c22c5b",
-    "id": "node/5484264049"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.0578738,
-      46.3863053
     ]
   }
 },
@@ -4051,22 +3997,6 @@
     "coordinates": [
       7.6526662,
       47.2329375
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/5959611201",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/5959611201"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.8506282,
-      46.3142471
     ]
   }
 },
@@ -13812,24 +13742,6 @@
     "coordinates": [
       7.5556395,
       46.8859068
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6657867903",
-  "properties": {
-    "defibrillator:location": "Er ist außen am Gebäude links an der Hauskante.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "id": "node/6657867903"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7578989,
-      46.3633805
     ]
   }
 },
@@ -58155,24 +58067,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8995351884",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/8995351884"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.9573444,
-      46.0942412
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8995428408",
   "properties": {
     "access": "yes",
@@ -61373,24 +61267,6 @@
     "coordinates": [
       7.9353174,
       47.2907504
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9045241417",
-  "properties": {
-    "defibrillator:location": "Bei der Bushaltestelle",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9045241417"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7595868,
-      46.3940921
     ]
   }
 },
@@ -104013,23 +103889,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10294944050",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/10294944050"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6326707,
-      46.3436852
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10296732740",
   "properties": {
     "defibrillator:location": "Inside ATM room",
@@ -138443,25 +138302,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11104988053",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Gampel-Bratsch",
-    "id": "node/11104988053"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7239423,
-      46.3347849
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11104988054",
   "properties": {
     "access": "permissive",
@@ -138478,25 +138318,6 @@
     "coordinates": [
       7.7436539,
       46.3169759
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11104988056",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Gampel-Bratsch",
-    "id": "node/11104988056"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7396038,
-      46.3118128
     ]
   }
 },
@@ -146130,75 +145951,6 @@
     "coordinates": [
       7.6508084,
       47.0155495
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11455302270",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Restaurant Egga Eingangsbereich",
-    "description": "Immer Verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde,Samariter",
-    "phone": "+41794653730",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11455302270"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.774412,
-      46.2863125
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11455307670",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Eingang Luftseilbahn",
-    "description": "Immer Verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde,Samariter",
-    "phone": "+41794653730",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11455307670"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7837632,
-      46.293954
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11455310069",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Gemeindehaus EG vor öffentlicher Toillette",
-    "description": "Immer Verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde,Samariter",
-    "phone": "+41794653730",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11455310069"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7795005,
-      46.2945994
     ]
   }
 },
@@ -167150,25 +166902,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12194213701",
-  "properties": {
-    "defibrillator:location": "Gemeindekanzlei Raron",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Raron",
-    "id": "node/12194213701"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.8010794,
-      46.3094313
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12196562301",
   "properties": {
     "access": "permissive",
@@ -168006,27 +167739,6 @@
     "coordinates": [
       7.5750616,
       47.562634
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12223973601",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Sekratariat Sportarena",
-    "description": "An Aussenfassade Richtung Tennisplätze",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Zermatt",
-    "id": "node/12223973601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.748693,
-      46.0223994
     ]
   }
 },
@@ -210468,24 +210180,6 @@
     "coordinates": [
       7.6317227,
       46.7493836
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13970140679",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Left of the tourist information above Volg",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13970140679"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7781092,
-      46.4019961
     ]
   }
 },

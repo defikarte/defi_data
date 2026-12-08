@@ -132,13 +132,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/4393108726"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7743446,
-      46.4111655
+      7.7743399,
+      46.4111666
     ]
   }
 },
@@ -213,8 +214,12 @@
   "type": "Feature",
   "id": "node/5038382252",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bushaltestelle Niedergesteln",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/5038382252"
   },
   "geometry": {
@@ -342,14 +347,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "panoramax": "84c85e0c-0230-42c0-9b7f-57b8c9c22c5b",
     "id": "node/5484264049"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0578738,
-      46.3863053
+      8.0578735,
+      46.3863051
     ]
   }
 },
@@ -390,15 +396,19 @@
   "type": "Feature",
   "id": "node/5959611201",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Nähe Schulhaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/5959611201"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.8506282,
-      46.3142471
+      7.8506281,
+      46.314247
     ]
   }
 },
@@ -583,14 +593,15 @@
     "defibrillator:location": "Er ist außen am Gebäude links an der Hauskante.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "yes",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/6657867903"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7578989,
-      46.3633805
+      7.7578926,
+      46.3633665
     ]
   }
 },
@@ -1383,16 +1394,18 @@
   "id": "node/8995351884",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Dorfplatz",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/8995351884"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       7.9573444,
-      46.0942412
+      46.0942413
     ]
   }
 },
@@ -1462,13 +1475,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9045241417"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7595868,
-      46.3940921
+      7.7595878,
+      46.3940909
     ]
   }
 },
@@ -2714,16 +2728,19 @@
   "type": "Feature",
   "id": "node/10294944050",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Feuerwehrlokal",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10294944050"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6326707,
-      46.3436852
+      7.632671,
+      46.3436855
     ]
   }
 },
@@ -3606,17 +3623,19 @@
   "id": "node/11104988053",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Seilbahnstation",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Gampel-Bratsch",
     "id": "node/11104988053"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7239423,
-      46.3347849
+      7.7239425,
+      46.334785
     ]
   }
 },
@@ -3667,16 +3686,18 @@
   "id": "node/11104988056",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Feldstrasse",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Gampel-Bratsch",
     "id": "node/11104988056"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7396038,
+      7.739604,
       46.3118128
     ]
   }
@@ -4063,6 +4084,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde,Samariter",
     "phone": "+41794653730",
     "source": "local_knowledge, defikarte.ch",
@@ -4071,8 +4093,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.774412,
-      46.2863125
+      7.7744097,
+      46.2863129
     ]
   }
 },
@@ -4086,6 +4108,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde,Samariter",
     "phone": "+41794653730",
     "source": "local_knowledge, defikarte.ch",
@@ -4094,8 +4117,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7837632,
-      46.293954
+      7.7837639,
+      46.2939536
     ]
   }
 },
@@ -4109,6 +4132,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde,Samariter",
     "phone": "+41794653730",
     "source": "local_knowledge, defikarte.ch",
@@ -4118,7 +4142,7 @@
     "type": "Point",
     "coordinates": [
       7.7795005,
-      46.2945994
+      46.2945995
     ]
   }
 },
@@ -4738,14 +4762,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Raron",
     "id": "node/12194213701"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.8010794,
-      46.3094313
+      7.8010815,
+      46.309433
     ]
   }
 },
@@ -4778,13 +4803,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Zermatt",
     "id": "node/12223973601"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.748693,
+      7.7486926,
       46.0223994
     ]
   }
@@ -6839,14 +6865,16 @@
     "access": "yes",
     "defibrillator:location": "Left of the tourist information above Volg",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13970140679"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7781092,
-      46.4019961
+      7.7781091,
+      46.4019962
     ]
   }
 },
