@@ -75420,11 +75420,13 @@
   "type": "Feature",
   "id": "node/9522276221",
   "properties": {
+    "access": "customers",
     "defibrillator:location": "In der Raiffeisenbank Schwarzwasser",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "image": "https://back.openaedmap.org/api/v1/photos/view/_sSag2s6_hMApIxQ1Pz03Q.webp",
+    "image:license": "CC0",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 09:00-12:00, 14:00-17:00",
     "operator": "Raiffeisenbank Schwarzwasser",
     "phone": "+41 31 734 55 55",
     "id": "node/9522276221"
@@ -123049,10 +123051,13 @@
   "type": "Feature",
   "id": "node/10763310470",
   "properties": {
+    "access": "customers",
     "defibrillator:location": "Im EG, Treppenhaus, Gebäude 32",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "image": "https://back.openaedmap.org/api/v1/photos/view/cIjRbbMYnCBt6AY1gtsMpw.webp",
+    "image:license": "CC0",
     "indoor": "yes",
     "name": "Gilgen Door Systems AG",
     "opening_hours": "Mo-Fr 07:45-17:00",
@@ -123072,6 +123077,7 @@
   "type": "Feature",
   "id": "node/10763310471",
   "properties": {
+    "access": "customers",
     "defibrillator:location": "Durchgang zu Passarelle",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
