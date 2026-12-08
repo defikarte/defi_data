@@ -125387,7 +125387,7 @@
   "id": "node/9143872307",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Der Defi befindet sich an der Aussenseite der Gemeindegarage. Diese befindet sich dort, wo im Dorf die Srrasse Richtung Schulhaus abzweigt. Der Defi ist in einem grauen Kast mit grünem Defi-Aufkleber.",
+    "defibrillator:location": "Defi befindet sich an der Aussenseite der Gemeindegarage. Diese befindet sich dort, wo im Dorf die Strasse Richtung Schulhaus abzweigt. Der Defi ist in einem grauen Kasten mit grünem Defi-Aufkleber.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -125399,8 +125399,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.5124729,
-      46.4730188
+      9.5124865,
+      46.4730099
     ]
   }
 },
@@ -308918,13 +308918,13 @@
   "type": "Feature",
   "id": "node/12485986722",
   "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Derzeit nicht verfügbar!",
-    "description": "derzeit ausser Betrieb",
+    "access": "yes",
+    "defibrillator:location": "Beim Haupteingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Raiffeisenbank am Ricken",
     "phone": "+41552862400",
     "id": "node/12485986722"
@@ -357748,7 +357748,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "07:00-18:00 \"Mo-Fr.\"",
+    "opening_hours": "Mo-Fr 07:00-18:00",
     "operator": "Nicol. Hartmann & Cie. AG",
     "phone": "+41 81 837 06 20",
     "id": "node/13652359601"
@@ -357756,8 +357756,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.8452576,
-      46.4887648
+      9.8452574,
+      46.4887645
     ]
   }
 },

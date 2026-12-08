@@ -30401,13 +30401,13 @@
   "type": "Feature",
   "id": "node/12485986722",
   "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Derzeit nicht verfügbar!",
-    "description": "derzeit ausser Betrieb",
+    "access": "yes",
+    "defibrillator:location": "Beim Haupteingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Raiffeisenbank am Ricken",
     "phone": "+41552862400",
     "id": "node/12485986722"

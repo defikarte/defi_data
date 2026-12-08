@@ -61619,7 +61619,7 @@
   "id": "node/9143872307",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Der Defi befindet sich an der Aussenseite der Gemeindegarage. Diese befindet sich dort, wo im Dorf die Srrasse Richtung Schulhaus abzweigt. Der Defi ist in einem grauen Kast mit grünem Defi-Aufkleber.",
+    "defibrillator:location": "Defi befindet sich an der Aussenseite der Gemeindegarage. Diese befindet sich dort, wo im Dorf die Strasse Richtung Schulhaus abzweigt. Der Defi ist in einem grauen Kasten mit grünem Defi-Aufkleber.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -61631,8 +61631,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.5124729,
-      46.4730188
+      9.5124865,
+      46.4730099
     ]
   }
 },
@@ -134070,6 +134070,29 @@
     "coordinates": [
       6.4633804,
       46.8179968
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12485986722",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Beim Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Raiffeisenbank am Ricken",
+    "phone": "+41552862400",
+    "id": "node/12485986722"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9208984,
+      47.241123
     ]
   }
 },

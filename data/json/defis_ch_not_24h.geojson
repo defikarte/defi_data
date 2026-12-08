@@ -174844,29 +174844,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12485986722",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Derzeit nicht verfügbar!",
-    "description": "derzeit ausser Betrieb",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Raiffeisenbank am Ricken",
-    "phone": "+41552862400",
-    "id": "node/12485986722"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9208984,
-      47.241123
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12485992759",
   "properties": {
     "access": "private",
@@ -203456,7 +203433,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "07:00-18:00 \"Mo-Fr.\"",
+    "opening_hours": "Mo-Fr 07:00-18:00",
     "operator": "Nicol. Hartmann & Cie. AG",
     "phone": "+41 81 837 06 20",
     "id": "node/13652359601"
@@ -203464,8 +203441,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.8452576,
-      46.4887648
+      9.8452574,
+      46.4887645
     ]
   }
 },
