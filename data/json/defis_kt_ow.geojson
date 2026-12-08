@@ -845,24 +845,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7637819013",
-  "properties": {
-    "defibrillator:location": "Beim Drehkreuz der Standseilbahn",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "name": "Bergbahnen Engelberg-Trübsee-Ttilis AG",
-    "id": "node/7637819013"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3955022,
-      46.8160923
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7637819014",
   "properties": {
     "defibrillator:location": "links der Kasse beim ausstieg Standseilbahn",
