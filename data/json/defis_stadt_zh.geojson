@@ -20067,6 +20067,28 @@
       47.3728588
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14462267601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Erikastr 8 8003 zurich",
+    "description": "You need a code to get in.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Synagoge Agudas Achim Zurich",
+    "id": "node/14462267601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5208753,
+      47.3719155
+    ]
+  }
 }
 ]
 }
