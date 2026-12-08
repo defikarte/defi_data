@@ -32,5 +32,61 @@
       }
     ],
     "detected_at": "2026-12-07T15:49:09.812557+00:00"
+  },
+  {
+    "key": "node/10763310470",
+    "name": "Gilgen Door Systems AG",
+    "has_name": true,
+    "detail": "Im EG, Treppenhaus, Gebäude 32",
+    "address": null,
+    "lon": 7.33575,
+    "lat": 46.81723,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "customers"
+      }
+    ],
+    "detected_at": "2026-12-08T12:50:52.139581+00:00"
+  },
+  {
+    "key": "node/10763310471",
+    "name": "Gilgen Door Systems AG",
+    "has_name": true,
+    "detail": "Durchgang zu Passarelle",
+    "address": null,
+    "lon": 7.3358,
+    "lat": 46.81689,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "customers"
+      }
+    ],
+    "detected_at": "2026-12-08T12:50:52.139581+00:00"
+  },
+  {
+    "key": "node/9522276221",
+    "name": "Raiffeisenbank Schwarzwasser",
+    "has_name": false,
+    "detail": "In der Raiffeisenbank Schwarzwasser",
+    "address": null,
+    "lon": 7.3433887,
+    "lat": 46.8183638,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "customers"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": "Mo-Fr 09:00-12:00, 14:00-17:00",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-08T12:50:52.139581+00:00"
   }
 ]
