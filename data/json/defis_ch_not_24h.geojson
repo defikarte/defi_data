@@ -385,24 +385,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/2720821992",
-  "properties": {
-    "defibrillator:location": "in der ehemaligen Telefonzelle",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/2720821992"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9360302,
-      45.9573729
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/2734556342",
   "properties": {
     "emergency": "defibrillator",
@@ -524,23 +506,6 @@
     "coordinates": [
       6.494963,
       46.5136761
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/3046388525",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/3046388525"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.7815047,
-      46.1536769
     ]
   }
 },
@@ -884,25 +849,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/3571955217",
-  "properties": {
-    "covered": "booth",
-    "defibrillator:location": "cabina telefonica",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/3571955217"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.7786214,
-      46.1700179
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/3615202622",
   "properties": {
     "defibrillator:location": "SIX Group AG, ask at reception",
@@ -918,22 +864,6 @@
     "coordinates": [
       8.5092532,
       47.3934371
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/3657993862",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/3657993862"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9645033,
-      45.950207
     ]
   }
 },
@@ -1105,23 +1035,6 @@
     "coordinates": [
       6.0551768,
       46.2353405
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/3871020219",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "image": "File:Piazza Giuseppe Motta 2.jpg",
-    "id": "node/3871020219"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9865755,
-      45.9210669
     ]
   }
 },
@@ -3734,24 +3647,6 @@
     "coordinates": [
       8.6494954,
       46.8793331
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/5562466236",
-  "properties": {
-    "defibrillator:location": "on the building corner, facing the street",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/5562466236"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.7687732,
-      46.1537938
     ]
   }
 },
@@ -11825,23 +11720,6 @@
     "coordinates": [
       7.4355277,
       46.8224452
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6638279372",
-  "properties": {
-    "defibrillator:location": "Outside wall",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/6638279372"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9714997,
-      45.9336273
     ]
   }
 },
@@ -31326,24 +31204,6 @@
     "coordinates": [
       8.2331808,
       47.1133411
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/7638069888",
-  "properties": {
-    "defibrillator:location": "Next to bus shelter",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/7638069888"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9409619,
-      46.0162283
     ]
   }
 },
@@ -65038,27 +64898,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9158311018",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Lido Melide ",
-    "description": "Immer Verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde",
-    "id": "node/9158311018"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9493862,
-      45.9528594
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9158929778",
   "properties": {
     "emergency": "defibrillator",
@@ -83579,26 +83418,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9772981968",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "On wall",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "level": "0",
-    "wheelchair": "yes",
-    "id": "node/9772981968"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.036014,
-      45.8902283
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9773059241",
   "properties": {
     "access": "permissive",
@@ -83685,25 +83504,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9776042158",
-  "properties": {
-    "defibrillator:location": "On wall outside building",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "level": "0",
-    "wheelchair": "yes",
-    "id": "node/9776042158"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.0320442,
-      45.8718145
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9776519317",
   "properties": {
     "access": "yes",
@@ -83785,24 +83585,6 @@
     "coordinates": [
       8.9810922,
       47.223623
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9779462707",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9779462707"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.7607193,
-      46.1670911
     ]
   }
 },
@@ -104308,25 +104090,6 @@
     "coordinates": [
       7.6326707,
       46.3436852
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10295016309",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Alp Vicania",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/10295016309"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9146736,
-      45.9344167
     ]
   }
 },
@@ -130634,24 +130397,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10887280812",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/10887280812"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9797442,
-      45.984851
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10887484106",
   "properties": {
     "defibrillator:location": "Haus A, Medizinisches Zentrum Brugg",
@@ -143932,26 +143677,6 @@
     "coordinates": [
       8.2367949,
       47.5744774
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11348061870",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Kreuzung Viale Verbano Rabissale",
-    "description": "Beim Gehweg an der Verzweigung",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11348061870"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.8077304,
-      46.1712742
     ]
   }
 },
@@ -158723,25 +158448,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11893324172",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Bürogebäude Rataran",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11893324172"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9473235,
-      46.0212623
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11893487669",
   "properties": {
     "access": "yes",
@@ -158786,25 +158492,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11895629569",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Fermata Minusio Piazza",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11895629569"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.8123193,
-      46.1760183
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11896695969",
   "properties": {
     "access": "permissive",
@@ -158824,25 +158511,6 @@
     "coordinates": [
       8.593626,
       47.5086027
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11897204569",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Locarno Fermata S. Antonio",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11897204569"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.7860951,
-      46.1687552
     ]
   }
 },
@@ -159573,25 +159241,6 @@
     "coordinates": [
       7.3839115,
       46.9641154
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11920528594",
-  "properties": {
-    "defibrillator:location": "In faccia al lift e la cassa per il posteggio sotterraneo",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Fondazione Ticino Cuore",
-    "id": "node/11920528594"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9862804,
-      45.8702425
     ]
   }
 },
@@ -181029,26 +180678,6 @@
     "coordinates": [
       7.4555999,
       47.0001277
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12694834201",
-  "properties": {
-    "defibrillator:location": "incrocio via dei panora",
-    "description": "deibrillatore pubblico",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "comune",
-    "id": "node/12694834201"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9245535,
-      46.0009246
     ]
   }
 },
@@ -219413,27 +219042,6 @@
     "coordinates": [
       8.4709223,
       47.4471763
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14292560101",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "6614 Porta",
-    "description": "Öffentlich zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde",
-    "id": "node/14292560101"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.7088564,
-      46.1249938
     ]
   }
 },

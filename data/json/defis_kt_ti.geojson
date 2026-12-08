@@ -99,13 +99,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/2720821992"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9360302,
-      45.9573729
+      8.9360315,
+      45.9573724
     ]
   }
 },
@@ -129,16 +130,19 @@
   "type": "Feature",
   "id": "node/3046388525",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Parco giochi via Muraccio",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/3046388525"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7815047,
-      46.1536769
+      8.781504,
+      46.1536773
     ]
   }
 },
@@ -221,18 +225,20 @@
   "type": "Feature",
   "id": "node/3571955217",
   "properties": {
+    "access": "yes",
     "covered": "booth",
     "defibrillator:location": "cabina telefonica",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/3571955217"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7786214,
-      46.1700179
+      8.7786207,
+      46.1700182
     ]
   }
 },
@@ -240,8 +246,12 @@
   "type": "Feature",
   "id": "node/3657993862",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Piazza Francesco Borromini",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/3657993862"
   },
   "geometry": {
@@ -272,15 +282,19 @@
   "type": "Feature",
   "id": "node/3871020219",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Piazza Giuseppe Motta",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "image": "File:Piazza Giuseppe Motta 2.jpg",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/3871020219"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9865755,
+      8.9865757,
       45.9210669
     ]
   }
@@ -1414,13 +1428,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/5562466236"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7687732,
-      46.1537938
+      8.7687733,
+      46.1537939
     ]
   }
 },
@@ -1563,16 +1578,19 @@
   "type": "Feature",
   "id": "node/6638279372",
   "properties": {
-    "defibrillator:location": "Outside wall",
+    "access": "yes",
+    "defibrillator:location": "Casa Comunale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/6638279372"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       8.9714997,
-      45.9336273
+      45.9336272
     ]
   }
 },
@@ -1660,13 +1678,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/7638069888"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9409619,
-      46.0162283
+      8.9409614,
+      46.0162287
     ]
   }
 },
@@ -3187,11 +3206,12 @@
   "id": "node/9158311018",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Lido Melide ",
+    "defibrillator:location": "Lido Melide",
     "description": "Immer Verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "id": "node/9158311018"
   },
@@ -3529,15 +3549,17 @@
     "defibrillator:location": "On wall",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "level": "0",
+    "opening_hours": "24/7",
     "wheelchair": "yes",
     "id": "node/9772981968"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.036014,
-      45.8902283
+      9.0360188,
+      45.8902247
     ]
   }
 },
@@ -3567,17 +3589,20 @@
   "type": "Feature",
   "id": "node/9776042158",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "On wall outside building",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "wheelchair": "yes",
     "id": "node/9776042158"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.0320442,
+      9.0320441,
       45.8718145
     ]
   }
@@ -3587,16 +3612,18 @@
   "id": "node/9779462707",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Via Cesura",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9779462707"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       8.7607193,
-      46.1670911
+      46.1670912
     ]
   }
 },
@@ -4554,13 +4581,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10295016309"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9146736,
-      45.9344167
+      8.914673,
+      45.9344175
     ]
   }
 },
@@ -4926,15 +4954,17 @@
   "id": "node/10887280812",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Via San Rocco",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10887280812"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9797442,
+      8.9797443,
       45.984851
     ]
   }
@@ -5536,13 +5566,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11348061870"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8077304,
-      46.1712742
+      8.8077307,
+      46.1712743
     ]
   }
 },
@@ -5705,13 +5736,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11893324172"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9473235,
-      46.0212623
+      8.9473236,
+      46.0212614
     ]
   }
 },
@@ -5724,13 +5756,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11895629569"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8123193,
-      46.1760183
+      8.8123173,
+      46.1760194
     ]
   }
 },
@@ -5743,13 +5776,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11897204569"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7860951,
-      46.1687552
+      8.786096,
+      46.1687551
     ]
   }
 },
@@ -5761,14 +5795,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Fondazione Ticino Cuore",
     "id": "node/11920528594"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9862804,
-      45.8702425
+      8.98628,
+      45.8702424
     ]
   }
 },
@@ -6255,14 +6290,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "comune",
     "id": "node/12694834201"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9245535,
-      46.0009246
+      8.9245516,
+      46.0009229
     ]
   }
 },
@@ -7345,6 +7381,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "id": "node/14292560101"
   },

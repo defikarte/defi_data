@@ -628,6 +628,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/2720821992",
+  "properties": {
+    "defibrillator:location": "in der ehemaligen Telefonzelle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/2720821992"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9360315,
+      45.9573724
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/2789308839",
   "properties": {
     "access": "yes",
@@ -704,6 +723,26 @@
     "coordinates": [
       7.6544425,
       47.2321861
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/3046388525",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Parco giochi via Muraccio",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/3046388525"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.781504,
+      46.1536773
     ]
   }
 },
@@ -979,6 +1018,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/3571955217",
+  "properties": {
+    "access": "yes",
+    "covered": "booth",
+    "defibrillator:location": "cabina telefonica",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/3571955217"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7786207,
+      46.1700182
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/3607164743",
   "properties": {
     "defibrillator:location": "Kirchstrasse 9, Pfarreiheim",
@@ -1045,6 +1105,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/3657993862",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Piazza Francesco Borromini",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/3657993862"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9645033,
+      45.950207
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/3687707949",
   "properties": {
     "emergency": "defibrillator",
@@ -1058,6 +1138,27 @@
     "coordinates": [
       6.8326725,
       47.103092
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/3871020219",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Piazza Giuseppe Motta",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "image": "File:Piazza Giuseppe Motta 2.jpg",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/3871020219"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9865757,
+      45.9210669
     ]
   }
 },
@@ -3243,6 +3344,25 @@
     "coordinates": [
       8.8497233,
       47.0629144
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/5562466236",
+  "properties": {
+    "defibrillator:location": "on the building corner, facing the street",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/5562466236"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7687733,
+      46.1537939
     ]
   }
 },
@@ -11542,6 +11662,26 @@
     "coordinates": [
       7.3776205,
       46.8130485
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/6638279372",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Casa Comunale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/6638279372"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9714997,
+      45.9336272
     ]
   }
 },
@@ -29906,6 +30046,25 @@
     "coordinates": [
       8.3638036,
       47.0718025
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/7638069888",
+  "properties": {
+    "defibrillator:location": "Next to bus shelter",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/7638069888"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9409614,
+      46.0162287
     ]
   }
 },
@@ -64218,6 +64377,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/9158311018",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Lido Melide",
+    "description": "Immer Verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/9158311018"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9493862,
+      45.9528594
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9159456417",
   "properties": {
     "access": "yes",
@@ -76961,6 +77142,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/9772981968",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "On wall",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "wheelchair": "yes",
+    "id": "node/9772981968"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.0360188,
+      45.8902247
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9774712617",
   "properties": {
     "access": "yes",
@@ -77031,6 +77234,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/9776042158",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "On wall outside building",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "wheelchair": "yes",
+    "id": "node/9776042158"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.0320441,
+      45.8718145
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9779081121",
   "properties": {
     "access": "customers",
@@ -77066,6 +77291,26 @@
     "coordinates": [
       6.6300446,
       46.5454101
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9779462707",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Via Cesura",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/9779462707"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7607193,
+      46.1670912
     ]
   }
 },
@@ -87581,6 +87826,26 @@
     "coordinates": [
       8.5033976,
       47.4914756
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10295016309",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Alp Vicania",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10295016309"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.914673,
+      45.9344175
     ]
   }
 },
@@ -99098,6 +99363,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/10887280812",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Via San Rocco",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10887280812"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9797443,
+      45.984851
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10888045705",
   "properties": {
     "access": "yes",
@@ -108674,6 +108959,27 @@
     "coordinates": [
       8.660747,
       47.7203498
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11348061870",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Kreuzung Viale Verbano Rabissale",
+    "description": "Beim Gehweg an der Verzweigung",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11348061870"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8077307,
+      46.1712743
     ]
   }
 },
@@ -119399,6 +119705,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/11893324172",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bürogebäude Rataran",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11893324172"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9473236,
+      46.0212614
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11894607770",
   "properties": {
     "access": "permissive",
@@ -119419,6 +119745,26 @@
     "coordinates": [
       7.8945119,
       47.3051567
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11895629569",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Fermata Minusio Piazza",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11895629569"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8123173,
+      46.1760194
     ]
   }
 },
@@ -119628,6 +119974,26 @@
     "coordinates": [
       7.6374359,
       47.5792525
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11897204569",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Locarno Fermata S. Antonio",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11897204569"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.786096,
+      46.1687551
     ]
   }
 },
@@ -120527,6 +120893,26 @@
     "coordinates": [
       8.2983148,
       47.4723365
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11920528594",
+  "properties": {
+    "defibrillator:location": "In faccia al lift e la cassa per il posteggio sotterraneo",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Fondazione Ticino Cuore",
+    "id": "node/11920528594"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.98628,
+      45.8702424
     ]
   }
 },
@@ -137703,6 +138089,27 @@
     "coordinates": [
       8.698474,
       47.0288145
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12694834201",
+  "properties": {
+    "defibrillator:location": "incrocio via dei panora",
+    "description": "deibrillatore pubblico",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "comune",
+    "id": "node/12694834201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9245516,
+      46.0009229
     ]
   }
 },
@@ -165930,6 +166337,28 @@
     "coordinates": [
       8.4782857,
       47.4439677
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14292560101",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "6614 Porta",
+    "description": "Öffentlich zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/14292560101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7088564,
+      46.1249938
     ]
   }
 },
