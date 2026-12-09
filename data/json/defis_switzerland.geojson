@@ -151688,14 +151688,15 @@
     "indoor": "no",
     "level": "0",
     "name": "Golfclub Wylihof",
+    "opening_hours": "24/7",
     "operator": "Golfclub",
     "id": "node/9601797394"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.601776,
-      47.2291686
+      7.6017773,
+      47.2291714
     ]
   }
 },
@@ -166535,7 +166536,6 @@
     "level": "0",
     "opening_hours": "24/7",
     "operator": "Gemeinde S-chanf",
-    "phone": "+41 79 729 39 67",
     "wheelchair": "no",
     "id": "node/9907432517"
   },
@@ -178335,14 +178335,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "id": "node/10093471717"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5696238,
-      47.1686022
+      7.569623,
+      47.1686026
     ]
   }
 },
@@ -178355,14 +178356,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "id": "node/10093476017"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5733192,
-      47.1709296
+      7.5733191,
+      47.1709293
     ]
   }
 },
@@ -195970,13 +195972,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10580879741"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5652598,
-      47.2293249
+      7.5652564,
+      47.2293244
     ]
   }
 },
@@ -226942,17 +226945,17 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Werkhof Solothurn Garage",
-    "description": "24h zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10831372005"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5402872,
-      47.2082716
+      7.5402877,
+      47.2082713
     ]
   }
 },
@@ -248663,10 +248666,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Vigierhof in Durchgang bei Drogerie Müller",
-    "description": "Zugang 24h",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Stadt Solothurn",
     "phone": "+41 32 626 92 70",
     "source": "local_knowledge, defikarte.ch",
@@ -275810,13 +275813,14 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/11860317070"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1076494,
-      46.9249094
+      7.10765,
+      46.9249102
     ]
   }
 },
@@ -277684,6 +277688,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Oekingen",
     "phone": "+41 32 675 74 87",
     "source": "local_knowledge, defikarte.ch",
@@ -277692,8 +277697,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6040091,
-      47.179256
+      7.6040089,
+      47.1792561
     ]
   }
 },
@@ -278799,6 +278804,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Halten",
     "phone": "+41 32 675 34 44",
     "source": "local_knowledge, defikarte.ch",
@@ -278807,8 +278813,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6062095,
-      47.1679161
+      7.6062083,
+      47.1679151
     ]
   }
 },
@@ -282858,6 +282864,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Amt für Wirtschaft und Arbeit",
     "phone": "+41 32 627 94 11",
     "source": "local_knowledge, defikarte.ch",
@@ -282866,8 +282873,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5455031,
-      47.2113473
+      7.5455046,
+      47.2113478
     ]
   }
 },
@@ -372024,14 +372031,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Wylihof Golf AG",
     "id": "node/13964142601"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5887062,
-      47.2213964
+      7.5887042,
+      47.2213971
     ]
   }
 },
@@ -372946,6 +372954,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Primarschule",
     "phone": "+41 26 670 25 53",
     "id": "node/13982304401"
@@ -372953,7 +372962,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1560058,
+      7.1560057,
       46.9496677
     ]
   }
@@ -382071,6 +382080,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Einwohnergemeinde Wileroltigen",
     "id": "node/14169097601"
   },
@@ -384220,13 +384230,14 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "1",
+    "opening_hours": "24/7",
     "id": "node/14245282501"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5551813,
-      47.1860071
+      7.5551806,
+      47.1860067
     ]
   }
 },

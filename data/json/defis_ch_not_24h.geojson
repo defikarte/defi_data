@@ -77744,28 +77744,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9601797394",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Unterstand",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "name": "Golfclub Wylihof",
-    "operator": "Golfclub",
-    "id": "node/9601797394"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.601776,
-      47.2291686
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9601797395",
   "properties": {
     "access": "private",
@@ -95255,46 +95233,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10093471717",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Turnhalle Gländ Südseite",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde",
-    "id": "node/10093471717"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5696238,
-      47.1686022
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10093476017",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Platz vor Gemindeverwaltung, Post und Coop",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde",
-    "id": "node/10093476017"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5733192,
-      47.1709296
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10097196717",
   "properties": {
     "defibrillator:location": "H03 Eingang innen",
@@ -105611,25 +105549,6 @@
     "coordinates": [
       9.2627246,
       47.4128294
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10580879741",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Feuerwehrmagazin Wallierhofstrasse 5",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/10580879741"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5652598,
-      47.2293249
     ]
   }
 },
@@ -128618,26 +128537,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10831372005",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Werkhof Solothurn Garage",
-    "description": "24h zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/10831372005"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5402872,
-      47.2082716
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10831761892",
   "properties": {
     "access": "yes",
@@ -141103,29 +141002,6 @@
     "coordinates": [
       8.4254408,
       47.3809022
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11255215437",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Vigierhof in Durchgang bei Drogerie Müller",
-    "description": "Zugang 24h",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Stadt Solothurn",
-    "phone": "+41 32 626 92 70",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11255215437"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5370663,
-      47.2076089
     ]
   }
 },
@@ -156487,26 +156363,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11860317070",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "EG aussen vor dem Eingang Gemeindehaus Seeseite",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "id": "node/11860317070"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1076494,
-      46.9249094
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11861891870",
   "properties": {
     "access": "yes",
@@ -157659,29 +157515,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11886782369",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Turnhalle Oekingen - Eingang",
-    "description": "Immer Verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Oekingen",
-    "phone": "+41 32 675 74 87",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11886782369"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6040091,
-      47.179256
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11886782370",
   "properties": {
     "defibrillator:location": "Allega GmbH, beim Eingang Büro Prduktion",
@@ -158156,29 +157989,6 @@
     "coordinates": [
       8.0775797,
       47.4139028
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11903311769",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Mehrzweckanlage, Dorfstrasse 2, 4566 Halten, links vom Eingang Parkplatz in Foyer/Turnhalle",
-    "description": "frei zugänglich verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Halten",
-    "phone": "+41 32 675 34 44",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11903311769"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6062095,
-      47.1679161
     ]
   }
 },
@@ -160353,29 +160163,6 @@
     "coordinates": [
       8.4669981,
       47.4434362
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11968358169",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Amt für Wirtschaft und Arbeit, beim Haupteingang",
-    "description": "Defibrilator immer Verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Amt für Wirtschaft und Arbeit",
-    "phone": "+41 32 627 94 11",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11968358169"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5455031,
-      47.2113473
     ]
   }
 },
@@ -209573,26 +209360,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13964142601",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Unterstand",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Wylihof Golf AG",
-    "id": "node/13964142601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5887062,
-      47.2213964
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13964383202",
   "properties": {
     "access": "permissive",
@@ -210171,28 +209938,6 @@
     "coordinates": [
       9.488829,
       47.4736497
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13982304401",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "An der Schulhauswand",
-    "email": "sekretariat.ps.murten@edufr.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Primarschule",
-    "phone": "+41 26 670 25 53",
-    "id": "node/13982304401"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1560058,
-      46.9496677
     ]
   }
 },
@@ -216333,27 +216078,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14169097601",
-  "properties": {
-    "defibrillator:location": "Gemeindeverwaltung Wileroltigen",
-    "description": "Der Defibrillator ist immer zugänglich. Er befindet sich draussen bei der Gemeindeverwaltung auf der Seite der Strasse",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Einwohnergemeinde Wileroltigen",
-    "id": "node/14169097601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.2383013,
-      46.9710639
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14169618803",
   "properties": {
     "access": "permissive",
@@ -217666,25 +217390,6 @@
     "coordinates": [
       8.3003881,
       47.4794193
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14245282501",
-  "properties": {
-    "defibrillator:location": "Westbahnhofstrasse 13",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "1",
-    "id": "node/14245282501"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5551813,
-      47.1860071
     ]
   }
 },

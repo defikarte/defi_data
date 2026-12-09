@@ -4616,13 +4616,14 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/11860317070"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1076494,
-      46.9249094
+      7.10765,
+      46.9249102
     ]
   }
 },
@@ -7889,6 +7890,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Primarschule",
     "phone": "+41 26 670 25 53",
     "id": "node/13982304401"
@@ -7896,7 +7898,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1560058,
+      7.1560057,
       46.9496677
     ]
   }

@@ -73938,6 +73938,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/9601797394",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Unterstand",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "name": "Golfclub Wylihof",
+    "opening_hours": "24/7",
+    "operator": "Golfclub",
+    "id": "node/9601797394"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6017773,
+      47.2291714
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9602912117",
   "properties": {
     "access": "yes",
@@ -80182,7 +80205,6 @@
     "level": "0",
     "opening_hours": "24/7",
     "operator": "Gemeinde S-chanf",
-    "phone": "+41 79 729 39 67",
     "wheelchair": "no",
     "id": "node/9907432517"
   },
@@ -83071,6 +83093,48 @@
     "coordinates": [
       8.1401344,
       47.4022852
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10093471717",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Turnhalle Gländ Südseite",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/10093471717"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.569623,
+      47.1686026
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10093476017",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Platz vor Gemindeverwaltung, Post und Coop",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/10093476017"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5733191,
+      47.1709293
     ]
   }
 },
@@ -90345,6 +90409,26 @@
     "coordinates": [
       9.2440206,
       47.414946
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10580879741",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Feuerwehrmagazin Wallierhofstrasse 5",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10580879741"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5652564,
+      47.2293244
     ]
   }
 },
@@ -98318,6 +98402,26 @@
     "coordinates": [
       9.4549749,
       47.2285403
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10831372005",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Werkhof Solothurn Garage",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10831372005"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5402877,
+      47.2082713
     ]
   }
 },
@@ -107549,6 +107653,29 @@
     "coordinates": [
       9.9634516,
       46.5962427
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11255215437",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Vigierhof in Durchgang bei Drogerie Müller",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Stadt Solothurn",
+    "phone": "+41 32 626 92 70",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11255215437"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5370663,
+      47.2076089
     ]
   }
 },
@@ -119318,6 +119445,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/11860317070",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "EG aussen vor dem Eingang Gemeindehaus Seeseite",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/11860317070"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.10765,
+      46.9249102
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11865514869",
   "properties": {
     "access": "yes",
@@ -120020,6 +120168,30 @@
 },
 {
   "type": "Feature",
+  "id": "node/11886782369",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Turnhalle Oekingen - Eingang",
+    "description": "Immer Verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Oekingen",
+    "phone": "+41 32 675 74 87",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11886782369"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6040089,
+      47.1792561
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11888194961",
   "properties": {
     "access": "yes",
@@ -120628,6 +120800,30 @@
     "coordinates": [
       8.5730822,
       47.3292362
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11903311769",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mehrzweckanlage, Dorfstrasse 2, 4566 Halten, links vom Eingang Parkplatz in Foyer/Turnhalle",
+    "description": "frei zugänglich verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Halten",
+    "phone": "+41 32 675 34 44",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11903311769"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6062083,
+      47.1679151
     ]
   }
 },
@@ -122490,6 +122686,30 @@
     "coordinates": [
       8.4010863,
       47.4028444
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11968358169",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Amt für Wirtschaft und Arbeit, beim Haupteingang",
+    "description": "Defibrilator immer Verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Amt für Wirtschaft und Arbeit",
+    "phone": "+41 32 627 94 11",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11968358169"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5455046,
+      47.2113478
     ]
   }
 },
@@ -162447,6 +162667,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/13964142601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Unterstand",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Wylihof Golf AG",
+    "id": "node/13964142601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5887042,
+      47.2213971
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13964383201",
   "properties": {
     "access": "yes",
@@ -162760,6 +163001,29 @@
     "coordinates": [
       8.5537835,
       47.4157131
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13982304401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "An der Schulhauswand",
+    "email": "sekretariat.ps.murten@edufr.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Primarschule",
+    "phone": "+41 26 670 25 53",
+    "id": "node/13982304401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1560057,
+      46.9496677
     ]
   }
 },
@@ -165733,6 +165997,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/14169097601",
+  "properties": {
+    "defibrillator:location": "Gemeindeverwaltung Wileroltigen",
+    "description": "Der Defibrillator ist immer zugänglich. Er befindet sich draussen bei der Gemeindeverwaltung auf der Seite der Strasse",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Einwohnergemeinde Wileroltigen",
+    "id": "node/14169097601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2383013,
+      46.9710639
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14169530301",
   "properties": {
     "access": "yes",
@@ -166540,6 +166826,26 @@
     "coordinates": [
       9.4244128,
       47.4684492
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14245282501",
+  "properties": {
+    "defibrillator:location": "Westbahnhofstrasse 13",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "1",
+    "opening_hours": "24/7",
+    "id": "node/14245282501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5551806,
+      47.1860067
     ]
   }
 },
