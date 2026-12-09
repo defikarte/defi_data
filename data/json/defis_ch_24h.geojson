@@ -170118,6 +170118,49 @@
       47.2808876
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14470482301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Obersagen",
+    "description": "Öffentlicher Platz Obersagen",
+    "email": "liegenschaften@walchwil.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Einwohnergemeinde Walchwil",
+    "phone": "+41 41 759 80 10",
+    "id": "node/14470482301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5128526,
+      47.1031305
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14470535601",
+  "properties": {
+    "defibrillator:location": "Entrée bibliothèque",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14470535601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9645337,
+      46.3197051
+    ]
+  }
 }
 ]
 }

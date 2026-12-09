@@ -15248,6 +15248,25 @@
       46.7489545
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14470535601",
+  "properties": {
+    "defibrillator:location": "Entrée bibliothèque",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14470535601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9645337,
+      46.3197051
+    ]
+  }
 }
 ]
 }
