@@ -104174,7 +104174,7 @@
   "id": "node/10313846309",
   "properties": {
     "defibrillator:location": "Geschäftsgebäude Landstrasse 176, Schweizer Bildung GmbH",
-    "description": "Büro nicht immer besetzt",
+    "description": "Firma nicht mehr am Standort",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -104188,8 +104188,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3367613,
-      47.4610106
+      8.3367616,
+      47.4610107
     ]
   }
 },
@@ -208051,23 +208051,6 @@
     "coordinates": [
       9.1697252,
       47.6461304
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13899728501",
-  "properties": {
-    "addr:housenumber": "42",
-    "addr:street": "Moosbergstrasse",
-    "emergency": "defibrillator",
-    "id": "node/13899728501"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2664988,
-      47.214945
     ]
   }
 },

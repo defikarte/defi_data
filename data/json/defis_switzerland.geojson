@@ -192505,7 +192505,7 @@
   "id": "node/10313846309",
   "properties": {
     "defibrillator:location": "Geschäftsgebäude Landstrasse 176, Schweizer Bildung GmbH",
-    "description": "Büro nicht immer besetzt",
+    "description": "Firma nicht mehr am Standort",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -192519,8 +192519,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3367613,
-      47.4610106
+      8.3367616,
+      47.4610107
     ]
   }
 },
@@ -218939,6 +218939,7 @@
     "opening_hours": "24/7",
     "operator": "Lifetec AG Schweiz",
     "phone": "+41 800 122 144",
+    "wikimedia_commons": "File:Defi_Bernapark_Schreinerei.jpg",
     "id": "node/10763310486"
   },
   "geometry": {
@@ -218963,6 +218964,7 @@
     "opening_hours": "24/7",
     "operator": "Lifetec AG Schweiz",
     "phone": "+41 800 122 144",
+    "wikimedia_commons": "File:Defi_Bernapark.jpg",
     "id": "node/10763310487"
   },
   "geometry": {
@@ -368444,9 +368446,19 @@
   "type": "Feature",
   "id": "node/13899728501",
   "properties": {
+    "access": "private",
     "addr:housenumber": "42",
     "addr:street": "Moosbergstrasse",
+    "defibrillator:location": "In einem Personenwagen",
+    "description": "Bei Moosbergstrasse 42 klingeln!",
+    "email": "pjc@gmx.ch",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Privatperson",
+    "phone": "+41 79 226 45 88",
     "id": "node/13899728501"
   },
   "geometry": {

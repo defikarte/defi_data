@@ -95808,6 +95808,7 @@
     "opening_hours": "24/7",
     "operator": "Lifetec AG Schweiz",
     "phone": "+41 800 122 144",
+    "wikimedia_commons": "File:Defi_Bernapark_Schreinerei.jpg",
     "id": "node/10763310486"
   },
   "geometry": {
@@ -95832,6 +95833,7 @@
     "opening_hours": "24/7",
     "operator": "Lifetec AG Schweiz",
     "phone": "+41 800 122 144",
+    "wikimedia_commons": "File:Defi_Bernapark.jpg",
     "id": "node/10763310487"
   },
   "geometry": {
@@ -160384,6 +160386,33 @@
     "coordinates": [
       8.6776719,
       47.6421696
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13899728501",
+  "properties": {
+    "access": "private",
+    "addr:housenumber": "42",
+    "addr:street": "Moosbergstrasse",
+    "defibrillator:location": "In einem Personenwagen",
+    "description": "Bei Moosbergstrasse 42 klingeln!",
+    "email": "pjc@gmx.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Privatperson",
+    "phone": "+41 79 226 45 88",
+    "id": "node/13899728501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2664988,
+      47.214945
     ]
   }
 },
