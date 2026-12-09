@@ -108030,6 +108030,27 @@
       47.1031305
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14472089601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bahnhof Hettlingen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "operator": "Gemeinde Hettlingen",
+    "phone": "+41 52 305 05 05",
+    "id": "node/14472089601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.6949582,
+      47.5454928
+    ]
+  }
 }
 ]
 }

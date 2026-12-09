@@ -2780,6 +2780,7420 @@
       46.202668
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717530",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif: Bâtiment de liaison, derrière la récéption",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717530"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1060183,
+      46.1860099
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717531",
+  "properties": {
+    "defibrillator:location": "A côté des ascenseurs",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471717531"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1286368,
+      46.187494
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717532",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment administratif: Bureau 520",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "5",
+    "id": "node/14471717532"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1557836,
+      46.2003565
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717533",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif: Couloir Aile B",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471717533"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.135313,
+      46.1963606
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717534",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Dépots: Entrée principale à droite",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717534"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1386572,
+      46.1947658
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717535",
+  "properties": {
+    "defibrillator:location": "Stand de tir: Entrée principale à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717535"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0756114,
+      46.1817148
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717536",
+  "properties": {
+    "defibrillator:location": "Adminidtratif: A l'entrée de la salle du Grand-Conseil",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471717536"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1468656,
+      46.2010184
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717537",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Pinchat: Contre le mur, A gauche du bureau de réception- accès restraint aux communautés UNIGE avec le badge",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717537"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1446749,
+      46.1774307
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717538",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "28 PDA: A gauche - Derrière la porte donnant l'accès aux locaux UNIGE - accès restraint aux communautés UNIG",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471717538"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.142563,
+      46.1950982
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717539",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Théâtre de l'Espérance: A l'entrée au fond du couloir à gauche contre le mur",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717539"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.157601,
+      46.201244
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717540",
+  "properties": {
+    "defibrillator:location": "Château-Bruyant MQ Paquis: A intérieur à l'acceuil",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717540"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.147968,
+      46.212703
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717541",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Fontaine: Sous le couvert",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471717541"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.22587,
+      46.224878
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717542",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque Raiffeisen Région Genève Rhône: Sonner si fermé à midi et s'adresser au personnel",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717542"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.142278,
+      46.197817
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717543",
+  "properties": {
+    "defibrillator:location": "EMS Villa Mandement: Salle à manger",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14471717543"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.037163,
+      46.212081
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717544",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque Raiffeisen Région Genève Rhône: Sonner si fermé à midi et s'adresser au personnel",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717544"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.077265,
+      46.177128
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717545",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque Raiffeisen Région Genève Rhône: En entrant à gauche - Sonne si fermer et s'adresser au personnel",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717545"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.116129,
+      46.188809
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717546",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Dimensions Paysage GE SA: Intérieur locaux",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717546"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.055808,
+      46.170633
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717547",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Restaurant du Tennis de Vernier: Restaurant",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717547"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.082299,
+      46.218629
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717548",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Direction financière - Ville de Genève: A côté de l'ascenseur",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14471717548"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.15387,
+      46.202062
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717549",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Ecole des Pervenches: En entrant à droite près du secretariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717549"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.137174,
+      46.187381
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717550",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Ecole Jacques-Dalphin: A l'infirmerie",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717550"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.139934,
+      46.182646
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717551",
+  "properties": {
+    "defibrillator:location": "Piscine du Lignon: Infirmerie",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717551"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.10074,
+      46.204154
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717552",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Dépôts de stockage: Entrée Dépôts Planzer",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "2",
+    "id": "node/14471717552"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0623666,
+      46.218632
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717553",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence Praille: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717553"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.128881,
+      46.188048
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717554",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Stade Marc-Burdet: Sur le bâtiment coté terrain de foot",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471717554"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.125607,
+      46.26689
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717555",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Boulodrome (Centre sportif): Hall d'entrée du Boulodrome sur le téléphone",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717555"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.15295,
+      46.184836
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717556",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence de Vernier: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717556"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.086372,
+      46.216045
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717557",
+  "properties": {
+    "defibrillator:location": "Ecole de Vernier-Place: Hall d'entrée salle de gym",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717557"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.086333,
+      46.216773
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717558",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Multicuirs SA: Réception de l'entreprise",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717558"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.07825,
+      46.226325
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717559",
+  "properties": {
+    "defibrillator:location": "Maison internationale des association: Au niveau de l'entrée juste à gauche contre le mur",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717559"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.138602,
+      46.200999
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717560",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Navigation: Entrée à gauche au niveau acceuil, service client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717560"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.149837,
+      46.212519
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717561",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Jardin de l'amitié (local des aînés): A l'entrée côté cuisine, à l'opposé de l'entrée principale",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471717561"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.079066,
+      46.238493
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717562",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Thomas Jundt ingénieurs civils SA: Directement après le sas d'entrée à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717562"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.143375,
+      46.184085
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717563",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Eaux-Vives: Entreé à droite à côté des fleurs,en face des caisses",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717563"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.157742,
+      46.203823
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717564",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Athletica - Salle de sport - fitness: A l'entrée de la salle de sport",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717564"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.155387,
+      46.195491
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717565",
+  "properties": {
+    "defibrillator:location": "Résidence Gabrielle Sabet / Foyer-handicap: Dans le sas d'entrée de la Résidence",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14471717565"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.134372,
+      46.187637
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717566",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie de Meyrin: A côté de la réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717566"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.081589,
+      46.232778
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717567",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Lancy-Onex: Au service client Migros, au milieu du centre commercial",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717567"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.110064,
+      46.188458
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717568",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole des Vergers: Entrée de service, en face du terrain de rugby",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471717568"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.069344,
+      46.232454
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717569",
+  "properties": {
+    "defibrillator:location": "Poste de Montbrillant: A côté de la loge sécurité",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471717569"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.142067,
+      46.214319
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717570",
+  "properties": {
+    "defibrillator:location": "Physiothérapie des Charmilles: Dans le couloir d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717570"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.128001,
+      46.208532
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717571",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence de Meyrin: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717571"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.080673,
+      46.230449
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717572",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison de quartier des Grands Hutins: hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717572"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.138767,
+      46.177009
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717573",
+  "properties": {
+    "defibrillator:location": "Ecole de la Tambourine: Palier",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471717573"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.141934,
+      46.175112
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717574",
+  "properties": {
+    "defibrillator:location": "Centre social: Hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717574"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.138436,
+      46.185478
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717575",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole de Vesenaz: A l'entrée de l'école à droite contre le mur",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471717575"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.203983,
+      46.239984
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717576",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie: A droite de l'entrée principale de la Mairie",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471717576"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.232472,
+      46.210979
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717577",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Thônex: Juste après l'entrée à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717577"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.199893,
+      46.193247
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717578",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence de Chêne-Bourg: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717578"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.197639,
+      46.193649
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717579",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Plainpalais: Au service client à gauche en bas des escaliers ou à droite en sortant ascenseur",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471717579"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.143663,
+      46.193169
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717580",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence Plainpalais: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717580"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.143084,
+      46.196079
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717581",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence de Bernex: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717581"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.072909,
+      46.17528
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717582",
+  "properties": {
+    "defibrillator:location": "Physiothérapeute: A l'entrée, se rendre à la réception puis à droite, l'AED se trouve dans le couloir contre le mur. S",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471717582"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.196784,
+      46.19539
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717583",
+  "properties": {
+    "defibrillator:location": "Ecole Avanchet-Salège: Couloir vers les cuisines scolaires",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717583"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.110469,
+      46.219802
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717584",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie de Vernier: Hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717584"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.084787,
+      46.215193
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717585",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bibliothèque de Vernier: A gauche après le sas",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717585"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.081002,
+      46.212554
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717586",
+  "properties": {
+    "defibrillator:location": "Maison Chauvet Lullin: Hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717586"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.081037,
+      46.212554
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717587",
+  "properties": {
+    "defibrillator:location": "Service des écoles et des locations: Couloir rez",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717587"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.082417,
+      46.213809
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717588",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie: Devant l'entrée de la mairie. Dans le passage entre les deux bâtisses.",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471717588"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.15716,
+      46.264498
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717589",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ancienne Mairie: Couloir",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717589"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.086015,
+      46.215822
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717590",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Carouge: Entrée à droite à côté des fleurs et service client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717590"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.141019,
+      46.183501
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717591",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence d'Onex: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717591"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.105176,
+      46.187741
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717592",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bibliothèque des Avanchets: Bureau",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717592"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.108679,
+      46.221015
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717593",
+  "properties": {
+    "defibrillator:location": "EMS: A l'entrée principale, à droite en entrant - à côté de l'ascenseur - si porte fermée, sonner ou clef",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717593"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.245518,
+      46.301344
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717594",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Galerie: A l'entrée de la Galerie à côté de la porte sous le couvert",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471717594"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.22433,
+      46.275961
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717595",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Bâtiment administratif: Après la loge de sécurité bâtiment droit devant, AED dans le hall du bâtiment",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717595"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.132797,
+      46.185293
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717596",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre de loisirs: A l'entrée tout droit, 20 mètres après la caisse sur le mur de gauche.",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717596"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.127942,
+      46.176007
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717597",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence de Versoix: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717597"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.169,
+      46.277178
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717598",
+  "properties": {
+    "defibrillator:location": "Batiment Etat Civil- Rez: en face de l'entrée principale",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471717598"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.187318,
+      46.197066
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717599",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bâtiment: mur à droite entrée du salon de coiffure Nouvel'hair",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471717599"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.01388,
+      46.1884985
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471717600",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie: Devant la mairie à gauche de l'entrée",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471717600"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.224594,
+      46.262057
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789483",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "McDonald’s restaurant: Comptoir",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471789483"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2154377,
+      46.247344
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789484",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie: A gauche de la Mairie au niveau du panneau d'affichage officiel",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471789484"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.170204,
+      46.275946
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789485",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Patinoire des 3 Chênes: Zone location patins / au fond à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471789485"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1920362,
+      46.1890584
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789486",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Entreprise FCM Travel: A l'entrée à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471789486"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1349,
+      46.177624
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789487",
+  "properties": {
+    "defibrillator:location": "Bâtiment police municipale: Réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471789487"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.136197,
+      46.178059
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789488",
+  "properties": {
+    "defibrillator:location": "Centre Laserdermato: Couloir entrée du centre",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471789488"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.119748,
+      46.169626
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789489",
+  "properties": {
+    "defibrillator:location": "La Julienne: A gauche avant d'entrer dans la salle de lecture",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471789489"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.119836,
+      46.169651
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789490",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole primaire salle rythmique",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471789490"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.204006,
+      46.22341
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789491",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie de Pregny-Chambésy: A l'extérieur, à droite de l'entrée de la mairie",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471789491"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.14126,
+      46.23769
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789492",
+  "properties": {
+    "defibrillator:location": "Ecole Pont-Bochet: A l'entrée principale dans le hall à droite direction gymnase par rapport à la porte d'accès",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471789492"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.216723,
+      46.20754
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789493",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle Antoine-Verchère: Sur la façade côté entrée parking souterrain",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471789493"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.072002,
+      46.228251
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789494",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle polyvalente: En contrebas de la route de Meinier, bâtiment communal en face de l'école primaire de Vandoeuvres",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471789494"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.204415,
+      46.22288
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789495",
+  "properties": {
+    "defibrillator:location": "Sabag: En face du comptoir de la salle d'exposition du carrelage",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471789495"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.12147,
+      46.209189
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789496",
+  "properties": {
+    "defibrillator:location": "Ecole des Libellules: Couloir salle de gym",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471789496"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.107632,
+      46.206745
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789497",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Café Nénuphar: Grande salle",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471789497"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.108119,
+      46.206031
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789498",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Charmilles: Au service client MIGROS (Florissimo), entrer dans le magasin tout au fond du centre commercial",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471789498"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.124204,
+      46.208229
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789499",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Hôtel Le Cénacle: À droite de l’entrée principal, en face de la porte de la réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14471789499"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1690564,
+      46.1971588
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471789500",
+  "properties": {
+    "defibrillator:location": "Cimetière: Dans le hall des chambres funéraires à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471789500"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.145713,
+      46.181771
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834203",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Place publique Onex: Sur la place à côté du clocher",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834203"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.105107,
+      46.19048
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834204",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Local du feu: A gauche sur la facade",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834204"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.18163,
+      46.16604
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834205",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Fédération Genevoise des Jardins Familiaux Carouge / Perly: Sur la façade du chalet du comité",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834205"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.092222,
+      46.164028
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834206",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Arrêt TPG Choulex Village: Sous le couvert de l'arrêt de bus",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834206"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.222856,
+      46.22296
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834207",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Stade de Foot: Sous le couvert du FC Choulex",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834207"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.228436,
+      46.222376
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834208",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole de Pratique Instrumentale: Au bord de la route près de l'entrée du parking",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834208"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.151179,
+      46.18423
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834209",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Arrêt de bus TPG: A côté du poteau de l'arrêt de bus",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834209"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.987399,
+      46.205234
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834210",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Château de Dardagny: A côté du panneau d'affichage communal et du Temple de Dardagny",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834210"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.995111,
+      46.194778
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834211",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole de La Plaine: Dans la cour de l'école, à droite de l'escalier extérieur principal",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834211"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0031299,
+      46.1776697
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834212",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole de Belle-Cour: Face à l'école de Belle-cour",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834212"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.104861,
+      46.179566
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834213",
+  "properties": {
+    "defibrillator:location": "Immeuble Administratif de Varembé: A droite en entrant dans le hall",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834213"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.138521,
+      46.2202022
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834214",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Stade des Trois-Chêne: A côté de l'écran, contre la bâtiment de la tribune principale",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "id": "node/14471834214"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.190985,
+      46.191251
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834215",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Entrée principale du Centre: A côté de la caisse de l'entrée",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834215"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.192353,
+      46.188775
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834216",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Tennis club: Hall d'entrée du tennis",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471834216"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.192266,
+      46.188677
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834217",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Stade de football - Zone sportive: A l'entrée du terrain de foot",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834217"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.204161,
+      46.207128
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834218",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Plage publique des Eaux-Vives: A l'entrée de la plage à gauche de centre de tri",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834218"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.164689,
+      46.2089995
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834219",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "La Petite-Grave: Sur le bâtiment de la fontaine de la Petite-Grave",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834219"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.042086,
+      46.174415
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834220",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle Communale: Sous le couvert de la salle commune, côté Mairie",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834220"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.022011,
+      46.173806
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834221",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sous le préau couvert de l'école vers le panneau d'affichage à l'entrée, entre l'école et la salle p: Ecole / Salle communale",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834221"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.226005,
+      46.274991
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834222",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bords du Rhône - Zone baignade - Pointe de la Jonction: A la pointe de la Jonction au bord du Rhône",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834222"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1234617,
+      46.201634
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834223",
+  "properties": {
+    "defibrillator:location": "Le Cause: Sonner au portail, entrée porte de gauche, AED à la récéption",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14471834223"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1450197,
+      46.1943821
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834224",
+  "properties": {
+    "defibrillator:location": "EUREX GE SA: A l'accueil, sous la fenêtre",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471834224"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.193862,
+      46.194197
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834225",
+  "properties": {
+    "defibrillator:location": "Cité Seniors: Entrée rue Amat, fixé sur le 1er pillier à gauche, armoire intérieure ouverture libre.",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834225"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1472012,
+      46.2150927
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834226",
+  "properties": {
+    "defibrillator:location": "Club social Rive gauche: A gauche en sortant de la cuisine depuis le réfectoire (en haut de la rampe), armoire intérieure ouv",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834226"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1409846,
+      46.1938576
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834227",
+  "properties": {
+    "defibrillator:location": "Ferme Golay: Entrée rez",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834227"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.114781,
+      46.211564
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834228",
+  "properties": {
+    "defibrillator:location": "Résidence universitaire, Paroisse & Centre de conférence: Dans l'entrée du bâtiment B",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834228"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.139019,
+      46.198758
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834229",
+  "properties": {
+    "defibrillator:location": "Geneva Business Center: Bureaux Sonepar, droite de l'entrée, à côté de l 'imprimante",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "5",
+    "id": "node/14471834229"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.110918,
+      46.191525
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834230",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "INDUNI - Bureaux des ateliers: Palier escalier",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834230"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.108711,
+      46.194887
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834231",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Grand-Lancy - Palettes: Entrée en face service client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834231"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.122425,
+      46.174874
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834232",
+  "properties": {
+    "defibrillator:location": "Ecole de la Gradelle: à gauche dans la salle de gym",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834232"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.184399,
+      46.201781
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834233",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole de Meyrin-Village: A côté de l'entrée de la salle de gymnastique",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834233"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.072945,
+      46.229602
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834234",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole de Bellavista II: Dans le préau de l'école, à côté de l'entrée de la loge du concierge",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834234"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.078315,
+      46.235157
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834235",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Natural Le Coultre SA: Dans le couloir de la caféteria",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834235"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.148874,
+      46.220587
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834236",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Place de Workout: A côté des WC publics",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834236"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.076284,
+      46.232466
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834237",
+  "properties": {
+    "defibrillator:location": "Association Union Chrétiennes de Genève: A droite, 3 mètres après la 2 ème porte d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834237"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1345288,
+      46.2005667
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834238",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Ecole De-Montfalcon: Salle des maîtres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834238"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.137811,
+      46.186797
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834239",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Meyrin: Dans le magasin au niveau des caisses Self-checkout (florissimo)",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834239"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.082268,
+      46.231909
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834240",
+  "properties": {
+    "defibrillator:location": "Ecole De Livron: A l'intérieur de la salle de gymnastique",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834240"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.082316,
+      46.231159
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834241",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison de quartier de Châtelaine - Balexert: Intérieur du bâtiment",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834241"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.111655,
+      46.216536
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834242",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bibliothèque de Châtelaine: Bureau",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834242"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.112521,
+      46.210985
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834243",
+  "properties": {
+    "defibrillator:location": "HEAD-Haute école d'art et design: Reception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834243"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.11983,
+      46.20951
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834244",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Champel: Entrée à droite à côté des fleurs et service client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834244"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.152534,
+      46.190848
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834245",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bibliothèque de la Servette: Nouvelle entrée principale en entrant à droite",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834245"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1308061,
+      46.213018
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834246",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Voie publique: A droite de de l'entrée de NBR coiffure",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834246"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.09087,
+      46.182827
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834247",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Musée Maison Tavel: Derrière le poste d'accueil",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834247"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1471129,
+      46.2014264
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834248",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison Onesienne: Sur le parking de la Maison Onesienne",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834248"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.101606,
+      46.189603
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834249",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bâtiment administratif de la commune: A gauche de l'entrée principale du bâtiment",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834249"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.10022,
+      46.19067
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834250",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Musée Voltaire: Réduit au rez de chaussée, pour l'accès sonner",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834250"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1334762,
+      46.2076095
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834251",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Pataugeoire -Piscine d'Onex: A l'angle du bâtiment de la piscine, côté parking public",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834251"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.101961,
+      46.18681
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834252",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment administratif: Entrée bâtiment - placé sur le mur à gauche côté ascenseur près de la badgeuse",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834252"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1474733,
+      46.2007704
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834253",
+  "properties": {
+    "defibrillator:location": "Sauvetage de la Belotte-Bellerive",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834253"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.188763,
+      46.231304
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834254",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Curling club: Dans le hall au fond à droite",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834254"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1928734,
+      46.1899488
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834255",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle Communale: Entrée inférieure au niveau préau inférieur Entrée Sud salle communale (côté Lausanne)",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834255"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.162495,
+      46.279971
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834256",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Muséum d'histoire naturelle: Face à l'accueil dans le hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834256"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1578837,
+      46.1988899
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834257",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maire d'Anières: A droite juste avant l'entrée au niveau du totem en bois",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834257"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2271227,
+      46.2747443
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834258",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Fondation Aigues-Vertes: Bât Colline - Entrée restaurant",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834258"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.076175,
+      46.199014
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834259",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Fondation Aigues-Vertes: Bât Ancienne Grande Salle",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834259"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.07545,
+      46.19987
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834260",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Fondation Aigues-Vertes: Bât Crocus - Entrée administration",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834260"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.07495,
+      46.19851
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834261",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Local pompiers - centre tri: Se trouve sur le mur de gauche du local pompiers",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834261"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.237148,
+      46.282973
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834262",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Quadrilatère - Pharmacie: Devant la pharmacie AMAVITA côté place publique",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834262"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.205541,
+      46.253517
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834263",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Toilette - local SIG: Se trouve sur le bâtiment des toilettes côté lac",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834263"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.221764,
+      46.278483
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834264",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie de Thônex (Réception): Entrée réception Mairie dans boitier gris",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834264"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.197158,
+      46.188688
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834265",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Parking des Rayes: Au niveau des caisses du parking",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834265"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.19866,
+      46.237831
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834266",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Boulodrome: A côté de l'entrée principale",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834266"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.070885,
+      46.234158
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834267",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Parc public - Centre Hippique: Bâtiment administratif du Manège, angle nord du bâtiment à coté de l'escalier",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834267"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.102532,
+      46.182772
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834268",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Plage des Courbes: En arrivant sur la plage à droite",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834268"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.225587,
+      46.282413
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834269",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Stade de Belle-Idée: Devant le terrain synthétique",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834269"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2041184,
+      46.2067618
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834270",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre Sportif des Cherpines: Sur le parking, à côté des collecteurs de déchets",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834270"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.103126,
+      46.17428
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834271",
+  "properties": {
+    "defibrillator:location": "La Maison du Marais: Au niveau des cuisines",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834271"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.12234,
+      46.16675
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834272",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle Omnisports de Vailly: A droite à l'entrée de la salle",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834272"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.063491,
+      46.175128
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834273",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie: 30 mètre à droite de l'entrée de la Maire, contre le mur sous le couvert avec la potre en bois",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834273"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.031347,
+      46.216693
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834274",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Complexe communal: A l'extérieur proche de la salle communale, sous le bâtiment de droite.",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834274"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.030251,
+      46.215928
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834275",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ancienne annexe Mairie: A côté de l'entrée principale Mairie provisoire",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834275"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.030315,
+      46.218231
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834276",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bibliothèque d'art et d'archéologie: Salle de lecture, 1er casier à gauche en rentrant",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471834276"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1505942,
+      46.1984266
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834277",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bibliothèque de la Cité: Entrée principale, au rez en face des automates à boissons, à coté de l'accueil",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834277"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1450844,
+      46.2028883
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834278",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Place publique - fontaine: A côté de la pharmacie",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834278"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.190813,
+      46.195989
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834279",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Crèche Saint-Mathieu: A l’extérieur, sur la façade du box à vélo en face de l’entrée de la crèche Saint-Mathieu",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834279"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.080238,
+      46.181238
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834280",
+  "properties": {
+    "defibrillator:location": "Fondation Sgipa: Couloir accès vestiaires",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471834280"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.172985,
+      46.188172
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834281",
+  "properties": {
+    "defibrillator:location": "Abri Frank-Thomas: En entrant dans le bâtiment à droite, contre le mur en face des escaliers, armoire intérieure ouvert",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834281"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1684677,
+      46.2028695
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834282",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre sportif: Au niveau des vestiaires du foot en dessous de l'aubrege communale",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834282"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.036209,
+      46.21059
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834283",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Préau Ecole primaire: Sous le préau couvert entre les deux bâtiments de l'école. A l'entrée du bâtiment en bois foncé.",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834283"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.970532,
+      46.149583
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834284",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole primaire du Belvédère: AED entrée école côté piscine du Belvédère",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834284"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.198597,
+      46.205176
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834285",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Plage de la Gravière: En bas du chemin de la Gravière sur la gauche",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834285"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.236106,
+      46.289876
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834286",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Voie publique: Se trouve dans la montée ch. Bassy 22. A gauche en montant le long de la haie.",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834286"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.22805,
+      46.279717
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834287",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Tennis club: En face de la réception du club à l'entrée côté lac",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834287"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.199927,
+      46.25386
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834288",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Manège de Mâchefer: Sur le bâtiment du club house",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834288"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.140724,
+      46.277801
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834289",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre sportif de Maisonnex: A côté de la réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834289"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.05246,
+      46.235412
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834290",
+  "properties": {
+    "defibrillator:location": "Centre funéraire: Couloir d'accès entre la réception des chapelles et l'administration",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471834290"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1201672,
+      46.198414
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834291",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Annexe de la Mairie: Derrière le volet vert dans le passage entre les deux bâtiments",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14471834291"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.10193,
+      46.181638
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834292",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Club de foot: A l’extérieur sur le mur, a droite de l’entrée de la buvette",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471834292"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1807,
+      46.16659
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834293",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Loge cimetière: Accès public côté ouest du bâtiment",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834293"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1163841,
+      46.1973093
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834294",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Ateliers du cimetière: Entrée principale du bâtiment",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834294"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1163582,
+      46.1974628
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834295",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Hall rez de chaussée: Entrée principale du musée Ariana/ vers agents de sécurité",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834295"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1385715,
+      46.2254836
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834296",
+  "properties": {
+    "defibrillator:location": "Villa La Concorde: Petit local situé à gauche de l'Entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834296"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.111423,
+      46.2060672
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834297",
+  "properties": {
+    "defibrillator:location": "HEAD – Genève, Haute école d'art et de design: salle R12 (poll impression)",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834297"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1191008,
+      46.2088392
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471834298",
+  "properties": {
+    "defibrillator:location": "Clinique Belmont: Hall d'entrée à droite",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471834298"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1657756,
+      46.1998079
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840405",
+  "properties": {
+    "defibrillator:location": "Bureaux administratifs: Loge - paroi du fond",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840405"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1320915,
+      46.2004923
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840406",
+  "properties": {
+    "defibrillator:location": "Administration",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840406"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1562595,
+      46.262787
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840407",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment administratif: Halle technique",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840407"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0617699,
+      46.2219823
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840408",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif: Rdc avant poste, derrière l'acceuil",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840408"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1134096,
+      46.1895509
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840409",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment administratif: Cafétéria",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840409"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1256601,
+      46.2151626
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840410",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment administratif: Rdc Open Space - salle de travail",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14471840410"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1450675,
+      46.2090107
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840411",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment administratif: Cafétéria",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840411"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.057587,
+      46.1959538
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840412",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif: à côté des loges au RDC face aux ascenseurs",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840412"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1323866,
+      46.2000884
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840413",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif: 1er SS vers accès Gymnastique à côté de l'ascenseur",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471840413"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.145631,
+      46.1860378
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840414",
+  "properties": {
+    "defibrillator:location": "Bâtiment scolaire: Réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840414"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1100496,
+      46.1722819
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840415",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Secteur administratif",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840415"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1366399,
+      46.175562
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840416",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Secrétariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840416"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0945133,
+      46.1845881
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840417",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Bureau assistants sociaux Pavillon R01",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840417"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1349013,
+      46.1755096
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840418",
+  "properties": {
+    "defibrillator:location": "Bâtiment scolaire: Couloir zone adminsitrative",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840418"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.133195,
+      46.1808713
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840419",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: salle des maitres ext",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "id": "node/14471840419"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1128585,
+      46.1905283
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840420",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Chambre veilleur de nuit",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "24/7",
+    "id": "node/14471840420"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1470679,
+      46.1876854
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840421",
+  "properties": {
+    "defibrillator:location": "Bâtiment scolaire - bâtiment administratif: Loge",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840421"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.129872,
+      46.2090129
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840422",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Salle des maitres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840422"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1405925,
+      46.2143255
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840423",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840423"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1551421,
+      46.2002309
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840424",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Couloir aile salève à proximité du secrétariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840424"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0764578,
+      46.2290025
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840425",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Salle des maîtres: salle des maitres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471840425"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1365947,
+      46.2087819
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840426",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Salle des maîtres: salle des maitres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471840426"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1395016,
+      46.2084579
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840427",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Secrétariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "id": "node/14471840427"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.13277,
+      46.205108
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840428",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Secrétariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840428"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1524954,
+      46.2025034
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840429",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Secrétariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "id": "node/14471840429"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1178801,
+      46.2132264
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840430",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Etablissement scolaire: Infirmerie",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "id": "node/14471840430"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1679944,
+      46.1938464
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840431",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Infirmerie: Infirmerie",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471840431"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.140404,
+      46.2070597
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840432",
+  "properties": {
+    "defibrillator:location": "Batiment administratif et cité des métiers",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840432"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1455514,
+      46.1958405
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840433",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment administratif: salle des maitres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840433"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1439818,
+      46.2070411
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840434",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Secretariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "2",
+    "id": "node/14471840434"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1507376,
+      46.2009765
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840435",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Secretariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471840435"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1364292,
+      46.2078432
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840436",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Secretariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840436"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1845314,
+      46.1887915
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840437",
+  "properties": {
+    "defibrillator:location": "Bâtiment scolaire",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "id": "node/14471840437"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1985703,
+      46.248224
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840438",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Salles des maîtres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "id": "node/14471840438"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1141483,
+      46.1852834
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840439",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Infirmerie en face du secrétariat/ réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840439"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1266948,
+      46.2249988
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840440",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: A côté du secrétariat de l'école supérieure d'hygiénistes dentaires",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840440"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1446906,
+      46.1885994
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840441",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Réception secrétariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840441"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1166839,
+      46.2203164
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840442",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Salle des maitres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840442"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1460056,
+      46.2176316
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840443",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: devant le secretariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840443"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2037466,
+      46.205045
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840444",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Infirmerie",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "id": "node/14471840444"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1203909,
+      46.2213959
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840445",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Salle des maîtres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471840445"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1136252,
+      46.1919106
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840446",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Secretariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840446"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1219075,
+      46.2177772
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840447",
+  "properties": {
+    "defibrillator:location": "Grande villa: Cage d'escalier",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840447"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.147933,
+      46.187827
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840448",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "CFPC - Bâtiment admin. + ateliers: Infirmerie",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840448"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1275358,
+      46.2010691
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840449",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Secrétariat dans une armoire",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "id": "node/14471840449"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1430211,
+      46.2211007
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840450",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif: A978",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "id": "node/14471840450"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1106159,
+      46.2112285
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840451",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif: dans la réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840451"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1174452,
+      46.2103957
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840452",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif: A côté des ascenseurs",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "2",
+    "id": "node/14471840452"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1711018,
+      46.1999227
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840453",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif: Aile A",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840453"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1052388,
+      46.1939163
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840454",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Salle des maîtres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840454"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0811067,
+      46.1773543
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840455",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Salle des maitres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840455"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.162145,
+      46.2788007
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840456",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Couloir accès secrétariat \"proximité infirmerie\"",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840456"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0947969,
+      46.196359
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840457",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Infirmerie hall principal",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840457"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2105655,
+      46.1964849
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840458",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Couloir devant le secrétariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840458"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1815888,
+      46.2026967
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840459",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Salle des maitres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840459"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.168651,
+      46.1914346
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840460",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Couloir accès secrétariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840460"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.106811,
+      46.1940178
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840461",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Bâtiment scolaire: Salle des maitres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840461"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1212385,
+      46.2054479
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840462",
+  "properties": {
+    "defibrillator:location": "Bâtiment scolaire: Face ascenseur gauche vers bureau 403",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "4",
+    "id": "node/14471840462"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1341914,
+      46.1858482
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840463",
+  "properties": {
+    "defibrillator:location": "Bâtiment scolaire: Hall",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840463"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1850201,
+      46.1996526
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840464",
+  "properties": {
+    "defibrillator:location": "Bâtiment scolaire: Salle d'attente rez sup.entrée haut bâtiment",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "id": "node/14471840464"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1521557,
+      46.1917811
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840465",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bâtiment administratif: Réception-accueil – coté intérieur",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840465"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1400441,
+      46.2021274
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840466",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif: à l'entrée à côté de la réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840466"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1729066,
+      46.1834941
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840467",
+  "properties": {
+    "defibrillator:location": "Office cantonal des systèmes d'information - Etat de Genève: En face du distributeur de boissons",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840467"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1323939,
+      46.2161424
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840468",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Département du territoire: Hall d'accueil en passant par la porte au fond de la cour",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840468"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1480163,
+      46.20023
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840469",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Office cantonal des transports - Etat de Genève: Hall d'accueil",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840469"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1154119,
+      46.1877556
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840470",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Office cantonal des bâtiments - Etat de Genève: Hall d'accueil",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840470"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.133023,
+      46.2012043
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840471",
+  "properties": {
+    "defibrillator:location": "Bureaux administratifs: rez-de-chaussée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840471"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1333285,
+      46.20215
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840472",
+  "properties": {
+    "defibrillator:location": "Maison du terroire domaine du vignoble / OPAGE: vestiaire de l'entrée principal",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840472"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0771654,
+      46.1660487
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840473",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison de Quartier: Dans le hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840473"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.138638,
+      46.176998
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840474",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Théatre de Carouge: A gauche en entrant près des caisses",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840474"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.14187,
+      46.181365
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840475",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "SOCIETE S+T SERVICE & TECHNIQUE SA: En face de la porte d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840475"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.182914,
+      46.172087
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840476",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre de Loisirs des ATMOSPHERES.: Rez Supérieur du Centre, à côté de l'ascenseur, en face de la pharmacie Populaire.",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840476"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.102277,
+      46.218662
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840477",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie de Chêne-Bourg (bâtiment principal): Dans la réception de la mairie, au fond de la pièce à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840477"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.195744,
+      46.191991
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840478",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole primaire Place-Favre: Dans le préau vers l'entrée principale. En haut des marches d'escalier à droite",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471840478"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.194604,
+      46.195367
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840479",
+  "properties": {
+    "defibrillator:location": "IEC International Electrotechnical Commission: Pallier de la réception IEC, sur la gauche contre le mur",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471840479"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.139179,
+      46.220864
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840480",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Caserne des pompiers de Chêne-Bourg: A l'arrière du dépôt des pompiers,passage entre la caserne et le restaurant CHENE-BOURGER",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471840480"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.197083,
+      46.195149
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840481",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole des bossons: Vers le centre de tri à droite",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471840481"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.097357,
+      46.186646
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840482",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Tennis Club de Carouge: Dans le hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840482"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1500542,
+      46.1807628
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840483",
+  "properties": {
+    "defibrillator:location": "Local des Jardiniers: Dans le local près du bureau du responsable",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840483"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1513957,
+      46.1826055
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840484",
+  "properties": {
+    "defibrillator:location": "Triangle des Pervenches: Dans le hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840484"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.137504,
+      46.1876992
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840485",
+  "properties": {
+    "defibrillator:location": "Urbanisme, RH et petite enfance: Au rez de chaussée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840485"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1354688,
+      46.1894268
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840486",
+  "properties": {
+    "defibrillator:location": "Secteur de la petite enfance: Dans le hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840486"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1382521,
+      46.1818109
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840487",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle des Fêtes: A l'entrée de la salle",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840487"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1418691,
+      46.1815093
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840488",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Ecole du Val d'Arve: Devant la salle des mâitres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840488"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1481693,
+      46.1839454
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840489",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Ecole Provisoire des Pervenches: En entrant à droite près du secretariat",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840489"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1359573,
+      46.1818457
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840490",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "McDonald’s de Plainpalais: Mur en face du comptoir",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840490"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1427336,
+      46.1983213
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840491",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Porte de Versoix: Entre les deux ascenceurs vers entrée magasin Migros - entrée côté Jura",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840491"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1674504,
+      46.2751241
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840492",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Régie: Chez Pilet Renaud porte location derrière la réception à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840492"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1397601,
+      46.2039589
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840493",
+  "properties": {
+    "defibrillator:location": "Carougénéralistes Cabinet Médical: Entrée coulour qui se direge au fond de salle de traitement / chariot rayon inférieur",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471840493"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1331824,
+      46.1878936
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840494",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Café Lumen: Derrière les WC",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840494"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.148968,
+      46.213968
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840495",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle des fêtes: En face de la porte d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840495"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.14614,
+      46.1597
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840496",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Migros Carouge - Acasias: Au service client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840496"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.136516,
+      46.191506
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840497",
+  "properties": {
+    "defibrillator:location": "EMS les Châtaignier: A l'entrée à droite de la réception sur le mur",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840497"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.18241,
+      46.163666
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840498",
+  "properties": {
+    "defibrillator:location": "Haute Ecole de Santé de Genève: Entrée côté Avenue de Champel, s'adresser à la récéption",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471840498"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.152851,
+      46.191997
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840499",
+  "properties": {
+    "defibrillator:location": "Centre Jean-Jacques Gautier (APT) / ONG: A la récéption de l'Association pour la prévention de la torture",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840499"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.135915,
+      46.223803
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471840500",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Tourelle: S'adresser au service client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471840500"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.126304,
+      46.224309
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854701",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Entreprise HKD Géomatique SA: A l'entrée du bureau, sur la droite en entrant",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.105753,
+      46.193647
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854702",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Entreprise GRUNDERCO SA: Dans l'atelier proche du bureau vitré",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854702"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.059146,
+      46.223354
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854703",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Gastromer: Au bureau qualité",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854703"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.109795,
+      46.165697
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854704",
+  "properties": {
+    "defibrillator:location": "Bâtiment administratif: 1er Etage SAS Jura",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471854704"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1294538,
+      46.1969019
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie de Soral: Fixé sur le mur extérieur de la mairie à droite de l'escalier menant à la salle communale",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.041742,
+      46.143144
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854802",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence Pâquis: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854802"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.149992,
+      46.212147
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854803",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Chêne-Vert: A l'entrée principale du magasin directement à droite",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854803"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.196016,
+      46.19609
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854804",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS M-Express Fusterie: A l'entrée à droite dernière la caisse",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854804"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.146139,
+      46.203881
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854805",
+  "properties": {
+    "defibrillator:location": "Clinique Belmont: entrée principale en haut des 4 premières marches sur la droite",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854805"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.165927,
+      46.199866
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854806",
+  "properties": {
+    "defibrillator:location": "Bureaux de la SCHG (Société Coopérative d'Habitation Genève): Réception de la SCHG",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471854806"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.120568,
+      46.213988
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854807",
+  "properties": {
+    "defibrillator:location": "Cabinet médical: A l'entrée tout à droite derrière bureau",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854807"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.188432,
+      46.214789
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854808",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison de quartier Aire Le Lignon: Hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854808"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.097413,
+      46.200662
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854809",
+  "properties": {
+    "defibrillator:location": "EMS: AED se trouve en face de la réception à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854809"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.256288,
+      46.21882
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854810",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Cointrin Aéroport: La MIGROS est au bout de l'aérogare direction Lausanne. Entrée à gauche au service client- fixé au m",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854810"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.109698,
+      46.231103
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854811",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Entreprise KBI Biopharma SA: à la réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "2",
+    "id": "node/14471854811"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.102799,
+      46.16824
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854812",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Caserne des pompiers SIS: Hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14471854812"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.168097,
+      46.203271
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854813",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Rieu: En entrant à droite au niveau du service client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854813"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.164196,
+      46.192086
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854814",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence de Florissant: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854814"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.162347,
+      46.192923
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854815",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence du Grand-Saconnex: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854815"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.123023,
+      46.23352
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854816",
+  "properties": {
+    "defibrillator:location": "Commanderie de Compesières: Hall d'entrée de la Commanderie",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14471854816"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.120504,
+      46.151927
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854817",
+  "properties": {
+    "defibrillator:location": "Ancien Groupe Scolaire: Dans le hall d'entrée de l'école",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854817"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.224614,
+      46.261584
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854818",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Pallanterie - Bâtiment administratif: A droite de l'entrée numéro 6",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854818"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.217662,
+      46.24715
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854819",
+  "properties": {
+    "defibrillator:location": "Ecole de Chêne-Bougeries: à droite dans la salle de gym",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854819"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.187986,
+      46.198291
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854820",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie de Chêne-Bougeries: à droite de l'entrée principale",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854820"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.186988,
+      46.197772
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854821",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Piscine: Piscine",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471854821"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.09251,
+      46.15551
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854822",
+  "properties": {
+    "defibrillator:location": "Groupe scolaire: Hall d'accès du bâtiment",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854822"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.092502,
+      46.155564
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854823",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole d'Avully: Entrée côté piscine",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854823"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.002942,
+      46.167197
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854824",
+  "properties": {
+    "defibrillator:location": "Réception T-Ingenierie 2ème étage: En face de la réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "2",
+    "id": "node/14471854824"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.135689,
+      46.205435
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854825",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie: A gauche entrée principale de la Maire, escaliers exterieur qui desendent au sous-sol (salle des mar",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854825"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.084885,
+      46.173386
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854826",
+  "properties": {
+    "defibrillator:location": "Espace de Vie Enfantine Vernier-Village: Bureau administratif - réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471854826"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.088655,
+      46.218134
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854827",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie: Une fois le portail passé, longer le bâtiment de la mairie sur la gauche",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854827"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.200309,
+      46.220206
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854828",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Collonge-Bellerive - Vésenaz: Au niveau du service client à droite des caisses",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471854828"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.198642,
+      46.240268
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854829",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence de Vésenaz: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854829"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.197382,
+      46.239413
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Migros Lignon: Entrée à droite à l'intérieur de service client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.096333,
+      46.203485
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854902",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence du Grand-Lancy: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854902"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.120438,
+      46.181983
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854903",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Théâtre Forum Meyrin: A l'entrée de la porte Mairie, face à l'entrée de l'Undertown",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854903"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.081354,
+      46.232378
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854904",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence de Plan-les-Ouates: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854904"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.120408,
+      46.16886
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854905",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Halle sportive du Sapay: Dans le hall d'entrée, en face en entrant",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854905"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.130984,
+      46.169411
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854906",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "WC Gare CFF - Versoix: Contre les WC attenant à la gare, au niveau du passage sous-voie",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854906"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.166034,
+      46.279423
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854907",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "h2o facilities sa: Dans la halle à droite, en direction des bureaux",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854907"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.107958,
+      46.194509
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854908",
+  "properties": {
+    "defibrillator:location": "Service des Routes: en face du réfectoir",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854908"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.19161,
+      46.197389
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854909",
+  "properties": {
+    "defibrillator:location": "Ecole d'Aïre: Hall d'entrée - salle de gym",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854909"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.100302,
+      46.200446
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854910",
+  "properties": {
+    "defibrillator:location": "Centre de formation Académie Suisse de sécurité: Dans le couloir à droite après l'entrée dans le centre",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "1",
+    "id": "node/14471854910"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.136179,
+      46.1804219
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854911",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre de quartier des Libellules: Sur le mur de la chaufferie",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854911"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.106107,
+      46.205866
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854912",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Arcade Espace Ville de Genève: Armoire sous la caisse",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854912"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.130198,
+      46.200997
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854913",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence Servette Wendt: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854913"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.129043,
+      46.212747
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854914",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "M-Parc La Praille: Au service client DO IT GARDEN MIGROS",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854914"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.134354,
+      46.18441
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854915",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Vibert: En entrant à droite entre le fleuriste et Nicolas - en face des caisses",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854915"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.134607,
+      46.182697
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854916",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle Communale, Salle des fêtes: A l'Entrée principale à 10 mètres sur la gauche par rapport à la porte d'acces, vers le bar",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854916"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.205215,
+      46.194094
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854917",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Guichet communal: Depuis l'entrée principale, la Salle d'attente à droite par rapport à la porte d'acces, l'équipement",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854917"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.203506,
+      46.194239
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854918",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Stade de football municipale - Zone sportive: Se trouve à l'entrée du portail numéro 14",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854918"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1581749,
+      46.285216
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854919",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Balexert: Au service client du magasin MIGROS MMM",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854919"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.113728,
+      46.219807
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854920",
+  "properties": {
+    "defibrillator:location": "Centre de Voirie et Horticole: A côté de la réception",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854920"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.065135,
+      46.229684
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854921",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sport Quest S.A. - Salle de Sport: 15m tout droit après l'entrée, contre le mur à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854921"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.142073,
+      46.196112
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854922",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole primaire du chemin de la Montagne: A l'entrée principale de l'école. Il faut entrer dans le préau pour accéder à l'AED.",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854922"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.189642,
+      46.197655
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854923",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Espace Vélodrome: A l'extérieur, à droite de l'entrée principale",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854923"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.113869,
+      46.169976
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854924",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Gradelle: Entrée à droite en face des ascenseurs pour descendre parking",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854924"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.182025,
+      46.205328
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854925",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre de loisirs - Passage 41: AED à l'entrée du centre de loisirs, à l'extérieur du bâtiment.",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854925"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.187532,
+      46.203999
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854926",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre Sportif et de Loisirs des Châtaigniers: Sur le mur des vestiaires de la piscine du centre sportif",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854926"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.14204,
+      46.24712
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854927",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Entreprise KBI Biopharma SA: bâtiment CTN 14 // sonner à l'entrée du 2ème, appareil à l'intérieur du laboratoire",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "2",
+    "id": "node/14471854927"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.103423,
+      46.168465
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854928",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle Communale de Pregny-Chambésy: A l'extérieur sous le préau",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854928"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.141,
+      46.24315
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854929",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre de quartier de Poussy: Hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854929"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.090837,
+      46.21473
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854930",
+  "properties": {
+    "defibrillator:location": "Ecole Rudolf Steiner: Dans la cour intérieur, à côté de l'escalier à vis",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854930"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.08866,
+      46.17728
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854931",
+  "properties": {
+    "defibrillator:location": "Service de la cohésion sociale: Hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854931"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.109753,
+      46.212448
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854932",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Plage de Pregny-Chambésy: A l'extérieur sur le mur des toilettes de la plage",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854932"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.15276,
+      46.24264
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854933",
+  "properties": {
+    "defibrillator:location": "Crèche: A l'entrée à droite, en face de l'ascenseur",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854933"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.151452,
+      46.255355
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854934",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Stade de football - Zone sportive: Extérieur de la buvette - côté Jura",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854934"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.091627,
+      46.154606
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854935",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Terrain Jakob, centre aéré: Sur la façade d'entrée de la maison",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854935"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.062686,
+      46.244571
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854936",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Epicerie PROXI: Renfoncement de la porte d'entrée du magasin",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854936"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.973505,
+      46.149943
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854937",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bâtiment de la Bossenaz: Devant l'entrée du bâtiment",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854937"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.136464,
+      46.142667
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854938",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence Jonction: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854938"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.13076,
+      46.201178
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854939",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Centre médicale de Cressy: Entrée tout au fond à droite - salle de soin",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854939"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.087814,
+      46.185259
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854940",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Immeuble rez: Au secrétariat directement à l'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854940"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.150754,
+      46.191527
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854941",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Centre de cardilogie des Nations: Entrée à la salle de soin Dr Testuz , toiroire droite tout en haut",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854941"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.132023,
+      46.220145
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854942",
+  "properties": {
+    "defibrillator:location": "Tour opale: Défibrilateur accessible dans les communs au 2 ème avec ascenseur / Porte ouverte de 6h à 20h / Port",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "2",
+    "id": "node/14471854942"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.199517,
+      46.196414
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854943",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Cabinet Médical de Varembé: Dans la salle de soin milieu couloir porte gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854943"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.136241,
+      46.219483
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854944",
+  "properties": {
+    "defibrillator:location": "Ecole du Bois-des-Ars: En descendant l'escalier sur le côté gauche à 3 mètres depuis la porte d'accès à la salle de spectab",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-2",
+    "id": "node/14471854944"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.198993,
+      46.18795
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854945",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie côté parking: A l'Entrée depuis le parking à 2 mètres sur la droite par rapport à la porte d'acces",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854945"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.198178,
+      46.188362
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854946",
+  "properties": {
+    "defibrillator:location": "Centre de Voirie: Dans le couloir en suivant les vestiaires qui sont à 2 metres sur la droite par a l acces principal",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854946"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.196932,
+      46.18801
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854947",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Poste de Police Municipale: A l'accueil",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854947"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.121819,
+      46.169177
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854948",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Tennis Club de Plan-les-Ouates: A gauche en entrant, en face de l'entrée du restaurant",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854948"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.107472,
+      46.171613
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854949",
+  "properties": {
+    "defibrillator:location": "Résidence Cèdre Sgipa: Entrée principale résidence",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854949"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.11645,
+      46.186903
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854950",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Espace santé et fitness: A droite en entrant dans le centre, dans la cage d’escalier pour monter à l’étage",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854950"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1428035,
+      46.2617568
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854951",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Tennis Aïre: Restaurant",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854951"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.095458,
+      46.196236
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854952",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Stade d'Aïre: Couloir vestiaire",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854952"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.09465,
+      46.197477
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854953",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle des fêtes: A l'entrée de la salle des fetes",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854953"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2547613,
+      46.2202595
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854954",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole: Exterieur de l'école à l'entrée côté terrain de foot - salle de gym",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854954"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.084803,
+      46.176134
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854955",
+  "properties": {
+    "defibrillator:location": "Ecole Marcelly: Dans le hall d'entrée en face de la porte d'accès à l dans le bâtimemt Sport/Parascolaire",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854955"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.203358,
+      46.194678
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854956",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Epicentre: Sur la façade côté buvette entre les 2 bâtiments",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854956"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.203337,
+      46.249183
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854957",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Ecole de la Vigne-Rouge: Salle des maîtres",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854957"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.137335,
+      46.177034
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854958",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre communal polyvalent: Entrée principale du bâtiment, à gauche de l'entrée",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854958"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.153893,
+      46.265145
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854959",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Immeuble - cabinet médical: Salle de soin. Couloir premère à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854959"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.118275,
+      46.205867
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854960",
+  "properties": {
+    "defibrillator:location": "Cabinet médical: A la récéption direcement",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854960"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.119708,
+      46.169618
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854961",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Uni-mail: A droite de l'accueil",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854961"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1403452,
+      46.1947009
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854962",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bibliothèque: SAS d'entrée à gauche",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854962"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.137314,
+      46.185266
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854963",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Ecole des Promenades: A l'infirmerie",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854963"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.137646,
+      46.181641
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854964",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MIGROS Jonction: Au service client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854964"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.130606,
+      46.200857
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854965",
+  "properties": {
+    "defibrillator:location": "Bâtiment des Aînés (cantine scolaire, EVE): Sas à côté du téléphone",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "2",
+    "id": "node/14471854965"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.137275,
+      46.182699
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854966",
+  "properties": {
+    "defibrillator:location": "Musée d'ethnographie de Genève: Local CDS (centre de sécurité)",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854966"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1371945,
+      46.1987584
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854967",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Proche du café \"chez le Docteur\": contre le mur",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854967"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0362168,
+      46.1555409
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854968",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole - Salle de sport: A l'arrière de l'école côté terrain de foot, sous le préau",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854968"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.232569,
+      46.209863
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854969",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Musée d'art et d'histoire: Hall d'entrée",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854969"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.151642,
+      46.199364
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854970",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole de Collonge: Sous le préau couvert au niveau du parking voiture",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854970"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.203604,
+      46.252406
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854971",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre sportif Vessy: Terrain de tennis",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854971"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1690441,
+      46.1828639
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854972",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre sportif Vessy: Terrain synthétique foot",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854972"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1632562,
+      46.1825587
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854973",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre sportif Vessy: Devant la réception",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854973"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1660928,
+      46.1845316
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854974",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre sportif de Vessy: A l'entrée des vestiaires",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854974"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.166011,
+      46.184983
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854975",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre sportif de Vessy: Entre les deux terrains synthétiques de football",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854975"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.162518,
+      46.182527
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854976",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Eco Quartier Prés-Grange: Au bord de la route à côté du kiosque",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14471854976"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.229595,
+      46.261006
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854977",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque - Agence de Champel: Au bureau de la réception client",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854977"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.153239,
+      46.192547
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854978",
+  "properties": {
+    "defibrillator:location": "Clinique de Carouge: Service des urgences",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854978"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1425,
+      46.186745
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854979",
+  "properties": {
+    "defibrillator:location": "Ecole Adrien Jeandin: Dans le hall d'entrée au rez inférieur menant aux salles de gym sur la gauche pa rapport à la porte",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471854979"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.20326,
+      46.191234
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854980",
+  "properties": {
+    "defibrillator:location": "Ecole de Belle-Terre: Depuis le coouloir du bâtiment des sports, l'équipement est à 2m à droite en descendant les escalie",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471854980"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.212035,
+      46.202468
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854981",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Restaurant: En face de la porte d'entrée du bâtiment",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14471854981"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1451407,
+      46.1634649
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14471854982",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle des fêtes: Couloir entre la salle de gym et les vestiaires",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "-1",
+    "id": "node/14471854982"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1466258,
+      46.1601738
+    ]
+  }
 }
 ]
 }
