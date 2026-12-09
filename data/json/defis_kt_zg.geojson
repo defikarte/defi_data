@@ -9984,7 +9984,9 @@
   "id": "node/14172852503",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Beim Haupteingang",
+    "defibrillator:location": "Sinserstrasse 116, beim Haupteingang",
+    "description": "Schrank mit Alarm",
+    "email": "ks@climanova.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
