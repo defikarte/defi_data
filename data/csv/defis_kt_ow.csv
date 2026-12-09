@@ -43,7 +43,6 @@ osm_id,osm_type,lat,lon,access,check_date,defibrillator:location,description,ema
 7637819007,node,46.8070533,8.4347034,,,,im Clubhaus,,defibrillator,144,node/7637819007,,,Golfclub Engelberg,,,,,
 7637819009,node,46.8179446,8.404828,,,draussen beim Haupteingang,,,defibrillator,144,node/7637819009,no,,Sporting Park,24/7,,,,
 7637819012,node,46.8162014,8.3958613,,,,Eingang Kasse / Drehkreuz,,defibrillator,144,node/7637819012,,,Talstation Titlis-Bahn,,,,,
-7637819013,node,46.8160923,8.3955022,,,Beim Drehkreuz der Standseilbahn,,,defibrillator,144,node/7637819013,,,Bergbahnen Engelberg-Trübsee-Ttilis AG,,,,,
 7637819014,node,46.812682,8.392482,,,links der Kasse beim ausstieg Standseilbahn,,,defibrillator,144,node/7637819014,,,Bergbahnen Engelberg-Trübsee-Ttilis AG,,,,,
 7637819015,node,46.7707973,8.4228731,,,Rechts der Türe des Sanitätszimmers,,,defibrillator,144,node/7637819015,,,Bergbahnen Engelberg-Trübsee-Ttilis AG,,,,,
 7637819016,node,46.8227921,8.4008103,,,"Bei der Reception, Personal fragen",,,defibrillator,144,node/7637819016,,,Titlis Terrace,,,,,
