@@ -108053,6 +108053,29 @@
       47.5454928
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14472875701",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Tiefgarage St. Jakob FZ Erich Herzog",
+    "description": "Verstaut im Fahrzeug",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Privatperson",
+    "phone": "+41 79 279 26 64",
+    "id": "node/14472875701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4500981,
+      47.1788186
+    ]
+  }
 }
 ]
 }
