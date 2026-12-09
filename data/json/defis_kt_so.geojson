@@ -350,6 +350,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Aeschi",
     "phone": "+41 62 9557080",
     "wheelchair": "yes",
@@ -358,8 +359,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6589651,
-      47.1796096
+      7.658962,
+      47.1796061
     ]
   }
 },

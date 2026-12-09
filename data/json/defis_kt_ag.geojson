@@ -8173,10 +8173,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Im Eingangsbereich",
-    "description": "7*24h",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeindeverwaltung Kallern",
     "phone": "+41 56 666 15 56",
     "id": "node/9078493550"
@@ -8184,8 +8184,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2940542,
-      47.3101674
+      8.2940555,
+      47.3101691
     ]
   }
 },
@@ -31401,6 +31401,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Verein",
     "phone": "+41 79 566 21 27",
     "id": "node/14018452203"
@@ -31408,8 +31409,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2218541,
-      47.3026896
+      8.2218544,
+      47.3026895
     ]
   }
 },

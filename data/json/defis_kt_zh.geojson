@@ -51807,32 +51807,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11648860969",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Falken Rotpunkt Apotheke AG",
-    "description": "Während Öffnungszeiten der Apotheke verfügbar",
-    "email": "falken-apotheke@ovan.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Sa 08:00-19:00",
-    "operator": "Rotpunkt Falken Apotheke AG",
-    "phone": "+41 44 308 80 10",
-    "source": "aed-source",
-    "id": "node/11648860969"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5483772,
-      47.4196162
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11649212937",
   "properties": {
     "access": "yes",
@@ -83748,6 +83722,31 @@
     "coordinates": [
       8.5208753,
       47.3719155
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14468960001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Sportec AG in Werkstatt im Frontbereich an der linken Wand",
+    "description": "Grüner Schrank mit Alarm",
+    "email": "info@sportec.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 07:30-17:30",
+    "operator": "Sportec AG",
+    "phone": "+41 43 411 43 00",
+    "id": "node/14468960001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5188172,
+      47.513028
     ]
   }
 }

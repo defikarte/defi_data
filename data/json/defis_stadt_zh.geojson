@@ -11549,32 +11549,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11648860969",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Falken Rotpunkt Apotheke AG",
-    "description": "Während Öffnungszeiten der Apotheke verfügbar",
-    "email": "falken-apotheke@ovan.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Sa 08:00-19:00",
-    "operator": "Rotpunkt Falken Apotheke AG",
-    "phone": "+41 44 308 80 10",
-    "source": "aed-source",
-    "id": "node/11648860969"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5483772,
-      47.4196162
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11664883870",
   "properties": {
     "defibrillator:location": "Schulhaus",

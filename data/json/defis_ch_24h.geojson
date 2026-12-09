@@ -15378,6 +15378,30 @@
 },
 {
   "type": "Feature",
+  "id": "node/6721750676",
+  "properties": {
+    "access": "yes",
+    "check_date": "2026-11-18",
+    "defibrillator:location": "Left side of the main door. Visible from the main road here.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Aeschi",
+    "phone": "+41 62 9557080",
+    "wheelchair": "yes",
+    "id": "node/6721750676"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.658962,
+      47.1796061
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/6743908485",
   "properties": {
     "access": "yes",
@@ -50393,6 +50417,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/8713922717",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Grotzenbüehl",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Sportbahnen Braunwald AG",
+    "phone": "+41556433702",
+    "id": "node/8713922717"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9941496,
+      46.9491307
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8714349666",
   "properties": {
     "access": "yes",
@@ -60211,6 +60257,28 @@
     "coordinates": [
       7.8121007,
       47.4129594
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9078493550",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Im Eingangsbereich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeindeverwaltung Kallern",
+    "phone": "+41 56 666 15 56",
+    "id": "node/9078493550"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2940555,
+      47.3101691
     ]
   }
 },
@@ -96189,6 +96257,30 @@
 },
 {
   "type": "Feature",
+  "id": "node/10768165605",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Stadel 39, beim Eingang",
+    "description": "immer verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Institution",
+    "phone": "+41 55 653 60 00",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/10768165605"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.0394682,
+      46.9658964
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10768439621",
   "properties": {
     "access": "yes",
@@ -116828,6 +116920,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/11742736469",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Kantonsstrasse 60a",
+    "description": "Eingangsbereich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Reichenburg",
+    "id": "node/11742736469"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9794376,
+      47.1676489
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11745400969",
   "properties": {
     "access": "yes",
@@ -122827,6 +122942,29 @@
     "coordinates": [
       9.2900562,
       47.4054731
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11990058069",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Turm West Seite",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Swisspearl Schweiz AG",
+    "phone": "+41798871663",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11990058069"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.0591328,
+      47.1222276
     ]
   }
 },
@@ -160059,6 +160197,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/13876983009",
+  "properties": {
+    "defibrillator:location": "Beim Seiteneingang vom Restaurant ChilChil",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13876983009"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7888238,
+      47.3391644
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13885178701",
   "properties": {
     "access": "yes",
@@ -163315,6 +163472,30 @@
     "coordinates": [
       8.8377534,
       46.1394405
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14018452203",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Clubhaus Tennisclub Hallwilersee",
+    "email": "marina.heusi@magicseven.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Verein",
+    "phone": "+41 79 566 21 27",
+    "id": "node/14018452203"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2218544,
+      47.3026895
     ]
   }
 },

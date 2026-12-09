@@ -6752,14 +6752,15 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Reichenburg",
     "id": "node/11742736469"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9794381,
-      47.1676481
+      8.9794376,
+      47.1676489
     ]
   }
 },

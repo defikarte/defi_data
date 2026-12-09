@@ -15678,29 +15678,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6721750676",
-  "properties": {
-    "access": "yes",
-    "check_date": "2026-11-18",
-    "defibrillator:location": "Left side of the main door. Visible from the main road here.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Aeschi",
-    "phone": "+41 62 9557080",
-    "wheelchair": "yes",
-    "id": "node/6721750676"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6589651,
-      47.1796096
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6723988024",
   "properties": {
     "emergency": "defibrillator",
@@ -50669,28 +50646,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8713922717",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Grotzenbüehl",
-    "description": "24/7.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Sportbahnen Braunwald AG",
-    "phone": "+41556433702",
-    "id": "node/8713922717"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9941517,
-      46.9491301
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8713996417",
   "properties": {
     "defibrillator:location": "Wiggispark Netstal. Haupteingang linke Seite nach Brillengeschäft MC-Optikw",
@@ -61658,28 +61613,6 @@
     "coordinates": [
       7.6968665,
       47.5261742
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9078493550",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Im Eingangsbereich",
-    "description": "7*24h",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeindeverwaltung Kallern",
-    "phone": "+41 56 666 15 56",
-    "id": "node/9078493550"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2940542,
-      47.3101674
     ]
   }
 },
@@ -126459,29 +126392,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10768165605",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Stadel 39, beim Eingang",
-    "description": "immer verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Institution",
-    "phone": "+41 55 653 60 00",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/10768165605"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.0394682,
-      46.9658964
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10768424808",
   "properties": {
     "access": "yes",
@@ -149649,32 +149559,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11648860969",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Falken Rotpunkt Apotheke AG",
-    "description": "Während Öffnungszeiten der Apotheke verfügbar",
-    "email": "falken-apotheke@ovan.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Sa 08:00-19:00",
-    "operator": "Rotpunkt Falken Apotheke AG",
-    "phone": "+41 44 308 80 10",
-    "source": "aed-source",
-    "id": "node/11648860969"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5483772,
-      47.4196162
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11649212937",
   "properties": {
     "access": "yes",
@@ -152871,28 +152755,6 @@
     "coordinates": [
       7.5488037,
       47.5601406
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11742736469",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Kantonsstrasse 60a",
-    "description": "Eingangsbereich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Gemeinde Reichenburg",
-    "id": "node/11742736469"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9794381,
-      47.1676481
     ]
   }
 },
@@ -161093,28 +160955,6 @@
     "coordinates": [
       8.5158956,
       47.1681595
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11990058069",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Turm West Seite ",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Swisspearl Schweiz AG",
-    "phone": "+41798871663",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11990058069"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.0591333,
-      47.1222277
     ]
   }
 },
@@ -207707,23 +207547,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13876983009",
-  "properties": {
-    "defibrillator:location": "Beim Seiteneingang vom Restaurant ChilChil",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13876983009"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7888262,
-      47.3391677
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13882614401",
   "properties": {
     "access": "private",
@@ -212042,29 +211865,6 @@
     "coordinates": [
       6.4139022,
       46.7292953
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14018452203",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Clubhaus Tennisclub Hallwilersee",
-    "email": "marina.heusi@magicseven.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Verein",
-    "phone": "+41 79 566 21 27",
-    "id": "node/14018452203"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2218541,
-      47.3026896
     ]
   }
 },
@@ -223557,6 +223357,31 @@
     "coordinates": [
       7.6119424,
       47.2163977
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14468960001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Sportec AG in Werkstatt im Frontbereich an der linken Wand",
+    "description": "Grüner Schrank mit Alarm",
+    "email": "info@sportec.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 07:30-17:30",
+    "operator": "Sportec AG",
+    "phone": "+41 43 411 43 00",
+    "id": "node/14468960001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5188172,
+      47.513028
     ]
   }
 }

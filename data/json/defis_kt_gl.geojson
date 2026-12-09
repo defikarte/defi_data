@@ -123,10 +123,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Grotzenbüehl",
-    "description": "24/7.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Sportbahnen Braunwald AG",
     "phone": "+41556433702",
     "id": "node/8713922717"
@@ -134,8 +134,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9941517,
-      46.9491301
+      8.9941496,
+      46.9491307
     ]
   }
 },
@@ -821,6 +821,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Institution",
     "phone": "+41 55 653 60 00",
     "source": "local_knowledge, defikarte.ch",
@@ -1371,10 +1372,11 @@
   "id": "node/11990058069",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Turm West Seite ",
+    "defibrillator:location": "Turm West Seite",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Swisspearl Schweiz AG",
     "phone": "+41798871663",
     "source": "local_knowledge, defikarte.ch",
@@ -1383,8 +1385,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.0591333,
-      47.1222277
+      9.0591328,
+      47.1222276
     ]
   }
 },

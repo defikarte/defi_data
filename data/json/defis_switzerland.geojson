@@ -31061,6 +31061,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Aeschi",
     "phone": "+41 62 9557080",
     "wheelchair": "yes",
@@ -31069,8 +31070,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6589651,
-      47.1796096
+      7.658962,
+      47.1796061
     ]
   }
 },
@@ -101063,10 +101064,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Grotzenbüehl",
-    "description": "24/7.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Sportbahnen Braunwald AG",
     "phone": "+41556433702",
     "id": "node/8713922717"
@@ -101074,8 +101075,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9941517,
-      46.9491301
+      8.9941496,
+      46.9491307
     ]
   }
 },
@@ -121880,10 +121881,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Im Eingangsbereich",
-    "description": "7*24h",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeindeverwaltung Kallern",
     "phone": "+41 56 666 15 56",
     "id": "node/9078493550"
@@ -121891,8 +121892,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2940542,
-      47.3101674
+      8.2940555,
+      47.3101691
     ]
   }
 },
@@ -222653,6 +222654,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Institution",
     "phone": "+41 55 653 60 00",
     "source": "local_knowledge, defikarte.ch",
@@ -264965,32 +264967,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11648860969",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Falken Rotpunkt Apotheke AG",
-    "description": "Während Öffnungszeiten der Apotheke verfügbar",
-    "email": "falken-apotheke@ovan.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Sa 08:00-19:00",
-    "operator": "Rotpunkt Falken Apotheke AG",
-    "phone": "+41 44 308 80 10",
-    "source": "aed-source",
-    "id": "node/11648860969"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5483772,
-      47.4196162
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11649212937",
   "properties": {
     "access": "yes",
@@ -269710,14 +269686,15 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Reichenburg",
     "id": "node/11742736469"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9794381,
-      47.1676481
+      8.9794376,
+      47.1676489
     ]
   }
 },
@@ -283930,10 +283907,11 @@
   "id": "node/11990058069",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Turm West Seite ",
+    "defibrillator:location": "Turm West Seite",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Swisspearl Schweiz AG",
     "phone": "+41798871663",
     "source": "local_knowledge, defikarte.ch",
@@ -283942,8 +283920,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.0591333,
-      47.1222277
+      9.0591328,
+      47.1222276
     ]
   }
 },
@@ -367767,14 +367745,16 @@
   "properties": {
     "defibrillator:location": "Beim Seiteneingang vom Restaurant ChilChil",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13876983009"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7888262,
-      47.3391677
+      7.7888238,
+      47.3391644
     ]
   }
 },
@@ -375373,6 +375353,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Verein",
     "phone": "+41 79 566 21 27",
     "id": "node/14018452203"
@@ -375380,8 +375361,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2218541,
-      47.3026896
+      8.2218544,
+      47.3026895
     ]
   }
 },
@@ -393187,6 +393168,31 @@
     "coordinates": [
       7.6119424,
       47.2163977
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14468960001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Sportec AG in Werkstatt im Frontbereich an der linken Wand",
+    "description": "Grüner Schrank mit Alarm",
+    "email": "info@sportec.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 07:30-17:30",
+    "operator": "Sportec AG",
+    "phone": "+41 43 411 43 00",
+    "id": "node/14468960001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5188172,
+      47.513028
     ]
   }
 }

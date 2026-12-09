@@ -10170,14 +10170,16 @@
   "properties": {
     "defibrillator:location": "Beim Seiteneingang vom Restaurant ChilChil",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13876983009"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7888262,
-      47.3391677
+      7.7888238,
+      47.3391644
     ]
   }
 },
