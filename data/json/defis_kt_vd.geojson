@@ -6860,13 +6860,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10837702949"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.5726308,
-      46.7829126
+      6.5726298,
+      46.7829112
     ]
   }
 },
@@ -11206,17 +11207,19 @@
   "properties": {
     "access": "yes",
     "check_date": "2025-04-27",
+    "defibrillator:location": "Rue Neuve",
     "defibrillator:location:en": "Montez les escaliers, devant la fontaine, a côté de la porte de la mairie Up the steps, in front of the fountain, next to the door",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "phone": "+41 21 863 22 00",
     "id": "node/12622918534"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.5071755,
+      6.5071752,
       46.6137432
     ]
   }
@@ -11700,16 +11703,20 @@
   "type": "Feature",
   "id": "node/12758187227",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Auberge Communale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "fixme": "exact location",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12758187227"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.5262664,
-      46.6524616
+      6.5262665,
+      46.6524612
     ]
   }
 },
@@ -11717,9 +11724,13 @@
   "type": "Feature",
   "id": "node/12758187241",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison de Commune",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "fixme": "exact location",
+    "indoor": "yes",
+    "opening_hours": "24/7",
     "id": "node/12758187241"
   },
   "geometry": {

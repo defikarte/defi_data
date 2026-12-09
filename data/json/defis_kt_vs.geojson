@@ -1438,12 +1438,13 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "24/7",
     "id": "node/9014613141"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7722006,
+      7.7722005,
       46.3994753
     ]
   }
@@ -2084,15 +2085,19 @@
   "type": "Feature",
   "id": "node/9726750152",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Place du Village",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9726750152"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.146283,
-      46.0648682
+      7.1462832,
+      46.0648678
     ]
   }
 },
@@ -3305,14 +3310,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "wheelchair": "yes",
     "id": "node/10860319474"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6253936,
-      46.3789906
+      7.6253942,
+      46.3789908
     ]
   }
 },
@@ -6799,14 +6805,16 @@
     "check_date": "2026-06-23",
     "defibrillator:location": "Accroché au mur",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13959880504"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1549037,
-      46.0621396
+      7.1549025,
+      46.0621394
     ]
   }
 },
@@ -7511,15 +7519,17 @@
     "access": "yes",
     "defibrillator:location": "DAR extérieur de l’école",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "commune de Bourg-St-Pierre",
     "id": "node/14431334901"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.2078031,
-      45.9518682
+      7.2078037,
+      45.9518658
     ]
   }
 }

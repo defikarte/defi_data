@@ -58661,24 +58661,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9014613141",
-  "properties": {
-    "defibrillator:location": "In the recycling building, after entering on the left wall",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "id": "node/9014613141"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7722006,
-      46.3994753
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9016742036",
   "properties": {
     "emergency": "defibrillator",
@@ -82188,22 +82170,6 @@
     "coordinates": [
       8.4001663,
       47.4028689
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9726750152",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/9726750152"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.146283,
-      46.0648682
     ]
   }
 },
@@ -128848,25 +128814,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10837702949",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Bâtiment communal de Champvent",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/10837702949"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.5726308,
-      46.7829126
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10839145805",
   "properties": {
     "access": "yes",
@@ -129267,26 +129214,6 @@
     "coordinates": [
       6.8542005,
       46.3838718
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10860319474",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "An Aussenwand links",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "wheelchair": "yes",
-    "id": "node/10860319474"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6253936,
-      46.3789906
     ]
   }
 },
@@ -178280,27 +178207,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12622918534",
-  "properties": {
-    "access": "yes",
-    "check_date": "2025-04-27",
-    "defibrillator:location:en": "Montez les escaliers, devant la fontaine, a côté de la porte de la mairie Up the steps, in front of the fountain, next to the door",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "phone": "+41 21 863 22 00",
-    "id": "node/12622918534"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.5071755,
-      46.6137432
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12623428701",
   "properties": {
     "access": "permissive",
@@ -182260,40 +182166,6 @@
     "coordinates": [
       8.538571,
       47.3921323
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12758187227",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "fixme": "exact location",
-    "id": "node/12758187227"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.5262664,
-      46.6524616
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12758187241",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "fixme": "exact location",
-    "id": "node/12758187241"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.5276113,
-      46.6515795
     ]
   }
 },
@@ -209714,25 +209586,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13959880504",
-  "properties": {
-    "access": "yes",
-    "check_date": "2026-06-23",
-    "defibrillator:location": "Accroché au mur",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13959880504"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1549037,
-      46.0621396
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13960617102",
   "properties": {
     "access": "permissive",
@@ -222025,25 +221878,6 @@
     "coordinates": [
       8.8873705,
       47.5886371
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14431334901",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "DAR extérieur de l’école",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "operator": "commune de Bourg-St-Pierre",
-    "id": "node/14431334901"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.2078031,
-      45.9518682
     ]
   }
 },
