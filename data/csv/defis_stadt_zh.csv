@@ -521,7 +521,6 @@ An Fassade, links von Eingang
 11626263469,node,47.4053076,8.5730708,,,,,,,,,,Zahnmedizin Zürich Nord,,,während Öffnungszeiten,,defibrillator,144,,,node/11626263469,yes,,0,,,,,Mo-Th 07:00-19:30; Fr 07:00-17:30,Geschäft,+41443251505,,,,,,,,
 11640683353,node,47.3915535,8.515036,no,,,,,,,,,1.OG Korridor,,,Oranger Koffer,,defibrillator,144,,,node/11640683353,yes,,1,,,ZHAW Zürich Campus Zentrum Toniareal,,,Lifetec AG Schweiz,+41 800 122 144,,,,,,,,
 11648626745,node,47.3674833,8.5447294,yes,,,,,,,,,"Im Eingang Bellevueplatz 5, rechts in die Wand eingebaut, grün umrahmt.",,,,,defibrillator,144,,,node/11648626745,yes,,,,,,,,,,,,,,,,,
-11648860969,node,47.4196162,8.5483772,permissive,,,,,,,,,Falken Rotpunkt Apotheke AG,,,Während Öffnungszeiten der Apotheke verfügbar,falken-apotheke@ovan.ch,defibrillator,144,,,node/11648860969,yes,,0,,,,,Mo-Sa 08:00-19:00,Rotpunkt Falken Apotheke AG,+41 44 308 80 10,,,aed-source,,,,,
 11664883870,node,47.3396406,8.5244197,,,,,,,,,,Schulhaus,,,während Öffnungszeiten,,defibrillator,144,,,node/11664883870,yes,,0,,,,,08:00 -17:00,Schule,+41433998939,,,"local_knowledge, defikarte.ch",,,,,
 11664891269,node,47.3391862,8.5235345,,,,,,,,,,Turnhalle,,,während Öffnungszeiten,,defibrillator,144,,,node/11664891269,yes,,0,,,,,08:00-17:00,Schule,+41433998939,,,"local_knowledge, defikarte.ch",,,,,
 11665357769,node,47.39388,8.5109925,,,,,,,,,,Hardturmstrasse 134,,,"Office, Cafeteria",,defibrillator,144,,,node/11665357769,yes,,0,,,,,Mo-Fr 08:00-16:00,Firm,+41444541717,,,"local_knowledge, defikarte.ch",,,,,

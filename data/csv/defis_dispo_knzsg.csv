@@ -463,7 +463,7 @@ osm_id,osm_type,lat,lon,access,access:conditional,addr:city,addr:country,addr:ho
 8695911261,node,47.3940321,9.6385158,yes,,,,,,,,,,,Aussenfassade Büropavillon,,,,,,defibrillator,144,,node/8695911261,,,no,,,,,,,,24/7,,Gemeinde,,,+41717270300,,,,,,,
 8696315617,node,47.4373615,9.402125,yes,,,,,,,,,,,BZGS St. Gallen,,,Am Hauteingang 139,,lukas.lang@bzgs.ch,defibrillator,144,,node/8696315617,,,no,,,,0,,,,24/7,,BZGS,,,+41 79 715 84 98,,,,,,,
 8713917717,node,46.9284699,9.0022627,yes,,Lindthal,,2,,8783,Stachelberg,,,,"Braunwaldbahn Talstation, neben Kasse 3",,,Oranger Koffer,,,defibrillator,144,,node/8713917717,,,yes,,,,,,,,Mo-Su 04:45-24:00,,Lifetec AG,,,+41 800 122 144,1612LTM,,,,,,
-8713922717,node,46.9491301,8.9941517,yes,,,,,,,,,,,Grotzenbüehl,,,24/7.,,,defibrillator,144,,node/8713922717,,,no,,,,,,,,,,Sportbahnen Braunwald AG,,,+41556433702,,,,,,,
+8713922717,node,46.9491307,8.9941496,yes,,,,,,,,,,,Grotzenbüehl,,,,,,defibrillator,144,,node/8713922717,,,no,,,,,,,,24/7,,Sportbahnen Braunwald AG,,,+41556433702,,,,,,,
 8713996417,node,47.0677294,9.0583718,,,,,,,,,,,,Wiggispark Netstal. Haupteingang linke Seite nach Brillengeschäft MC-Optikw,,,während Öffnungszeiten verfügbar,,,defibrillator,144,,node/8713996417,,,yes,,,,,,,,,,,,,,,,,,,,
 8718811519,node,47.4425353,9.4728998,yes,,,,,,,,,,,Gemeindehaus / Post,,,"im Eingangsbereich
 
@@ -1023,7 +1023,7 @@ osm_id,osm_type,lat,lon,access,access:conditional,addr:city,addr:country,addr:ho
 10763310569,node,47.3290283,9.413394,yes,,Appenzell,,27,,9050,Weissbadstrasse,,,,Haupteingang,,,Grüner Kasten,,,defibrillator,144,,node/10763310569,,,yes,,,,0,,Appenzeller Alpenbitter AG,,24/7,,Lifetec AG Schweiz,,,+41 800 122 144,0333LTS,,,,,,
 10763310570,node,47.44457,9.53929,,,,,,,,,,,,Bei Anlieferung,,,oranger Koffer,,,defibrillator,144,,node/10763310570,,,yes,,,,,,Bach Heiden AG,,"Mo-Th 07:00-12:00, 13:15-17:00; Fr 07:00-12:00, 13:15-16:00",,Lifetec AG Schweiz,,,+41 800 122 144,,,,,,,
 10766307505,node,47.1247006,9.3035914,no,,,,,,,,,,,MZH am See,,,während Öffnungszeiten,,,defibrillator,144,,node/10766307505,,,yes,,,,0,,,,,,Gemeinde Walenstadt,,,,,,,,,,
-10768165605,node,46.9658964,9.0394682,yes,,,,,,,,,,,"Stadel 39, beim Eingang",,,immer verfügbar,,,defibrillator,144,,node/10768165605,,,no,,,,,,,,,,Institution,,,+41 55 653 60 00,,"local_knowledge, defikarte.ch",,,,,
+10768165605,node,46.9658964,9.0394682,yes,,,,,,,,,,,"Stadel 39, beim Eingang",,,immer verfügbar,,,defibrillator,144,,node/10768165605,,,no,,,,,,,,24/7,,Institution,,,+41 55 653 60 00,,"local_knowledge, defikarte.ch",,,,,
 10770387295,node,47.4750357,9.1120391,,,,,,,,,,,,Am Eingang zum Gemeindehaus,,,,,,defibrillator,144,,node/10770387295,,,no,,,,,,,,,,,,,,,,,,,,
 10777635505,node,47.4063154,9.6067607,,,,,,,,,,,,Gemeindeverwaltung Balgach,,,Während den Öffnungszeiten verfügbar,,,defibrillator,144,,node/10777635505,,,yes,,,,1,,,,Mo-Fr 08:00-11:30; Mo 14:00-18:00; Tu-Th 14:00-16:30; Fr 14:00-16:00,,Gemeinde,,,,,"local_knowledge, defikarte.ch",,,,,
 10778432506,node,47.1224503,9.1255134,yes,,,,,,,,,,,Sportzentrum Kerenzerberg,,,während Öffnungszeiten verfügbar,,,defibrillator,144,,node/10778432506,,,yes,,,,,,,,,,Sportzentrum Kerenzerberg,,,+41 55 614 17 17,,"local_knowledge, defikarte.ch",,,,,
@@ -1315,7 +1315,7 @@ osm_id,osm_type,lat,lon,access,access:conditional,addr:city,addr:country,addr:ho
 11975211990,node,47.4389889,9.1354256,no,,,,,,,Fabrikstrasse,,,,"Sänitatsraum
 1432LTM",,,Oranger Koffer,,,defibrillator,144,,node/11975211990,,,yes,,,,,,Benninger Guss AG,,,,Lifetec AG Schweiz,,,+41800 122 144,1432LTM,,,,,,
 11989958570,node,47.4054731,9.2900562,,,,,,,,,,,,"Rega Basis, beim Haupteingang, rechts von der Türe",,,24/7,,,defibrillator,144,,node/11989958570,,,no,,,,,,,,24/7,,"Schweizerische Rettungsflugwacht, Rega",,,+41 333 333 333,,"local_knowledge, defikarte.ch",,,,,
-11990058069,node,47.1222277,9.0591333,yes,,,,,,,,,,,Turm West Seite ,,,,,,defibrillator,144,,node/11990058069,,,no,,,,,,,,,,Swisspearl Schweiz AG,,,+41798871663,,"local_knowledge, defikarte.ch",,,,,
+11990058069,node,47.1222276,9.0591328,yes,,,,,,,,,,,Turm West Seite,,,,,,defibrillator,144,,node/11990058069,,,no,,,,,,,,24/7,,Swisspearl Schweiz AG,,,+41798871663,,"local_knowledge, defikarte.ch",,,,,
 11990121035,node,47.4500936,9.6460206,yes,,St. Margrethen SG,,28,,9430,Industriestrasse,,,,Eingang neben Briefkasten1436LTS,,,Grüner Kasten / Gelber Koffer,,,defibrillator,144,,node/11990121035,,,no,,,,0,,Heller AG Kälte-Energie-Technik,,24/7,,Lifetec AG Schweiz,,,+41800122144,1436LTS,,,,,,
 11993199969,node,47.0367346,9.0015149,yes,,,,,,,,,,,Klöntal,,,immer verfügbar,,,defibrillator,144,,node/11993199969,,,no,,,,,,,,24/7,,Axpo Kraftwerk am Löntsch AG,,,+41 55 285 27 11,,"local_knowledge, defikarte.ch",,,,,
 12000390871,node,47.3015907,9.4332645,yes,,,,,,,,,,,Turnhalle Schwende,,,,,,defibrillator,144,,node/12000390871,,,yes,,,,0,,,,24/7,,Gemeinde,,,,,,,,,,

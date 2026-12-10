@@ -1586,7 +1586,7 @@ im Haupteingang,",,"Klingel benutzen, wenn jemand da ist, helfen wir gerne",,def
 13890697401,node,47.1789307,8.1061096,permissive,,,,,,,,,,,,,,Ausstellung granolexpo,,Wenn geschlossen Meldung an Granol AG (0419269696),,defibrillator,144,,,,node/13890697401,yes,,0,,,,,,,,,Granol AG Sursee,,+41419269696,,,,,,
 13891239901,node,47.2200743,8.1532352,yes,,,,,,,,,,,,,,"Rösslistrasse 2A, neben Briefkasten",,,,defibrillator,144,,,,node/13891239901,no,,0,,,,,,,,24/7,Dorfpraxis Rickenbach,,+41415528090,,,,,,
 13892266701,node,47.2249278,8.2610559,,,,,,,,,,,,,,,,,,,defibrillator,,,,,node/13892266701,,,,,,,,,,,,,,,,,,,,
-13899728501,node,47.214945,8.2664988,,,,,,42,,Moosbergstrasse,,,,,,,,,,,defibrillator,,,,,node/13899728501,,,,,,,,,,,,,,,,,,,,
+13899728501,node,47.214945,8.2664988,private,,,,,42,,Moosbergstrasse,,,,,,,In einem Personenwagen,,Bei Moosbergstrasse 42 klingeln!,pjc@gmx.ch,defibrillator,144,,,,node/13899728501,yes,,0,,,,,,,,24/7,Privatperson,,+41 79 226 45 88,,,,,,
 13912666854,node,47.0365582,8.1804799,yes,,,,,,,,,,,,,,,,,,defibrillator,,,,,node/13912666854,,,,,,,,,,,24/7,,,,,,,,,
 13918503294,node,47.0870574,8.3168266,,,,,,,,,,,,,,,RUAG AG,,,,defibrillator,144,,,,node/13918503294,,,,,,,,,,,,,,,,,,,,
 13918503295,node,47.0889894,8.3097666,,,,,,,,,,,,,,,Feuerwehrmagazin Emmen,,,,defibrillator,144,,,,node/13918503295,,,,,,,,,,,,,,,,,,,,
