@@ -108098,6 +108098,31 @@
       47.3981577
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14477333701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Reformiertes Kirchegemeinedhaus Kirchstrasse 6, Haupteingang Süd, links",
+    "description": "Schrank mit Alarm",
+    "email": "sekretariat@kirchewiesendangen.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Reformierte Kirchgemeinde Wiesendangen",
+    "phone": "+41 52 337 29 08",
+    "id": "node/14477333701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7888934,
+      47.521518
+    ]
+  }
 }
 ]
 }
