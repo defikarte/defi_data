@@ -68504,6 +68504,30 @@
       47.2128883
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14475813001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Träffpunkt, Affolternstrasse 24",
+    "description": "Schrank",
+    "email": "kathrin.grossenbacher@egw.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "operator": "Verein",
+    "phone": "+41 79 462 83 00",
+    "id": "node/14475813001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7451603,
+      47.0624897
+    ]
+  }
 }
 ]
 }

@@ -33883,8 +33883,8 @@
   "type": "Feature",
   "id": "node/9318224972",
   "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Falken Rotpunkt Apotheke Sprechzimmer",
+    "access": "private",
+    "defibrillator:location": "Falken Rotpunkt Apotheke",
     "email": "falken-apotheke@ovan.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -33893,6 +33893,7 @@
     "opening_hours": "Mo-Sa 08:00-19:00",
     "operator": "Rotpunkt Falken Apotheke",
     "phone": "+41 44 308 80 10",
+    "source": "aed-source",
     "wheelchair": "yes",
     "id": "node/9318224972"
   },

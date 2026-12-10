@@ -69174,8 +69174,8 @@
   "type": "Feature",
   "id": "node/9318224972",
   "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Falken Rotpunkt Apotheke Sprechzimmer",
+    "access": "private",
+    "defibrillator:location": "Falken Rotpunkt Apotheke",
     "email": "falken-apotheke@ovan.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -69184,6 +69184,7 @@
     "opening_hours": "Mo-Sa 08:00-19:00",
     "operator": "Rotpunkt Falken Apotheke",
     "phone": "+41 44 308 80 10",
+    "source": "aed-source",
     "wheelchair": "yes",
     "id": "node/9318224972"
   },
@@ -228092,6 +228093,30 @@
     "coordinates": [
       8.5916385,
       46.6654309
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14475813001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Träffpunkt, Affolternstrasse 24",
+    "description": "Schrank",
+    "email": "kathrin.grossenbacher@egw.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "operator": "Verein",
+    "phone": "+41 79 462 83 00",
+    "id": "node/14475813001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7451603,
+      47.0624897
     ]
   }
 }
