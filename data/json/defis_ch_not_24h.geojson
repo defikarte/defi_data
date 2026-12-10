@@ -227998,7 +227998,7 @@
   "id": "node/14476407401",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Brauerei Felsenau AG, Strandweg 34",
+    "defibrillator:location": "Strandweg 34, 3004 Bern",
     "description": "Im Schrank auf der Rampe",
     "email": "felsenau@felsenau.ch",
     "emergency": "defibrillator",
@@ -228012,8 +228012,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.440354,
-      46.9722994
+      7.4403539,
+      46.9722993
     ]
   }
 }
