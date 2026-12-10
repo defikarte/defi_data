@@ -3862,14 +3862,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Resqshock",
     "id": "node/9920807690"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0164849,
-      46.9574544
+      7.0164844,
+      46.9574547
     ]
   }
 },
@@ -4647,15 +4648,17 @@
   "type": "Feature",
   "id": "node/10253594445",
   "properties": {
+    "defibrillator:location": "Établissement Primaire De Payerne",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10253594445"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9309148,
+      6.9309149,
       46.8157746
     ]
   }
@@ -8101,13 +8104,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11290470669"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.1914898,
-      46.374726
+      6.1914933,
+      46.3747227
     ]
   }
 },
@@ -10587,13 +10591,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12441502565"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9530577,
-      46.8132989
+      6.9530582,
+      46.8132988
     ]
   }
 },
@@ -12301,7 +12306,9 @@
   "properties": {
     "defibrillator:location": "Au bord de la route, sur pied",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12990519161"
   },
   "geometry": {

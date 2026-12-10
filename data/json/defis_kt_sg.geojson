@@ -24535,21 +24535,17 @@
   "id": "node/12127387201",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "beim Eingang Coop",
-    "description": "beim Eingang Früchte Gemüse",
+    "defibrillator:location": "Coop Eingang bei Früchte & Gemüse",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "no",
-    "level": "1",
-    "opening_hours": "08:00 - 19:00",
-    "operator": "coop",
+    "opening_hours": "Mo-We,Fr 07:30-19:00; Th 07:30-20:00; Sa 07:30-17:00",
     "id": "node/12127387201"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.3358961,
-      47.4125807
+      9.3359897,
+      47.4127048
     ]
   }
 },
@@ -28241,7 +28237,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
-    "opening_hours": "Mo-We 09:00- 19:00, Th 09:00- 20:00, Fr 09:00- 19:00, Sa 09:00- 17:00",
+    "opening_hours": "Mo-We,Fr 09:00-19:00; Th 09:00-20:00; Sa 09:00-17:00",
     "operator": "Möbel Pfister AG",
     "phone": "+41 71 272 57 46",
     "source": "local_knowledge, defikarte.ch",
@@ -28250,8 +28246,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.3360722,
-      47.412625
+      9.3359047,
+      47.4124172
     ]
   }
 },
@@ -33436,7 +33432,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 8:00-12:00, 13:00-17:00",
+    "opening_hours": "Mo-Fr 08:00-12:00,13:00-17:00",
     "operator": "medmix Switzerland AG",
     "phone": "+41 81 414 70 00",
     "id": "node/14460946501"

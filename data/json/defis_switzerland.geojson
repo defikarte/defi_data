@@ -38392,7 +38392,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:15-17:00",
+    "opening_hours": "Mo-Fr 07:15-17:00",
     "operator": "Gemeinde",
     "id": "node/7195543125"
   },
@@ -105152,17 +105152,19 @@
   "id": "node/8783193999",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Administration Communale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "wheelchair": "yes",
     "id": "node/8783193999"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9021488,
-      47.0597057
+      6.9021487,
+      47.0597056
     ]
   }
 },
@@ -170753,14 +170755,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Resqshock",
     "id": "node/9920807690"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0164849,
-      46.9574544
+      7.0164844,
+      46.9574547
     ]
   }
 },
@@ -172453,15 +172456,17 @@
   "type": "Feature",
   "id": "node/9961048495",
   "properties": {
+    "defibrillator:location": "Mur",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9961048495"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.744161,
+      6.7441609,
       46.897088
     ]
   }
@@ -189838,15 +189843,17 @@
   "type": "Feature",
   "id": "node/10253594445",
   "properties": {
+    "defibrillator:location": "Établissement Primaire De Payerne",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10253594445"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9309148,
+      6.9309149,
       46.8157746
     ]
   }
@@ -190978,17 +190985,20 @@
   "type": "Feature",
   "id": "node/10276429846",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Devant l'entrée de la Crèmerie du Gibloux",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Commune de Villorsonnens",
     "id": "node/10276429846"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9979,
-      46.7143313
+      6.9979001,
+      46.7143314
     ]
   }
 },
@@ -225087,15 +225097,18 @@
   "type": "Feature",
   "id": "node/10797042341",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Office de tourisme",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10797042341"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.8287628,
+      6.8287627,
       47.1022813
     ]
   }
@@ -245435,13 +245448,14 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Commune",
     "id": "node/11188278138"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9685651,
+      6.9685668,
       46.7933426
     ]
   }
@@ -250517,13 +250531,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11290470669"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.1914898,
-      46.374726
+      6.1914933,
+      46.3747227
     ]
   }
 },
@@ -291104,21 +291119,17 @@
   "id": "node/12127387201",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "beim Eingang Coop",
-    "description": "beim Eingang Früchte Gemüse",
+    "defibrillator:location": "Coop Eingang bei Früchte & Gemüse",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "no",
-    "level": "1",
-    "opening_hours": "08:00 - 19:00",
-    "operator": "coop",
+    "opening_hours": "Mo-We,Fr 07:30-19:00; Th 07:30-20:00; Sa 07:30-17:00",
     "id": "node/12127387201"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.3358961,
-      47.4125807
+      9.3359897,
+      47.4127048
     ]
   }
 },
@@ -308009,13 +308020,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12441502565"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9530577,
-      46.8132989
+      6.9530582,
+      46.8132988
     ]
   }
 },
@@ -315093,15 +315105,18 @@
   "type": "Feature",
   "id": "node/12613192571",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison de Commune",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12613192571"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0649661,
+      7.064966,
       47.083009
     ]
   }
@@ -318364,13 +318379,15 @@
     "defibrillator:location": "Contre le mur en extérieur, à droite de l'entrée",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12676490148"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.83241,
-      47.1050852
+      6.8324098,
+      47.1050851
     ]
   }
 },
@@ -331384,7 +331401,9 @@
   "properties": {
     "defibrillator:location": "Au bord de la route, sur pied",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12990519161"
   },
   "geometry": {
@@ -337734,7 +337753,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
-    "opening_hours": "Mo-We 09:00- 19:00, Th 09:00- 20:00, Fr 09:00- 19:00, Sa 09:00- 17:00",
+    "opening_hours": "Mo-We,Fr 09:00-19:00; Th 09:00-20:00; Sa 09:00-17:00",
     "operator": "Möbel Pfister AG",
     "phone": "+41 71 272 57 46",
     "source": "local_knowledge, defikarte.ch",
@@ -337743,8 +337762,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.3360722,
-      47.412625
+      9.3359047,
+      47.4124172
     ]
   }
 },
@@ -339845,6 +339864,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Commune de Le Châtelard",
     "phone": "+41 79 653 89 83",
     "source": "local_knowledge, defikarte.ch",
@@ -339853,8 +339873,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9776109,
-      46.6772674
+      6.9776058,
+      46.6772684
     ]
   }
 },
@@ -348981,13 +349001,16 @@
     "access": "yes",
     "defibrillator:location": "Sur la façade vers les places de parc Officiers",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13393277732"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0035513,
-      46.7487826
+      7.0035508,
+      46.7487822
     ]
   }
 },
@@ -364254,15 +364277,18 @@
   "id": "node/13763212708",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Administration communale",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13763212708"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0044804,
-      46.7591787
+      7.0044805,
+      46.7591786
     ]
   }
 },
@@ -364985,12 +365011,12 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Entrée salle polyvalente",
-    "description": "24/7",
     "email": "valerie.bapst@pont-la-ville.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Commune de Pont-la-Ville",
     "phone": "+41 26 413 37 42",
     "id": "node/13789345401"
@@ -364998,8 +365024,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.113467,
-      46.7023685
+      7.1134651,
+      46.7023714
     ]
   }
 },
@@ -376962,6 +376988,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Treiten",
     "phone": "+41 32 313 18 93",
     "id": "node/14089110301"
@@ -376969,8 +376996,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1595055,
-      47.0079268
+      7.1595079,
+      47.0079285
     ]
   }
 },
@@ -385701,14 +385728,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Commune de la grande béroche",
     "id": "node/14303658701"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.7871639,
-      46.9007614
+      6.7871636,
+      46.9007612
     ]
   }
 },
@@ -392985,7 +393013,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 8:00-12:00, 13:00-17:00",
+    "opening_hours": "Mo-Fr 08:00-12:00,13:00-17:00",
     "operator": "medmix Switzerland AG",
     "phone": "+41 81 414 70 00",
     "id": "node/14460946501"

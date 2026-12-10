@@ -650,7 +650,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:15-17:00",
+    "opening_hours": "Mo-Fr 07:15-17:00",
     "operator": "Gemeinde",
     "id": "node/7195543125"
   },

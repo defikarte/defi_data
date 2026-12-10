@@ -17564,7 +17564,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 7:15-17:00",
+    "opening_hours": "Mo-Fr 07:15-17:00",
     "operator": "Gemeinde",
     "id": "node/7195543125"
   },
@@ -52150,25 +52150,6 @@
     "coordinates": [
       7.183461,
       46.9539788
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8783193999",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "wheelchair": "yes",
-    "id": "node/8783193999"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.9021488,
-      47.0597057
     ]
   }
 },
@@ -90252,25 +90233,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9920807690",
-  "properties": {
-    "defibrillator:location": "Neben der Eingangstüre der Toiletten",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Resqshock",
-    "id": "node/9920807690"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0164849,
-      46.9574544
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9924644834",
   "properties": {
     "defibrillator:location": "Erdgeschoss, vpr Büro Ordnungsdienst",
@@ -91502,23 +91464,6 @@
     "coordinates": [
       8.4305531,
       47.3575264
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9961048495",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9961048495"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.744161,
-      46.897088
     ]
   }
 },
@@ -102785,23 +102730,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10253594445",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/10253594445"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.9309148,
-      46.8157746
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10253931811",
   "properties": {
     "defibrillator:location": "Obergass 1",
@@ -103422,24 +103350,6 @@
     "coordinates": [
       7.9409836,
       47.2822845
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10276429846",
-  "properties": {
-    "defibrillator:location": "Devant l'entrée de la Crèmerie du Gibloux",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "operator": "Commune de Villorsonnens",
-    "id": "node/10276429846"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.9979,
-      46.7143313
     ]
   }
 },
@@ -127806,23 +127716,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10797042341",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/10797042341"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.8287628,
-      47.1022813
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10797097449",
   "properties": {
     "emergency": "defibrillator",
@@ -139559,28 +139452,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11188278138",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Rte du Botset 3, rez-de-chaussée",
-    "description": "Sous le passage de l’ancienne poste",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Commune",
-    "id": "node/11188278138"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.9685651,
-      46.7933426
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11189840121",
   "properties": {
     "defibrillator:location": "10 meters in, to the left. In the entrance lobby.",
@@ -142059,26 +141930,6 @@
     "coordinates": [
       9.4633754,
       47.1683806
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11290470669",
-  "properties": {
-    "access": "yes",
-    "check_date": "2023-10-26",
-    "defibrillator:location": "Sur le mur, à côté de l'entrée de la salle communale",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11290470669"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.1914898,
-      46.374726
     ]
   }
 },
@@ -164611,21 +164462,17 @@
   "id": "node/12127387201",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "beim Eingang Coop",
-    "description": "beim Eingang Früchte Gemüse",
+    "defibrillator:location": "Coop Eingang bei Früchte & Gemüse",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "no",
-    "level": "1",
-    "opening_hours": "08:00 - 19:00",
-    "operator": "coop",
+    "opening_hours": "Mo-We,Fr 07:30-19:00; Th 07:30-20:00; Sa 07:30-17:00",
     "id": "node/12127387201"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.3358961,
-      47.4125807
+      9.3359897,
+      47.4127048
     ]
   }
 },
@@ -173598,24 +173445,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12441502565",
-  "properties": {
-    "defibrillator:location": "Face aux places de parking, contre le mur",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12441502565"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.9530577,
-      46.8132989
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12443908601",
   "properties": {
     "defibrillator:location": "apotheke wynecenter",
@@ -177390,23 +177219,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12613192571",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12613192571"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0649661,
-      47.083009
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12614952301",
   "properties": {
     "access": "yes",
@@ -179669,24 +179481,6 @@
     "coordinates": [
       6.936388,
       46.3174248
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12676490148",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Contre le mur en extérieur, à droite de l'entrée",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/12676490148"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.83241,
-      47.1050852
     ]
   }
 },
@@ -186997,23 +186791,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12990519161",
-  "properties": {
-    "defibrillator:location": "Au bord de la route, sur pied",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/12990519161"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.6306763,
-      46.8511418
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12991492101",
   "properties": {
     "access": "yes",
@@ -190547,7 +190324,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
-    "opening_hours": "Mo-We 09:00- 19:00, Th 09:00- 20:00, Fr 09:00- 19:00, Sa 09:00- 17:00",
+    "opening_hours": "Mo-We,Fr 09:00-19:00; Th 09:00-20:00; Sa 09:00-17:00",
     "operator": "Möbel Pfister AG",
     "phone": "+41 71 272 57 46",
     "source": "local_knowledge, defikarte.ch",
@@ -190556,8 +190333,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.3360722,
-      47.412625
+      9.3359047,
+      47.4124172
     ]
   }
 },
@@ -191722,27 +191499,6 @@
     "coordinates": [
       8.6855936,
       47.3907051
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13183754701",
-  "properties": {
-    "defibrillator:location": "Contre le local de la déchetterie, sur la place en face du restaurant",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Commune de Le Châtelard",
-    "phone": "+41 79 653 89 83",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/13183754701"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.9776109,
-      46.6772674
     ]
   }
 },
@@ -197018,23 +196774,6 @@
     "coordinates": [
       6.6836315,
       46.5611545
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13393277732",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Sur la façade vers les places de parc Officiers",
-    "emergency": "defibrillator",
-    "id": "node/13393277732"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0035513,
-      46.7487826
     ]
   }
 },
@@ -205395,23 +205134,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13763212708",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13763212708"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0044804,
-      46.7591787
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13763682401",
   "properties": {
     "access": "permissive",
@@ -205751,30 +205473,6 @@
     "coordinates": [
       8.2846053,
       47.0537792
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13789345401",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Entrée salle polyvalente",
-    "description": "24/7",
-    "email": "valerie.bapst@pont-la-ville.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "operator": "Commune de Pont-la-Ville",
-    "phone": "+41 26 413 37 42",
-    "id": "node/13789345401"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.113467,
-      46.7023685
     ]
   }
 },
@@ -212465,30 +212163,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14089110301",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Gemeindehaus Treiten, vor der Eingangstüre",
-    "description": "24h zugänglich",
-    "email": "gemeinde@treiten.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Gemeinde Treiten",
-    "phone": "+41 32 313 18 93",
-    "id": "node/14089110301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1595055,
-      47.0079268
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14089123301",
   "properties": {
     "access": "permissive",
@@ -218141,25 +217815,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14303658701",
-  "properties": {
-    "defibrillator:location": "Entrée du restaurant la capsule",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Commune de la grande béroche",
-    "id": "node/14303658701"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.7871639,
-      46.9007614
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14305362401",
   "properties": {
     "access": "private",
@@ -222890,7 +222545,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 8:00-12:00, 13:00-17:00",
+    "opening_hours": "Mo-Fr 08:00-12:00,13:00-17:00",
     "operator": "medmix Switzerland AG",
     "phone": "+41 81 414 70 00",
     "id": "node/14460946501"

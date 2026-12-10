@@ -52997,6 +52997,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/8783193999",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Administration Communale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "wheelchair": "yes",
+    "id": "node/8783193999"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9021487,
+      47.0597056
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8784782575",
   "properties": {
     "access": "yes",
@@ -80498,6 +80519,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/9920807690",
+  "properties": {
+    "defibrillator:location": "Neben der Eingangstüre der Toiletten",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Resqshock",
+    "id": "node/9920807690"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0164844,
+      46.9574547
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9933730408",
   "properties": {
     "access": "yes",
@@ -80942,6 +80983,25 @@
     "coordinates": [
       8.4096715,
       47.3744923
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9961048495",
+  "properties": {
+    "defibrillator:location": "Mur",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/9961048495"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7441609,
+      46.897088
     ]
   }
 },
@@ -87054,6 +87114,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/10253594445",
+  "properties": {
+    "defibrillator:location": "Établissement Primaire De Payerne",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10253594445"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9309149,
+      46.8157746
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10255520909",
   "properties": {
     "access": "yes",
@@ -87547,6 +87626,27 @@
     "coordinates": [
       9.2609113,
       47.4169796
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10276429846",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Devant l'entrée de la Crèmerie du Gibloux",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Commune de Villorsonnens",
+    "id": "node/10276429846"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9979001,
+      46.7143314
     ]
   }
 },
@@ -97282,6 +97382,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/10797042341",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Office de tourisme",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10797042341"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8287627,
+      47.1022813
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10797231406",
   "properties": {
     "access": "yes",
@@ -105870,6 +105990,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/11188278138",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Rte du Botset 3, rez-de-chaussée",
+    "description": "Sous le passage de l’ancienne poste",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Commune",
+    "id": "node/11188278138"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9685668,
+      46.7933426
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11190935239",
   "properties": {
     "access": "yes",
@@ -108443,6 +108586,27 @@
     "coordinates": [
       7.7173859,
       47.3040945
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11290470669",
+  "properties": {
+    "access": "yes",
+    "check_date": "2023-10-26",
+    "defibrillator:location": "Sur le mur, à côté de l'entrée de la salle communale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11290470669"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1914933,
+      46.3747227
     ]
   }
 },
@@ -134408,6 +134572,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/12441502565",
+  "properties": {
+    "defibrillator:location": "Face aux places de parking, contre le mur",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12441502565"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9530582,
+      46.8132988
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12441602401",
   "properties": {
     "access": "yes",
@@ -137704,6 +137887,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/12613192571",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison de Commune",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12613192571"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.064966,
+      47.083009
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12613264601",
   "properties": {
     "access": "yes",
@@ -138682,6 +138885,26 @@
     "coordinates": [
       8.5849142,
       47.1373444
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12676490148",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Contre le mur en extérieur, à droite de l'entrée",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12676490148"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8324098,
+      47.1050851
     ]
   }
 },
@@ -144386,6 +144609,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/12990519161",
+  "properties": {
+    "defibrillator:location": "Au bord de la route, sur pied",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12990519161"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6306763,
+      46.8511418
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12995487601",
   "properties": {
     "access": "yes",
@@ -148110,6 +148352,28 @@
     "coordinates": [
       8.8829076,
       47.6511983
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13183754701",
+  "properties": {
+    "defibrillator:location": "Contre le local de la déchetterie, sur la place en face du restaurant",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Commune de Le Châtelard",
+    "phone": "+41 79 653 89 83",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/13183754701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9776058,
+      46.6772684
     ]
   }
 },
@@ -151951,6 +152215,26 @@
     "coordinates": [
       8.2581982,
       47.0509959
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13393277732",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sur la façade vers les places de parc Officiers",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13393277732"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0035508,
+      46.7487822
     ]
   }
 },
@@ -158859,6 +159143,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/13763212708",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Administration communale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13763212708"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0044805,
+      46.7591786
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13764904103",
   "properties": {
     "access": "yes",
@@ -159223,6 +159527,30 @@
     "coordinates": [
       7.1437268,
       46.7977003
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13789345401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Entrée salle polyvalente",
+    "email": "valerie.bapst@pont-la-ville.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Commune de Pont-la-Ville",
+    "phone": "+41 26 413 37 42",
+    "id": "node/13789345401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1134651,
+      46.7023714
     ]
   }
 },
@@ -164490,6 +164818,31 @@
 },
 {
   "type": "Feature",
+  "id": "node/14089110301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindehaus Treiten, vor der Eingangstüre",
+    "description": "24h zugänglich",
+    "email": "gemeinde@treiten.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Treiten",
+    "phone": "+41 32 313 18 93",
+    "id": "node/14089110301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1595079,
+      47.0079285
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14089540101",
   "properties": {
     "access": "yes",
@@ -167552,6 +167905,26 @@
     "coordinates": [
       6.4616561,
       46.5943406
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14303658701",
+  "properties": {
+    "defibrillator:location": "Entrée du restaurant la capsule",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Commune de la grande béroche",
+    "id": "node/14303658701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7871636,
+      46.9007612
     ]
   }
 },

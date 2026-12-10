@@ -65072,6 +65072,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Treiten",
     "phone": "+41 32 313 18 93",
     "id": "node/14089110301"
@@ -65079,8 +65080,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1595055,
-      47.0079268
+      7.1595079,
+      47.0079285
     ]
   }
 },

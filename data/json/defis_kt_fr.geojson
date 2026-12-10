@@ -2261,17 +2261,20 @@
   "type": "Feature",
   "id": "node/10276429846",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Devant l'entrée de la Crèmerie du Gibloux",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Commune de Villorsonnens",
     "id": "node/10276429846"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9979,
-      46.7143313
+      6.9979001,
+      46.7143314
     ]
   }
 },
@@ -4008,13 +4011,14 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Commune",
     "id": "node/11188278138"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9685651,
+      6.9685668,
       46.7933426
     ]
   }
@@ -6285,6 +6289,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Commune de Le Châtelard",
     "phone": "+41 79 653 89 83",
     "source": "local_knowledge, defikarte.ch",
@@ -6293,8 +6298,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9776109,
-      46.6772674
+      6.9776058,
+      46.6772684
     ]
   }
 },
@@ -6594,13 +6599,16 @@
     "access": "yes",
     "defibrillator:location": "Sur la façade vers les places de parc Officiers",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13393277732"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0035513,
-      46.7487826
+      7.0035508,
+      46.7487822
     ]
   }
 },
@@ -7385,15 +7393,18 @@
   "id": "node/13763212708",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Administration communale",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13763212708"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0044804,
-      46.7591787
+      7.0044805,
+      46.7591786
     ]
   }
 },
@@ -7428,12 +7439,12 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Entrée salle polyvalente",
-    "description": "24/7",
     "email": "valerie.bapst@pont-la-ville.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Commune de Pont-la-Ville",
     "phone": "+41 26 413 37 42",
     "id": "node/13789345401"
@@ -7441,8 +7452,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.113467,
-      46.7023685
+      7.1134651,
+      46.7023714
     ]
   }
 },
