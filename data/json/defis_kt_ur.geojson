@@ -2768,6 +2768,28 @@
       46.8793118
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14475443102",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Leitstelle Baustelle Zweite Gotthardröhre",
+    "description": "Bei Eingang Leitstelle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "operator": "Baustelle zweite Gotthardröhre",
+    "id": "node/14475443102"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5916385,
+      46.6654309
+    ]
+  }
 }
 ]
 }
