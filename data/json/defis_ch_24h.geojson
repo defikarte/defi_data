@@ -151282,6 +151282,8 @@
     "description": "Am Bahnhofgebäude Gleis 1, an der Ecke zum Coop Pronto.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "image": "https://back.openaedmap.org/api/v1/photos/view/waROzCgt-h_WEoMOD3810g.webp",
+    "image:license": "CC0",
     "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
@@ -172668,6 +172670,30 @@
     "coordinates": [
       6.229595,
       46.261006
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14475301501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "PFIFFNER Schaltgeräte AG, rechts neben dem Haupteingang",
+    "email": "info@pfiffner-sg.com",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "PFIFFNER Schaltgeräte AG",
+    "phone": "+41 61 551 91 00",
+    "id": "node/14475301501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8132551,
+      47.4619094
     ]
   }
 }
