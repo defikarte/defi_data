@@ -2363,8 +2363,12 @@
   "type": "Feature",
   "id": "node/9531726360",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Unter Vordach",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9531726360"
   },
   "geometry": {

@@ -148203,8 +148203,12 @@
   "type": "Feature",
   "id": "node/9531726360",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Unter Vordach",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9531726360"
   },
   "geometry": {
@@ -233897,13 +233901,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10967794604"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9234416,
-      46.2559159
+      7.9234412,
+      46.2559154
     ]
   }
 },
@@ -316514,6 +316519,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Lifetec AG",
     "phone": "+41800122144",
     "postal_code": "3425",
@@ -316524,7 +316530,7 @@
     "type": "Point",
     "coordinates": [
       7.6136112,
-      47.1303837
+      47.1303832
     ]
   }
 },
@@ -339119,6 +339125,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Einwohnergemeinde Alchenstorf",
     "phone": "+41 34 413 88 82",
     "source": "local_knowledge, defikarte.ch",
@@ -339128,7 +339135,7 @@
     "type": "Point",
     "coordinates": [
       7.6339209,
-      47.1256988
+      47.1257024
     ]
   }
 },
@@ -376445,17 +376452,19 @@
   "type": "Feature",
   "id": "node/14062375201",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Verwaltung Einwohnergemeinde",
     "description": "Rechts neben dem Eingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14062375201"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6007977,
+      7.6007976,
       47.1333313
     ]
   }
@@ -400804,6 +400813,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Verein",
     "phone": "+41 79 462 83 00",
     "id": "node/14475813001"

@@ -75376,22 +75376,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9531726360",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/9531726360"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6340723,
-      47.1657727
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9531728317",
   "properties": {
     "defibrillator:location": "Stadthaus, 2. Stock",
@@ -132402,25 +132386,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10967794604",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Right next to the entrance",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/10967794604"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.9234416,
-      46.2559159
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10970558505",
   "properties": {
     "access": "yes",
@@ -178190,33 +178155,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12640141881",
-  "properties": {
-    "access": "yes",
-    "addr:housenumber": "28",
-    "addr:street": "Bern-Zürichstrasse",
-    "defibrillator:location": "Aussenfassade Links beim Eingang",
-    "description": "Grünerkasten innen Oranger Koffer",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Lifetec AG",
-    "phone": "+41800122144",
-    "postal_code": "3425",
-    "ref": "1538LTS",
-    "id": "node/12640141881"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6136112,
-      47.1303837
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12640379701",
   "properties": {
     "access": "private",
@@ -191042,28 +190980,6 @@
     "coordinates": [
       8.4779584,
       47.1890307
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13165138802",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Eingang Schulhaus",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Einwohnergemeinde Alchenstorf",
-    "phone": "+41 34 413 88 82",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/13165138802"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6339209,
-      47.1256988
     ]
   }
 },
@@ -211918,25 +211834,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14062375201",
-  "properties": {
-    "defibrillator:location": "Verwaltung Einwohnergemeinde",
-    "description": "Rechts neben dem Eingang",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/14062375201"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6007977,
-      47.1333313
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14064202502",
   "properties": {
     "defibrillator:location": "Haupteingang Fitnesscenter Leuholz, auf der rechten Seite",
@@ -228093,30 +227990,6 @@
     "coordinates": [
       8.5916385,
       46.6654309
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14475813001",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Träffpunkt, Affolternstrasse 24",
-    "description": "Schrank",
-    "email": "kathrin.grossenbacher@egw.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Verein",
-    "phone": "+41 79 462 83 00",
-    "id": "node/14475813001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7451603,
-      47.0624897
     ]
   }
 }
