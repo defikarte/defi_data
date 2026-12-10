@@ -227992,6 +227992,30 @@
       46.6654309
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14476407401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Brauerei Felsenau AG, Strandweg 34",
+    "description": "Im Schrank auf der Rampe",
+    "email": "felsenau@felsenau.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "operator": "Brauerei Felsenau AG",
+    "phone": "+41 31 301 22 08",
+    "id": "node/14476407401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.440354,
+      46.9722994
+    ]
+  }
 }
 ]
 }
