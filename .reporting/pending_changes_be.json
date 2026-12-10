@@ -122,5 +122,78 @@
       }
     ],
     "detected_at": "2026-12-10T08:49:45.954499+00:00"
+  },
+  {
+    "key": "node/12640141881",
+    "name": "Lifetec AG",
+    "has_name": false,
+    "detail": "Aussenfassade Links beim Eingang",
+    "address": "Bern-Zürichstrasse 28",
+    "lon": 7.6136112,
+    "lat": 47.1303832,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-10T15:50:24.566488+00:00"
+  },
+  {
+    "key": "node/13165138802",
+    "name": "Einwohnergemeinde Alchenstorf",
+    "has_name": false,
+    "detail": "Eingang Schulhaus",
+    "address": null,
+    "lon": 7.6339209,
+    "lat": 47.1257024,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-10T15:50:24.566488+00:00"
+  },
+  {
+    "key": "node/14062375201",
+    "name": "Verwaltung Einwohnergemeinde",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.6007976,
+    "lat": 47.1333313,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-10T15:50:24.566488+00:00"
+  },
+  {
+    "key": "node/14475813001",
+    "name": "Verein",
+    "has_name": false,
+    "detail": "Träffpunkt, Affolternstrasse 24",
+    "address": null,
+    "lon": 7.7451603,
+    "lat": 47.0624897,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-10T15:50:24.566488+00:00"
   }
 ]
