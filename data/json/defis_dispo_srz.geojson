@@ -108077,6 +108077,27 @@
       47.1788186
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14477140701",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Main Entrance / Lobby of building 3",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Sika",
+    "id": "node/14477140701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4924975,
+      47.3981577
+    ]
+  }
 }
 ]
 }
