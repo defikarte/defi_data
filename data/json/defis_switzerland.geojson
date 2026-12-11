@@ -76733,7 +76733,7 @@
   "type": "Feature",
   "id": "node/8038002539",
   "properties": {
-    "access": "yes",
+    "access": "customers",
     "defibrillator:location": "Dans l'entrée de l'hôtel",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -195065,11 +195065,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Dans l'entrée de l'EMS",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "07:00-20:00",
     "id": "node/10565364147"
   },
   "geometry": {
@@ -314056,6 +314056,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "24/7",
     "id": "node/12595093941"
   },
   "geometry": {
@@ -378879,6 +378880,7 @@
     "emergency": "defibrillator",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "Mo-Fr 08:30-18:30",
     "id": "node/14106402981"
   },
   "geometry": {

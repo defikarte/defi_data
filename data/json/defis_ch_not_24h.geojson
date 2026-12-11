@@ -39192,7 +39192,7 @@
   "type": "Feature",
   "id": "node/8038002539",
   "properties": {
-    "access": "yes",
+    "access": "customers",
     "defibrillator:location": "Dans l'entrée de l'hôtel",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -105021,11 +105021,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Dans l'entrée de l'EMS",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "07:00-20:00",
     "id": "node/10565364147"
   },
   "geometry": {
@@ -176550,25 +176550,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12595093941",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "A la réception",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "id": "node/12595093941"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.8519999,
-      46.4576069
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12595096005",
   "properties": {
     "access": "yes",
@@ -213569,6 +213550,7 @@
     "emergency": "defibrillator",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "Mo-Fr 08:30-18:30",
     "id": "node/14106402981"
   },
   "geometry": {

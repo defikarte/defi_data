@@ -137502,6 +137502,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/12595093941",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "A la réception",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/12595093941"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8519999,
+      46.4576069
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12595459607",
   "properties": {
     "access": "yes",
