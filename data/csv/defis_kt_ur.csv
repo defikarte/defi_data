@@ -129,3 +129,4 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 14135244403,node,46.880715,8.6437985,,,,,,,,Amavita Apotheke,,,defibrillator,144,,node/14135244403,yes,0,,,,,,,,+41 58 878 13 20,,,,
 14349642801,node,46.8758137,8.631957,,,,,,,,Restaurant Transit,,,defibrillator,144,,node/14349642801,yes,0,,,,,,,,,,,,
 14408713101,node,46.8793118,8.6464502,yes,,,,,,,Höfligasse 9,,,defibrillator,144,,node/14408713101,no,0,,,,,,24/7,,,,,,
+14475443102,node,46.6654309,8.5916385,permissive,,,,,,,Leitstelle Baustelle Zweite Gotthardröhre,Bei Eingang Leitstelle,,defibrillator,144,,node/14475443102,no,0,,,,,,,Baustelle zweite Gotthardröhre,,,,,

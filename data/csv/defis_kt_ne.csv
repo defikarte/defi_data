@@ -5,7 +5,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 8174524930,node,46.9788144,6.8975667,,,,,,,,,,,,defibrillator,144,node/8174524930,yes,0,,,,,,,,,,,
 8542648117,node,47.0103045,6.9858462,yes,,,,,,,Capitainerie du port,,"En extérieur, dans caisson à côté de l'entrée du bâtiment. ",,defibrillator,144,node/8542648117,no,,,24/7,Commune de St-Blaise,+41 32 886 49 66,,,,,,,
 8577501996,node,46.9624604,6.8681745,yes,,,,,,,"A l'entrée du bâtiment A, juste derrière la porte coulissante vitrée.",,24h verfügbar / disponible 24h/24,,defibrillator,144,node/8577501996,yes,,,24/7,"CPNE BC, Colombier",+41 32 843 48 00,,,,,,,
-8783193999,node,47.0597057,6.9021488,yes,,,,,,,,,,,defibrillator,144,node/8783193999,no,,,,,,,,,,,,yes
+8783193999,node,47.0597056,6.9021487,yes,,,,,,,Administration Communale,,,,defibrillator,144,node/8783193999,no,,,24/7,,,,,,,,,yes
 8808412875,node,47.1041695,6.8316053,yes,,,,,,,,,,,defibrillator,144,node/8808412875,,,,24/7,,,,,,,,,
 8979541297,node,47.1049426,6.8274331,yes,,,,,,,,,,,defibrillator,144,node/8979541297,yes,,,,,,,,,,,,yes
 8979541306,node,47.0956596,6.828895,yes,,,,,,,Devant les caisses,,,,defibrillator,144,node/8979541306,,,,24/7,,,,,,,,,yes
@@ -25,7 +25,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 9928847715,node,47.0094422,6.9752419,,,,,,,,,,,,defibrillator,144,node/9928847715,,,,,,,,,,,,,
 9947494717,node,46.9396904,6.852042,yes,,,,,,,"Restaurant ""Le Pilotis""",,"Sur le mur Nord du restaurant ""Le Pilotis """,,defibrillator,144,node/9947494717,no,,,24/7,Commune Cortaillod,,,,,,,,
 9947516718,node,46.9424276,6.8460563,yes,,,,,,,Collège Cortaillod,,Sur le mur en face du magasin de seconde main ,,defibrillator,144,node/9947516718,no,,,24/7,Commune de Cortaillod,,,,,,,,
-9961048495,node,46.897088,6.744161,,,,,,,,,,,,defibrillator,144,node/9961048495,no,,,,,,,,,,,,
+9961048495,node,46.897088,6.7441609,,,,,,,,Mur,,,,defibrillator,144,node/9961048495,no,,,24/7,,,,,,,,,
 10564484510,node,46.9583911,6.8325412,,,,,,,,A l'interieur vers l'entrée,,Aux heures d'ouverture de l'entreprise,,defibrillator,144,node/10564484510,yes,,,Mo-Fr 08:00-17:30,Entreprise,+41 32 729 11 30,,,,,"local_knowledge, defikarte.ch",,
 10601136845,node,46.992315,6.9267516,yes,,,,,,,Dans la cour du château,,Pendant les heures d'ouverture,,defibrillator,144,node/10601136845,no,,,,,,,,,,,,
 10672346905,node,46.9882511,6.905501,private,,,,,,,Home médicalisé Les Charmettes,,,,defibrillator,144,node/10672346905,yes,2,,,Altersheim,,,,,,,,
@@ -41,7 +41,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 10763310304,node,47.05748,6.7386,,,,,,,,"Eingang, oberes Stockwerk",,gelber Koffer,,defibrillator,144,node/10763310304,yes,,Manufacture Claret S.A.,Mo-Fr 08:00-17:00,Lifetec AG Schweiz,+41 800 122 144,,,,,,,
 10763310305,node,47.087,6.81179,,,,,,,,"Bereich Haupteingang, hinter Glasstüre, Zutritt mit Badge",,gelber Koffer,,defibrillator,144,node/10763310305,yes,,IMA Automation Switzerland SA,Mo-Fr 06:30-18:00,Lifetec AG Schweiz,+41 800 122 144,,,,,,,
 10763310306,node,47.03505,7.0181,,,,,,,,In LKW-Werkstatt,,oranger Koffer,,defibrillator,144,node/10763310306,yes,,"Volvo Group (Suisse) SA, Succursale Truck Center Cornaux","Mo-Fr 07:15-12:00, 13:15-18:00; Sa 07:15-12:00",Lifetec AG Schweiz,+41 800 122 144,,,,,,,
-10797042341,node,47.1022813,6.8287628,,,,,,,,,,,,defibrillator,144,node/10797042341,no,,,,,,,,,,,,
+10797042341,node,47.1022813,6.8287627,yes,,,,,,,Office de tourisme,,,,defibrillator,144,node/10797042341,no,,,24/7,,,,,,,,,
 10807050306,node,46.9489879,6.87075,yes,,,,,,,Restaurant,,Aussenwand,,defibrillator,144,node/10807050306,no,0,,24/7,,,,,,,,,
 10833562706,node,46.9159528,6.513035,yes,,,,,,,Quartier du Milieu 62,,Hall d'entrée,,defibrillator,144,node/10833562706,yes,0,,24/7,Home des Bayards,+4132 866 13 16,,,,,,,
 10980357905,node,47.0117948,7.010377,,,,,,,,MIGROS Betriebzentrale,,"Empfang, Réception",,defibrillator,144,node/10980357905,yes,,,07:30-17:00,Migros Neuchâtel-Fribourg,+41 58 57 48 144,,,,,"local_knowledge, defikarte.ch",,
@@ -79,9 +79,9 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 12304553801,node,47.0563601,7.0725989,permissive,,,,,,,Route de la Piscine - 2525 Le Landeron,,Ouvert durant la saison d'été uniquement,,defibrillator,144,node/12304553801,yes,,,09:00-19:00,Formamed,+41 32 841 28 29,,,,,"local_knowledge, defikarte.ch",,
 12304558301,node,47.0558594,7.066918,permissive,,,,,,,Centre Médicale d'entre-deux-Lacs - 2525 Le Landeron,,Disponible pendant les heures d'ouverture,,defibrillator,144,node/12304558301,yes,,,,,+4132 752 30 30,,,,,"local_knowledge, defikarte.ch",,
 12309339601,node,47.1029844,6.829788,,,,,,,,Fitness Pure Gym,,Disponible pendant les heures d’ouverture,,defibrillator,144,node/12309339601,yes,,,24/7,,,,,,,,,
-12613192571,node,47.083009,7.0649661,,,,,,,,,,,,defibrillator,144,node/12613192571,no,,,,,,,,,,,,
+12613192571,node,47.083009,7.064966,yes,,,,,,,Maison de Commune,,,,defibrillator,144,node/12613192571,no,,,24/7,,,,,,,,,
 12673280556,node,47.107856,6.8343288,private,,,,,,,"Sur la droite, dans le local de pause",,,,defibrillator,144,node/12673280556,yes,0,,,,,,,,,,,
-12676490148,node,47.1050852,6.83241,yes,,,,,,,"Contre le mur en extérieur, à droite de l'entrée",,,,defibrillator,144,node/12676490148,,,,,,,,,,,,,
+12676490148,node,47.1050851,6.8324098,yes,,,,,,,"Contre le mur en extérieur, à droite de l'entrée",,,,defibrillator,144,node/12676490148,no,,,24/7,,,,,,,,,
 12676490149,node,47.1006861,6.8257652,private,,,,,,,"Au 1er étage, dans le fitness",,,,defibrillator,144,node/12676490149,yes,1,,,,,,,,,,,
 12806727737,node,47.0167263,6.6646793,,,,,,,,,,,,defibrillator,144,node/12806727737,yes,,,,,,,,,,,,
 12888120283,node,46.9956605,6.9431224,yes,Neuchatel,25,2000,Pierre à Maze,,,Vor Tankstelle Shop,,Grüner Kasten,,defibrillator,144,node/12888120283,no,0,Automobiles Senn SA,Mo-Su 00:00-24:00,Lifetec AG,,0800 122 144,1570LTS,,,,,
@@ -119,6 +119,6 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 14169530301,node,46.865786,6.4860034,yes,,,,,,,Collège 1,,Disponible 24h/24h,cote-aux-fees@ne.ch,defibrillator,144,node/14169530301,no,0,,24/7,Commune de La Côte-aux-Fées,+41 32 886 51 80,,,,,,,
 14269923301,node,47.0598234,7.0821002,yes,,,,,,,Local technique ouvert,,Local accessible en permanence,info@campingbellerive.ch,defibrillator,144,node/14269923301,yes,0,,24/7,Camping Bellerive Le Landeron,+41796282710,,,,,,,
 14289480801,node,47.0658119,6.7030473,permissive,,,,,,,CONCEPTOOLS hall d'entrée entreprise,,,qualite@conceptools.ch,defibrillator,144,node/14289480801,yes,0,,Mo-Fr 08:00-17:00,accueil,+41 32 933 97 33,,,,,,,
-14303658701,node,46.9007614,6.7871639,,,,,,,,Entrée du restaurant la capsule,,,,defibrillator,144,node/14303658701,no,,,,Commune de la grande béroche,,,,,,,,
+14303658701,node,46.9007612,6.7871636,,,,,,,,Entrée du restaurant la capsule,,,,defibrillator,144,node/14303658701,no,,,24/7,Commune de la grande béroche,,,,,,,,
 14384134205,node,46.8777221,6.7602601,yes,,,,,,,An der Aussenwand,,Schrank mit Alarm,,defibrillator,144,node/14384134205,no,0,,24/7,,,,,,,,,
 14441964601,node,46.997274,6.73085,yes,,,,,,,Tertianum Le Martagon Rue de La Prairie 17 Réception entrée,,Pour la nuit de 20h00 à 6h00 il faut sonner pour avoir accès au DAE,info@healthspot.ch,defibrillator,144,node/14441964601,yes,0,,24/7,Health Spot,+41 61 511 92 82,,,,,,,

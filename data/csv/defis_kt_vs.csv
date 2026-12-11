@@ -170,7 +170,7 @@ Horaires accès",node/9210122062,yes,0,,,,,,,,,,,,,,,,,,,,,,
 10909471805,node,46.2032882,7.3808656,yes,,,,,,,,,,,Mayens-de-Sion Est;au départ du grand Bisse de Vex;sur mur extérieur,,,,defibrillator,144,,node/10909471805,no,,,,,,24/7,commune de Vex,,,,,,,,,,,,,,,,
 10944507838,node,46.1575271,7.2085708,permissive,,,,,,,,,,,Dans le hall d'entrée / In entrance hall,,,,defibrillator,144,,node/10944507838,yes,,,,,,,,,,,,,,,,,,,,,,,yes
 10944507839,node,46.107697,7.0836492,yes,,,,,,,,,,,Dans la reception (selon horaires) / In hotel lobby (during opening hours),,,,defibrillator,144,,node/10944507839,yes,0,,,,,07:00-22:00,,,,,,,,,,,,,,,,,yes
-10967794604,node,46.2559159,7.9234416,yes,,,,,,,,,,,Right next to the entrance,,,,defibrillator,144,,node/10967794604,no,,,,,,,,,,,,,,,,,,,,,,,
+10967794604,node,46.2559154,7.9234412,yes,,,,,,,,,,,Right next to the entrance,,,,defibrillator,144,,node/10967794604,no,,,,,,24/7,,,,,,,,,,,,,,,,,
 10976347858,node,46.0312059,7.3095282,permissive,,,,,,,,,,,A côté de l'entrée / Next to entrance,,,,defibrillator,144,,node/10976347858,,,,,,,,,,,,,,,,,,,,,,,,no
 10976347859,node,45.9996874,7.3504982,no,,,,,,,,,,,Dans la centrale électrique,,,,defibrillator,144,,node/10976347859,yes,-1,,,,,,,,,,,,,,,,,,,,,,no
 10978232233,node,46.0511124,7.2642199,yes,,,,,,,,,,,Dehors / Outside,,,,defibrillator,144,,node/10978232233,,,,,,,,,,,,,,,,,,,,,,,,limited

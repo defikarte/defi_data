@@ -31,7 +31,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:country,addr:housenumber,addr:post
 7185174626,node,47.3095952,8.1156079,yes,,,,,,,,,,,,,defibrillator,144,,node/7185174626,,yes,,,,,,,"Mo-Fr 07:30-12:15,13:30-18:30; Sa 07:30-16:00",,,,,,,,,,
 7185174627,node,47.2989492,8.1225007,yes,,,,,,,,,,,,,defibrillator,144,,node/7185174627,,no,,,,,,,24/7,,,,,,,,,yes,
 7185174628,node,47.2658958,8.1765681,yes,,,,,,,,,Mc' Donalds,,während Öffnungszeiten verfügbar,,defibrillator,144,,node/7185174628,,yes,,,0,,,,,,,,,,,,,yes,
-7195543125,node,47.3114985,8.1155799,permissive,,,,,,,,,Oberstufenschulhaus MZH,,Nur zu Schulzeiten,hauswart@unterkulm.ch,defibrillator,144,,node/7195543125,,yes,,,0,,,,Mo-Fr 7:15-17:00,Gemeinde,,,,,,,,,
+7195543125,node,47.3114985,8.1155799,permissive,,,,,,,,,Oberstufenschulhaus MZH,,Nur zu Schulzeiten,hauswart@unterkulm.ch,defibrillator,144,,node/7195543125,,yes,,,0,,,,Mo-Fr 07:15-17:00,Gemeinde,,,,,,,,,
 7221276897,node,47.34812,8.1736377,permissive,,,,,,,,,Beim Warenlift im EG,,,,defibrillator,144,,node/7221276897,,yes,,,,,,,Mo-Fr 07:00-18:00,,,,,,,,,,
 7263253615,node,47.3874698,8.1784643,yes,,,,,,,,,Kultkabine Post beim Parkplatz,,"Aussenkasten, Alarm bei Öffnung",,defibrillator,144,,node/7263253615,,no,,,,,,,24/7,Stadt Lenzburg / reaktion.ch,,,+41 78 736 77 59,,,,,,
 7476164252,node,47.3843905,8.1232484,yes,,,,,,,,,"Gemeindehaus, Hintereingang",,Hintereingang Gemeindehaus,,defibrillator,144,,node/7476164252,,no,,,,,,,24/7,Einwohnergemeinde Hunzenschwil,,,,,,,,yes,

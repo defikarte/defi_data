@@ -1632,3 +1632,4 @@ im Haupteingang,",,"Klingel benutzen, wenn jemand da ist, helfen wir gerne",,def
 14433375701,node,47.0133029,8.3053575,yes,,,,,,,,,,,,,,Technikumstrasse 21,,"Schrank mit Alarm, öffentlich zugänglich",hd.horw@hslu.ch,defibrillator,144,,,,node/14433375701,no,,,,,,,,,,24/7,Hochschule Luzern,,+41 41 349 32 09,,,,,,
 14457587001,node,46.9092648,8.3493619,,,,,,,,,,,,,,,Klubhaus Lopperhütte,,,,defibrillator,144,,,,node/14457587001,no,,,,,,,,,,24/7,,,,,,,,,
 14458959001,node,47.0302419,8.2855587,,,,,,,,,,,,,,,Eingang Beachvolley Felder,,,,defibrillator,144,,,,node/14458959001,no,,,,,,,,,,,,,,,,,,,
+14475443102,node,46.6654309,8.5916385,permissive,,,,,,,,,,,,,,Leitstelle Baustelle Zweite Gotthardröhre,,Bei Eingang Leitstelle,,defibrillator,144,,,,node/14475443102,no,,0,,,,,,,,,Baustelle zweite Gotthardröhre,,,,,,,,
