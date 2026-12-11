@@ -172991,6 +172991,29 @@
       47.521518
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14481066901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Unter dem Vordach an der Wand",
+    "email": "materialwart@ilef.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Stadt Illnau - Effretikon",
+    "phone": "+41 52 354 24 24",
+    "id": "node/14481066901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7357497,
+      47.43751
+    ]
+  }
 }
 ]
 }

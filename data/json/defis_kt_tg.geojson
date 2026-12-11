@@ -16808,6 +16808,26 @@
       47.6088634
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14481070801",
+  "properties": {
+    "defibrillator:location": "Eingang ISS",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Mo-Fr 07:00-17:30",
+    "id": "node/14481070801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.2960192,
+      47.5450927
+    ]
+  }
 }
 ]
 }
