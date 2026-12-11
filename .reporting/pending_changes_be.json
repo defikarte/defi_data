@@ -212,5 +212,78 @@
       }
     ],
     "detected_at": "2026-12-10T17:50:53.306435+00:00"
+  },
+  {
+    "key": "node/12873563888",
+    "name": "Outside, facing road",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.3959768,
+    "lat": 47.2767069,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-11T00:49:30.686206+00:00"
+  },
+  {
+    "key": "node/13784688502",
+    "name": "swissvet",
+    "has_name": false,
+    "detail": "3049 säriswil",
+    "address": null,
+    "lon": 7.349478,
+    "lat": 46.9965071,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-11T00:49:30.686206+00:00"
+  },
+  {
+    "key": "node/13999594001",
+    "name": "Eigentümergemeinschaft 9,9a-9f",
+    "has_name": false,
+    "detail": "Hauptstrasse 9E Piazza",
+    "address": null,
+    "lon": 7.2042753,
+    "lat": 47.0775932,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "7/24",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-11T00:49:30.686206+00:00"
+  },
+  {
+    "key": "node/14266781201",
+    "name": "Ostfassade Bauernhaus, Fahrradunterstand",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.3408681,
+    "lat": 47.0303728,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-11T00:49:30.686206+00:00"
   }
 ]
