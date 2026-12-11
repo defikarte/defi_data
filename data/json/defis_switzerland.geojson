@@ -400900,6 +400900,54 @@
       47.521518
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14480593201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindekanzlei",
+    "email": "kanzlei@wangenbo.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-We,Fr 09:00-11:30,14:00-16:30;Th 09:00-11:30,14:00-18:00",
+    "operator": "Einwohnergemeinde Wagnen bei Olten",
+    "phone": "+41 62 206 00 20",
+    "id": "node/14480593201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8701293,
+      47.3430283
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14480603501",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Im Schwimmbad",
+    "email": "kanzlei@wangenbo.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "-1",
+    "opening_hours": "Tu 18:30-21:00",
+    "operator": "Einwohnergemeinde Wangen bei Olten",
+    "phone": "+41 62 206 00 20",
+    "id": "node/14480603501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8769116,
+      47.3472466
+    ]
+  }
 }
 ]
 }
