@@ -1390,6 +1390,29 @@
       47.3285943
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14481676301",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Tagesklinik Kantonales Gesundheitszentrum",
+    "description": "hängt an der Wand beim Treppenaufgang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "2",
+    "opening_hours": "08:00-17:00",
+    "operator": "Kantonales Gesundheitszentrum Appenzell / Abt. Tagesklinik",
+    "id": "node/14481676301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.416463,
+      47.3344458
+    ]
+  }
 }
 ]
 }
