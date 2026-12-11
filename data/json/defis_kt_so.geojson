@@ -6170,14 +6170,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "id": "node/11281014269"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5037603,
-      47.2319497
+      7.50376,
+      47.2319499
     ]
   }
 },
@@ -6564,6 +6565,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Oberdorf",
     "id": "node/11401696569"
   },

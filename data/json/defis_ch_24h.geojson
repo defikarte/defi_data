@@ -108368,6 +108368,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/11281014269",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Hallenbad",
+    "description": "Immer verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/11281014269"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.50376,
+      47.2319499
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11281079769",
   "properties": {
     "access": "yes",
@@ -111087,6 +111109,28 @@
     "coordinates": [
       7.7156746,
       47.5028156
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11401696569",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindeverwaltung Oberdorf, Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Oberdorf",
+    "id": "node/11401696569"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5027891,
+      47.2300338
     ]
   }
 },
@@ -142672,6 +142716,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/12873563888",
+  "properties": {
+    "defibrillator:location": "Outside, facing road",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12873563888"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3959768,
+      47.2767069
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12874713346",
   "properties": {
     "access": "yes",
@@ -159600,6 +159663,31 @@
 },
 {
   "type": "Feature",
+  "id": "node/13784688502",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "3049 säriswil",
+    "description": "immer verfügbar",
+    "email": "saeriswil@duovet.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "swissvet",
+    "phone": "+41 31 387 59 00",
+    "id": "node/13784688502"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.349478,
+      46.9965071
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13784723701",
   "properties": {
     "access": "yes",
@@ -164054,6 +164142,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/13999594001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Hauptstrasse 9E Piazza",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Eigentümergemeinschaft 9,9a-9f",
+    "phone": "+41317655970",
+    "id": "node/13999594001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2042753,
+      47.0775932
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14004506001",
   "properties": {
     "defibrillator:location": "à côté des boîtes aux lettres",
@@ -167684,6 +167794,29 @@
     "coordinates": [
       8.5235125,
       47.1781393
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14266781201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ostfassade Bauernhaus, Fahrradunterstand",
+    "email": "saurenhorn@terra-vecchia.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "phone": "+41 31 879 21 01",
+    "id": "node/14266781201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3408681,
+      47.0303728
     ]
   }
 },

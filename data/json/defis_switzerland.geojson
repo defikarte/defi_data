@@ -249845,14 +249845,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "id": "node/11281014269"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5037603,
-      47.2319497
+      7.50376,
+      47.2319499
     ]
   }
 },
@@ -255550,6 +255551,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Oberdorf",
     "id": "node/11401696569"
   },
@@ -326987,13 +326989,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12873563888"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3959774,
-      47.2767067
+      7.3959768,
+      47.2767069
     ]
   }
 },
@@ -364955,6 +364958,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "swissvet",
     "phone": "+41 31 387 59 00",
     "id": "node/13784688502"
@@ -364962,8 +364966,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3494829,
-      46.996504
+      7.349478,
+      46.9965071
     ]
   }
 },
@@ -374844,10 +374848,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Hauptstrasse 9E Piazza",
-    "description": "7/24",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Eigentümergemeinschaft 9,9a-9f",
     "phone": "+41317655970",
     "id": "node/13999594001"
@@ -374855,8 +374859,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.2042751,
-      47.0775931
+      7.2042753,
+      47.0775932
     ]
   }
 },
@@ -384816,14 +384820,15 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "phone": "+41 31 879 21 01",
     "id": "node/14266781201"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3408676,
-      47.030372
+      7.3408681,
+      47.0303728
     ]
   }
 },
