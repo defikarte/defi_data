@@ -91502,24 +91502,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9967406023",
-  "properties": {
-    "defibrillator:location": "Exterior, just at building entrance",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9967406023"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1151148,
-      46.7681181
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9967764533",
   "properties": {
     "emergency": "defibrillator",
@@ -197175,24 +197157,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13441631427",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Am Gebäude",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13441631427"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.281073,
-      46.7493073
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13441862501",
   "properties": {
     "access": "yes",
@@ -197248,26 +197212,6 @@
     "coordinates": [
       8.2809636,
       47.1787894
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13448361101",
-  "properties": {
-    "defibrillator:location": "Place de l'Hôtel-de-Ville 2",
-    "description": "Disponible en tout temps",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "id": "node/13448361101"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1608531,
-      46.8054301
     ]
   }
 },
