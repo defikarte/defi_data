@@ -9551,6 +9551,8 @@
     "description": "Zugang jederzeit gewährleistet",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "image": "https://back.openaedmap.org/api/v1/photos/view/nutBQe8pzI8E6GxigkdPdg.webp",
+    "image:license": "CC0",
     "indoor": "no",
     "operator": "Gemeinde Dornach",
     "source": "local_knowledge, defikarte.ch",
