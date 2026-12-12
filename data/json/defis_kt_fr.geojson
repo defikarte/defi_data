@@ -1543,15 +1543,19 @@
   "type": "Feature",
   "id": "node/9938871093",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Entrée Pharmacie",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9938871093"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       7.0646961,
-      46.7662473
+      46.7662472
     ]
   }
 },
@@ -5511,17 +5515,18 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "restaurant aigle noir neyruz",
-    "description": "dans l arche a l exterieur",
+    "description": "dans l'arche à l'exterieur",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12422429601"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0665256,
-      46.7686336
+      7.0665251,
+      46.7686337
     ]
   }
 },

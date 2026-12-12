@@ -4798,6 +4798,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/6501139445",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Poste de Gendarmerie",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/6501139445"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5316359,
+      46.7240235
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/6510614032",
   "properties": {
     "access": "yes",
@@ -80626,6 +80646,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/9938871093",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Entrée Pharmacie",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/9938871093"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0646961,
+      46.7662472
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9939874117",
   "properties": {
     "access": "yes",
@@ -91090,6 +91130,27 @@
     "coordinates": [
       8.2528091,
       47.4951406
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10599260776",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gare de Saint-Cergue",
+    "description": "Entre les deux bâtiments, à l'extérieur, à côté de l'entrée des toilettes publiques.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10599260776"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1601384,
+      46.4485253
     ]
   }
 },
@@ -133740,6 +133801,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/12422429601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "restaurant aigle noir neyruz",
+    "description": "dans l'arche à l'exterieur",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12422429601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0665251,
+      46.7686337
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12422431377",
   "properties": {
     "access": "yes",
@@ -136563,6 +136645,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/12542348625",
+  "properties": {
+    "defibrillator:location": "WC",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12542348625"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1549991,
+      46.4461122
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12543091001",
   "properties": {
     "access": "yes",
@@ -138367,6 +138468,27 @@
     "coordinates": [
       8.8839464,
       47.550516
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12631182659",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Denner / Administration communle",
+    "description": "Sous le porche",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12631182659"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9631286,
+      46.8323219
     ]
   }
 },
@@ -148751,6 +148873,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/13195477901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "aed founex port sur le mur de la capitainerie",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13195477901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2026781,
+      46.3344285
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13197076601",
   "properties": {
     "access": "yes",
@@ -149545,6 +149687,26 @@
     "coordinates": [
       8.7455867,
       46.2108249
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13260055266",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ausssen an der Fassade",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13260055266"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.3551142,
+      46.4790028
     ]
   }
 },
@@ -152620,6 +152782,25 @@
     "coordinates": [
       6.8759752,
       46.2404238
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13421487401",
+  "properties": {
+    "defibrillator:location": "salle de gym, exterieur à coté de l’entrée",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13421487401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5187062,
+      46.6954469
     ]
   }
 },

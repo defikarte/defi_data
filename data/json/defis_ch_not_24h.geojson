@@ -4826,23 +4826,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6501139445",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/6501139445"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.5316358,
-      46.7240235
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6502128994",
   "properties": {
     "defibrillator:location": "En bas à droite de l'escalier qui vient de la cour",
@@ -90571,22 +90554,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9938871093",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/9938871093"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0646961,
-      46.7662473
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9942609413",
   "properties": {
     "access": "yes",
@@ -106298,23 +106265,6 @@
     "coordinates": [
       6.1580068,
       46.4459537
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10599260776",
-  "properties": {
-    "description": "Entre les deux bâtiments, à l'extérieur, à côté de l'entrée des toilettes publiques.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/10599260776"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.1601385,
-      46.4485253
     ]
   }
 },
@@ -172978,26 +172928,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12422429601",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "restaurant aigle noir neyruz",
-    "description": "dans l arche a l exterieur",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12422429601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0665256,
-      46.7686336
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12422537801",
   "properties": {
     "access": "permissive",
@@ -175553,24 +175483,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12542348625",
-  "properties": {
-    "defibrillator:location": "WC",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12542348625"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.1549995,
-      46.4461118
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12543198675",
   "properties": {
     "defibrillator:location": "Neben dem Eingang, unter der Überdachung.",
@@ -177803,24 +177715,6 @@
     "coordinates": [
       9.5914346,
       46.5989906
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12631182659",
-  "properties": {
-    "defibrillator:location": "Sous le porche",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12631182659"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.9631285,
-      46.8323218
     ]
   }
 },
@@ -191580,24 +191474,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13195477901",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "aed founex port sur le mur de la capitainerie",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13195477901"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.2026755,
-      46.3344293
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13195655501",
   "properties": {
     "access": "permissive",
@@ -192852,24 +192728,6 @@
     "coordinates": [
       7.563883,
       47.5709759
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13260055266",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Ausssen an der Fassade",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13260055266"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.3551143,
-      46.4790028
     ]
   }
 },
@@ -196835,24 +196693,6 @@
     "coordinates": [
       7.5320979,
       47.0917396
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13421487401",
-  "properties": {
-    "defibrillator:location": "salle de gym, exterieur à coté de l’entrée",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/13421487401"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.5187061,
-      46.6954469
     ]
   }
 },
