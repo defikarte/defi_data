@@ -401020,6 +401020,28 @@
       47.3344458
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14483892269",
+  "properties": {
+    "access": "yes",
+    "check_date": "2026-12-12",
+    "defibrillator:location": "An der Wand des Ganges bei den Toiletten.",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Tu-So 11:00-18:00",
+    "operator": "Kunstmuseum Basel",
+    "id": "node/14483892269"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6012625,
+      47.554576
+    ]
+  }
 }
 ]
 }
