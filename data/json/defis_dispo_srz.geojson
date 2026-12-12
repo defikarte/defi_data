@@ -5115,25 +5115,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7568236638",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "an der Postautohaltestelle, neben dem Postbriefkasten",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "opening_hours": "24/7",
-    "id": "node/7568236638"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.6054499,
-      47.5572345
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7568236639",
   "properties": {
     "access": "yes",
