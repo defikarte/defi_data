@@ -172128,18 +172128,17 @@
   "id": "node/9959969218",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Tankstelle Hagedorn",
-    "description": "immer zugänglich",
+    "defibrillator:location": "Gebäude Werkstatt Hagedorn",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "no",
+    "indoor": "yes",
     "id": "node/9959969218"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7950393,
-      47.2031154
+      8.7952465,
+      47.2030906
     ]
   }
 },
@@ -279663,7 +279662,7 @@
     "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Hagedorn AG",
-    "phone": "+41 78 833 10 72",
+    "phone": "+41 78 833 10 11",
     "id": "node/11909242783"
   },
   "geometry": {
