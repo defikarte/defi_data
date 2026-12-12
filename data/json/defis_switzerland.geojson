@@ -324785,14 +324785,13 @@
   "id": "node/12833888101",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Baslerstrasse 32, 4600 Olten",
+    "defibrillator:location": "Im Treppenhaus neben dem Lift",
     "description": "während der Öffnungszeiten der Liegenschaft verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
     "opening_hours": "07:00-19:00",
-    "operator": "Melder",
     "phone": "+41 62 205 81 81",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12833888101"
@@ -324800,8 +324799,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9027909,
-      47.3511157
+      7.9028479,
+      47.3510989
     ]
   }
 },
