@@ -38062,6 +38062,7 @@
     "defibrillator:location": "Links neben Eingang zu Dreigänger",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "id": "node/7140240136"
   },
   "geometry": {
