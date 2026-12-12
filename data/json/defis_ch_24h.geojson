@@ -105029,6 +105029,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/11109081053",
+  "properties": {
+    "defibrillator:location": "FC Wattenwil",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "name": "Defibrillator",
+    "opening_hours": "24/7",
+    "id": "node/11109081053"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5122023,
+      46.7715786
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11113756505",
   "properties": {
     "access": "yes",

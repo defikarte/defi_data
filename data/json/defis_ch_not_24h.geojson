@@ -138004,24 +138004,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11109081053",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "name": "Defibrillator",
-    "id": "node/11109081053"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5122024,
-      46.7715785
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11110146695",
   "properties": {
     "access": "yes",
