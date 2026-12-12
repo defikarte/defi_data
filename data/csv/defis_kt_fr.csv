@@ -74,7 +74,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 9917845087,node,46.8539627,7.1898403,yes,,,,,,,,,,Verkaufsfläche LIDL,,während Öffnungszeiten verfügbar,,defibrillator,144,,,node/9917845087,yes,,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
 9917845092,node,46.6151994,7.0503924,yes,,,,,,,,,,Verkaufsfläche LIDL,,während Öffnungszeiten verfügbar,,defibrillator,144,,,node/9917845092,yes,,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
 9936208718,node,46.9207149,6.9547869,no,,,,,,,,,,Camping Info,,,,defibrillator,144,,,node/9936208718,no,,,,,,,,,,,,,,,,,,
-9938871093,node,46.7662473,7.0646961,,,,,,,,,,,,,,,defibrillator,144,,,node/9938871093,,,,,,,,,,,,,,,,,,,
+9938871093,node,46.7662472,7.0646961,yes,,,,,,,,,,Entrée Pharmacie,,,,defibrillator,144,,,node/9938871093,no,,,,,,,,24/7,,,,,,,,,,
 9967406023,node,46.7681181,7.1151148,,,,,,,,,,,"Exterior, just at building entrance",,,,defibrillator,144,,,node/9967406023,no,,,,,,,,,,,,,,,,,,
 9979935609,node,46.8502808,7.1906242,yes,,,,,,,,,,Einkaufszentrum Bahnhof (COOP),,,,defibrillator,144,,,node/9979935609,yes,,,,,,,,Mo-Su 08:00-17:00,Arztpraxis,,,,,,,,,
 9979935610,node,46.845998,7.1913293,yes,,,,,,,,,,"Samariterverein Düdingen, Parkplatz Ochsen",,,,defibrillator,144,,,node/9979935610,yes,,,,,,,,24/7,Samariterverein Düdingen,,,,,,,,,
@@ -256,7 +256,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 12411166001,node,46.822374,7.1096777,yes,,,,,,,,,,gare belfaux village,,gare de belfaux villlage,,defibrillator,144,,,node/12411166001,no,,,,,,,,24/7,sbb,,,,,,,,,yes
 12416091101,node,46.8485438,6.8578526,,,,,,,,,,,Graphisoft SA,,Disponible pensant les heures d’ouverture,,defibrillator,144,,,node/12416091101,yes,,,0,,,,,Mo-Fr 08:00-17:00,Société Anonyme,,,+41782587646,,,,,,
 12420064501,node,46.8522307,7.1878052,permissive,,,,,,,,,,"ORELL Tec AG, Bonnstrasse 3, 3186 Düdingen",,während Bürozeiten verfügbar,,defibrillator,144,,,node/12420064501,yes,,,,,,,,Mo-Fr 08:00-17:00,ORELL Tec AG,,,+41 26 492 70 00,,,"local_knowledge, defikarte.ch",,,
-12422429601,node,46.7686336,7.0665256,yes,,,,,,,,,,restaurant aigle noir neyruz,,dans l arche a l exterieur,,defibrillator,144,,,node/12422429601,no,,,,,,,,,,,,,,,,,,
+12422429601,node,46.7686337,7.0665251,yes,,,,,,,,,,restaurant aigle noir neyruz,,dans l'arche à l'exterieur,,defibrillator,144,,,node/12422429601,no,,,,,,,,24/7,,,,,,,,,,
 12468798102,node,46.7692373,7.1661239,,,,,,,,,,,patinoire marly,,,,defibrillator,144,,,node/12468798102,no,,,,,,,,24/7,verein,,,,,,,,,
 12518363090,node,46.817286,7.1268797,yes,,10,,Route du Tir-fédéral,,,,,,EG beim Eingangsbereich,,,,defibrillator,144,,,node/12518363090,yes,,,0,,,,Logista S.A.,Mo-Fr 06:30-19:00,Lifetec ag,,,,0800 122 144,1517LTM,,,,
 12538521501,node,46.9217539,7.1111423,permissive,,,,,,,,,,"Kantine Johnson Electric, Flur zwischen Eingang und Essraum",,Während Öffnungszeiten,,defibrillator,144,,,node/12538521501,yes,,,0,,,,,Mo-Fr 09:00-15:00,Johnson Electric International AG,,,+41 27 672 7241,,,"local_knowledge, defikarte.ch",,,

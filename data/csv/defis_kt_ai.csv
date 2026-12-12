@@ -63,3 +63,4 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 13300872701,node,47.3328919,9.3981097,,,,,,,"Gewerbepark Appenzell AG, Ecke Ost",,,,defibrillator,144,node/13300872701,no,,,,24/7,,,,,
 13822208101,node,47.4227165,9.5539155,yes,,,,,,von Strasse her neben dem Eingang,,immer verfügbar,info@elektrofederer.ch,defibrillator,144,node/13822208101,no,,,,24/7,Federer Pius,+41 79 231 83 54,,,
 14287658801,node,47.3285943,9.4093859,permissive,,,,,,Verkauf Appenzeller Bahnen,,,urs.weder@appenzellerbahnen.ch,defibrillator,144,node/14287658801,yes,0,,,"Mo-Fr 07:30-18:00; Sa-Su 08:00-12:15, 13:15-17:00; PH 08:00-12:15, 13:15-17:00",Appenzeller Bahnen,+41 76 326 42 15,,,File:Defi_Appenzeller_Bahnen.jpg
+14481676301,node,47.3344458,9.416463,permissive,,,,,,Tagesklinik Kantonales Gesundheitszentrum,,hängt an der Wand beim Treppenaufgang,,defibrillator,144,node/14481676301,yes,2,,,08:00-17:00,Kantonales Gesundheitszentrum Appenzell / Abt. Tagesklinik,,,,
