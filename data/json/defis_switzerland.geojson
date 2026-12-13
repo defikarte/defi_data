@@ -353661,16 +353661,19 @@
   "id": "node/13556137501",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Arrêt de bus, à l’intérieur entrée Grand-Rue, à gauche de la fontaine ",
+    "defibrillator:location": "Maison communale",
+    "description": "Arrêt de bus, à l’intérieur entrée Grand-Rue, à gauche de la fontaine",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "24/7",
     "id": "node/13556137501"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.4270617,
-      46.6672653
+      6.427061,
+      46.6672637
     ]
   }
 },
@@ -375132,13 +375135,18 @@
   "type": "Feature",
   "id": "node/14006167901",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune de Vallorbe",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14006167901"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.3796178,
+      6.3796179,
       46.7115318
     ]
   }
@@ -375411,13 +375419,19 @@
   "type": "Feature",
   "id": "node/14018001901",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Marché Reymond",
+    "description": "Vers le panneau d'informations",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14018001901"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.4139022,
+      6.413902,
       46.7292953
     ]
   }
@@ -401094,6 +401108,70 @@
     "coordinates": [
       8.3695775,
       47.4232508
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14486973201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison communale Lieu",
+    "description": "Entrée administration communale, à gauche en rentrant",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14486973201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2807934,
+      46.6470139
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14486981301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Hôtel de Ville",
+    "description": "Mural, à droite de l'entrée",
+    "email": "grandwi82@gmail.com",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14486981301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.3172154,
+      46.6484955
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14487035901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune du Lignerolle",
+    "description": "Au rez-de-chaussée",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14487035901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.4567631,
+      46.7399759
     ]
   }
 }

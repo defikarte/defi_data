@@ -199208,24 +199208,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13556137501",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Arrêt de bus, à l’intérieur entrée Grand-Rue, à gauche de la fontaine ",
-    "emergency": "defibrillator",
-    "indoor": "yes",
-    "id": "node/13556137501"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.4270617,
-      46.6672653
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13563729901",
   "properties": {
     "defibrillator:location": "PhysioFit Gesundheitscenter",
@@ -210536,21 +210518,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14006167901",
-  "properties": {
-    "emergency": "defibrillator",
-    "id": "node/14006167901"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.3796178,
-      46.7115318
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14006225745",
   "properties": {
     "defibrillator:location": "Links neben Eingang",
@@ -210743,21 +210710,6 @@
     "coordinates": [
       8.5325215,
       47.364633
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14018001901",
-  "properties": {
-    "emergency": "defibrillator",
-    "id": "node/14018001901"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.4139022,
-      46.7292953
     ]
   }
 },
