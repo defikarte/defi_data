@@ -122379,6 +122379,33 @@
 },
 {
   "type": "Feature",
+  "id": "node/11936708369",
+  "properties": {
+    "access": "yes",
+    "addr:housenumber": "1",
+    "addr:street": "Route de l'Etraz",
+    "defibrillator:location": "Aussenfassande zwischen den 2 Eingängen. 1419LTS",
+    "description": "Grüner Kasten",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "name": "Commune de Luins VD",
+    "opening_hours": "24/7",
+    "operator": "Lifetec AG Schweiz",
+    "phone": "+41800 122 144",
+    "ref": "1419LTS",
+    "id": "node/11936708369"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2725604,
+      46.4425813
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11939182869",
   "properties": {
     "access": "permissive",
@@ -165494,6 +165521,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/14095521101",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Plage Promenthoux",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14095521101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2656171,
+      46.3925144
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14098399002",
   "properties": {
     "access": "yes",
@@ -167124,6 +167171,29 @@
     "coordinates": [
       8.5130081,
       47.1815013
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14181018701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Plage La Falaise",
+    "description": "défibrillateur public",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "image": "https://back.openaedmap.org/api/v1/photos/view/gS4PJwaQwVxDIz58MlfELw.webp",
+    "image:license": "CC0",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14181018701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2895662,
+      46.4188181
     ]
   }
 },

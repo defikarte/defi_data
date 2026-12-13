@@ -158641,32 +158641,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11936708369",
-  "properties": {
-    "access": "yes",
-    "addr:housenumber": "1",
-    "addr:street": "Route de l'Etraz",
-    "defibrillator:location": "Aussenfassande zwischen den 2 Eingängen.\n1419LTS",
-    "description": "Grüner Kasten",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "name": "Commune de Luins VD",
-    "operator": "Lifetec AG Schweiz",
-    "phone": "+41800 122 144",
-    "ref": "1419LTS",
-    "id": "node/11936708369"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.2725595,
-      46.4425818
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11936730975",
   "properties": {
     "access": "yes",
@@ -211804,21 +211778,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14095521101",
-  "properties": {
-    "emergency": "defibrillator",
-    "id": "node/14095521101"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.2656172,
-      46.3925144
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14096359401",
   "properties": {
     "defibrillator:location": "Schule Matten",
@@ -215390,26 +215349,6 @@
     "coordinates": [
       8.4487254,
       47.4123982
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14181018701",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "défibrillateur public",
-    "emergency": "defibrillator",
-    "image": "https://back.openaedmap.org/api/v1/photos/view/gS4PJwaQwVxDIz58MlfELw.webp",
-    "image:license": "CC0",
-    "indoor": "no",
-    "id": "node/14181018701"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.2895664,
-      46.4188181
     ]
   }
 },
