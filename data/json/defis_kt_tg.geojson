@@ -16828,6 +16828,28 @@
       47.5450927
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14487180401",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Sporthalle Bruggwiesen",
+    "description": "Grüner Schrank, sichtbar vom Eingang aus",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Schule Bischofszell",
+    "id": "node/14487180401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.2429515,
+      47.498881
+    ]
+  }
 }
 ]
 }

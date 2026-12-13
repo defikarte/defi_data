@@ -1413,11 +1413,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "En face des caisses de la Migros",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 07:30-17:00",
     "operator": "Migros",
     "id": "node/7294364647"
   },
@@ -3906,11 +3906,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Dans la halle camions",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "Mo-Fr 07:30-12:00, 13:00-17:00",
     "id": "node/9933730409"
   },
   "geometry": {
@@ -5004,11 +5004,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "A la réception de l'office AI",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "Mo-Fr 08:00-17:00",
     "id": "node/10565406732"
   },
   "geometry": {
@@ -14702,10 +14702,10 @@
   "properties": {
     "access": "customers",
     "defibrillator:location": "Dans la salle de sport de CST+",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-17:00",
     "id": "node/13983353769"
   },
   "geometry": {
