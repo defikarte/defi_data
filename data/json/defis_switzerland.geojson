@@ -137456,6 +137456,7 @@
   "id": "node/9321516412",
   "properties": {
     "defibrillator:location": "Bei Kundeninformation",
+    "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -273916,7 +273917,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
-    "operator": "Gemeinde",
+    "operator": "Gemeinde Spreitenbach",
     "phone": "+41564188725",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/11823830294"
@@ -401045,6 +401046,27 @@
     "coordinates": [
       7.6012625,
       47.554576
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14486235364",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bei Migros Kundendienst",
+    "description": "während Öffnungszeiten verfügbar",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "opening_hours": "Mo-Sa 09.00-20.00",
+    "operator": "Migros",
+    "id": "node/14486235364"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3695775,
+      47.4232508
     ]
   }
 }
