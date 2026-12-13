@@ -4467,22 +4467,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6341518287",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/6341518287"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.8640941,
-      46.6037316
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6352620985",
   "properties": {
     "emergency": "defibrillator",
@@ -17901,23 +17885,6 @@
     "coordinates": [
       9.5310336,
       46.8109199
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/7342213968",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/7342213968"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.6917966,
-      46.594492
     ]
   }
 },
@@ -106236,23 +106203,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10599236392",
-  "properties": {
-    "description": "À l'intérieur du bâtiment, vers le bancomat.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/10599236392"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.1580068,
-      46.4459537
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10599535805",
   "properties": {
     "defibrillator:location": "Hauptstrasse 35 im Fitnesscenter proFIT GmbH",
@@ -176669,24 +176619,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12600516494",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "fixme": "exakt position unclear",
-    "id": "node/12600516494"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.7756016,
-      46.6051128
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12600563001",
   "properties": {
     "access": "permissive",
@@ -191048,22 +190980,6 @@
     "coordinates": [
       7.5030159,
       46.9268095
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13176606538",
-  "properties": {
-    "emergency": "defibrillator",
-    "indoor": "yes",
-    "id": "node/13176606538"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.7411743,
-      46.6065154
     ]
   }
 },

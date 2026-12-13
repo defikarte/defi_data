@@ -175,8 +175,12 @@
   "type": "Feature",
   "id": "node/6341518287",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle Polyvalente",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/6341518287"
   },
   "geometry": {

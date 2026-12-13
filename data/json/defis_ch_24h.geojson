@@ -4509,6 +4509,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/6341518287",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle Polyvalente",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/6341518287"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8640941,
+      46.6037316
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/6356303709",
   "properties": {
     "access": "yes",
@@ -21381,6 +21401,26 @@
     "coordinates": [
       8.0347502,
       46.3600634
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/7342213968",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre sportif de Pré Camuz",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/7342213968"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6918004,
+      46.5944954
     ]
   }
 },
@@ -91135,6 +91175,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/10599236392",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "À l'intérieur du bâtiment, vers le bancomat.",
+    "description": "À l'intérieur du bâtiment, vers le bancomat.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/10599236392"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1580069,
+      46.4459538
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10599260776",
   "properties": {
     "access": "yes",
@@ -137786,6 +137847,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/12600516494",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Boulangerie Duvoisin",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "fixme": "exakt position unclear",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12600516494"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7756033,
+      46.6051107
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12601006901",
   "properties": {
     "access": "yes",
@@ -148576,6 +148658,26 @@
     "coordinates": [
       6.4535632,
       46.648496
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13176606538",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Entre l'église et la grande salle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13176606538"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7411745,
+      46.6065148
     ]
   }
 },

@@ -1450,16 +1450,19 @@
   "type": "Feature",
   "id": "node/7342213968",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre sportif de Pré Camuz",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/7342213968"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.6917966,
-      46.594492
+      6.6918004,
+      46.5944954
     ]
   }
 },
@@ -5471,16 +5474,20 @@
   "type": "Feature",
   "id": "node/10599236392",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "À l'intérieur du bâtiment, vers le bancomat.",
     "description": "À l'intérieur du bâtiment, vers le bancomat.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
     "id": "node/10599236392"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.1580068,
-      46.4459537
+      6.1580069,
+      46.4459538
     ]
   }
 },
@@ -11159,16 +11166,19 @@
   "id": "node/12600516494",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Boulangerie Duvoisin",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "fixme": "exakt position unclear",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12600516494"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.7756016,
-      46.6051128
+      6.7756033,
+      46.6051107
     ]
   }
 },
@@ -12955,15 +12965,19 @@
   "type": "Feature",
   "id": "node/13176606538",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Entre l'église et la grande salle",
     "emergency": "defibrillator",
-    "indoor": "yes",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13176606538"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.7411743,
-      46.6065154
+      6.7411745,
+      46.6065148
     ]
   }
 },
