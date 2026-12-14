@@ -242291,8 +242291,8 @@
   "type": "Feature",
   "id": "node/11091246605",
   "properties": {
-    "access": "no",
-    "defibrillator:location": "kino Kiwi",
+    "access": "permissive",
+    "defibrillator:location": "Kino Kiwi",
     "description": "Bei der Kasse",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -278812,15 +278812,15 @@
     "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Gemeinde Halten",
-    "phone": "+41 32 675 34 44",
+    "phone": "+41 32 674 52 10",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/11903311769"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6062083,
-      47.1679151
+      7.6048904,
+      47.1689315
     ]
   }
 },
@@ -311373,8 +311373,12 @@
   "type": "Feature",
   "id": "node/12531424250",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre Pro Natura",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12531424250"
   },
   "geometry": {

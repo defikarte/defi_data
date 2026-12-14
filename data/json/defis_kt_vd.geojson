@@ -10826,8 +10826,12 @@
   "type": "Feature",
   "id": "node/12531424250",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre Pro Natura",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12531424250"
   },
   "geometry": {

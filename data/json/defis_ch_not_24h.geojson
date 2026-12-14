@@ -137615,8 +137615,8 @@
   "type": "Feature",
   "id": "node/11091246605",
   "properties": {
-    "access": "no",
-    "defibrillator:location": "kino Kiwi",
+    "access": "permissive",
+    "defibrillator:location": "Kino Kiwi",
     "description": "Bei der Kasse",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -174874,22 +174874,6 @@
     "coordinates": [
       9.2754438,
       47.4110495
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12531424250",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/12531424250"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.6664977,
-      46.7839561
     ]
   }
 },

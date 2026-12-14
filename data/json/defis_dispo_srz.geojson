@@ -61875,8 +61875,8 @@
   "type": "Feature",
   "id": "node/11091246605",
   "properties": {
-    "access": "no",
-    "defibrillator:location": "kino Kiwi",
+    "access": "permissive",
+    "defibrillator:location": "Kino Kiwi",
     "description": "Bei der Kasse",
     "emergency": "defibrillator",
     "emergency:phone": "144",
