@@ -227568,7 +227568,7 @@
     "emergency": "defibrillator",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Tu-So 11:00-18:00",
+    "opening_hours": "Tu-Su 11:00-18:00",
     "operator": "Kunstmuseum Basel",
     "id": "node/14483892269"
   },
@@ -227620,6 +227620,31 @@
     "coordinates": [
       9.2429515,
       47.498881
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14489044201",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "SH POWER, Kundenzentrum",
+    "description": "Wand neben der Tür zum Treppenhaus",
+    "email": "info@shpower.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 07:30-11:45, 13:00-17:00",
+    "operator": "SH POWER",
+    "phone": "+41 52 635 11 00",
+    "id": "node/14489044201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.6345584,
+      47.697433
     ]
   }
 }

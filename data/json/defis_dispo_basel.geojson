@@ -15750,7 +15750,7 @@
     "emergency": "defibrillator",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Tu-So 11:00-18:00",
+    "opening_hours": "Tu-Su 11:00-18:00",
     "operator": "Kunstmuseum Basel",
     "id": "node/14483892269"
   },
