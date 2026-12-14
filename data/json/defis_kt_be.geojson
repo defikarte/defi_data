@@ -19856,31 +19856,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6681238482",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Heimberg",
-    "addr:housenumber": "6",
-    "addr:postcode": "3627",
-    "addr:street": "Stationsweg",
-    "defibrillator:location": "Bei der Pflege/Empfang melden.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "opening_hours": "24/7",
-    "operator": "WiA Wohnen im Alter - Lädelizentrum",
-    "phone": "+41 33 227 27 77",
-    "id": "node/6681238482"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6088727,
-      46.7814672
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6681238483",
   "properties": {
     "access": "permissive",
