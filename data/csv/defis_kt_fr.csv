@@ -7,7 +7,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 5141600056,node,46.9240925,6.9542825,,,,,,,,,,,,,,,defibrillator,144,,,node/5141600056,,,,,,,,,,,,,,,,,,,
 5566386285,node,46.5602474,7.0383308,yes,,,,,,,,,,,,,,defibrillator,144,,,node/5566386285,no,,,,,,,,24/7,,,,,,,,,,
 5633451554,node,46.9019883,7.230025,,,,,,,,,,,Eingangsbereich BEO-Funpark,,,,defibrillator,144,,,node/5633451554,yes,,,,,,,,,,,,,,,,,,
-6341518287,node,46.6037316,6.8640941,,,,,,,,,,,,,,,defibrillator,144,,,node/6341518287,,,,,,,,,,,,,,,,,,,
+6341518287,node,46.6037316,6.8640941,yes,,,,,,,,,,Salle Polyvalente,,,,defibrillator,144,,,node/6341518287,no,,,,,,,,24/7,,,,,,,,,,
 6703466457,node,46.8029994,7.1500212,,,,,,,,,,,,,Wall mounted.,,defibrillator,144,,,node/6703466457,,,-1,,,,,,,,,,,,,,,,
 6925529153,node,46.7931714,7.1554987,,,,,,,,,,,,,,,defibrillator,144,,,node/6925529153,,,,,,,,,,,,,,,,,,,
 6987098598,node,46.60048,7.2415195,yes,Im Fang,129,1656,Hauptstrasse,,,,,,"Eingang Rettungsmaterial, Fassade.",,,,defibrillator,144,,,node/6987098598,,,,,,,,,24/7,Feuerwehrgebäude der Gemeinde Jaun,,,,,,,,,
