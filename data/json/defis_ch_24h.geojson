@@ -141171,6 +141171,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/12791315701",
+  "properties": {
+    "access": "yes",
+    "check_date": "2025-04-27",
+    "defibrillator:location": "Au Petit Mag",
+    "defibrillator:location:en": "Sur le mur devant le parking perpendiculaire à la route principale. On the wall in front of the parking perpendicular to the main road.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12791315701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.4072974,
+      46.6443636
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12794278402",
   "properties": {
     "access": "yes",

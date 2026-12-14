@@ -2306,11 +2306,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "A la sortie des caisses de la Migros",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "Mo-Fr 07:30-19:00; Sa 07:30-18:00",
     "operator": "Migros",
     "id": "node/8262928342"
   },
@@ -3123,10 +3123,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Hall d'entrée",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "We-Su 09:45-18:30",
     "operator": "Restaurant des Pléiades",
     "id": "node/9543688972"
   },
@@ -6913,10 +6913,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "A la réception du garage Emil Frey",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "Mo-Fr 08:00-12:00, 13:30-18:30; Sa 09:00-16:00",
     "id": "node/10846867664"
   },
   "geometry": {
@@ -7834,11 +7834,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Dans l'entrée de la maison communale",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "Mo-Fr 08:00-12:00, 14:00-16:00",
     "operator": "Commune de Blonay St-Légier",
     "id": "node/11124739781"
   },
@@ -11919,16 +11919,18 @@
   "properties": {
     "access": "yes",
     "check_date": "2025-04-27",
+    "defibrillator:location": "Au Petit Mag",
     "defibrillator:location:en": "Sur le mur devant le parking perpendiculaire à la route principale. On the wall in front of the parking perpendicular to the main road.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12791315701"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.4072976,
+      6.4072974,
       46.6443636
     ]
   }
