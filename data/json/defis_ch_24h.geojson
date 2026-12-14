@@ -173666,6 +173666,27 @@
       47.0629105
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14490309901",
+  "properties": {
+    "defibrillator:location": "Ex municipio di Moghegno",
+    "description": "Armadietto con allarme",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14490309901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7072476,
+      46.2402615
+    ]
+  }
 }
 ]
 }
