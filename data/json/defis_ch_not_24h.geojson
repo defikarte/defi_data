@@ -148716,31 +148716,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11629971769",
-  "properties": {
-    "access": "private",
-    "defibrillator:location": "Soodring 6, Haupteingang (Reception)",
-    "description": "nicht öffentlich zugänglich, Zutritt via Reception",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Fr 07:00-19:00",
-    "operator": "Swiss Re",
-    "phone": "+41 43 285 65 23",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11629971769"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5215856,
-      47.3165361
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11630411161",
   "properties": {
     "defibrillator:location": "1.OG Wandschrank Büro / Empfang",
@@ -220815,20 +220790,22 @@
   "properties": {
     "access": "permissive",
     "defibrillator:location": "SYTEC Bausysteme",
-    "email": "silvia.bernhard@sytec.ch",
+    "description": "Im 2. Stock",
+    "email": "sytec@sytec.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "opening_hours": "Mo-Fr 07:30-17:00",
     "operator": "SYTEC Bausysteme",
     "phone": "+41 31 980 14 14",
+    "source": "aed-source",
     "id": "node/14442220301"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.290313,
-      46.8947636
+      7.290622,
+      46.8947816
     ]
   }
 },

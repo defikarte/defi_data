@@ -67483,20 +67483,22 @@
   "properties": {
     "access": "permissive",
     "defibrillator:location": "SYTEC Bausysteme",
-    "email": "silvia.bernhard@sytec.ch",
+    "description": "Im 2. Stock",
+    "email": "sytec@sytec.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "opening_hours": "Mo-Fr 07:30-17:00",
     "operator": "SYTEC Bausysteme",
     "phone": "+41 31 980 14 14",
+    "source": "aed-source",
     "id": "node/14442220301"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.290313,
-      46.8947636
+      7.290622,
+      46.8947816
     ]
   }
 },

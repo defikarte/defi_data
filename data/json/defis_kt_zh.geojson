@@ -51552,31 +51552,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11629971769",
-  "properties": {
-    "access": "private",
-    "defibrillator:location": "Soodring 6, Haupteingang (Reception)",
-    "description": "nicht öffentlich zugänglich, Zutritt via Reception",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Fr 07:00-19:00",
-    "operator": "Swiss Re",
-    "phone": "+41 43 285 65 23",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11629971769"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5215856,
-      47.3165361
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11630531417",
   "properties": {
     "access": "yes",
