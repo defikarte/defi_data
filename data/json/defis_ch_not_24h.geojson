@@ -227588,6 +227588,27 @@
       47.697433
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14490863801",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Lenzchile",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "operator": "Lenzchile",
+    "id": "node/14490863801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1685542,
+      47.2560781
+    ]
+  }
 }
 ]
 }

@@ -401275,6 +401275,49 @@
       46.2402615
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14490856701",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Wohnhaus",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "FirstResponder",
+    "id": "node/14490856701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1600825,
+      47.2891651
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14490863801",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Lenzchile",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "operator": "Lenzchile",
+    "id": "node/14490863801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1685542,
+      47.2560781
+    ]
+  }
 }
 ]
 }
