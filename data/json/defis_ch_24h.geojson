@@ -173591,6 +173591,81 @@
       46.7399759
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14489677802",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "ebs-Trafohäuschen, Fassade",
+    "description": "Defibrillator",
+    "email": "gemeinde@unteriberg.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Unteriberg",
+    "phone": "+41 55 414 61 00",
+    "id": "node/14489677802"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7963293,
+      47.0599699
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14489683401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Buswartehäuschen Waag",
+    "description": "Defibrillator",
+    "email": "gemeinde@unteriberg.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Unteriberg",
+    "phone": "+41 55 414 61 00",
+    "id": "node/14489683401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8007822,
+      47.0477358
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14489701401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gebäude Marty Sport, Seite Hauptstrasse",
+    "description": "Defibrillator",
+    "email": "gemeinde@unteriberg.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Unteriberg",
+    "phone": "+41 55 414 61 00",
+    "id": "node/14489701401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8037287,
+      47.0629105
+    ]
+  }
 }
 ]
 }
