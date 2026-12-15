@@ -1464,3 +1464,5 @@ Im Normalfall von Montag - Freitag 07:00-16:00 (während Schulferien evtl. gesch
 14411466501,node,47.4835623,8.2980705,permissive,,,,,,,,,Treppenhaus,,,,defibrillator,144,,node/14411466501,,yes,,,,,,,Mo-Fr 08:00-17:00,Regionalwerke AG Baden,,,+41 56 200 22 22,,,,,,
 14436904301,node,47.1514649,8.3951461,yes,,,,,,,,,"Suter Pumpen AG, Schwettistrasse 6, 6042 Dietwil",,Schrank außen am Gebäude bei Tor 1,info@suterpumpen.ch,defibrillator,144,,node/14436904301,,no,,,,,,,24/7,Privat,,,+41 41 787 17 60,,,,,,
 14486235364,node,47.4232508,8.3695775,yes,,,,,,,,,Bei Migros Kundendienst,,während Öffnungszeiten verfügbar,,defibrillator,,,node/14486235364,,yes,,,,,,,Mo-Sa 09.00-20.00,Migros,,,,,,,,,
+14490856701,node,47.2891651,8.1600825,private,,,,,,,,,Wohnhaus,,,,defibrillator,144,,node/14490856701,,yes,,,0,,,,24/7,FirstResponder,,,,,,,,,
+14490863801,node,47.2560781,8.1685542,permissive,,,,,,,,,Lenzchile,,,,defibrillator,144,,node/14490863801,,yes,,,1,,,,,Lenzchile,,,,,,,,,
