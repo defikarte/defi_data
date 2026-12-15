@@ -39724,6 +39724,26 @@
       47.2402034
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14492494401",
+  "properties": {
+    "defibrillator:location": "zahnarztzentrum.ch AG",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Mo-Fr 07:00-20:00, Sa 09:00-16:00, Su 12:00-15:00",
+    "id": "node/14492494401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.4758006,
+      47.1666878
+    ]
+  }
 }
 ]
 }

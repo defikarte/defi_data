@@ -11342,7 +11342,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 08:30-12:00,13:30-16:30",
+    "opening_hours": "Mo-Fr 09:00-12:00,14:00-16:30",
     "operator": "Raiffeisenbank Neukirch-Romanshorn",
     "phone": "+41 71 474 74 44",
     "source": "local_knowledge, defikarte.ch",

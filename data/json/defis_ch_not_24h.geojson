@@ -69110,15 +69110,16 @@
   "type": "Feature",
   "id": "node/9318224972",
   "properties": {
-    "access": "private",
+    "access": "permissive",
     "defibrillator:location": "Falken Rotpunkt Apotheke",
-    "email": "falken-apotheke@ovan.ch",
+    "description": "Sprechzimmer",
+    "email": "info@falken-apotheke.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "no",
+    "indoor": "yes",
     "level": "0",
     "opening_hours": "Mo-Sa 08:00-19:00",
-    "operator": "Rotpunkt Falken Apotheke",
+    "operator": "Falken Rotpunkt Apotheke",
     "phone": "+41 44 308 80 10",
     "source": "aed-source",
     "wheelchair": "yes",
@@ -131850,7 +131851,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo-Fr 08:30-12:00,13:30-16:30",
+    "opening_hours": "Mo-Fr 09:00-12:00,14:00-16:30",
     "operator": "Raiffeisenbank Neukirch-Romanshorn",
     "phone": "+41 71 474 74 44",
     "source": "local_knowledge, defikarte.ch",
@@ -227650,6 +227651,26 @@
     "coordinates": [
       8.2964657,
       47.0391155
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14492494401",
+  "properties": {
+    "defibrillator:location": "zahnarztzentrum.ch AG",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Mo-Fr 07:00-20:00, Sa 09:00-16:00, Su 12:00-15:00",
+    "id": "node/14492494401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.4758006,
+      47.1666878
     ]
   }
 }
