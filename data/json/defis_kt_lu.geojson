@@ -25044,6 +25044,31 @@
       47.0302419
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14492374801",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Eichhofpraxis AG",
+    "description": "Notfallzimmer",
+    "email": "eichhofpraxis@hin.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "2",
+    "opening_hours": "07:30-17:30",
+    "operator": "Praxis",
+    "phone": "+41 41 410 28 58",
+    "id": "node/14492374801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2964657,
+      47.0391155
+    ]
+  }
 }
 ]
 }

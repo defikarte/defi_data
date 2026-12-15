@@ -227603,6 +227603,55 @@
       47.2402034
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14492302101",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Badstrasse 20",
+    "description": "Hinter Reception an der Wand",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Su 06:00-22:00",
+    "operator": "Hotel Limmathof Ennetbaden Private Spa",
+    "phone": "+41 56 200 17 17",
+    "id": "node/14492302101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3152395,
+      47.4809495
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14492374801",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Eichhofpraxis AG",
+    "description": "Notfallzimmer",
+    "email": "eichhofpraxis@hin.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "2",
+    "opening_hours": "07:30-17:30",
+    "operator": "Praxis",
+    "phone": "+41 41 410 28 58",
+    "id": "node/14492374801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2964657,
+      47.0391155
+    ]
+  }
 }
 ]
 }

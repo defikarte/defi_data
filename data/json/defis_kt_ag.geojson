@@ -32412,6 +32412,30 @@
       47.2560781
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14492302101",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Badstrasse 20",
+    "description": "Hinter Reception an der Wand",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Su 06:00-22:00",
+    "operator": "Hotel Limmathof Ennetbaden Private Spa",
+    "phone": "+41 56 200 17 17",
+    "id": "node/14492302101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3152395,
+      47.4809495
+    ]
+  }
 }
 ]
 }
