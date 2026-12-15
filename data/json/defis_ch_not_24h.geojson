@@ -12228,9 +12228,10 @@
     "addr:housenumber": "53",
     "addr:postcode": "3084",
     "addr:street": "Grünaustrasse",
-    "defibrillator:location": "EG Verwaltungsgebäude",
+    "defibrillator:location": "EG Gebäude Wohnen/Freizeit, Grünaustrasse 47",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "opening_hours": "Mo-Fr 08:00-12:00,13:00-17:00",
     "operator": "Stiftung Bächtelen",
     "phone": "+41 31 963 66 66",
@@ -12239,8 +12240,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4537445,
-      46.9246001
+      7.4537449,
+      46.9245997
     ]
   }
 },
@@ -151646,13 +151647,14 @@
     "access": "permissive",
     "defibrillator:location": "Eingang K (Kongresshaus) nach Windfang Links an der Wand.",
     "description": "Öffnungszeiten unterschiedlich mindestens Werktags 08:00-17:00 ausg. Ferienzeit",
+    "email": "manuel.kraemer@kongresshaus-stiftung-zuerich.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
     "opening_hours": "Mo-Fr 08:00-17:00",
     "operator": "Kongresshaus-Stiftung Zürich",
-    "phone": "+41442063600",
+    "phone": "+41 79 803 60 65",
     "id": "node/11738687970"
   },
   "geometry": {
@@ -215498,6 +215500,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
+    "opening_hours": "Mo-Fr 08:00-17:00",
     "operator": "Kongresshaus-Stiftung Zürich",
     "phone": "+41 79 803 60 65",
     "id": "node/14189151501"

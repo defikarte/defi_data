@@ -12085,13 +12085,14 @@
     "access": "permissive",
     "defibrillator:location": "Eingang K (Kongresshaus) nach Windfang Links an der Wand.",
     "description": "Öffnungszeiten unterschiedlich mindestens Werktags 08:00-17:00 ausg. Ferienzeit",
+    "email": "manuel.kraemer@kongresshaus-stiftung-zuerich.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
     "opening_hours": "Mo-Fr 08:00-17:00",
     "operator": "Kongresshaus-Stiftung Zürich",
-    "phone": "+41442063600",
+    "phone": "+41 79 803 60 65",
     "id": "node/11738687970"
   },
   "geometry": {
@@ -19458,6 +19459,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
+    "opening_hours": "Mo-Fr 08:00-17:00",
     "operator": "Kongresshaus-Stiftung Zürich",
     "phone": "+41 79 803 60 65",
     "id": "node/14189151501"
