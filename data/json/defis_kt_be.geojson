@@ -59163,25 +59163,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12989070122",
-  "properties": {
-    "access": "private",
-    "defibrillator:location": "Beach Center Bern (Provisorium",
-    "description": "während Öffnungszeiten",
-    "emergency": "defibrillator",
-    "indoor": "yes",
-    "id": "node/12989070122"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4737062,
-      46.9573142
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12998845801",
   "properties": {
     "access": "yes",
@@ -68538,6 +68519,30 @@
     "coordinates": [
       7.4403539,
       46.9722993
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14491595401",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Beach-Volleyball",
+    "email": "boris.flury@homeofbeach.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 07:00-23:00",
+    "operator": "Home of Beach",
+    "phone": "+41 79 669 39 96",
+    "id": "node/14491595401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4073584,
+      46.9486545
     ]
   }
 }

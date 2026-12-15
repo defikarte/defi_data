@@ -46716,8 +46716,14 @@
   "type": "Feature",
   "id": "node/7622149323",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sekundarschulhaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Bauma",
     "id": "node/7622149323"
   },
   "geometry": {
@@ -46744,8 +46750,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8789529,
-      47.3673786
+      8.879036,
+      47.3674694
     ]
   }
 },
@@ -331269,25 +331275,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12989070122",
-  "properties": {
-    "access": "private",
-    "defibrillator:location": "Beach Center Bern (Provisorium",
-    "description": "während Öffnungszeiten",
-    "emergency": "defibrillator",
-    "indoor": "yes",
-    "id": "node/12989070122"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4737062,
-      46.9573142
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12989098601",
   "properties": {
     "access": "permissive",
@@ -356502,13 +356489,13 @@
   "id": "node/13627074201",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "schulhaus wellenau",
+    "defibrillator:location": "Schulhaus wellenau",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
-    "operator": "unklar",
+    "operator": "Gemeinde Bauma",
     "id": "node/13627074201"
   },
   "geometry": {
@@ -401317,6 +401304,30 @@
     "coordinates": [
       8.1685542,
       47.2560781
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14491595401",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Beach-Volleyball",
+    "email": "boris.flury@homeofbeach.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 07:00-23:00",
+    "operator": "Home of Beach",
+    "phone": "+41 79 669 39 96",
+    "id": "node/14491595401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4073584,
+      46.9486545
     ]
   }
 }

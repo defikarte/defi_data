@@ -6898,8 +6898,14 @@
   "type": "Feature",
   "id": "node/7622149323",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sekundarschulhaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Bauma",
     "id": "node/7622149323"
   },
   "geometry": {
@@ -6926,8 +6932,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8789529,
-      47.3673786
+      8.879036,
+      47.3674694
     ]
   }
 },
@@ -97941,13 +97947,13 @@
   "id": "node/13627074201",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "schulhaus wellenau",
+    "defibrillator:location": "Schulhaus wellenau",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
-    "operator": "unklar",
+    "operator": "Gemeinde Bauma",
     "id": "node/13627074201"
   },
   "geometry": {
