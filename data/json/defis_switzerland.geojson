@@ -287049,15 +287049,17 @@
   "type": "Feature",
   "id": "node/12045183869",
   "properties": {
-    "access": "yes",
-    "defibrillator:location": "Schulhaus Schützenstrasse",
+    "access": "permissive",
+    "defibrillator:location": "BBZP, Schützenstrasse 15, Pfäffikon",
     "description": "Gegenüber Lehrpersonenzimmer",
+    "email": "fma.hba@sz.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Sa 07:00-20:00",
-    "operator": "Kanton Schwyz",
-    "phone": "+41 55 415 13 00",
+    "level": "0",
+    "opening_hours": "07:00-20:00",
+    "operator": "Hochbauamt SZ",
+    "phone": "+41 55 415 42 70",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12045183869"
   },
@@ -287065,7 +287067,7 @@
     "type": "Point",
     "coordinates": [
       8.7868363,
-      47.2000894
+      47.2000893
     ]
   }
 },
@@ -287073,15 +287075,17 @@
   "type": "Feature",
   "id": "node/12045190769",
   "properties": {
-    "access": "yes",
-    "defibrillator:location": "Schulhaus Römerrain (BBZP)",
-    "description": "Eingangsbereich (unter Infobildschirm)",
+    "access": "permissive",
+    "defibrillator:location": "BBZP, Römerrain 9, Pfäffikon",
+    "description": "Eingangsbereich",
+    "email": "fma.hba@sz.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Fr 07:00-18:00",
-    "operator": "Kanton Schwyz",
-    "phone": "+41 55 415 13 00",
+    "level": "0",
+    "opening_hours": "Mo - Fr 07:00-18:00",
+    "operator": "Hochbauamt SZ",
+    "phone": "+41 55 415 42 70",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12045190769"
   },
@@ -287089,7 +287093,7 @@
     "type": "Point",
     "coordinates": [
       8.778913,
-      47.1984916
+      47.198492
     ]
   }
 },
@@ -336974,22 +336978,23 @@
   "id": "node/13118793901",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Kantonsschule ASA, Schützenstrasse 1, 8808 Pfäffikon SZ",
-    "description": "Eingang Erdgeschoss",
+    "defibrillator:location": "KSA, Schützenstrasse 1, Pfäffikon SZ",
+    "description": "Eingang Erdgeschoss Parkplatz",
+    "email": "fma.hba@sz.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
-    "operator": "Kantonsschule KSA",
-    "phone": "+41 55 415 42 00",
+    "operator": "Hochbauamt SZ",
+    "phone": "+41 55 415 42 70",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/13118793901"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7889535,
+      8.7889532,
       47.2005882
     ]
   }
@@ -401541,6 +401546,56 @@
     "coordinates": [
       8.3425463,
       47.4929043
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14493616801",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Sport 2, Schützenstrasse 3, Pfäffikon",
+    "description": "Zugang Sport 2",
+    "email": "fma.hba@sz.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo - Fr 08:00 - 18:00",
+    "operator": "Hochbauamt SZ",
+    "phone": "+41 55 415 42 70",
+    "id": "node/14493616801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7880661,
+      47.200354
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14493624501",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Sport 3, Schützenstrasse 7, Pfäffikon",
+    "description": "Im Sanitätszimmer",
+    "email": "fma.hba@sz.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo -Fr 08:00 - 22:00",
+    "operator": "Hochbauamt SZ",
+    "phone": "+41 55 415 42 70",
+    "id": "node/14493624501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7877864,
+      47.1998141
     ]
   }
 }

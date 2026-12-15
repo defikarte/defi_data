@@ -147626,22 +147626,23 @@
   "id": "node/13118793901",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Kantonsschule ASA, Schützenstrasse 1, 8808 Pfäffikon SZ",
-    "description": "Eingang Erdgeschoss",
+    "defibrillator:location": "KSA, Schützenstrasse 1, Pfäffikon SZ",
+    "description": "Eingang Erdgeschoss Parkplatz",
+    "email": "fma.hba@sz.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
-    "operator": "Kantonsschule KSA",
-    "phone": "+41 55 415 42 00",
+    "operator": "Hochbauamt SZ",
+    "phone": "+41 55 415 42 70",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/13118793901"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7889535,
+      8.7889532,
       47.2005882
     ]
   }
