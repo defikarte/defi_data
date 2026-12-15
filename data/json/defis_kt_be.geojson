@@ -68551,6 +68551,7 @@
   "type": "Feature",
   "id": "node/14492765101",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Diessenberg 1,3,5,7",
     "description": "Schrank mit Alarm. Von der Spielstrasse hinter den Briefkästen",
     "emergency": "defibrillator",

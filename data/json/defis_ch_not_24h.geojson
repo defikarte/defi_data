@@ -38275,24 +38275,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7962675983",
-  "properties": {
-    "defibrillator:location": "ex. Telefonkabine",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/7962675983"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3499401,
-      47.5011023
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7962675984",
   "properties": {
     "emergency": "defibrillator",
@@ -38324,26 +38306,6 @@
     "coordinates": [
       8.3412909,
       47.4969846
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/7962692586",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Damian Apotheke Ehrendingen\nan der Hauswand neben dem Eingang",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Ehrendingen",
-    "id": "node/7962692586"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3409402,
-      47.4941553
     ]
   }
 },
@@ -108426,26 +108388,6 @@
     "coordinates": [
       8.8977879,
       47.4921964
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10694877105",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Aussenwand Matrix Sensortechnik",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "id": "node/10694877105"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3441628,
-      47.4984107
     ]
   }
 },

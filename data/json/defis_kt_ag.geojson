@@ -1584,16 +1584,22 @@
   "type": "Feature",
   "id": "node/7962675983",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "ex. Telefonkabine",
+    "description": "Schrank mit Alarm ohne Verbindung zum Notruf",
+    "email": "jana.ackle@ehrendingen.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "phone": "+41 78 664 30 67",
     "id": "node/7962675983"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3499401,
+      8.34994,
       47.5011023
     ]
   }
@@ -1639,18 +1645,23 @@
   "id": "node/7962692586",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Damian Apotheke Ehrendingen\nan der Hauswand neben dem Eingang",
+    "defibrillator:location": "Damian Apotheke Ehrendingen an der Hauswand neben dem Eingang",
+    "description": "Schrank mit Alarm, aber ohne Verbindung zum Notruf",
+    "email": "jana.ackle@ehrendingen.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Ehrendingen",
+    "phone": "+41 78 664 30 67",
     "id": "node/7962692586"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3409402,
-      47.4941553
+      8.3409405,
+      47.4941554
     ]
   }
 },
@@ -15539,10 +15550,15 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Aussenwand Matrix Sensortechnik",
+    "description": "Schrank mit Alarm ohne Verbindung zum Notruf",
+    "email": "jana.ackle@ehrendingen.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Privat",
+    "phone": "+41 78 664 30 67",
     "id": "node/10694877105"
   },
   "geometry": {
@@ -32434,6 +32450,31 @@
     "coordinates": [
       8.3152395,
       47.4809495
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14492919701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Turnhalle Lägernbreite",
+    "description": "Schrank ohne Alarm, kleines Glas rechts am Schrank zerbrechen",
+    "email": "jana.ackle@ehrendingen.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "phone": "+41 78 664 30 67",
+    "id": "node/14492919701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3425463,
+      47.4929043
     ]
   }
 }
