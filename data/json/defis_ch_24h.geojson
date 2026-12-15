@@ -173754,6 +173754,56 @@
       47.2891651
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14491761201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindehaus Frauenfelderstrasse 4, Müllheim",
+    "description": "Schrank aussen Ostseite zu TKB",
+    "email": "info@muellheim.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Müllheim",
+    "phone": "+41 52 762 72 12",
+    "id": "node/14491761201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.0013949,
+      47.6016622
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14491780201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Trafo Gebäude, Rosenweiherstrasse 1, 8555 Müllheim",
+    "description": "Schrank neben Briefkasten Ostseite des Gebäudes",
+    "email": "info@muellheim.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Müllheim",
+    "phone": "+41 52 762 72 12",
+    "id": "node/14491780201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.991387,
+      47.595317
+    ]
+  }
 }
 ]
 }

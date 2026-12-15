@@ -39700,6 +39700,30 @@
       47.3344458
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14491817401",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Büro Werkstatt",
+    "email": "info@reichmuth.swiss",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Th 07:00-12:00, 13:15-16:30; Fr 07:00-12:00, 13:15-15:45",
+    "operator": "Reichmuth Metall- und Torbau AG",
+    "phone": "+41 55 282 20 82",
+    "id": "node/14491817401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9324883,
+      47.2402034
+    ]
+  }
 }
 ]
 }
