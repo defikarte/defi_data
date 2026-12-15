@@ -157699,6 +157699,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/13712960901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindeverwaltung",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Einwohnergemeinde Oberdorf",
+    "phone": "+41 61 965 90 90",
+    "id": "node/13712960901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7515572,
+      47.3938228
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13712989901",
   "properties": {
     "defibrillator:location": "Wohngebäude Grellingerstrasse 40",
