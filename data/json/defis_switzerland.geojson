@@ -314080,11 +314080,11 @@
   "id": "node/12595096007",
   "properties": {
     "access": "customers",
-    "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "fixme": "exakt position",
     "indoor": "yes",
+    "opening_hours": "Sep-Jun,Jul-Aug Mo-Fr 08:00-21:00; Sep-Jun,Jul-Aug We 06:30-20:00; Sep-Jun Sa,Su 08:30-17:30; Jul-Aug Sa,Su 10:00-19:00",
     "id": "node/12595096007"
   },
   "geometry": {
