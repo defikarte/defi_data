@@ -37,5 +37,22 @@
       }
     ],
     "detected_at": "2026-12-15T11:49:23.989085+00:00"
+  },
+  {
+    "key": "node/14492765101",
+    "name": "Eigentümer Überbauung Diessenberg",
+    "has_name": false,
+    "detail": "Diessenberg 1,3,5,7",
+    "address": null,
+    "lon": 7.5560949,
+    "lat": 46.9549264,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-15T18:48:26.900217+00:00"
   }
 ]
