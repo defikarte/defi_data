@@ -108314,6 +108314,28 @@
       47.3808698
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14497332906",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Kügeliloo",
+    "description": "An der Wand vor dem Eingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14497332906"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.528748,
+      47.4106518
+    ]
+  }
 }
 ]
 }
