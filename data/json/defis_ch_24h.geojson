@@ -73906,8 +73906,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.6278715,
-      46.8901798
+      8.6278531,
+      46.8901837
     ]
   }
 },
@@ -173965,6 +173965,31 @@
     "coordinates": [
       9.6425431,
       47.4305984
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14495377302",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Restaurant Guggital, Zugerbergstrasse 46, 6300 Zug",
+    "description": "öffentlich",
+    "email": "sicherheit@stadtzug.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Stadtverwaltung Zug, Abteilung Sicherheit und Verkehr",
+    "phone": "+41 58 728 99 00",
+    "id": "node/14495377302"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5189998,
+      47.156998
     ]
   }
 }

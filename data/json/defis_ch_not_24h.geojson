@@ -212952,29 +212952,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14106402981",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Dans le hall de la banque",
-    "description": "A DEKIKARTE: LE PROPRIETAIRE NE SOUHAITE PAS QUE CET APPAREIL SOIT CONNU DU PUBLIC TV 16.12",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Fr 08:30-18:30",
-    "operator": "banque Valiant",
-    "id": "node/14106402981"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.8430753,
-      46.4617947
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14106885001",
   "properties": {
     "access": "permissive",
@@ -227654,6 +227631,31 @@
     "coordinates": [
       8.7877864,
       47.1998141
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14495265001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Gebäude Riverside",
+    "description": "Zugang ins Gebäude über Meldung (Klingeln) 1. OG Quality1",
+    "email": "brigitte.kessler@quality1.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr \"08:00 - 17.00\"",
+    "operator": "Quality1 AG",
+    "phone": "+41 55 254 30 55",
+    "id": "node/14495265001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.12,
+      46.75
     ]
   }
 }

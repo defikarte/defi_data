@@ -68570,6 +68570,31 @@
       46.9549264
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14495265001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Gebäude Riverside",
+    "description": "Zugang ins Gebäude über Meldung (Klingeln) 1. OG Quality1",
+    "email": "brigitte.kessler@quality1.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr \"08:00 - 17.00\"",
+    "operator": "Quality1 AG",
+    "phone": "+41 55 254 30 55",
+    "id": "node/14495265001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.12,
+      46.75
+    ]
+  }
 }
 ]
 }
