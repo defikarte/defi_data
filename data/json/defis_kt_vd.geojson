@@ -14919,17 +14919,20 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Dans le hall de la banque",
+    "description": "A DEKIKARTE: LE PROPRIETAIRE NE SOUHAITE PAS QUE CET APPAREIL SOIT CONNU DU PUBLIC TV 16.12",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
     "opening_hours": "Mo-Fr 08:30-18:30",
+    "operator": "banque Valiant",
     "id": "node/14106402981"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       6.8430753,
-      46.4617946
+      46.4617947
     ]
   }
 },
