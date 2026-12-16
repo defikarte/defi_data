@@ -1633,3 +1633,4 @@ im Haupteingang,",,"Klingel benutzen, wenn jemand da ist, helfen wir gerne",,def
 14457587001,node,46.9092648,8.3493619,,,,,,,,,,,,,,,Klubhaus Lopperhütte,,,,defibrillator,144,,,,node/14457587001,no,,,,,,,,,,24/7,,,,,,,,,
 14458959001,node,47.0302419,8.2855587,,,,,,,,,,,,,,,Eingang Beachvolley Felder,,,,defibrillator,144,,,,node/14458959001,no,,,,,,,,,,,,,,,,,,,
 14475443102,node,46.6654309,8.5916385,permissive,,,,,,,,,,,,,,Leitstelle Baustelle Zweite Gotthardröhre,,Bei Eingang Leitstelle,,defibrillator,144,,,,node/14475443102,no,,0,,,,,,,,,Baustelle zweite Gotthardröhre,,,,,,,,
+14492374801,node,47.0391155,8.2964657,private,,,,,,,,,,,,,,Eichhofpraxis AG,,Notfallzimmer,eichhofpraxis@hin.ch,defibrillator,144,,,,node/14492374801,yes,,2,,,,,,,,07:30-17:30,Praxis,,+41 41 410 28 58,,,,,,
