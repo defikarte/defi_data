@@ -401651,6 +401651,30 @@
       47.156998
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14496140901",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Treppenhaus, 2. OG",
+    "description": "Freestanding, not locked. Authorized access to building required.",
+    "email": "douglas.dasilva@givaudan.com",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "2",
+    "opening_hours": "Mo-Fr 08:00 - 17:00",
+    "operator": "Corporation",
+    "id": "node/14496140901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.6669351,
+      47.3808698
+    ]
+  }
 }
 ]
 }
