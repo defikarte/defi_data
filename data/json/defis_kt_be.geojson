@@ -21328,6 +21328,7 @@
     "addr:housenumber": "199a",
     "addr:postcode": "3625",
     "addr:street": "bim Schuelhus",
+    "check_date": "2026-12-16",
     "defibrillator:location": "24h, Links, Haupteingang, Schulhaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
