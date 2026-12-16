@@ -163951,6 +163951,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/13972938165",
+  "properties": {
+    "defibrillator:location": "At the Entrance of the \"Foyer pour Personnes Agees\"",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13972938165"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1532308,
+      47.3648397
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13974708102",
   "properties": {
     "access": "yes",
