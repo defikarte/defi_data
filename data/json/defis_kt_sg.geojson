@@ -33556,6 +33556,26 @@
       47.1666878
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14495123901",
+  "properties": {
+    "defibrillator:location": "Zollamt Au",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Bundesamt für Zoll und Grenzsicherheit",
+    "id": "node/14495123901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.6425431,
+      47.4305984
+    ]
+  }
 }
 ]
 }

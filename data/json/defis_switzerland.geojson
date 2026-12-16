@@ -301884,7 +301884,7 @@
   "properties": {
     "access": "private",
     "defibrillator:location": "Tödistrasse 46/48",
-    "description": "(currently not available due to maintenance) Go to 3rd floor. Please call so we can give you access to the AED. (Limited access due to building access restrictions. )",
+    "description": "Go to 3rd floor. Please call so we can give you access to the AED. (Limited access due to building access restrictions. )",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -301892,7 +301892,7 @@
     "opening_hours": "Mo-Fr 08:00-17:00",
     "operator": "CDR-Life AG",
     "phone": "+41445154691",
-    "source": "local_knowledge, defikarte.ch",
+    "source": "aed-source",
     "id": "node/12351292501"
   },
   "geometry": {
@@ -401601,6 +401601,26 @@
     "coordinates": [
       8.7877864,
       47.1998141
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14495123901",
+  "properties": {
+    "defibrillator:location": "Zollamt Au",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Bundesamt für Zoll und Grenzsicherheit",
+    "id": "node/14495123901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.6425431,
+      47.4305984
     ]
   }
 }
