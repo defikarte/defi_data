@@ -227586,6 +227586,28 @@
       47.3808698
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14498185901",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "Kirchbergerstrasse 8, Privathaushalt",
+    "description": "Zugänglich, wenn jemand zu Hause ist",
+    "email": "bettina.baertschi@bluewin.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "operator": "Privatperson",
+    "id": "node/14498185901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.0023401,
+      47.3973941
+    ]
+  }
 }
 ]
 }
