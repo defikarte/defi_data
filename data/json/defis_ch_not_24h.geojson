@@ -201114,13 +201114,18 @@
   "id": "node/13641290801",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "CBZ (Christliches Begegnungszentrum) Bernstrasse 35",
+    "addr:city": "Langnau",
+    "addr:housenumber": "35",
+    "addr:postcode": "3550",
+    "addr:street": "Bernstrasse",
+    "defibrillator:location": "Garderobe",
     "description": "Standort: Garderobe",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "operator": "Mitglieder, Nochnichtmitglieder...",
+    "opening_hours": "Zeitweise öffentlich",
+    "operator": "CBZ (Christliches Begegnungszentrum)",
     "phone": "+41 34 402 63 00",
     "id": "node/13641290801"
   },
@@ -202268,7 +202273,12 @@
   "type": "Feature",
   "id": "node/13682183901",
   "properties": {
-    "defibrillator:location": "Töpferweg 16",
+    "access": "permissive",
+    "addr:city": "Steffisburg",
+    "addr:housenumber": "16",
+    "addr:postcode": "3613",
+    "addr:street": "Töpferweg",
+    "defibrillator:location": "Haupteingang",
     "description": "Haupteingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -202281,8 +202291,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6121754,
-      46.7762495
+      7.6121881,
+      46.7762291
     ]
   }
 },
