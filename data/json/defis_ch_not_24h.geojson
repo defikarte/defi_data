@@ -227419,6 +227419,25 @@
       47.3973941
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14498845301",
+  "properties": {
+    "defibrillator:location": "Gebäude 15 C",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "id": "node/14498845301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4581771,
+      46.9582912
+    ]
+  }
 }
 ]
 }
