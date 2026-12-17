@@ -227444,6 +227444,27 @@
       46.6841925
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14499279101",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Seiteneingang Kirche Heiliger Geist",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Katholische Kirche Wetzikon",
+    "id": "node/14499279101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8107168,
+      47.3281783
+    ]
+  }
 }
 ]
 }
