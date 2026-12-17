@@ -69799,31 +69799,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9367990455",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Boltigen",
-    "addr:housenumber": "583a",
-    "addr:place": "Weissenbach",
-    "addr:postcode": "3766",
-    "defibrillator:location": "Bahnhofgebäude Weissenbach, an der Hauptstrasse zugewandten Gebäudeseite neben Hauseingang",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "Bahnhofgebäude Weissenbach",
-    "id": "node/9367990455"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3742281,
-      46.6034731
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9367990456",
   "properties": {
     "access": "yes",
