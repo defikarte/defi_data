@@ -54,5 +54,59 @@
       }
     ],
     "detected_at": "2026-12-15T18:48:26.900217+00:00"
+  },
+  {
+    "key": "node/13062909801",
+    "name": "Berger Bau AG",
+    "has_name": false,
+    "detail": "Berger Bau AG, vor dem Eingang",
+    "address": null,
+    "lon": 7.3840731,
+    "lat": 47.1446749,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "jederzeit verfügbar",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-17T01:49:40.326117+00:00"
+  },
+  {
+    "key": "node/1743453065",
+    "name": "Bäckerei-Konditorei Rüti Beck",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4042645,
+    "lat": 47.1520085,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": null,
+        "new": "Bäckerei-Konditorei Rüti Beck"
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "no"
+      }
+    ],
+    "detected_at": "2026-12-17T01:49:40.326117+00:00"
   }
 ]
