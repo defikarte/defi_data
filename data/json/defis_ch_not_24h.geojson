@@ -37931,24 +37931,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7952323016",
-  "properties": {
-    "defibrillator:location": "Dans l'entrée piéton du parking",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/7952323016"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3683059,
-      46.2317758
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7954053185",
   "properties": {
     "emergency": "defibrillator",
@@ -74846,24 +74828,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9514220322",
-  "properties": {
-    "defibrillator:location": "Next to the kiosk entrance",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9514220322"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.386457,
-      46.1842595
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9515808379",
   "properties": {
     "defibrillator:location": "Tscharnergut-Apotheke",
@@ -83624,43 +83588,6 @@
     "coordinates": [
       8.5268648,
       47.1949506
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9804686816",
-  "properties": {
-    "defibrillator:location": "Devant l'entrée de Carron-Lugon",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "ref": "CH1926",
-    "id": "node/9804686816"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1226917,
-      46.1417599
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9804706317",
-  "properties": {
-    "defibrillator:location": "Devant l'entrepôt",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9804706317"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1283834,
-      46.144895
     ]
   }
 },
@@ -146879,22 +146806,6 @@
     "coordinates": [
       7.9395698,
       47.2884067
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11536664783",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/11536664783"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0433193,
-      46.0949971
     ]
   }
 },
@@ -219002,29 +218913,6 @@
     "coordinates": [
       8.4804239,
       47.3958905
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14390419902",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "CO des Deux Rives",
-    "description": "Accroché au mur gauche devant la porte de l’école, en haut des escaliers extérieurs",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "1",
-    "operator": "Cycle d’orientation",
-    "phone": "+41 27 306 46 30",
-    "id": "node/14390419902"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.2106637,
-      46.1872825
     ]
   }
 },

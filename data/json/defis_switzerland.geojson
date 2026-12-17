@@ -74868,13 +74868,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/7952323016"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       7.3683059,
-      46.2317758
+      46.2317757
     ]
   }
 },
@@ -147312,10 +147313,12 @@
   "type": "Feature",
   "id": "node/9514220322",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Next to the kiosk entrance",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9514220322"
   },
   "geometry": {
@@ -162033,18 +162036,20 @@
   "type": "Feature",
   "id": "node/9804686816",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Devant l'entrée de Carron-Lugon",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "ref": "CH1926",
     "id": "node/9804686816"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1226917,
-      46.1417599
+      7.1226915,
+      46.14176
     ]
   }
 },
@@ -162052,17 +162057,19 @@
   "type": "Feature",
   "id": "node/9804706317",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Devant l'entrepôt",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9804706317"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1283834,
-      46.144895
+      7.1283835,
+      46.1448951
     ]
   }
 },
@@ -261513,8 +261520,13 @@
   "type": "Feature",
   "id": "node/11536664783",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ravoire Hôtel",
+    "description": "Cabanne avec boîte aux lettres côté gauche",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11536664783"
   },
   "geometry": {
@@ -389683,6 +389695,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "1",
+    "opening_hours": "24/7",
     "operator": "Cycle d’orientation",
     "phone": "+41 27 306 46 30",
     "id": "node/14390419902"
@@ -389690,8 +389703,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.2106637,
-      46.1872825
+      7.2106643,
+      46.1872827
     ]
   }
 },
