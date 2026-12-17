@@ -8413,7 +8413,7 @@
   "id": "node/7637818794",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "GKS Architeken AG, 2. Obergeschoss, geradeaus in WC-Anlage",
+    "defibrillator:location": "GKS Architekten AG, 2. Obergeschoss, geradeaus in WC-Anlage",
     "email": "pm@gks.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -8428,8 +8428,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3071744,
-      47.0464253
+      8.3071741,
+      47.0464254
     ]
   }
 },

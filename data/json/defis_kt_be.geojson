@@ -57013,33 +57013,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12526069311",
-  "properties": {
-    "access": "yes",
-    "addr:housenumber": "29",
-    "addr:street": "C.F.L.-Lohnerstrasse",
-    "defibrillator:location": "Im Verkauf, bei Feuerwehrschlauch",
-    "description": "Koffer Gelb",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Fr 07:00-12:00, 13:00-18:00; Sa 09:00-13:00",
-    "operator": "Lifetec AG",
-    "phone:CH": "0800 122 144",
-    "ref": "1527LTM",
-    "id": "node/12526069311"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6175892,
-      46.7308323
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12526081195",
   "properties": {
     "access": "yes",
@@ -68592,6 +68565,34 @@
     "coordinates": [
       7.4581771,
       46.9582912
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14499184471",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Spiez",
+    "addr:housenumber": "12",
+    "addr:postcode": "3700",
+    "addr:street": "Gygerweg",
+    "defibrillator:location": "Auto Marti AG",
+    "description": "Koffer Gelb",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "Mo bis fr: 07:00-12:00 13:00-18:00 sa 09:00-13:00",
+    "operator": "Lifetec AG",
+    "phone": "0800122144",
+    "ref": "1527LTM",
+    "id": "node/14499184471"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6639726,
+      46.6841925
     ]
   }
 }
