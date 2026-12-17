@@ -27041,19 +27041,24 @@
   "type": "Feature",
   "id": "node/7637818794",
   "properties": {
-    "defibrillator:location": "Toilette 2.OG",
-    "description": "2. Obergeschoss, geradeaus in WC-Anlage",
+    "access": "permissive",
+    "defibrillator:location": "GKS Architeken AG, 2. Obergeschoss, geradeaus in WC-Anlage",
+    "email": "pm@gks.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "level": "2",
     "name": "GKS Architekten+Partner AG",
+    "opening_hours": "08:00 - 17:30",
+    "operator": "GKS Architekten AG",
+    "phone": "+41 41 249 99 99",
     "id": "node/7637818794"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.307214,
-      47.04649
+      8.3071744,
+      47.0464253
     ]
   }
 },
