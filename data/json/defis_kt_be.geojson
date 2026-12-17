@@ -45,8 +45,12 @@
   "type": "Feature",
   "id": "node/1743453065",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bäckerei-Konditorei Rüti Beck",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/1743453065"
   },
   "geometry": {
@@ -59538,10 +59542,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Berger Bau AG, vor dem Eingang",
-    "description": "jederzeit verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Berger Bau AG",
     "phone": "+41 32 353 10 60",
     "source": "local_knowledge, defikarte.ch",

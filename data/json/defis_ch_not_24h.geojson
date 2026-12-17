@@ -117,22 +117,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/1743453065",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/1743453065"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4042645,
-      47.1520085
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/2062222792",
   "properties": {
     "access": "yes",
@@ -52032,22 +52016,6 @@
     "coordinates": [
       7.9395855,
       47.2768798
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8780817424",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/8780817424"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.183461,
-      46.9539788
     ]
   }
 },
@@ -152319,30 +152287,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11744856769",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Einwohnergemeinde Bellach",
-    "description": "öffentlich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Gemeinde Bellach",
-    "phone": "+41 32 617 36 09",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11744856769"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4992204,
-      47.212554
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11745119959",
   "properties": {
     "access": "private",
@@ -187971,29 +187915,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13062909801",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Berger Bau AG, vor dem Eingang",
-    "description": "jederzeit verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Berger Bau AG",
-    "phone": "+41 32 353 10 60",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/13062909801"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3840731,
-      47.1446749
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13063250701",
   "properties": {
     "access": "permissive",
@@ -218981,23 +218902,6 @@
     "coordinates": [
       7.6018962,
       47.5105539
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14384076882",
-  "properties": {
-    "defibrillator:location": "Im überdachten, aber offen zugänglichen Bereich des Dorfhauses, rechts hinten an der Wand.",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/14384076882"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5158867,
-      47.1506805
     ]
   }
 },

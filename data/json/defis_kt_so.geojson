@@ -7202,6 +7202,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Bellach",
     "phone": "+41 32 617 36 09",
     "source": "local_knowledge, defikarte.ch",
@@ -11223,16 +11224,19 @@
   "type": "Feature",
   "id": "node/14384076882",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Im überdachten, aber offen zugänglichen Bereich des Dorfhauses, rechts hinten an der Wand.",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14384076882"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5158867,
-      47.1506805
+      7.5158823,
+      47.1506838
     ]
   }
 },

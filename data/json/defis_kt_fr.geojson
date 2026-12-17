@@ -598,15 +598,20 @@
   "type": "Feature",
   "id": "node/8780817424",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindeverwaltung",
+    "description": "Neben Garagen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/8780817424"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       7.183461,
-      46.9539788
+      46.9539787
     ]
   }
 },
