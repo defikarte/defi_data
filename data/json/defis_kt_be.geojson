@@ -47841,16 +47841,18 @@
   "type": "Feature",
   "id": "node/11104763305",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Aussenwand rechts neben Eingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11104763305"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3510452,
+      7.3510453,
       46.8942282
     ]
   }
@@ -50646,13 +50648,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11564040561"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3625396,
-      46.86231
+      7.362535,
+      46.8623111
     ]
   }
 },

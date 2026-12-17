@@ -936,14 +936,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "id": "node/9230938718"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.2694653,
-      46.8732262
+      7.2694623,
+      46.8732258
     ]
   }
 },
@@ -2421,18 +2422,19 @@
   "id": "node/10592519005",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "neben eingang 22b",
+    "defibrillator:location": "neben Eingang 22b",
     "description": "frei zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10592519005"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1857119,
-      46.8578543
+      7.1857117,
+      46.8578544
     ]
   }
 },
@@ -2845,12 +2847,13 @@
     "emergency:phone": "144",
     "indoor": "no",
     "name": "Défibrillateur",
+    "opening_hours": "24/7",
     "id": "node/10776176795"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.8294341,
+      6.8294342,
       46.5245533
     ]
   }
@@ -3320,6 +3323,7 @@
   "type": "Feature",
   "id": "node/10934316909",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Ecole de Corminboeuf, rte du Centre 25, à côté de l'entrée",
     "description": "-",
     "email": "commune@corminboeuf.ch",
@@ -3327,6 +3331,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Commune de Corminboeuf",
     "phone": "+41 26 475 26 46",
     "id": "node/10934316909"
@@ -3334,8 +3339,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.100869,
-      46.8065703
+      7.1008587,
+      46.8065662
     ]
   }
 },
@@ -4275,19 +4280,20 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Rte des Buissons 41, rez-de-chaussée",
-    "description": "À l’entrée de l’administration communale ",
+    "description": "À l’entrée de l’administration communale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Commune",
     "id": "node/11217406837"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9785462,
-      46.8203742
+      6.9785459,
+      46.8203739
     ]
   }
 },
@@ -6631,17 +6637,19 @@
   "type": "Feature",
   "id": "node/13409429901",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Eentrée de la grande salle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13409429901"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0193348,
-      46.6173465
+      7.0193356,
+      46.6173469
     ]
   }
 },
@@ -6649,12 +6657,13 @@
   "type": "Feature",
   "id": "node/13437124801",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Extérieur de l'école maternelle",
-    "description": "24h/24h",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "1",
+    "opening_hours": "24/7",
     "operator": "Commune de Misery-Courtion",
     "phone": "+41 26 475 18 87",
     "id": "node/13437124801"
@@ -6662,8 +6671,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1007703,
-      46.8565931
+      7.1007729,
+      46.8565925
     ]
   }
 },
@@ -6673,11 +6682,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Devant l'entrée de l'école primaire",
-    "description": "24h/24h",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Commune de Misery-Courtion",
     "phone": "+41 26 475 18 87",
     "id": "node/13437129801"
@@ -6685,8 +6694,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0861769,
-      46.8644099
+      7.0861763,
+      46.8644091
     ]
   }
 },
@@ -6696,11 +6705,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "A l'extérieur devant le bâtiment",
-    "description": "24h/24",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Commune de Misery-Courtion",
     "phone": "+41 26 475 18 87",
     "id": "node/13437133301"
@@ -6708,8 +6717,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0689583,
-      46.8571999
+      7.0689592,
+      46.8571996
     ]
   }
 },
@@ -7936,15 +7945,18 @@
   "type": "Feature",
   "id": "node/13987628359",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Sur la rue",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13987628359"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0609918,
+      7.0609917,
       46.5048265
     ]
   }
@@ -7979,19 +7991,19 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "FC Vestiaire - Route de l'Adrey",
-    "description": "Disponible H24 7j/7j",
     "email": "commune@vuadens.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Commune de Vuadens",
     "id": "node/14038848801"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0019187,
-      46.6093755
+      7.0019174,
+      46.6093746
     ]
   }
 },
@@ -8638,17 +8650,19 @@
   "type": "Feature",
   "id": "node/14182484202",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Route de l'Eglise 2",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14182484202"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       7.0707723,
-      46.8331702
+      46.8331703
     ]
   }
 },
@@ -8656,11 +8670,13 @@
   "type": "Feature",
   "id": "node/14182486401",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Bâtiment de l'Edilité",
     "description": "Bâtiment de l'Edilité",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14182486401"
   },
   "geometry": {

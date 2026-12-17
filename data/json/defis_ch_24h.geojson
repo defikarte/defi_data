@@ -66304,6 +66304,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/9230938718",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Orientierungsschule Wünnewil",
+    "description": "öffentlich zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/9230938718"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2694623,
+      46.8732258
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9233094307",
   "properties": {
     "access": "yes",
@@ -91129,6 +91151,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/10592519005",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "neben Eingang 22b",
+    "description": "frei zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10592519005"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1857117,
+      46.8578544
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10592607605",
   "properties": {
     "access": "yes",
@@ -97137,6 +97180,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/10776176795",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "À l'arrêt de bus - inside bus stop",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "name": "Défibrillateur",
+    "opening_hours": "24/7",
+    "id": "node/10776176795"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8294342,
+      46.5245533
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10778084305",
   "properties": {
     "access": "yes",
@@ -101145,6 +101209,31 @@
 },
 {
   "type": "Feature",
+  "id": "node/10934316909",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole de Corminboeuf, rte du Centre 25, à côté de l'entrée",
+    "description": "-",
+    "email": "commune@corminboeuf.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Commune de Corminboeuf",
+    "phone": "+41 26 475 26 46",
+    "id": "node/10934316909"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1008587,
+      46.8065662
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10937226772",
   "properties": {
     "access": "yes",
@@ -104983,6 +105072,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/11104763305",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Aussenwand rechts neben Eingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11104763305"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3510453,
+      46.8942282
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11104988050",
   "properties": {
     "access": "yes",
@@ -107213,6 +107322,29 @@
     "coordinates": [
       7.0725129,
       46.8832113
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11217406837",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Rte des Buissons 41, rez-de-chaussée",
+    "description": "À l’entrée de l’administration communale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Commune",
+    "id": "node/11217406837"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9785459,
+      46.8203739
     ]
   }
 },
@@ -115097,6 +115229,26 @@
     "coordinates": [
       7.9485609,
       47.2896338
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11564040561",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Aussenwand Eisbahngebäude",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11564040561"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.362535,
+      46.8623111
     ]
   }
 },
@@ -127966,6 +128118,27 @@
     "coordinates": [
       8.9257669,
       47.5224777
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12164153301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Migros",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/12164153301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7694074,
+      46.4923617
     ]
   }
 },
@@ -150082,6 +150255,47 @@
 },
 {
   "type": "Feature",
+  "id": "node/13246728287",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Rez inférieur entrée bâtiment côté terrain de foot",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13246728287"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8338448,
+      46.5561048
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13246728288",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Devant l'entrée du sous-sol, sous le couvert",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "CR Conseils sàrl",
+    "id": "node/13246728288"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8313369,
+      46.5704621
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13248007001",
   "properties": {
     "access": "yes",
@@ -153183,6 +153397,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/13409429901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Eentrée de la grande salle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13409429901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0193356,
+      46.6173469
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13410639101",
   "properties": {
     "access": "yes",
@@ -153361,6 +153595,75 @@
     "coordinates": [
       8.9970303,
       46.134237
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13437124801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Extérieur de l'école maternelle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "1",
+    "opening_hours": "24/7",
+    "operator": "Commune de Misery-Courtion",
+    "phone": "+41 26 475 18 87",
+    "id": "node/13437124801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1007729,
+      46.8565925
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13437129801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Devant l'entrée de l'école primaire",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Commune de Misery-Courtion",
+    "phone": "+41 26 475 18 87",
+    "id": "node/13437129801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0861763,
+      46.8644091
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13437133301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "A l'extérieur devant le bâtiment",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Commune de Misery-Courtion",
+    "phone": "+41 26 475 18 87",
+    "id": "node/13437133301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0689592,
+      46.8571996
     ]
   }
 },
@@ -164621,6 +164924,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/13987628359",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sur la rue",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13987628359"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0609917,
+      46.5048265
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13992683801",
   "properties": {
     "access": "yes",
@@ -165294,6 +165617,28 @@
     "coordinates": [
       8.3041817,
       47.5784095
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14038848801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "FC Vestiaire - Route de l'Adrey",
+    "email": "commune@vuadens.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Commune de Vuadens",
+    "id": "node/14038848801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0019174,
+      46.6093746
     ]
   }
 },
@@ -167667,6 +168012,47 @@
     "coordinates": [
       6.2895662,
       46.4188181
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14182484202",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Route de l'Eglise 2",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14182484202"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0707723,
+      46.8331703
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14182486401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bâtiment de l'Edilité",
+    "description": "Bâtiment de l'Edilité",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14182486401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0622159,
+      46.8347223
     ]
   }
 },

@@ -10083,12 +10083,13 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/12164153301"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.7694076,
+      6.7694074,
       46.4923617
     ]
   }
@@ -13078,14 +13079,16 @@
     "access": "yes",
     "defibrillator:location": "Rez inférieur entrée bâtiment côté terrain de foot",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13246728287"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.8338459,
-      46.556103
+      6.8338448,
+      46.5561048
     ]
   }
 },
@@ -13096,14 +13099,16 @@
     "access": "yes",
     "defibrillator:location": "Devant l'entrée du sous-sol, sous le couvert",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
-    "operator": "24h/24 CR Conseils sàrl",
+    "opening_hours": "24/7",
+    "operator": "CR Conseils sàrl",
     "id": "node/13246728288"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.8313368,
+      6.8313369,
       46.5704621
     ]
   }
