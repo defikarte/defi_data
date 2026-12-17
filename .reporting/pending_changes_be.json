@@ -108,5 +108,148 @@
       }
     ],
     "detected_at": "2026-12-17T01:49:40.326117+00:00"
+  },
+  {
+    "key": "node/13155144101",
+    "name": "Volg Uttigen",
+    "has_name": false,
+    "detail": "Volg Uttigen, zwischen Anschlagskasten",
+    "address": "Alpenstrasse 7, 3628 Uttigen",
+    "lon": 7.5758992,
+    "lat": 46.7939309,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Gemeindeverwaltung Uttigen",
+        "new": "Volg Uttigen"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Alpenstrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "7"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3628"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Uttigen"
+      }
+    ],
+    "detected_at": "2026-12-17T21:49:02.443948+00:00"
+  },
+  {
+    "key": "node/13641290801",
+    "name": "CBZ (Christliches Begegnungszentrum)",
+    "has_name": false,
+    "detail": "Garderobe",
+    "address": "Bernstrasse 35, 3550 Langnau",
+    "lon": 7.779597,
+    "lat": 46.9394658,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Mitglieder, Nochnichtmitglieder...",
+        "new": "CBZ (Christliches Begegnungszentrum)"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "CBZ (Christliches Begegnungszentrum) Bernstrasse 35",
+        "new": "Garderobe"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Bernstrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "35"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3550"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Langnau"
+      }
+    ],
+    "detected_at": "2026-12-17T21:49:02.443948+00:00"
+  },
+  {
+    "key": "node/13682183901",
+    "name": "Rychiger AG",
+    "has_name": false,
+    "detail": "Haupteingang",
+    "address": "Töpferweg 16, 3613 Steffisburg",
+    "lon": 7.6121881,
+    "lat": 46.7762291,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Töpferweg 16",
+        "new": "Haupteingang"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Töpferweg"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "16"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3613"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Steffisburg"
+      }
+    ],
+    "detected_at": "2026-12-17T21:49:02.443948+00:00"
+  },
+  {
+    "key": "node/6636906408",
+    "name": "Primarschule Worben",
+    "has_name": false,
+    "detail": "Links vor dem Eingang der Mehrzweckhalle",
+    "address": "Oberer Zelgweg 4, 3252 Worben",
+    "lon": 7.2939115,
+    "lat": 47.1000213,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Zeitweise öffentlich",
+        "new": "Links vor dem Eingang der Mehrzweckhalle"
+      }
+    ],
+    "detected_at": "2026-12-17T21:49:02.443948+00:00"
   }
 ]
