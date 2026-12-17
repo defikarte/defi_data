@@ -173143,24 +173143,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12465387323",
-  "properties": {
-    "defibrillator:location": "Sur un poteau au bord de la route",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12465387323"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1769701,
-      46.1311922
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12466601321",
   "properties": {
     "access": "customers",
@@ -173200,24 +173182,6 @@
     "coordinates": [
       9.220528,
       46.8692138
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12469084000",
-  "properties": {
-    "defibrillator:location": "On an exterior wall.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12469084000"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.167956,
-      46.2028944
     ]
   }
 },
@@ -181634,23 +181598,6 @@
     "coordinates": [
       8.257813,
       47.0908047
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12794232850",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12794232850"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1673311,
-      46.1598259
     ]
   }
 },

@@ -135224,6 +135224,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/12465387323",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sur un poteau au bord de la route",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12465387323"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1769691,
+      46.1311961
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12468798102",
   "properties": {
     "defibrillator:location": "patinoire marly",
@@ -135239,6 +135259,26 @@
     "coordinates": [
       7.1661239,
       46.7692373
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12469084000",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "On an exterior wall.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12469084000"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1679562,
+      46.2028944
     ]
   }
 },
@@ -141346,6 +141386,27 @@
     "coordinates": [
       6.4072974,
       46.6443636
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12794232850",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "La Sarvaz",
+    "description": "Près de l'acceuil",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12794232850"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1673312,
+      46.1598259
     ]
   }
 },
