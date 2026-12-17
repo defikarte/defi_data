@@ -79108,30 +79108,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9649226706",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Zentrum mit Integrationscharakter (ZIC) Bergruh",
-    "description": "Während Zentrumsöffnungszeiten verfügbar. Bei Personal melden! AED befindet sich im Hauptgebäude, Empfang (Eingangsbereich)",
-    "email": "sicherheit@sg.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "operator": "Kanton St.Gallen Staatskanzlei",
-    "phone": "+41 58 229 29 08",
-    "id": "node/9649226706"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.1476417,
-      47.1459829
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9649237759",
   "properties": {
     "access": "yes",
