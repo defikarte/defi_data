@@ -10215,6 +10215,30 @@
       46.1601738
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14501281701",
+  "properties": {
+    "defibrillator:location": "Hall d’entree, a gauche après la réception",
+    "description": "Armoire avec alarme",
+    "email": "ecole@sisge.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "07:00-17:00",
+    "operator": "Centre de formation des pompiers",
+    "phone": "+41 22 418 78 70",
+    "id": "node/14501281701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1394622,
+      46.2801269
+    ]
+  }
 }
 ]
 }

@@ -372611,10 +372611,13 @@
   "id": "node/13972938165",
   "properties": {
     "defibrillator:location": "At the Entrance of the \"Foyer pour Personnes Agees\"",
+    "email": "defis@reajura.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Fondation RéaJura Coeur",
+    "phone": "+41 79 414 74 11",
     "id": "node/13972938165"
   },
   "geometry": {
@@ -401844,6 +401847,30 @@
     "coordinates": [
       8.8107168,
       47.3281783
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14501281701",
+  "properties": {
+    "defibrillator:location": "Hall d’entree, a gauche après la réception",
+    "description": "Armoire avec alarme",
+    "email": "ecole@sisge.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "07:00-17:00",
+    "operator": "Centre de formation des pompiers",
+    "phone": "+41 22 418 78 70",
+    "id": "node/14501281701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1394622,
+      46.2801269
     ]
   }
 }
