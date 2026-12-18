@@ -510,7 +510,7 @@ osm_id,osm_type,lat,lon,access,access:conditional,access:delivery,addr:city,addr
 7637818791,node,47.0502767,8.3061463,,,,,,,,,,,,,,,,,Information 3. Stock,,defibrillator,144,,,,node/7637818791,yes,,,,,,,Dienststelle Steuern,,,,,,,,,,,,
 7637818792,node,47.0502257,8.3033685,,,,,,,,,,,,,,,,,,,defibrillator,144,,,,node/7637818792,yes,,,,,,,Finanzdepartement,,,,,,,,,,,,
 7637818793,node,47.0456293,8.3092822,,,,,,,,,,,,,,,,,,,defibrillator,144,,,,node/7637818793,yes,,,,,,,Fitness One,,,,,,,,,,,,
-7637818794,node,47.04649,8.307214,,,,,,,,,,,,,,,Toilette 2.OG,,"2. Obergeschoss, geradeaus in WC-Anlage",,defibrillator,144,,,,node/7637818794,yes,,,,,,,GKS Architekten+Partner AG,,,,,,,,,,,,
+7637818794,node,47.0464254,8.3071741,permissive,,,,,,,,,,,,,,"GKS Architekten AG, 2. Obergeschoss, geradeaus in WC-Anlage",,,pm@gks.ch,defibrillator,144,,,,node/7637818794,yes,,2,,,,,GKS Architekten+Partner AG,,,08:00 - 17:30,GKS Architekten AG,,+41 41 249 99 99,,,,,,
 7637818795,node,47.0450331,8.2988631,,,,,,,,,,,,,,,,,Im Haupteingang,,defibrillator,144,,,,node/7637818795,,,,,,,,Heim im Bergli AG,,,,,,,,,,,,
 7637818796,node,47.0536267,8.2961804,yes,,,,,,,,,,,,,,"Seiteneingang (Parkplatz)
 
