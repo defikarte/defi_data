@@ -606,13 +606,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
-    "operator": "Bernex ",
+    "opening_hours": "24/7",
+    "operator": "Bernex",
     "id": "node/9846997617"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.0720603,
+      6.0720602,
       46.1743975
     ]
   }
@@ -1009,16 +1010,18 @@
   "type": "Feature",
   "id": "node/10814345327",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "À côté de la caisse du parking",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10814345327"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.1392728,
+      6.1392727,
       46.1841535
     ]
   }
@@ -1159,14 +1162,18 @@
   "type": "Feature",
   "id": "node/11476056969",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sapeurs-Pompiers",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11476056969"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.124766,
+      6.1247659,
       46.2721304
     ]
   }
@@ -1601,13 +1608,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12253344802"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.1108481,
-      46.2324352
+      6.1108486,
+      46.2324351
     ]
   }
 },
@@ -1684,13 +1692,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12304859514"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.113749,
-      46.2787025
+      6.1137521,
+      46.2787054
     ]
   }
 },
@@ -1698,17 +1707,19 @@
   "type": "Feature",
   "id": "node/12328454666",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "On a wall",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12328454666"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.1534589,
-      46.253324
+      6.1534595,
+      46.2533236
     ]
   }
 },
@@ -1716,16 +1727,18 @@
   "type": "Feature",
   "id": "node/12328465786",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "On a wall, next to the ticket parking machine",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12328465786"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.1533101,
+      6.1533102,
       46.2544406
     ]
   }
@@ -2079,16 +2092,19 @@
   "type": "Feature",
   "id": "node/13068307402",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "A côté de l'entrée de la salle polyvalente",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13068307402"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.0448591,
-      46.1913103
+      6.0448589,
+      46.1913101
     ]
   }
 },
@@ -2245,13 +2261,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Mairie Bernex",
     "id": "node/13272817701"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.0719397,
+      6.0719398,
       46.1736128
     ]
   }
@@ -2265,14 +2282,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Mairie Bernex",
     "id": "node/13272817702"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.0715457,
-      46.1723181
+      6.0715456,
+      46.1723182
     ]
   }
 },
@@ -2285,14 +2303,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Mairie Bernex",
     "id": "node/13272824101"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.0734242,
-      46.1721389
+      6.0734238,
+      46.1721385
     ]
   }
 },
@@ -2305,6 +2324,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Mairie Bernex",
     "id": "node/13272831001"
   },
@@ -2312,7 +2332,7 @@
     "type": "Point",
     "coordinates": [
       6.0651612,
-      46.1749605
+      46.1749607
     ]
   }
 },
@@ -2325,13 +2345,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Mairie Bernex",
     "id": "node/13272831002"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.0742773,
+      6.0742772,
       46.1782142
     ]
   }
@@ -2480,13 +2501,14 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Bellevue",
     "id": "node/13521737201"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.1407885,
+      6.1407888,
       46.2566035
     ]
   }

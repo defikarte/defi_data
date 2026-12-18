@@ -79233,6 +79233,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/9846997617",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mairie Bernex",
+    "description": "a l’entrée de la mairie",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Bernex",
+    "id": "node/9846997617"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0720602,
+      46.1743975
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9847088867",
   "properties": {
     "defibrillator:location": "sur le mur du batiment scolaire",
@@ -98579,6 +98601,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/10814345327",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "À côté de la caisse du parking",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10814345327"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1392727,
+      46.1841535
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10814365405",
   "properties": {
     "access": "yes",
@@ -113274,6 +113316,26 @@
     "coordinates": [
       7.6070418,
       47.5673647
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11476056969",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sapeurs-Pompiers",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11476056969"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1247659,
+      46.2721304
     ]
   }
 },
@@ -130111,6 +130173,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/12253344802",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "À droite de la porte d'entrée, fixé sur le mur",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12253344802"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1108486,
+      46.2324351
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12255826302",
   "properties": {
     "access": "yes",
@@ -131150,6 +131232,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/12304859514",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sur une borne, juste derrière le conteneur pour le recyclage des piles.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12304859514"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1137521,
+      46.2787054
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12304937701",
   "properties": {
     "access": "yes",
@@ -131667,6 +131769,46 @@
     "coordinates": [
       7.135089,
       47.0838361
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12328454666",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "On a wall",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12328454666"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1534595,
+      46.2533236
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12328465786",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "On a wall, next to the ticket parking machine",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12328465786"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1533102,
+      46.2544406
     ]
   }
 },
@@ -147206,6 +147348,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/13068307402",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "A côté de l'entrée de la salle polyvalente",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13068307402"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0448589,
+      46.1913101
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13070244401",
   "properties": {
     "access": "yes",
@@ -151207,6 +151369,111 @@
 },
 {
   "type": "Feature",
+  "id": "node/13272817701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ancienne école du Signal, à l’entrée du bâtiment",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Mairie Bernex",
+    "id": "node/13272817701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0719398,
+      46.1736128
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13272817702",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Pavillon du foot, à l’entrée des WC",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Mairie Bernex",
+    "id": "node/13272817702"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0715456,
+      46.1723182
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13272824101",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Tennis club, à l’entrée des vestiaires",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Mairie Bernex",
+    "id": "node/13272824101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0734238,
+      46.1721385
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13272831001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole de Robert Hainard, à l’entrée de la salle polyvalente vers les boites aux lettres et à l’entrée côté parking",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Mairie Bernex",
+    "id": "node/13272831001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0651612,
+      46.1749607
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13272831002",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle communale de Luchepelet, à l’entrée des cuisines",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Mairie Bernex",
+    "id": "node/13272831002"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0742772,
+      46.1782142
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13272837301",
   "properties": {
     "access": "yes",
@@ -155132,6 +155399,28 @@
     "coordinates": [
       8.6131879,
       47.2883179
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13521737201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "centre sportif vigne blanche",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Bellevue",
+    "id": "node/13521737201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1407888,
+      46.2566035
     ]
   }
 },
@@ -165733,6 +166022,25 @@
     "coordinates": [
       9.0799105,
       47.4292728
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13998194801",
+  "properties": {
+    "defibrillator:location": "Bubenplatz Bern",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13998194801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5219762,
+      46.8329779
     ]
   }
 },

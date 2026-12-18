@@ -59762,11 +59762,11 @@
   "id": "node/13120736901",
   "properties": {
     "defibrillator:location": "Haupteingang Alterszentrum Riggishof",
-    "description": "Während Öffnungszeiten von 06.00 bis 21.00 Uhr",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "Mo-Su 06:00-21:00",
     "operator": "Alterszentrum Riggishof",
     "phone": "+41318091722",
     "id": "node/13120736901"
@@ -59774,8 +59774,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4776129,
-      46.8142946
+      7.4776125,
+      46.8142947
     ]
   }
 },
@@ -64676,13 +64676,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13998194801"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5219773,
-      46.8329763
+      7.5219762,
+      46.8329779
     ]
   }
 },
