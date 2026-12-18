@@ -15349,7 +15349,6 @@
     "access": "yes",
     "defibrillator:location": "Hôtel de Ville",
     "description": "Mural, à droite de l'entrée",
-    "email": "grandwi82@gmail.com",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -15359,8 +15358,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.3172154,
-      46.6484955
+      6.3172245,
+      46.6484934
     ]
   }
 },

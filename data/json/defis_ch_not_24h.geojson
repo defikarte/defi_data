@@ -74710,25 +74710,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9509027159",
-  "properties": {
-    "defibrillator:location": "sur la facade du bloc sanitaires",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "survey:date": "2022-02-15",
-    "id": "node/9509027159"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.200127,
-      46.2637227
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9510963657",
   "properties": {
     "access": "yes",
@@ -145869,24 +145850,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11521352765",
-  "properties": {
-    "defibrillator:location": "Contre un mur/on a wall",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11521352765"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.247596,
-      46.2339909
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11521718969",
   "properties": {
     "defibrillator:location": "Berufsschule Bülach, im Gang nebenq Sekretariat",
@@ -156150,24 +156113,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11879431353",
-  "properties": {
-    "defibrillator:location": "A l'extérieur, àcôté de la porte d'entrée de l'école",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11879431353"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.0426264,
-      46.1446052
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11883063161",
   "properties": {
     "access": "yes",
@@ -158458,24 +158403,6 @@
     "coordinates": [
       7.3633719,
       46.8808513
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11940245482",
-  "properties": {
-    "defibrillator:location": "A l'extérieur, sous l'avant toit, à côté de la porte d'entrée",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11940245482"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.0034171,
-      46.1546353
     ]
   }
 },
@@ -162877,24 +162804,6 @@
     "coordinates": [
       6.8006892,
       46.6680206
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12096666653",
-  "properties": {
-    "defibrillator:location": "A gauche de la porte d'entrée du bâtiment",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12096666653"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.0076177,
-      46.1447574
     ]
   }
 },
@@ -175037,25 +174946,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12548742102",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Défibrillateur AED",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12548742102"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.2552602,
-      46.2511994
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12548742103",
   "properties": {
     "access": "yes",
@@ -175108,63 +174998,6 @@
     "coordinates": [
       6.2327713,
       46.2464308
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12548746601",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Défibrillateur AED",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12548746601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.2614087,
-      46.2362301
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12548746602",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Défibrillateur AED",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12548746602"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.2647376,
-      46.2345169
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12548747901",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Défibrillateur AED",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12548747901"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.2596561,
-      46.2299578
     ]
   }
 },
@@ -184663,26 +184496,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12942563489",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "On the left of the Camping Reception",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "CardioRea",
-    "id": "node/12942563489"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.1933474,
-      46.2449748
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12946105001",
   "properties": {
     "access": "permissive",
@@ -192676,26 +192489,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13272837301",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Ecole de Lully, à l’entrée de la salle de gym",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Mairie Bernex",
-    "id": "node/13272837301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.0681433,
-      46.1626932
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13273398903",
   "properties": {
     "defibrillator:location": "Turnhalle Quader 2",
@@ -195148,22 +194941,6 @@
     "coordinates": [
       7.5941375,
       47.5529008
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13372718820",
-  "properties": {
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13372718820"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      5.9980815,
-      46.1784307
     ]
   }
 },

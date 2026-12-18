@@ -72392,6 +72392,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/9509027159",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "sur la facade du bloc sanitaires",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "survey:date": "2022-02-15",
+    "id": "node/9509027159"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.200127,
+      46.2637227
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9510633327",
   "properties": {
     "access": "yes",
@@ -114517,6 +114538,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/11521352765",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Contre un mur/on a wall",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11521352765"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2475944,
+      46.233988
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11522054775",
   "properties": {
     "access": "yes",
@@ -120533,6 +120574,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/11879431353",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "A l'extérieur, à côté de la porte d'entrée de l'école",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11879431353"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0426266,
+      46.1446056
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11881314868",
   "properties": {
     "access": "yes",
@@ -122861,6 +122922,27 @@
     "coordinates": [
       9.0922114,
       47.36623
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11940245482",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle Communale",
+    "description": "A l'extérieur, sous l'avant toit, à côté de la porte d'entrée",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11940245482"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0034171,
+      46.1546352
     ]
   }
 },
@@ -126541,6 +126623,26 @@
     "coordinates": [
       6.9710978,
       47.0069511
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12096666653",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "A gauche de la porte d'entrée du bâtiment",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12096666653"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0076178,
+      46.1447573
     ]
   }
 },
@@ -137316,6 +137418,86 @@
 },
 {
   "type": "Feature",
+  "id": "node/12548742102",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Défibrillateur AED",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12548742102"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2552601,
+      46.251199
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12548746601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Défibrillateur AED",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12548746601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2614087,
+      46.2362301
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12548746602",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Défibrillateur AED",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12548746602"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2647377,
+      46.2345168
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12548747901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Défibrillateur AED",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12548747901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.2596536,
+      46.2299581
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12549380901",
   "properties": {
     "access": "yes",
@@ -144392,6 +144574,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/12942563489",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "On the left of the Camping Reception",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "CardioRea",
+    "id": "node/12942563489"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.1933494,
+      46.2449742
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12946896277",
   "properties": {
     "access": "yes",
@@ -150867,6 +151070,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/13272837301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole de Lully, à l’entrée de la salle de gym",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Mairie Bernex",
+    "id": "node/13272837301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.0681432,
+      46.1626932
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13277286001",
   "properties": {
     "access": "yes",
@@ -152586,6 +152810,26 @@
     "coordinates": [
       7.5387873,
       46.7890401
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13372718820",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Point de récupération",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13372718820"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      5.9980815,
+      46.1784307
     ]
   }
 },
@@ -174380,7 +174624,6 @@
     "access": "yes",
     "defibrillator:location": "Hôtel de Ville",
     "description": "Mural, à droite de l'entrée",
-    "email": "grandwi82@gmail.com",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -174390,8 +174633,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.3172154,
-      46.6484955
+      6.3172245,
+      46.6484934
     ]
   }
 },
