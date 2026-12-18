@@ -453,5 +453,44 @@
       }
     ],
     "detected_at": "2026-12-18T10:48:35.931420+00:00"
+  },
+  {
+    "key": "node/13120736901",
+    "name": "Alterszentrum Riggishof",
+    "has_name": false,
+    "detail": "Haupteingang Alterszentrum Riggishof",
+    "address": null,
+    "lon": 7.4776125,
+    "lat": 46.8142947,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Mo-Su 06:00-21:00"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Während Öffnungszeiten von 06.00 bis 21.00 Uhr",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-18T23:50:39.746873+00:00"
+  },
+  {
+    "key": "node/13998194801",
+    "name": "Bubenplatz Bern",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.5219762,
+    "lat": 46.8329779,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-18T23:50:39.746873+00:00"
   }
 ]
