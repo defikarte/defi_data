@@ -9650,16 +9650,18 @@
   "id": "node/12093811189",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Grande salle de Rougemont",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12093811189"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.212691,
-      46.4888978
+      7.2126907,
+      46.4888974
     ]
   }
 },

@@ -5566,6 +5566,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "name": "Defi Gemeindehaus DLZ Glyssibach",
+    "opening_hours": "24/7",
     "operator": "Einwohnergemeinde Brienz",
     "phone": "+41 33 952 22 40",
     "id": "node/6564810249"
@@ -5573,8 +5574,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0456153,
-      46.7528895
+      8.0456159,
+      46.7528897
     ]
   }
 },
@@ -9327,6 +9328,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Elsigenalpbahnen AG",
     "phone": "+41 33 671 33 33",
     "id": "node/6633502925"
@@ -9334,8 +9336,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6064561,
-      46.5291613
+      7.6064551,
+      46.5291588
     ]
   }
 },
@@ -22798,6 +22800,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Bibliothek",
     "phone": "+41 336553312",
     "id": "node/6689510927"
@@ -22805,8 +22808,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6761391,
-      46.6919655
+      7.6761389,
+      46.6919657
     ]
   }
 },
@@ -36551,6 +36554,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Bergbahnen Adelboden AG",
     "phone": "+41 33 673 70 99",
     "id": "node/9375340017"
@@ -36558,8 +36562,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5605206,
-      46.4877453
+      7.5605209,
+      46.4877451
     ]
   }
 },
@@ -49480,10 +49484,12 @@
   "id": "node/11466731076",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Station Gondelbahn",
     "description": "immer zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Bergbahnen Adelboden AG",
     "phone": "+41 33 673 70 99",
     "id": "node/11466731076"
@@ -49491,8 +49497,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5328164,
-      46.4687472
+      7.5328177,
+      46.4687463
     ]
   }
 },
@@ -61315,6 +61321,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Golfclub Interlaken-Unterseen",
     "phone": "+41 33 823 60 16",
     "id": "node/13408444401"
@@ -61323,7 +61330,7 @@
     "type": "Point",
     "coordinates": [
       7.8198127,
-      46.6779958
+      46.6779962
     ]
   }
 },
@@ -61337,6 +61344,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Golfclub Interlaken-Unterseen",
     "phone": "+41 33 823 60 16",
     "id": "node/13408451701"
@@ -61344,8 +61352,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.8284208,
-      46.675554
+      7.8284213,
+      46.6755532
     ]
   }
 },
@@ -64494,13 +64502,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13983791106"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0618869,
-      46.7485845
+      8.0618868,
+      46.7485844
     ]
   }
 },
@@ -65069,17 +65078,19 @@
   "type": "Feature",
   "id": "node/14096362001",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Brienz",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/14096362001"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.03657,
+      8.0365701,
       46.754709
     ]
   }

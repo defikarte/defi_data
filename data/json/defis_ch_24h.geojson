@@ -6361,6 +6361,33 @@
 },
 {
   "type": "Feature",
+  "id": "node/6564810249",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Brienz",
+    "addr:housenumber": "204",
+    "addr:postcode": "3855",
+    "addr:street": "Hauptstrasse",
+    "defibrillator:location": "An Westfassade gegenüber Veloständer",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "name": "Defi Gemeindehaus DLZ Glyssibach",
+    "opening_hours": "24/7",
+    "operator": "Einwohnergemeinde Brienz",
+    "phone": "+41 33 952 22 40",
+    "id": "node/6564810249"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0456159,
+      46.7528897
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/6565664984",
   "properties": {
     "access": "yes",
@@ -8320,6 +8347,28 @@
     "coordinates": [
       7.674714,
       46.4960685
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/6633502925",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "An der Talstation der Luftseilbahn, neben der E-Tankstelle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Elsigenalpbahnen AG",
+    "phone": "+41 33 671 33 33",
+    "id": "node/6633502925"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6064551,
+      46.5291588
     ]
   }
 },
@@ -15290,6 +15339,28 @@
     "coordinates": [
       7.6397864,
       46.699004
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/6689510927",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Parterre vor Eingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Bibliothek",
+    "phone": "+41 336553312",
+    "id": "node/6689510927"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6761389,
+      46.6919657
     ]
   }
 },
@@ -70406,6 +70477,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/9375340017",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Talstation Bergbahnen links neben der Kasse",
+    "description": "immer zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Bergbahnen Adelboden AG",
+    "phone": "+41 33 673 70 99",
+    "id": "node/9375340017"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5605209,
+      46.4877451
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9375364317",
   "properties": {
     "access": "yes",
@@ -113092,6 +113186,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/11466731076",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Station Gondelbahn",
+    "description": "immer zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Bergbahnen Adelboden AG",
+    "phone": "+41 33 673 70 99",
+    "id": "node/11466731076"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5328177,
+      46.4687463
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11473296669",
   "properties": {
     "access": "yes",
@@ -126580,6 +126697,26 @@
     "coordinates": [
       8.5841735,
       47.317523
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12093811189",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Grande salle de Rougemont",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12093811189"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2126907,
+      46.4888974
     ]
   }
 },
@@ -153641,6 +153778,52 @@
 },
 {
   "type": "Feature",
+  "id": "node/13408444401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Seestrasse 117c",
+    "description": "im Starthaus offen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Golfclub Interlaken-Unterseen",
+    "phone": "+41 33 823 60 16",
+    "id": "node/13408444401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8198127,
+      46.6779962
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13408451701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Werkhof Golfclub Interlaken-Unterseen",
+    "description": "Aussen am Gebäude",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Golfclub Interlaken-Unterseen",
+    "phone": "+41 33 823 60 16",
+    "id": "node/13408451701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8284213,
+      46.6755532
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13409429901",
   "properties": {
     "access": "yes",
@@ -165004,6 +165187,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/13983791106",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Westseite Rampe Spedition",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13983791106"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0618868,
+      46.7485844
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13985022602",
   "properties": {
     "access": "yes",
@@ -166598,6 +166801,27 @@
     "coordinates": [
       6.2656171,
       46.3925144
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14096362001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Brienz",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14096362001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0365701,
+      46.754709
     ]
   }
 },

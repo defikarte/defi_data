@@ -6592,32 +6592,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6564810249",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Brienz",
-    "addr:housenumber": "204",
-    "addr:postcode": "3855",
-    "addr:street": "Hauptstrasse",
-    "defibrillator:location": "An Westfassade gegenüber Veloständer",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "name": "Defi Gemeindehaus DLZ Glyssibach",
-    "operator": "Einwohnergemeinde Brienz",
-    "phone": "+41 33 952 22 40",
-    "id": "node/6564810249"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.0456153,
-      46.7528895
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6564818092",
   "properties": {
     "access": "customers",
@@ -8641,27 +8615,6 @@
     "coordinates": [
       7.6714395,
       46.4946043
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6633502925",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "An der Talstation der Luftseilbahn, neben der E-Tankstelle",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Elsigenalpbahnen AG",
-    "phone": "+41 33 671 33 33",
-    "id": "node/6633502925"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6064561,
-      46.5291613
     ]
   }
 },
@@ -15413,27 +15366,6 @@
     "coordinates": [
       7.68214,
       46.6855237
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6689510927",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Parterre vor Eingang",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Bibliothek",
-    "phone": "+41 336553312",
-    "id": "node/6689510927"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6761391,
-      46.6919655
     ]
   }
 },
@@ -70736,28 +70668,6 @@
     "coordinates": [
       7.4213589,
       46.930166
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9375340017",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Talstation Bergbahnen links neben der Kasse",
-    "description": "immer zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Bergbahnen Adelboden AG",
-    "phone": "+41 33 673 70 99",
-    "id": "node/9375340017"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5605206,
-      46.4877453
     ]
   }
 },
@@ -145079,27 +144989,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11466731076",
-  "properties": {
-    "access": "yes",
-    "description": "immer zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Bergbahnen Adelboden AG",
-    "phone": "+41 33 673 70 99",
-    "id": "node/11466731076"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5328164,
-      46.4687472
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11476056969",
   "properties": {
     "emergency": "defibrillator",
@@ -162744,24 +162633,6 @@
     "coordinates": [
       9.7727508,
       46.4326212
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12093811189",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12093811189"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.212691,
-      46.4888978
     ]
   }
 },
@@ -195636,50 +195507,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13408444401",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Seestrasse 117c",
-    "description": "im Starthaus offen",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Golfclub Interlaken-Unterseen",
-    "phone": "+41 33 823 60 16",
-    "id": "node/13408444401"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.8198127,
-      46.6779958
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13408451701",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Werkhof Golfclub Interlaken-Unterseen",
-    "description": "Aussen am Gebäude",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Golfclub Interlaken-Unterseen",
-    "phone": "+41 33 823 60 16",
-    "id": "node/13408451701"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.8284208,
-      46.675554
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13408518802",
   "properties": {
     "access": "customers",
@@ -208602,25 +208429,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13983791106",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Westseite Rampe Spedition",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/13983791106"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.0618869,
-      46.7485845
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13984837201",
   "properties": {
     "access": "permissive",
@@ -210753,25 +210561,6 @@
     "coordinates": [
       7.8704073,
       46.6778589
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14096362001",
-  "properties": {
-    "defibrillator:location": "Brienz",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "id": "node/14096362001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.03657,
-      46.754709
     ]
   }
 },
