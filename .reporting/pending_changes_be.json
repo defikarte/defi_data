@@ -290,5 +290,168 @@
       }
     ],
     "detected_at": "2026-12-17T23:49:22.887660+00:00"
+  },
+  {
+    "key": "node/11466731076",
+    "name": "Bergbahnen Adelboden AG",
+    "has_name": false,
+    "detail": "Station Gondelbahn",
+    "address": null,
+    "lon": 7.5328177,
+    "lat": 46.4687463,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": null,
+        "new": "Station Gondelbahn"
+      }
+    ],
+    "detected_at": "2026-12-18T10:48:35.931420+00:00"
+  },
+  {
+    "key": "node/13408444401",
+    "name": "Golfclub Interlaken-Unterseen",
+    "has_name": false,
+    "detail": "Seestrasse 117c",
+    "address": null,
+    "lon": 7.8198127,
+    "lat": 46.6779962,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-18T10:48:35.931420+00:00"
+  },
+  {
+    "key": "node/13408451701",
+    "name": "Golfclub Interlaken-Unterseen",
+    "has_name": false,
+    "detail": "Werkhof Golfclub Interlaken-Unterseen",
+    "address": null,
+    "lon": 7.8284213,
+    "lat": 46.6755532,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-18T10:48:35.931420+00:00"
+  },
+  {
+    "key": "node/13983791106",
+    "name": "Westseite Rampe Spedition",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 8.0618868,
+    "lat": 46.7485844,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-18T10:48:35.931420+00:00"
+  },
+  {
+    "key": "node/14096362001",
+    "name": "Brienz",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 8.0365701,
+    "lat": 46.754709,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-18T10:48:35.931420+00:00"
+  },
+  {
+    "key": "node/6564810249",
+    "name": "Defi Gemeindehaus DLZ Glyssibach",
+    "has_name": true,
+    "detail": "An Westfassade gegenüber Veloständer",
+    "address": "Hauptstrasse 204, 3855 Brienz",
+    "lon": 8.0456159,
+    "lat": 46.7528897,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-18T10:48:35.931420+00:00"
+  },
+  {
+    "key": "node/6633502925",
+    "name": "Elsigenalpbahnen AG",
+    "has_name": false,
+    "detail": "An der Talstation der Luftseilbahn, neben der E-Tankstelle",
+    "address": null,
+    "lon": 7.6064551,
+    "lat": 46.5291588,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-18T10:48:35.931420+00:00"
+  },
+  {
+    "key": "node/6689510927",
+    "name": "Bibliothek",
+    "has_name": false,
+    "detail": "Parterre vor Eingang",
+    "address": null,
+    "lon": 7.6761389,
+    "lat": 46.6919657,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-18T10:48:35.931420+00:00"
+  },
+  {
+    "key": "node/9375340017",
+    "name": "Bergbahnen Adelboden AG",
+    "has_name": false,
+    "detail": "Talstation Bergbahnen links neben der Kasse",
+    "address": null,
+    "lon": 7.5605209,
+    "lat": 46.4877451,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-18T10:48:35.931420+00:00"
   }
 ]
