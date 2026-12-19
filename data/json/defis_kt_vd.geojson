@@ -1094,6 +1094,7 @@
   "id": "node/6984969085",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-19",
     "defibrillator:location": "Dans l'escalier principal",
     "description": "Pendant les heures d'ouverture",
     "emergency": "defibrillator",

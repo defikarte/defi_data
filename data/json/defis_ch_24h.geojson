@@ -41212,6 +41212,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/8401892992",
+  "properties": {
+    "access": "yes",
+    "covered": "yes",
+    "defibrillator:location": "Maison Communale",
+    "description": "à l'extérieur, à gauche de l'entrée , sous le débord du 1er",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "support": "pole",
+    "id": "node/8401892992"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0136976,
+      46.8667858
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8410716123",
   "properties": {
     "access": "yes",
@@ -74807,6 +74830,48 @@
 },
 {
   "type": "Feature",
+  "id": "node/9605269617",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindeverwaltung Wahlen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Wahlen",
+    "id": "node/9605269617"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5155577,
+      47.4015418
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9605275217",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Turnhalle Wahlen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "TSV Wahlen",
+    "id": "node/9605275217"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5148851,
+      47.3993907
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9611255917",
   "properties": {
     "defibrillator:location": "Schulhaus Trabet",
@@ -99750,6 +99815,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/10840209917",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "vor Eingang Apotheke",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/10840209917"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6106023,
+      47.4893091
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10841271005",
   "properties": {
     "defibrillator:location": "Rohräcker 414",
@@ -106726,6 +106812,30 @@
     "coordinates": [
       8.9946689,
       47.2238377
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11185687837",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque Raiffeisen Route de Fribourg 4 - 1782 Belfaux",
+    "description": "Zone 24h. - à droite après la porte coulissante qui s'ouvre 24h/24h au moyen du bouton poussoir noir à gauche.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Banque Raiffeisen Sarine-Ouest - Route de Fribourg 4 - 1782 Belfaux",
+    "phone": "+41 26 476 62 00",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11185687837"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1086103,
+      46.8207116
     ]
   }
 },
@@ -118172,6 +118282,30 @@
 },
 {
   "type": "Feature",
+  "id": "node/11743364369",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Klubhaus FC Bellach",
+    "description": "öffentlich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Bellach",
+    "phone": "+41 32 617 36 09",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11743364369"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4894679,
+      47.210721
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11744856769",
   "properties": {
     "access": "yes",
@@ -120985,6 +121119,30 @@
     "coordinates": [
       8.4599325,
       47.4777551
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11883826669",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Haus Bipschal 1 im Bogendurchgang",
+    "description": "Immer erreichbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeindeverwaltung Ligerz",
+    "phone": "+41 32 315 11 71",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11883826669"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1453485,
+      47.0880659
     ]
   }
 },
@@ -129525,6 +129683,49 @@
 },
 {
   "type": "Feature",
+  "id": "node/12202299758",
+  "properties": {
+    "access": "yes",
+    "check_date": "2024-09-26",
+    "defibrillator:location": "Dans le mur de la place du village",
+    "defibrillator:location:fr": "Dans le mur de la place du village",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12202299758"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0361046,
+      47.0525788
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12202320344",
+  "properties": {
+    "access": "yes",
+    "check_date": "2024-09-26",
+    "defibrillator:location": "Contre la cabane à container",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12202320344"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0340415,
+      47.0506942
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12202408755",
   "properties": {
     "access": "yes",
@@ -131735,6 +131936,32 @@
     "coordinates": [
       7.4907339,
       47.4384328
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12320323602",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Souboz",
+    "addr:housenumber": "23",
+    "addr:postcode": "2748",
+    "addr:street": "Derrière les Hôtas",
+    "defibrillator:location": "Marc Schmit",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "administration communale Souboz",
+    "phone": "+41 324812403",
+    "id": "node/12320323602"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2438848,
+      47.2743229
     ]
   }
 },
@@ -140257,6 +140484,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/12670615038",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "À l'extérieur à gauche de l'entrée",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12670615038"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0050053,
+      46.872408
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12673297601",
   "properties": {
     "access": "yes",
@@ -148529,6 +148776,74 @@
     "coordinates": [
       7.8391624,
       47.4472952
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13112553601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sportanlage Gigersloch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Dornach",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/13112553601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6153976,
+      47.4748457
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13112557102",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Feuerwehrmagazin Dornach",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Dornach",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/13112557102"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6168513,
+      47.4770647
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13112559702",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bahnhof Dornach",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "image": "https://back.openaedmap.org/api/v1/photos/view/nutBQe8pzI8E6GxigkdPdg.webp",
+    "image:license": "CC0",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Dornach",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/13112559702"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6106393,
+      47.4892784
     ]
   }
 },
@@ -166678,6 +166993,26 @@
     "coordinates": [
       9.649396,
       46.4679666
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14041608601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Réception du camping de la Tène, sur le côté extérieur du bâtiment.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14041608601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.019746,
+      47.0053057
     ]
   }
 },

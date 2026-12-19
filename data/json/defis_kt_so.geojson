@@ -5104,6 +5104,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/10840209917"
   },
   "geometry": {
@@ -7188,6 +7189,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Bellach",
     "phone": "+41 32 617 36 09",
     "source": "local_knowledge, defikarte.ch",
@@ -9470,11 +9472,12 @@
   "type": "Feature",
   "id": "node/13112553601",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Sportanlage Gigersloch",
-    "description": "Zugang jederzeit gewährleistet",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Dornach",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/13112553601"
@@ -9515,10 +9518,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Feuerwehrmagazin Dornach",
-    "description": "Zugang jederzeit gewährleistet",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Dornach",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/13112557102"
@@ -9559,12 +9562,12 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Bahnhof Dornach",
-    "description": "Zugang jederzeit gewährleistet",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "image": "https://back.openaedmap.org/api/v1/photos/view/nutBQe8pzI8E6GxigkdPdg.webp",
     "image:license": "CC0",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Dornach",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/13112559702"

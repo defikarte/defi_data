@@ -1558,12 +1558,13 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12202299758"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0361047,
+      7.0361046,
       47.0525788
     ]
   }
@@ -1578,13 +1579,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12202320344"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0340414,
-      47.0506944
+      7.0340415,
+      47.0506942
     ]
   }
 },
@@ -2503,17 +2505,19 @@
   "type": "Feature",
   "id": "node/14041608601",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Réception du camping de la Tène, sur le côté extérieur du bâtiment.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14041608601"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0197467,
-      47.0053061
+      7.019746,
+      47.0053057
     ]
   }
 },

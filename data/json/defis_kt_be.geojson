@@ -51845,6 +51845,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeindeverwaltung Ligerz",
     "phone": "+41 32 315 11 71",
     "source": "local_knowledge, defikarte.ch",
@@ -51853,8 +51854,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.145349,
-      47.0880655
+      7.1453485,
+      47.0880659
     ]
   }
 },
@@ -54939,9 +54940,11 @@
     "addr:housenumber": "23",
     "addr:postcode": "2748",
     "addr:street": "Derrière les Hôtas",
+    "defibrillator:location": "Marc Schmit",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "administration communale Souboz",
     "phone": "+41 324812403",
     "id": "node/12320323602"
@@ -54949,8 +54952,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.243884,
-      47.274321
+      7.2438848,
+      47.2743229
     ]
   }
 },

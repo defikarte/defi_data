@@ -2504,18 +2504,18 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Gemeindeverwaltung Wahlen",
-    "description": "24/7 verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Wahlen",
     "id": "node/9605269617"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5155575,
-      47.4015414
+      7.5155577,
+      47.4015418
     ]
   }
 },
@@ -2525,18 +2525,18 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Turnhalle Wahlen",
-    "description": "24/7 verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "TSV Wahlen",
     "id": "node/9605275217"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5148853,
-      47.3993906
+      7.5148851,
+      47.3993907
     ]
   }
 },
