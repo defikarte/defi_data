@@ -526,5 +526,44 @@
       }
     ],
     "detected_at": "2026-12-19T13:49:54.919481+00:00"
+  },
+  {
+    "key": "node/11883826669",
+    "name": "Gemeindeverwaltung Ligerz",
+    "has_name": false,
+    "detail": "Haus Bipschal 1 im Bogendurchgang",
+    "address": null,
+    "lon": 7.1453485,
+    "lat": 47.0880659,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-19T17:50:41.997979+00:00"
+  },
+  {
+    "key": "node/12320323602",
+    "name": "administration communale Souboz",
+    "has_name": false,
+    "detail": "Marc Schmit",
+    "address": "Derrière les Hôtas 23, 2748 Souboz",
+    "lon": 7.2438848,
+    "lat": 47.2743229,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": null,
+        "new": "Marc Schmit"
+      }
+    ],
+    "detected_at": "2026-12-19T17:50:41.997979+00:00"
   }
 ]
