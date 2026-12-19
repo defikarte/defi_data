@@ -13837,12 +13837,13 @@
   "type": "Feature",
   "id": "node/12214981101",
   "properties": {
-    "defibrillator:location": "Rechts an der Wand",
-    "description": "Während Öffnungszeiten verfügbar ",
+    "defibrillator:location": "Carglass bei einfahrt rechts an der Wand",
+    "description": "Während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Sa 08:00- 18:00",
+    "level": "0",
+    "opening_hours": "Mo-Sa 08:00- 17:00",
     "id": "node/12214981101"
   },
   "geometry": {
