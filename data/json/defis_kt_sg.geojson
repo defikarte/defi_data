@@ -8435,6 +8435,7 @@
   "id": "node/8733870883",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-19",
     "defibrillator:location": "In der Amavita Apotheke",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
