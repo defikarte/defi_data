@@ -7051,7 +7051,6 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
-    "opening_hours": "Mo-Fr 07:30-17:00",
     "operator": "Lenzerheide Bergbahnen AG",
     "id": "node/9919862167"
   },
@@ -17911,6 +17910,27 @@
     "coordinates": [
       9.5047876,
       46.8533166
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503880801",
+  "properties": {
+    "defibrillator:location": "Neben Eingang Kasse Rothorn",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Lenzerheide Bergbahnen AG",
+    "id": "node/14503880801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.5561826,
+      46.7401698
     ]
   }
 }

@@ -7554,6 +7554,60 @@
       45.9518658
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14503812201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Laiterie des Haudères",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "id": "node/14503812201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5086569,
+      46.0828797
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503816401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Poste d’Arolla et office du tourisme",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "id": "node/14503816401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4813101,
+      46.0257893
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503821301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Raiffeisen Evolène",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "id": "node/14503821301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4940527,
+      46.1134076
+    ]
+  }
 }
 ]
 }

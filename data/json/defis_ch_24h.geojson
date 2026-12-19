@@ -791,9 +791,10 @@
   "type": "Feature",
   "id": "node/3166746986",
   "properties": {
-    "defibrillator:location": "Velounterstand gegenüber Auholzsaal Sulgen",
+    "defibrillator:location": "Doppelter Eintrag, Bitte löschen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Gemeinde Sulgen",
     "id": "node/3166746986"
@@ -175738,6 +175739,27 @@
     "coordinates": [
       7.6188167,
       46.949218
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503880801",
+  "properties": {
+    "defibrillator:location": "Neben Eingang Kasse Rothorn",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Lenzerheide Bergbahnen AG",
+    "id": "node/14503880801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.5561826,
+      46.7401698
     ]
   }
 }

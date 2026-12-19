@@ -107,9 +107,10 @@
   "type": "Feature",
   "id": "node/3166746986",
   "properties": {
-    "defibrillator:location": "Velounterstand gegenüber Auholzsaal Sulgen",
+    "defibrillator:location": "Doppelter Eintrag, Bitte löschen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Gemeinde Sulgen",
     "id": "node/3166746986"

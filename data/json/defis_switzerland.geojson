@@ -1317,9 +1317,10 @@
   "type": "Feature",
   "id": "node/3166746986",
   "properties": {
-    "defibrillator:location": "Velounterstand gegenüber Auholzsaal Sulgen",
+    "defibrillator:location": "Doppelter Eintrag, Bitte löschen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Gemeinde Sulgen",
     "id": "node/3166746986"
@@ -170728,7 +170729,6 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
-    "opening_hours": "Mo-Fr 07:30-17:00",
     "operator": "Lenzerheide Bergbahnen AG",
     "id": "node/9919862167"
   },
@@ -401969,6 +401969,81 @@
     "coordinates": [
       8.4891117,
       47.1894714
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503812201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Laiterie des Haudères",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "id": "node/14503812201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5086569,
+      46.0828797
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503816401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Poste d’Arolla et office du tourisme",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "id": "node/14503816401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4813101,
+      46.0257893
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503821301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Raiffeisen Evolène",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "id": "node/14503821301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4940527,
+      46.1134076
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503880801",
+  "properties": {
+    "defibrillator:location": "Neben Eingang Kasse Rothorn",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Lenzerheide Bergbahnen AG",
+    "id": "node/14503880801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.5561826,
+      46.7401698
     ]
   }
 }
