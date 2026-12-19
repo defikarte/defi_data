@@ -6737,7 +6737,7 @@
   "id": "node/8038988146",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Beim Spar Markt",
+    "defibrillator:location": "Beim Volg",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
