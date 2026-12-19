@@ -4,7 +4,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:country,addr:housenumber,addr:post
 4171975608,node,47.266444,7.541752,yes,,,,,,,,,,,,,,,,,defibrillator,144,,node/4171975608,,,,,0,,,,24/7,Seilpark Balmberg,,,+41 32 637 14 14,,,https://seilpark-balmberg.ch,
 4745088306,node,47.181591,7.5565291,yes,,,,,,,,,,,,Verwaltungsgebäude Einwohnergemeinde,,,,,defibrillator,144,,node/4745088306,,,no,,,,,,24/7,Einwohnergemeinde,,,+41 32 671 12 12,,,,
 5522790039,node,47.1981005,7.523567,,,,,,,,,,,,,"Draussen, an der Wand neben dem Aufenthaltsraum. Ist beleuchtet.",,,,,defibrillator,144,,node/5522790039,,,no,,,,,,,,,,,,,,
-6020113648,node,47.4764153,7.4902585,,,,,,,,,,,,,,,,,,defibrillator,144,,node/6020113648,,,,,,,,,,,,,,,,,
+6020113648,node,47.4764153,7.4902584,yes,,,,,,,,,,,,Polizeiposten,Aussenfassade,,,,defibrillator,144,,node/6020113648,,,no,,,,,,24/7,,,,,,,,
 6228897704,node,47.3326356,7.8438272,,Hägendorf,,11,4614,Bachstrasse,library,,bibliothek@haegendorf.ch,+41 78 926 25 48,http://www.haegendorf.ch/de/vereinekultur/bibliothek/,,Gangbereich vor Küchennische,während Öffnungszeiten verfügbar,,,,defibrillator,144,,node/6228897704,,,yes,,,,,Gemeindebibliothek,,Gemeinde Hägendorf;Einwohnergemeinde Hägendorf,public,,+41 62 209 17 12,,,,
 6532311690,node,47.1962282,7.6098072,permissive,,,,,,,,,,,,Beim Empfang VSL Schweiz,,,,,defibrillator,144,,node/6532311690,,,,,,,,,Mo-Fr 07:30-17:00,VSL Schweiz AG,,,+41 58 456 30 40,,,,
 6532311693,node,47.2116098,7.6213811,permissive,Deitingen,,10,4543,Schulhausstrasse,,,,,,,"In der Zweienhalle, Im Eingangsbereich",,,,,defibrillator,144,,node/6532311693,,,yes,,,,,,,Einwohnergemeinde Deitingen,,,+41 76 570 1579,,,,
@@ -16,7 +16,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:country,addr:housenumber,addr:post
 6715019540,node,47.3512779,7.9102246,yes,,,,,,,2025-03-19,,,,,Auf der linken Seite des Eingangs,,,,,defibrillator,144,,node/6715019540,,,,,0,,,,24/7,,,,,,,http://defibrillator.ch/,yes
 6721750676,node,47.1796061,7.658962,yes,,,,,,,2026-11-18,,,,,Left side of the main door. Visible from the main road here.,,,,,defibrillator,144,,node/6721750676,,,no,,,,,,24/7,Gemeinde Aeschi,,,+41 62 9557080,,,,yes
 7281021204,node,47.3515682,7.9073316,yes,,,,,,,2026-11-18,,,,,Martin-Disteli-Unterführung Bahnhof Olten,In Unterführung,,,,defibrillator,144,,node/7281021204,,,yes,,-1,,,,24/7,,,,,,,,yes
-7533067856,node,47.4660265,7.4662965,,,,,,,,,,,,,,,,,,defibrillator,144,,node/7533067856,,,,,,,,,,,,,,,,,
+7533067856,node,47.4660265,7.4662964,yes,,,,,,,,,,,,Pfarrhaus,An Aussenfassade,,,,defibrillator,144,,node/7533067856,,,no,,,,,,24/7,,,,,,,,
 7554709700,node,47.2342759,7.6145503,private,,,,,,,,,,,,,,,,,defibrillator,144,,node/7554709700,,,,,,,,,"Mo-Tu 06:45-11:45, 12:45-17:00;Fr 06:45-11:45, 12:45-16:30;PH off",,,,,,,,
 7603591726,node,47.1791285,7.5606356,yes,,,,,,,,,,,,Haupteingang,,,,,defibrillator,144,,node/7603591726,,,no,,,,,,24/7,Einwohnergemeinde Biberist,,,+41 32 671 12 12,,,,
 7633181489,node,47.4764112,7.4903098,,,,,,,,,,,,,,,,,,defibrillator,144,,node/7633181489,,,,,,,,,,,,,,,,,

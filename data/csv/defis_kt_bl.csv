@@ -295,7 +295,7 @@ Sichtbar von der Strasse aus.",,defibrillator,144,,node/9075763717,no,,,,24/7,Ge
 11770815570,node,47.4509067,7.7630022,yes,,,,,,,,Aussenfassade Wohnhaus,,,,defibrillator,144,,node/11770815570,no,0,,,24/7,Gemeinde,,,,,,,
 11804288669,node,47.4630675,7.8143477,yes,,,,,,,,Raiffeisenbank Liestal-Oberbaselbiet,,,,defibrillator,144,,node/11804288669,no,0,,,24/7,Raiffeisenbank Liestal-Oberbaselbiet,+41 61 926 65 65,,,"local_knowledge, defikarte.ch",,,
 11804291069,node,47.4655916,7.8530896,yes,,,,,,,,Raiffeisenbank Liestal-Oberbaselbiet,,,,defibrillator,144,,node/11804291069,yes,0,,,24/7,Raiffeisenbank Liestal-Oberbaselbiet,+41 61 926 65 65,,,"local_knowledge, defikarte.ch",,,
-11818235590,node,47.4574731,7.4397873,,,,,,,,,,,,,defibrillator,144,,node/11818235590,,,,,,,,,,,,,
+11818235590,node,47.4574731,7.4397873,yes,,,,,,,,Gemeindehaus,,,,defibrillator,144,,node/11818235590,no,,,,24/7,,,,,,,,
 11828241169,node,47.4477135,7.5624883,yes,,,,,,,,Im Schaukasten beim oberen Dorfbrunnen,,jederzeit zugänglich,,defibrillator,144,,node/11828241169,no,,,,24/7,Gemeinde Nenzlingen,+41 61 741 19 08,,,"local_knowledge, defikarte.ch",,,
 11828546569,node,47.5392297,7.619521,,,,,,,,,"Departement für Sport, Bewegung und Gesundheit, Empfangsbereich im EG",,In Kasten links neben Empfangsschalter im Erdgeschoss,,defibrillator,144,,node/11828546569,yes,0,,,Mo - Fr 07:00 - 18:00,,,,,"local_knowledge, defikarte.ch",,,
 11866727370,node,47.5283135,7.6392904,yes,,,,,,,,Schulhaus Hinterzweien,,vor der Turnhalle,,defibrillator,144,,node/11866727370,no,0,,,24/7,Schulhaus Hinterzweien,,,,,,,

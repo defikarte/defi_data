@@ -576,7 +576,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:country,addr:housenumber,addr:plac
 9410574317,node,47.4108271,9.3445272,,,,,,,,,,,Debrunner Acifer AG,,,Bei Öffnungszeiten,,,defibrillator,144,node/9410574317,,,yes,,,,,,,,Mo-Th 07:00-17:30; Fr 07:00-16:00,Firma,,,+41791764991,,,,,,
 9417905249,node,47.2915559,9.091216,,,,,,,,,,,"an der westlichen Wand in der Mitte der Fertigungshalle, bei Treppenhaus mitte",,,,,,defibrillator,144,node/9417905249,,,yes,,,,,,,,Mo-Fr 06:00-18:00,Peter Güttinger Leiter AS,,,+41 71 987 69 63,,,,,,
 9432116219,node,47.4431155,9.2562218,yes,,,,,,,,,,Mehrzweckgebäude Arnegg Eingang,,,,,,defibrillator,144,node/9432116219,,,no,,,,,,,,24/7,Stadt Gossau,,,,,,,,,
-9436841716,node,47.2896812,9.0888815,,,,,,,,,,,Büro Werkstatt,,,,,,defibrillator,144,node/9436841716,,,yes,,,,,,,,"Mo-Fr 07:00-11:50, 13:00-16:45",Pozzi AG,,,+41 71 987 30 40,,,,,,
+9436841716,node,47.2896812,9.0888815,,,,,,,,,,,Büro Werkstatt,,,Der Defi wurde dauerhaft entfernt!,,Guido.Odermatt@grobkies.ch,defibrillator,144,node/9436841716,,,yes,,,,,,,,"Mo-Fr 07:00-11:50, 13:00-16:45",,,,+41 71 987 30 40,,,,,,
 9437164340,node,47.3831344,9.2176621,,,,,,,,,,,Sozialgebäude,,,,,,defibrillator,144,node/9437164340,,,yes,,,,,,,während Öffnungszeiten verfügbar,"Mo-Fr 07:00-11:50, 13:00-16:45",Grob Kies AG,,,+41 71 372 80 20,,,,,,
 9437222237,node,47.0146368,9.5068055,,,,,,,,,,,Einfahrt/Anmeldung,,,,,,defibrillator,144,node/9437222237,,,yes,,,,,,,,Mo-Fr 07:00-17:00,Alois Wildhaber,,,+41 81 553 50 24,,,,,,
 9437224079,node,47.1192627,9.302845,,,,,,,,,,,Werkhof,,,,,,defibrillator,144,node/9437224079,,,yes,,,,,,,,Mo-Fr 07:00-17:00,Livia Gurzeler,,,+41 81 720 30 63,,,,,,
