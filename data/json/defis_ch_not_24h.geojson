@@ -34452,25 +34452,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7817190763",
-  "properties": {
-    "check_date": "2025-08-01",
-    "defibrillator:location": "Next to the entrance, outside",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/7817190763"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.4924208,
-      47.374091
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7819540975",
   "properties": {
     "access": "yes",
@@ -44087,27 +44068,6 @@
     "coordinates": [
       8.5388394,
       47.1988069
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8502398617",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Eingang zum Schützenhaus",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Stadt Dübendorf",
-    "phone": "+41794476768",
-    "id": "node/8502398617"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.6112501,
-      47.3892408
     ]
   }
 },
@@ -84254,27 +84214,6 @@
     "coordinates": [
       8.6384216,
       47.2399639
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9852432218",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Tiefgaragen Einfahrt",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "reavita",
-    "phone": "+41444668066",
-    "id": "node/9852432218"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5151899,
-      47.4144431
     ]
   }
 },
@@ -137379,27 +137318,6 @@
     "coordinates": [
       7.3429799,
       46.0030431
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11121313505",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Badenerstrasse 551",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "4",
-    "phone": "+41 44 493 59 51",
-    "id": "node/11121313505"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.4989478,
-      47.3832198
     ]
   }
 },
@@ -196390,7 +196308,7 @@
     "defibrillator:location": "Obere Bahnhofstrasse 1, 9500 Wil SG",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "no",
+    "indoor": "yes",
     "level": "4",
     "opening_hours": "Mo-Th 08:00 -12:00, 13:00 - 18:00, Fr 08:30 - 15:00",
     "operator": "Dermatologie Wil",
@@ -225969,6 +225887,31 @@
     "coordinates": [
       7.1426624,
       46.0494578
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14504665201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Hofstrasse 21 EagleBurgmann",
+    "description": "Beim Eingang gleich rechts",
+    "email": "ivano.mangia@eagleburgmann.com",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Mo-Fr 07:00- 17:00",
+    "operator": "EagleBurgmann (Switzerland AG)",
+    "phone": "+41 44 872 39 38",
+    "id": "node/14504665201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5191355,
+      47.5124811
     ]
   }
 }

@@ -34014,6 +34014,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/7817190763",
+  "properties": {
+    "access": "yes",
+    "check_date": "2025-08-01",
+    "defibrillator:location": "Next to the entrance, outside",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/7817190763"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4924209,
+      47.3740911
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/7819540960",
   "properties": {
     "access": "yes",
@@ -44776,6 +44797,28 @@
     "coordinates": [
       8.493074,
       47.3756114
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/8502398617",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Eingang zum Schützenhaus",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Stadt Dübendorf",
+    "phone": "+41794476768",
+    "id": "node/8502398617"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.6112501,
+      47.389241
     ]
   }
 },
@@ -79567,6 +79610,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/9852432218",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Tiefgaragen Einfahrt",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "reavita",
+    "phone": "+41444668066",
+    "id": "node/9852432218"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5151902,
+      47.4144428
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9853606119",
   "properties": {
     "access": "yes",
@@ -105949,6 +106014,28 @@
     "coordinates": [
       9.382984,
       47.4619795
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11121313505",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Badenerstrasse 551",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "4",
+    "opening_hours": "24/7",
+    "phone": "+41 44 493 59 51",
+    "id": "node/11121313505"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4989481,
+      47.3832196
     ]
   }
 },

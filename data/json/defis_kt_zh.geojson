@@ -4685,18 +4685,20 @@
   "type": "Feature",
   "id": "node/7817190763",
   "properties": {
+    "access": "yes",
     "check_date": "2025-08-01",
     "defibrillator:location": "Next to the entrance, outside",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/7817190763"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.4924208,
-      47.374091
+      8.4924209,
+      47.3740911
     ]
   }
 },
@@ -11626,6 +11628,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Stadt Dübendorf",
     "phone": "+41794476768",
     "id": "node/8502398617"
@@ -11634,7 +11637,7 @@
     "type": "Point",
     "coordinates": [
       8.6112501,
-      47.3892408
+      47.389241
     ]
   }
 },
@@ -29000,6 +29003,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "reavita",
     "phone": "+41444668066",
     "id": "node/9852432218"
@@ -29007,8 +29011,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5151899,
-      47.4144431
+      8.5151902,
+      47.4144428
     ]
   }
 },
@@ -46665,14 +46669,15 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "4",
+    "opening_hours": "24/7",
     "phone": "+41 44 493 59 51",
     "id": "node/11121313505"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.4989478,
-      47.3832198
+      8.4989481,
+      47.3832196
     ]
   }
 },
@@ -83870,6 +83875,31 @@
     "coordinates": [
       8.8107168,
       47.3281783
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14504665201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Hofstrasse 21 EagleBurgmann",
+    "description": "Beim Eingang gleich rechts",
+    "email": "ivano.mangia@eagleburgmann.com",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Mo-Fr 07:00- 17:00",
+    "operator": "EagleBurgmann (Switzerland AG)",
+    "phone": "+41 44 872 39 38",
+    "id": "node/14504665201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5191355,
+      47.5124811
     ]
   }
 }
