@@ -225966,6 +225966,30 @@
       46.1134076
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14504344601",
+  "properties": {
+    "defibrillator:location": "Seilbahn Allmendhubel",
+    "description": "Innen beim Ausgangskorridor",
+    "email": "info@schilthorn.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "09:00-17:00",
+    "operator": "Schilthornbahn AG",
+    "phone": "+41 33 826 00 07",
+    "id": "node/14504344601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8930759,
+      46.5604142
+    ]
+  }
 }
 ]
 }
