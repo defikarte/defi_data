@@ -492,5 +492,22 @@
       }
     ],
     "detected_at": "2026-12-18T23:50:39.746873+00:00"
+  },
+  {
+    "key": "node/13797888801",
+    "name": "MPS Micro Systems AG",
+    "has_name": false,
+    "detail": "Entrée du personnel au milieu du bâtiment",
+    "address": null,
+    "lon": 7.3489778,
+    "lat": 47.243808,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-19T00:49:48.360285+00:00"
   }
 ]
