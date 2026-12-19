@@ -565,5 +565,823 @@
       }
     ],
     "detected_at": "2026-12-19T17:50:41.997979+00:00"
+  },
+  {
+    "key": "node/10026148304",
+    "name": "BBO Bank Brienz Oberhasli AG",
+    "has_name": false,
+    "detail": "In der BBO Bank",
+    "address": null,
+    "lon": 8.0341722,
+    "lat": 46.754315,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/10068616774",
+    "name": "Gemeindeverwaltung Worb",
+    "has_name": false,
+    "detail": "beim Eingang von der Hauptstrasse her",
+    "address": "Enggisteinstrasse 13, 3076 Worb",
+    "lon": 7.5653989,
+    "lat": 46.9303484,
+    "changes": [
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Enggisteinstrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "13"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3076"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Worb"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/10139406859",
+    "name": "Gemeinde Köniz",
+    "has_name": false,
+    "detail": "1. AED im Foyer oberhalb Abfallkübel auf der rechten Seite bei WC-Eingang",
+    "address": null,
+    "lon": 7.4123554,
+    "lat": 46.9084519,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Gemeinde Köniz, Personalbereichsleiterin, Rebecca Werlitz",
+        "new": "Gemeinde Köniz"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/10591151805",
+    "name": "Privatperson",
+    "has_name": false,
+    "detail": "Souterrain, Eingang hinter dem Haus",
+    "address": null,
+    "lon": 7.4639094,
+    "lat": 46.9476455,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/10604147405",
+    "name": "Biohof Schüpfenried",
+    "has_name": false,
+    "detail": "Ausserhalb Eingang Institut Panic Healing",
+    "address": null,
+    "lon": 7.373742,
+    "lat": 46.9885396,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Ausserhalb Eingang Schüpfenried 36 a - Institut Panic Healing",
+        "new": "Ausserhalb Eingang Institut Panic Healing"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/11209540837",
+    "name": "Einwohnergemeinde Sutz-Lattrigen",
+    "has_name": false,
+    "detail": "Badeplatz Sutz",
+    "address": "Kirchrain 11a, 2572 Sutz",
+    "lon": 7.2181262,
+    "lat": 47.1071633,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": "An Aussenwand von WC neben Bel Lago montiert/ 24 Stunden verfügbar",
+        "new": "An Aussenwand von WC neben Bel Lago montiert"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Kirchrain"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "11a"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "2572"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Sutz"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/11215958637",
+    "name": "Samariter Burgdorf",
+    "has_name": false,
+    "detail": "bzemme Bildungszentrum Emme, Vorlehre",
+    "address": null,
+    "lon": 7.6275283,
+    "lat": 47.054853,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Samariter Burgdorf ",
+        "new": "Samariter Burgdorf"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Der Defi steht 350/365Tagen ca. zur Verfügung außer er ist mit uns im Einsatz. ",
+        "new": "Der Defi steht 350/365Tagen ca. zur Verfügung außer er ist mit uns im Einsatz."
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/11836632169",
+    "name": "Spymag AG",
+    "has_name": false,
+    "detail": "Draussen an der Ecke, auf der Seite Tankstelle",
+    "address": null,
+    "lon": 7.6252446,
+    "lat": 46.7557481,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Spymag AG"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Schlossmattstrasse 10",
+        "new": "Draussen an der Ecke, auf der Seite Tankstelle"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/12207222001",
+    "name": "Samariterverein Schangnau",
+    "has_name": false,
+    "detail": "Grunachen 13c 6197 Schangnau",
+    "address": null,
+    "lon": 7.8687161,
+    "lat": 46.8320384,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/12252716101",
+    "name": "Gemeinde Rüschegg",
+    "has_name": false,
+    "detail": "Eingang zum Schwimmbad Eywald",
+    "address": null,
+    "lon": 7.4183249,
+    "lat": 46.7626047,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": "24/7 erreichbar",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/12297605801",
+    "name": "Privatperson",
+    "has_name": false,
+    "detail": "Wohnhaus, links vor der Eingangstüre",
+    "address": "Grüneggrain 12, 3510 Konolfingen",
+    "lon": 7.6219529,
+    "lat": 46.88346,
+    "changes": [
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Grüneggrain"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "12"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3510"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Konolfingen"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/12416844412",
+    "name": "Migros Aare",
+    "has_name": false,
+    "detail": "Beim Migros-Kundendienst melden",
+    "address": null,
+    "lon": 7.481123,
+    "lat": 46.9393101,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/12912536801",
+    "name": "Ärztezentrum Jegenstorf",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.5058401,
+    "lat": 47.0489809,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Immer zugänglich",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/13137783001",
+    "name": "Gemeinde",
+    "has_name": false,
+    "detail": "Grand-Rue 20 Renan – Mur, angle sud",
+    "address": null,
+    "lon": 6.9272991,
+    "lat": 47.1264586,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/13592813801",
+    "name": "Gemeinde Buchholterberg",
+    "has_name": false,
+    "detail": "Beim Postbriefkasten",
+    "address": null,
+    "lon": 7.6545654,
+    "lat": 46.8128949,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/13686155401",
+    "name": "Gemeindeverwaltung Worb",
+    "has_name": false,
+    "detail": "Iseli Schlosserei AG, Bollstrasse 57, 3076 Worb",
+    "address": null,
+    "lon": 7.5586603,
+    "lat": 46.9372421,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Gemeindeverwaltung Worb, Abteilung öffentliche Sicherheit, Bärenplatz 1, 3076 Worb",
+        "new": "Gemeindeverwaltung Worb"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/13729903801",
+    "name": "Tivolifabrik / SHS Architekten AG",
+    "has_name": false,
+    "detail": "Neben der Eingangstür links, Gegenüber von den Briefkästen",
+    "address": "Kasernenstrasse 5, 3600 Thun",
+    "lon": 7.6232719,
+    "lat": 46.7575531,
+    "changes": [
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Kasernenstrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "5"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3600"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Thun"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/4864052199",
+    "name": "Kassenbereich Migros",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.433708,
+    "lat": 46.9552873,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6518992272",
+    "name": "Marti AG Kieswerk",
+    "has_name": false,
+    "detail": null,
+    "address": "Dorfstrasse 28, 3380 Walliswil bei Niederbipp",
+    "lon": 7.6848258,
+    "lat": 47.2367949,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6564797301",
+    "name": "Samariter Gadmental",
+    "has_name": false,
+    "detail": "Aussenkasten Parkplatz Mehrzweckhalle",
+    "address": "Gadmen 296a, 3863 Gadmen",
+    "lon": 8.353465,
+    "lat": 46.7379659,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6565920758",
+    "name": "Grand Beau-Rivage",
+    "has_name": false,
+    "detail": "Im BackOffice Büro / Reception - 24h",
+    "address": null,
+    "lon": 7.8646102,
+    "lat": 46.6896064,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6565920771",
+    "name": "Gemeindeverwaltung Interlaken",
+    "has_name": false,
+    "detail": "EG - im Gang neben dem Lift",
+    "address": null,
+    "lon": 7.8526422,
+    "lat": 46.6806722,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "EG - im Gang neben dem Lift Verfügbar zu Öffnungszeiten",
+        "new": "EG - im Gang neben dem Lift"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Verfügbar zu Öffnungszeiten"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6566220017",
+    "name": "Raiffeisenbank",
+    "has_name": false,
+    "detail": "Neben Bankomat auf linker Seite gut sichtbar an der Wand hängend.",
+    "address": null,
+    "lon": 7.8683586,
+    "lat": 46.6904134,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6629722077",
+    "name": "Hotel Kemmeribodenbad AG",
+    "has_name": false,
+    "detail": null,
+    "address": "Hotel Kemmeribodenbad, 6197 Schangnau",
+    "lon": 7.9352675,
+    "lat": 46.8019198,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "öffentlich",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6633334888",
+    "name": "MM Neumarkt",
+    "has_name": false,
+    "detail": "Migros, Gerät im Food Buero 1. UG",
+    "address": "Lyssachstrasse 27, 3400 Burgdorf",
+    "lon": 7.620875,
+    "lat": 47.0590974,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6633502923",
+    "name": "Freibad Kandersteg",
+    "has_name": false,
+    "detail": "Am Empfang melden!",
+    "address": "Aeussere Dorfstrasse 45, 3718 Kandersteg",
+    "lon": 7.6734386,
+    "lat": 46.4971959,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Von Mitte Mai bis Ende September zu Öffnungszeiten verfügbar. Bitte am Empfang melden!",
+        "new": "Am Empfang melden!"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Von Mitte Mai bis Ende September zu Öffnungszeiten verfügbar. Bitte am Empfang melden!"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6637185183",
+    "name": "Gemeinde Lyss",
+    "has_name": false,
+    "detail": "1 Stock bei der Treppe",
+    "address": "Herrengasse 4, 3250 Lyss",
+    "lon": 7.3046149,
+    "lat": 47.0726535,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "1 Stock bei der Treppe, Zeitweise öffentlich",
+        "new": "1 Stock bei der Treppe"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6638770699",
+    "name": "Bümpliz Apotheke und Drogerie",
+    "has_name": false,
+    "detail": "In der Apotheke",
+    "address": "Bernstrasse 72, 3018 Bern",
+    "lon": 7.3933025,
+    "lat": 46.9418024,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "In der Apotheke, Rucksack mit AED, Beutel und O2 vorhanden",
+        "new": "In der Apotheke"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Rucksack mit AED, Beutel und O2 vorhanden"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6654818349",
+    "name": "Dorfmärit",
+    "has_name": false,
+    "detail": "Treppenabgang Einstellhalle",
+    "address": "Dorfmärit 12, 3065 Bolligen",
+    "lon": 7.497136,
+    "lat": 46.9745086,
+    "changes": [
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Dorfmärit"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "12"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3065"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Bolligen"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6654824966",
+    "name": "Gemeinde Toffen",
+    "has_name": false,
+    "detail": "Eingang Gemeindeverwaltung",
+    "address": "Bahnhofstrasse 1, 3125 Toffen",
+    "lon": 7.4909848,
+    "lat": 46.8595698,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "24/7",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6661546168",
+    "name": "Feuerwehr Thun",
+    "has_name": false,
+    "detail": "Hausfassade",
+    "address": "Dorfstrasse 12, 3624 Goldiwil",
+    "lon": 7.661887,
+    "lat": 46.762696,
+    "changes": [
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Dorfstrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "12"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3624"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6688231265",
+    "name": "Einwohnergemeinde Krattigen",
+    "has_name": false,
+    "detail": "Gemeindesaal / Mehrzweckgebäude - Aussen am Gebäude, neben Eingang",
+    "address": "Dorfplatz 4, 3704 Krattigen",
+    "lon": 7.7269466,
+    "lat": 46.6610832,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Gemeindesaal / Mehrzweckgebäude - Aussen am Gebäude, neben Eingang - 24h verfügbar",
+        "new": "Gemeindesaal / Mehrzweckgebäude - Aussen am Gebäude, neben Eingang"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/6986767547",
+    "name": "FC Frutigen",
+    "has_name": false,
+    "detail": "AED im Garderobenhaus des FC Frutigen",
+    "address": "Mike Schmid-Olympiastrasse 4, 3714 Frutigen",
+    "lon": 7.6586446,
+    "lat": 46.5928129,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "AED im Garderobenhaus des FC Frutigen Steht nur zu Trainings- und Spielzeiten zur Verfügung",
+        "new": "AED im Garderobenhaus des FC Frutigen"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Steht nur zu Trainings- und Spielzeiten zur Verfügung"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/7553535377",
+    "name": "Feldmann + Co AG",
+    "has_name": false,
+    "detail": "Haupteingang der Fa. Feldmann",
+    "address": "Kirchenfeldstrasse 35, 3250 Lyss",
+    "lon": 7.3041202,
+    "lat": 47.0672865,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Von Kirchenfeldstrasse auf Hohfuhrenweg einbiegen zum Haupteingang der Fa. Feldmann",
+        "new": "Haupteingang der Fa. Feldmann"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/8151924546",
+    "name": "HERZOG Bau und Holzbau AG",
+    "has_name": false,
+    "detail": "Iin der Mitte des Gebäudes zwischen Tor 5 und Tor 6 neben der Türe ins Lager",
+    "address": "Flugbrunnenstrasse 30, 3066 Stettlen",
+    "lon": 7.5130439,
+    "lat": 46.9663024,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Er befindet sich in der Mitte des Gebäudes zwischen Tor 5 und Tor 6 neben der Türe ins Lager",
+        "new": "Iin der Mitte des Gebäudes zwischen Tor 5 und Tor 6 neben der Türe ins Lager"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/8154591445",
+    "name": "Feuerwehr Mürren",
+    "has_name": false,
+    "detail": "An der Fassade",
+    "address": "Zun, 3825 Mürren",
+    "lon": 7.8925462,
+    "lat": 46.5592271,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Feuerwehr Mürren"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 79 775 72 38"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/8450667117",
+    "name": "Ref. Kirchgemeinde Madiswil",
+    "has_name": false,
+    "detail": "Kirchgemeindehaus Kirchgässli an Hauswand",
+    "address": "Plattenstrasse 3a, 4934 Madiswil",
+    "lon": 7.7992179,
+    "lat": 47.1672113,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Kirche Madiswil, Plattenstrasse 3 Seite Kirchgässli an Hauswand",
+        "new": "Kirchgemeindehaus Kirchgässli an Hauswand"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/9376215940",
+    "name": "Verwaltungsgebäude",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Predigergasse 12, 3011 Bern",
+    "lon": 7.4459605,
+    "lat": 46.9495889,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/9649305874",
+    "name": "Ortsverein Gasel-Mengestorf, Nadine Schneeberger",
+    "has_name": false,
+    "detail": "Neben Eingangstüre Saalbau Gasel",
+    "address": "Kleinfeldweg 9, 3144 Gasel",
+    "lon": 7.4015085,
+    "lat": 46.901467,
+    "changes": [
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Kleinfeldweg"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "9"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3144"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Gasel"
+      }
+    ],
+    "detected_at": "2026-12-19T22:48:37.523641+00:00"
   }
 ]
