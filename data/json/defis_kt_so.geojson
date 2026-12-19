@@ -107,14 +107,19 @@
   "type": "Feature",
   "id": "node/6020113648",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Polizeiposten",
+    "description": "Aussenfassade",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/6020113648"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4902585,
+      7.4902584,
       47.4764153
     ]
   }
@@ -392,14 +397,19 @@
   "type": "Feature",
   "id": "node/7533067856",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Pfarrhaus",
+    "description": "An Aussenfassade",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/7533067856"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4662965,
+      7.4662964,
       47.4660265
     ]
   }

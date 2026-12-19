@@ -1626,17 +1626,19 @@
   "type": "Feature",
   "id": "node/7962692585",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Aussenseite Hauswand.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/7962692585"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3412909,
-      47.4969846
+      8.3412905,
+      47.4969843
     ]
   }
 },
@@ -2839,18 +2841,18 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Empertstrasse 35",
-    "description": "24 Stunden Zugänglich ",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
-    "operator": "Kinderheim ",
+    "opening_hours": "24/7",
+    "operator": "Kinderheim",
     "id": "node/8492203617"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3408172,
-      47.4700138
+      8.3408171,
+      47.470014
     ]
   }
 },
@@ -8601,10 +8603,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Schulhauseingang bei der Turnhalle",
-    "description": "Draussen, 24 Std. verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "id": "node/9138498017"
   },
@@ -8612,7 +8614,7 @@
     "type": "Point",
     "coordinates": [
       8.2102042,
-      47.5080445
+      47.5080447
     ]
   }
 },
@@ -12270,6 +12272,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "id": "node/9883853117"
   },
@@ -23528,15 +23531,15 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo - Su \"5.00h -1.00h\"",
+    "opening_hours": "Mo-Su 05:00-01:00",
     "operator": "?",
     "id": "node/11807618569"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2905917,
-      47.5380161
+      8.2905927,
+      47.5380159
     ]
   }
 },
@@ -27309,17 +27312,19 @@
   "type": "Feature",
   "id": "node/12674205101",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Primarschule Lengnau Schulhaus A",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12674205101"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       8.3302532,
-      47.5204378
+      47.5204377
     ]
   }
 },
@@ -27332,6 +27337,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "phone": "+41562676340",
     "source": "local_knowledge, defikarte.ch",

@@ -8918,8 +8918,12 @@
   "type": "Feature",
   "id": "node/11818235590",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindehaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11818235590"
   },
   "geometry": {

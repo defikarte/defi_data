@@ -4084,22 +4084,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6020113648",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/6020113648"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4902585,
-      47.4764153
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6030108805",
   "properties": {
     "access": "yes",
@@ -17842,22 +17826,6 @@
     "coordinates": [
       8.6530959,
       47.3836794
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/7533067856",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/7533067856"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4662965,
-      47.4660265
     ]
   }
 },
@@ -38196,24 +38164,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7962692585",
-  "properties": {
-    "defibrillator:location": "Aussenseite Hauswand.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/7962692585"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3412909,
-      47.4969846
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7978656699",
   "properties": {
     "access": "customers",
@@ -44113,27 +44063,6 @@
     "coordinates": [
       8.3662272,
       47.3632979
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8492203617",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Empertstrasse 35",
-    "description": "24 Stunden Zugänglich ",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Kinderheim ",
-    "id": "node/8492203617"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3408172,
-      47.4700138
     ]
   }
 },
@@ -63026,27 +62955,6 @@
     "coordinates": [
       8.0516662,
       47.3883836
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9138498017",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Schulhauseingang bei der Turnhalle",
-    "description": "Draussen, 24 Std. verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde",
-    "id": "node/9138498017"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2102042,
-      47.5080445
     ]
   }
 },
@@ -85405,26 +85313,6 @@
     "coordinates": [
       8.0510056,
       47.3469129
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9883853117",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Schulhaus Etzgen",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde",
-    "id": "node/9883853117"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.106129,
-      47.5732233
     ]
   }
 },
@@ -153563,15 +153451,15 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo - Su \"5.00h -1.00h\"",
+    "opening_hours": "Mo-Su 05:00-01:00",
     "operator": "?",
     "id": "node/11807618569"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2905917,
-      47.5380161
+      8.2905927,
+      47.5380159
     ]
   }
 },
@@ -153933,22 +153821,6 @@
     "coordinates": [
       9.3790326,
       47.423027
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11818235590",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/11818235590"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4397873,
-      47.4574731
     ]
   }
 },
@@ -178073,24 +177945,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12674205101",
-  "properties": {
-    "defibrillator:location": "Primarschule Lengnau Schulhaus A",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12674205101"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3302532,
-      47.5204378
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12675490599",
   "properties": {
     "access": "yes",
@@ -178241,28 +178095,6 @@
     "coordinates": [
       7.6098376,
       46.2291511
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12679747801",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Gemeindehaus",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde",
-    "phone": "+41562676340",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12679747801"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.1752068,
-      47.5883183
     ]
   }
 },
@@ -195299,29 +195131,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13422090201",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Dehors devant la porte d’entrée de l’école",
-    "description": "24h/24",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Reajura cœur",
-    "phone": "+41 79 414 74 11",
-    "id": "node/13422090201"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.9860336,
-      47.2714235
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13426486581",
   "properties": {
     "access": "yes",
@@ -203829,29 +203638,6 @@
     "coordinates": [
       7.2806451,
       47.1524596
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13797888801",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Entrée du personnel au milieu du bâtiment",
-    "email": "cyril.sunier@mpsag.com",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "MPS Micro Systems AG",
-    "phone": "+41 32 491 71 20",
-    "id": "node/13797888801"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3489784,
-      47.243808
     ]
   }
 },

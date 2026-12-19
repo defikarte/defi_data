@@ -4063,6 +4063,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/6020113648",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Polizeiposten",
+    "description": "Aussenfassade",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/6020113648"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4902584,
+      47.4764153
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/6020115297",
   "properties": {
     "access": "yes",
@@ -21703,6 +21724,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/7533067856",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Pfarrhaus",
+    "description": "An Aussenfassade",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/7533067856"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4662964,
+      47.4660265
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/7534004734",
   "properties": {
     "access": "yes",
@@ -37172,6 +37214,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/7962692585",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Aussenseite Hauswand.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/7962692585"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3412905,
+      47.4969843
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/7962692586",
   "properties": {
     "access": "yes",
@@ -44466,6 +44528,27 @@
     "coordinates": [
       8.6291287,
       47.4432913
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/8492203617",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Empertstrasse 35",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Kinderheim",
+    "id": "node/8492203617"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3408171,
+      47.470014
     ]
   }
 },
@@ -61854,6 +61937,27 @@
     "coordinates": [
       7.4466223,
       47.0914955
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9138498017",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhauseingang bei der Turnhalle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/9138498017"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2102042,
+      47.5080447
     ]
   }
 },
@@ -80273,6 +80377,27 @@
     "coordinates": [
       6.5992173,
       46.7224443
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9883853117",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Etzgen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/9883853117"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.106129,
+      47.5732233
     ]
   }
 },
@@ -119722,6 +119847,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/11818235590",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindehaus",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11818235590"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4397873,
+      47.4574731
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11821941289",
   "properties": {
     "access": "yes",
@@ -140132,6 +140277,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/12674205101",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Primarschule Lengnau Schulhaus A",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12674205101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3302532,
+      47.5204377
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12675706801",
   "properties": {
     "access": "yes",
@@ -140268,6 +140433,29 @@
     "coordinates": [
       8.5149783,
       47.1802515
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12679747801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindehaus",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "phone": "+41562676340",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/12679747801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1752068,
+      47.5883183
     ]
   }
 },
@@ -154232,6 +154420,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/13422090201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Dehors devant la porte d’entrée de l’école",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Reajura cœur",
+    "phone": "+41 79 414 74 11",
+    "id": "node/13422090201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9860387,
+      47.2714256
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13427410701",
   "properties": {
     "defibrillator:location": "Scuola media Ambrì, ingesso principale",
@@ -161630,6 +161841,30 @@
     "coordinates": [
       7.4627142,
       46.983757
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13797888801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Entrée du personnel au milieu du bâtiment",
+    "email": "cyril.sunier@mpsag.com",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "MPS Micro Systems AG",
+    "phone": "+41 32 491 71 20",
+    "id": "node/13797888801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3489778,
+      47.243808
     ]
   }
 },

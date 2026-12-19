@@ -4226,11 +4226,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Dehors devant la porte d’entrée de l’école",
-    "description": "24h/24",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Reajura cœur",
     "phone": "+41 79 414 74 11",
     "id": "node/13422090201"
@@ -4238,8 +4238,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9860336,
-      47.2714235
+      6.9860387,
+      47.2714256
     ]
   }
 },

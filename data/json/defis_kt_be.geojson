@@ -63471,6 +63471,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "MPS Micro Systems AG",
     "phone": "+41 32 491 71 20",
     "id": "node/13797888801"
@@ -63478,7 +63479,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3489784,
+      7.3489778,
       47.243808
     ]
   }
