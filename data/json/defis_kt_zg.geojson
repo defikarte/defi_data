@@ -10399,6 +10399,29 @@
       47.156998
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14503480502",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Erdgeschoss im Bürobereich",
+    "email": "info.hba@zg.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Hochbauamt Kanton Zug",
+    "phone": "+41 41 594 54 00",
+    "id": "node/14503480502"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4891117,
+      47.1894714
+    ]
+  }
 }
 ]
 }

@@ -322798,27 +322798,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12778841301",
-  "properties": {
-    "defibrillator:location": "Zahnarztpraxis",
-    "description": "an Aussenwand",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "Gemeinde Biglen",
-    "id": "node/12778841301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6284713,
-      46.9256791
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12778843901",
   "properties": {
     "access": "yes",
@@ -401915,6 +401894,78 @@
     "coordinates": [
       6.1394622,
       46.2801269
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503472301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "WC Haus beim Bahnhof",
+    "email": "carmen.aebi@bluewin.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Biglen",
+    "phone": "+41 76 512 54 89",
+    "wikimedia_commons": "File:DefiBahnhofBiglen.jpg",
+    "id": "node/14503472301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6276297,
+      46.9245479
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503475701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Pausenhalle Schulhaus",
+    "email": "carmen.aebi@bluewin.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Samariter Walkringen",
+    "phone": "+41 76 512 54 89",
+    "wikimedia_commons": "File:Defi_Schulhaus_Walkringen.jpg",
+    "id": "node/14503475701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6188167,
+      46.949218
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503480502",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Erdgeschoss im Bürobereich",
+    "email": "info.hba@zg.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Hochbauamt Kanton Zug",
+    "phone": "+41 41 594 54 00",
+    "id": "node/14503480502"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4891117,
+      47.1894714
     ]
   }
 }
