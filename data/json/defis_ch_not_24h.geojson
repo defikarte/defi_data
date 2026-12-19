@@ -2650,6 +2650,7 @@
   "type": "Feature",
   "id": "node/4864052199",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Kassenbereich Migros",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -5580,7 +5581,7 @@
   "type": "Feature",
   "id": "node/6518992272",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Walliswil bei Niederbipp",
     "addr:housenumber": "28",
     "addr:postcode": "3380",
@@ -7215,7 +7216,8 @@
   "id": "node/6565920771",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "EG - im Gang neben dem Lift Verfügbar zu Öffnungszeiten",
+    "defibrillator:location": "EG - im Gang neben dem Lift",
+    "description": "Verfügbar zu Öffnungszeiten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Gemeindeverwaltung Interlaken",
@@ -8392,6 +8394,7 @@
     "addr:postcode": "3400",
     "addr:street": "Lyssachstrasse",
     "defibrillator:location": "Migros, Gerät im Food Buero 1. UG",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "MM Neumarkt",
@@ -8563,7 +8566,8 @@
     "addr:housenumber": "45",
     "addr:postcode": "3718",
     "addr:street": "Aeussere Dorfstrasse",
-    "defibrillator:location": "Von Mitte Mai bis Ende September zu Öffnungszeiten verfügbar. Bitte am Empfang melden!",
+    "defibrillator:location": "Am Empfang melden!",
+    "description": "Von Mitte Mai bis Ende September zu Öffnungszeiten verfügbar. Bitte am Empfang melden!",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Freibad Kandersteg",
@@ -10761,7 +10765,8 @@
     "addr:housenumber": "4",
     "addr:postcode": "3250",
     "addr:street": "Herrengasse",
-    "defibrillator:location": "1 Stock bei der Treppe, Zeitweise öffentlich",
+    "defibrillator:location": "1 Stock bei der Treppe",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -11572,7 +11577,8 @@
     "addr:postcode": "3018",
     "addr:street": "Bernstrasse",
     "contact:phone": "+41 31 9905500",
-    "defibrillator:location": "In der Apotheke, Rucksack mit AED, Beutel und O2 vorhanden",
+    "defibrillator:location": "In der Apotheke",
+    "description": "Rucksack mit AED, Beutel und O2 vorhanden",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "Mo-Fr 08:00-12:15,13:30-18:30, Sa 08:00-12:15,13:30-16:00",
@@ -13267,31 +13273,6 @@
     "coordinates": [
       7.5650624,
       46.926628
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6654824966",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Toffen",
-    "addr:housenumber": "1",
-    "addr:postcode": "3125",
-    "addr:street": "Bahnhofstrasse",
-    "defibrillator:location": "Eingang Gemeindeverwaltung",
-    "description": "24/7",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Toffen",
-    "id": "node/6654824966"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4909848,
-      46.8595698
     ]
   }
 },
@@ -16115,7 +16096,8 @@
     "addr:housenumber": "4",
     "addr:postcode": "3714",
     "addr:street": "Mike Schmid-Olympiastrasse",
-    "defibrillator:location": "AED im Garderobenhaus des FC Frutigen Steht nur zu Trainings- und Spielzeiten zur Verfügung",
+    "defibrillator:location": "AED im Garderobenhaus des FC Frutigen",
+    "description": "Steht nur zu Trainings- und Spielzeiten zur Verfügung",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "FC Frutigen",
@@ -40377,28 +40359,6 @@
     "coordinates": [
       8.2337782,
       47.6078842
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8149309616",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Uetendorf",
-    "addr:postcode": "3661",
-    "addr:street": "Dorfstrasse 48",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "operator": "Feuerwehr Uetendorf",
-    "phone": "+41 33 346 40 30",
-    "id": "node/8149309616"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5741849,
-      46.7734079
     ]
   }
 },
@@ -71077,6 +71037,7 @@
     "addr:housenumber": "12",
     "addr:postcode": "3011",
     "addr:street": "Predigergasse",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Verwaltungsgebäude",
@@ -87381,6 +87342,7 @@
   "id": "node/9917843309",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-19",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -93095,6 +93057,7 @@
   "type": "Feature",
   "id": "node/10026148304",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "In der BBO Bank",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -96253,7 +96216,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "operator": "Gemeinde Köniz, Personalbereichsleiterin, Rebecca Werlitz",
+    "operator": "Gemeinde Köniz",
     "phone": "+41 31 970 92 08",
     "id": "node/10139406859"
   },
@@ -105399,6 +105362,7 @@
   "type": "Feature",
   "id": "node/10591151805",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Souterrain, Eingang hinter dem Haus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -154171,18 +154135,19 @@
   "id": "node/11836632169",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Schlossmattstrasse 10",
+    "defibrillator:location": "Draussen an der Ecke, auf der Seite Tankstelle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "operator": "Spymag AG",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/11836632169"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.625214,
-      46.7557215
+      7.6252446,
+      46.7557481
     ]
   }
 },
@@ -171575,6 +171540,7 @@
   "type": "Feature",
   "id": "node/12416844412",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Beim Migros-Kundendienst melden",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -225988,6 +225954,21 @@
     "coordinates": [
       7.8930759,
       46.5604142
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14504476861",
+  "properties": {
+    "emergency": "defibrillator",
+    "id": "node/14504476861"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1426624,
+      46.0494578
     ]
   }
 }

@@ -4023,8 +4023,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5933913,
-      46.5257961
+      7.5933407,
+      46.5257705
     ]
   }
 },
@@ -4883,6 +4883,7 @@
   "type": "Feature",
   "id": "node/4864052199",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Kassenbereich Migros",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -10926,7 +10927,7 @@
   "type": "Feature",
   "id": "node/6518992272",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Walliswil bei Niederbipp",
     "addr:housenumber": "28",
     "addr:postcode": "3380",
@@ -12549,6 +12550,7 @@
   "type": "Feature",
   "id": "node/6564797301",
   "properties": {
+    "access": "yes",
     "addr:city": "Gadmen",
     "addr:housenumber": "296a",
     "addr:postcode": "3863",
@@ -13811,7 +13813,7 @@
   "type": "Feature",
   "id": "node/6565920758",
   "properties": {
-    "access": "permissive",
+    "access": "yes",
     "defibrillator:location": "Im BackOffice Büro / Reception - 24h",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -14103,7 +14105,8 @@
   "id": "node/6565920771",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "EG - im Gang neben dem Lift Verfügbar zu Öffnungszeiten",
+    "defibrillator:location": "EG - im Gang neben dem Lift",
+    "description": "Verfügbar zu Öffnungszeiten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Gemeindeverwaltung Interlaken",
@@ -14596,7 +14599,7 @@
   "type": "Feature",
   "id": "node/6566220017",
   "properties": {
-    "access": "permissive",
+    "access": "yes",
     "defibrillator:location": "Neben Bankomat auf linker Seite gut sichtbar an der Wand hängend.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -15512,7 +15515,6 @@
     "addr:city": "Schangnau",
     "addr:postcode": "6197",
     "addr:street": "Hotel Kemmeribodenbad",
-    "defibrillator:location": "öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -16635,6 +16637,7 @@
     "addr:postcode": "3400",
     "addr:street": "Lyssachstrasse",
     "defibrillator:location": "Migros, Gerät im Food Buero 1. UG",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "MM Neumarkt",
@@ -16934,7 +16937,8 @@
     "addr:housenumber": "45",
     "addr:postcode": "3718",
     "addr:street": "Aeussere Dorfstrasse",
-    "defibrillator:location": "Von Mitte Mai bis Ende September zu Öffnungszeiten verfügbar. Bitte am Empfang melden!",
+    "defibrillator:location": "Am Empfang melden!",
+    "description": "Von Mitte Mai bis Ende September zu Öffnungszeiten verfügbar. Bitte am Empfang melden!",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Freibad Kandersteg",
@@ -16991,8 +16995,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6064551,
-      46.5291588
+      7.6064561,
+      46.5291613
     ]
   }
 },
@@ -21788,7 +21792,8 @@
     "addr:housenumber": "4",
     "addr:postcode": "3250",
     "addr:street": "Herrengasse",
-    "defibrillator:location": "1 Stock bei der Treppe, Zeitweise öffentlich",
+    "defibrillator:location": "1 Stock bei der Treppe",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -23467,7 +23472,8 @@
     "addr:postcode": "3018",
     "addr:street": "Bernstrasse",
     "contact:phone": "+41 31 9905500",
-    "defibrillator:location": "In der Apotheke, Rucksack mit AED, Beutel und O2 vorhanden",
+    "defibrillator:location": "In der Apotheke",
+    "description": "Rucksack mit AED, Beutel und O2 vorhanden",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "Mo-Fr 08:00-12:15,13:30-18:30, Sa 08:00-12:15,13:30-16:00",
@@ -25591,7 +25597,10 @@
   "id": "node/6654818349",
   "properties": {
     "access": "yes",
-    "check_date": "2021-10-07",
+    "addr:city": "Bolligen",
+    "addr:housenumber": "12",
+    "addr:postcode": "3065",
+    "addr:street": "Dorfmärit",
     "defibrillator:location": "Treppenabgang Einstellhalle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -25825,10 +25834,10 @@
     "addr:postcode": "3125",
     "addr:street": "Bahnhofstrasse",
     "defibrillator:location": "Eingang Gemeindeverwaltung",
-    "description": "24/7",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Toffen",
     "id": "node/6654824966"
   },
@@ -27747,6 +27756,9 @@
   "properties": {
     "access": "yes",
     "addr:city": "Goldiwil",
+    "addr:housenumber": "12",
+    "addr:postcode": "3624",
+    "addr:street": "Dorfstrasse",
     "defibrillator:location": "Hausfassade",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -28941,7 +28953,7 @@
     "addr:housenumber": "4",
     "addr:postcode": "3704",
     "addr:street": "Dorfplatz",
-    "defibrillator:location": "Gemeindesaal / Mehrzweckgebäude - Aussen am Gebäude, neben Eingang - 24h verfügbar",
+    "defibrillator:location": "Gemeindesaal / Mehrzweckgebäude - Aussen am Gebäude, neben Eingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -34172,7 +34184,8 @@
     "addr:housenumber": "4",
     "addr:postcode": "3714",
     "addr:street": "Mike Schmid-Olympiastrasse",
-    "defibrillator:location": "AED im Garderobenhaus des FC Frutigen Steht nur zu Trainings- und Spielzeiten zur Verfügung",
+    "defibrillator:location": "AED im Garderobenhaus des FC Frutigen",
+    "description": "Steht nur zu Trainings- und Spielzeiten zur Verfügung",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "FC Frutigen",
@@ -40833,7 +40846,7 @@
     "addr:housenumber": "35",
     "addr:postcode": "3250",
     "addr:street": "Kirchenfeldstrasse",
-    "defibrillator:location": "Von Kirchenfeldstrasse auf Hohfuhrenweg einbiegen zum Haupteingang der Fa. Feldmann",
+    "defibrillator:location": "Haupteingang der Fa. Feldmann",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -78900,28 +78913,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8149309616",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Uetendorf",
-    "addr:postcode": "3661",
-    "addr:street": "Dorfstrasse 48",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "operator": "Feuerwehr Uetendorf",
-    "phone": "+41 33 346 40 30",
-    "id": "node/8149309616"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5741849,
-      46.7734079
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8149347317",
   "properties": {
     "access": "yes",
@@ -79324,7 +79315,7 @@
     "addr:housenumber": "30",
     "addr:postcode": "3066",
     "addr:street": "Flugbrunnenstrasse",
-    "defibrillator:location": "Er befindet sich in der Mitte des Gebäudes zwischen Tor 5 und Tor 6 neben der Türe ins Lager",
+    "defibrillator:location": "Iin der Mitte des Gebäudes zwischen Tor 5 und Tor 6 neben der Türe ins Lager",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -80146,6 +80137,8 @@
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Feuerwehr Mürren",
+    "phone": "+41 79 775 72 38",
     "id": "node/8154591445"
   },
   "geometry": {
@@ -87377,7 +87370,7 @@
     "addr:housenumber": "3a",
     "addr:postcode": "4934",
     "addr:street": "Plattenstrasse",
-    "defibrillator:location": "Kirche Madiswil, Plattenstrasse 3 Seite Kirchgässli an Hauswand",
+    "defibrillator:location": "Kirchgemeindehaus Kirchgässli an Hauswand",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -141800,6 +141793,7 @@
     "addr:housenumber": "12",
     "addr:postcode": "3011",
     "addr:street": "Predigergasse",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Verwaltungsgebäude",
@@ -154884,6 +154878,10 @@
   "id": "node/9649305874",
   "properties": {
     "access": "yes",
+    "addr:city": "Gasel",
+    "addr:housenumber": "9",
+    "addr:postcode": "3144",
+    "addr:street": "Kleinfeldweg",
     "defibrillator:location": "Neben Eingangstüre Saalbau Gasel",
     "description": "Bei Tankstelle an Hauptstrasse abbiegen Richtung Saalbau",
     "emergency": "defibrillator",
@@ -168454,6 +168452,7 @@
   "id": "node/9917843309",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-19",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -175856,6 +175855,7 @@
   "type": "Feature",
   "id": "node/10026148304",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "In der BBO Bank",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -177636,6 +177636,10 @@
   "id": "node/10068616774",
   "properties": {
     "access": "yes",
+    "addr:city": "Worb",
+    "addr:housenumber": "13",
+    "addr:postcode": "3076",
+    "addr:street": "Enggisteinstrasse",
     "defibrillator:location": "beim Eingang von der Hauptstrasse her",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -180730,7 +180734,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "operator": "Gemeinde Köniz, Personalbereichsleiterin, Rebecca Werlitz",
+    "operator": "Gemeinde Köniz",
     "phone": "+41 31 970 92 08",
     "id": "node/10139406859"
   },
@@ -196875,6 +196879,7 @@
   "type": "Feature",
   "id": "node/10591151805",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Souterrain, Eingang hinter dem Haus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -197716,7 +197721,7 @@
   "id": "node/10604147405",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Ausserhalb Eingang Schüpfenried 36 a - Institut Panic Healing",
+    "defibrillator:location": "Ausserhalb Eingang Institut Panic Healing",
     "description": "Bei Treppenaufgang & Lift",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -246377,8 +246382,12 @@
   "id": "node/11209540837",
   "properties": {
     "access": "yes",
+    "addr:city": "Sutz",
+    "addr:housenumber": "11a",
+    "addr:postcode": "2572",
+    "addr:street": "Kirchrain",
     "defibrillator:location": "Badeplatz Sutz",
-    "description": "An Aussenwand von WC neben Bel Lago montiert/ 24 Stunden verfügbar",
+    "description": "An Aussenwand von WC neben Bel Lago montiert",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -246669,13 +246678,13 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "bzemme Bildungszentrum Emme, Vorlehre",
-    "description": "Der Defi steht 350/365Tagen ca. zur Verfügung außer er ist mit uns im Einsatz. ",
+    "description": "Der Defi steht 350/365Tagen ca. zur Verfügung außer er ist mit uns im Einsatz.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "-1",
     "opening_hours": "24/7",
-    "operator": "Samariter Burgdorf ",
+    "operator": "Samariter Burgdorf",
     "phone": "+41 79 823 57 41",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/11215958637"
@@ -274570,18 +274579,19 @@
   "id": "node/11836632169",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Schlossmattstrasse 10",
+    "defibrillator:location": "Draussen an der Ecke, auf der Seite Tankstelle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "operator": "Spymag AG",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/11836632169"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.625214,
-      46.7557215
+      7.6252446,
+      46.7557481
     ]
   }
 },
@@ -295027,6 +295037,7 @@
   "type": "Feature",
   "id": "node/12207222001",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Grunachen 13c 6197 Schangnau",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -296972,7 +296983,6 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Eingang zum Schwimmbad Eywald",
-    "description": "24/7 erreichbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -298924,6 +298934,10 @@
   "id": "node/12297605801",
   "properties": {
     "access": "yes",
+    "addr:city": "Konolfingen",
+    "addr:housenumber": "12",
+    "addr:postcode": "3510",
+    "addr:street": "Grüneggrain",
     "defibrillator:location": "Wohnhaus, links vor der Eingangstüre",
     "description": "öffentlich zugänglich",
     "emergency": "defibrillator",
@@ -305979,6 +305993,7 @@
   "type": "Feature",
   "id": "node/12416844412",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Beim Migros-Kundendienst melden",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -328153,8 +328168,8 @@
   "type": "Feature",
   "id": "node/12912536801",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Ärztezentrum Jegenstorf",
-    "description": "Immer zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -338043,6 +338058,7 @@
   "type": "Feature",
   "id": "node/13137783001",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Grand-Rue 20 Renan – Mur, angle sud",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -355153,6 +355169,7 @@
   "type": "Feature",
   "id": "node/13592813801",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Beim Postbriefkasten",
     "description": "offen",
     "emergency": "defibrillator",
@@ -359826,7 +359843,7 @@
     "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
-    "operator": "Gemeindeverwaltung Worb, Abteilung öffentliche Sicherheit, Bärenplatz 1, 3076 Worb",
+    "operator": "Gemeindeverwaltung Worb",
     "phone": "+41 31 838 07 80",
     "id": "node/13686155401"
   },
@@ -361128,26 +361145,6 @@
     "coordinates": [
       9.3981743,
       47.535163
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13709404301",
-  "properties": {
-    "defibrillator:location": "Spymag AG",
-    "description": "Draussen an der Ecke, auf der Seite Tankstelle",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "id": "node/13709404301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6252517,
-      46.755783
     ]
   }
 },
@@ -362705,6 +362702,10 @@
   "id": "node/13729903801",
   "properties": {
     "access": "yes",
+    "addr:city": "Thun",
+    "addr:housenumber": "5",
+    "addr:postcode": "3600",
+    "addr:street": "Kasernenstrasse",
     "defibrillator:location": "Neben der Eingangstür links, Gegenüber von den Briefkästen",
     "email": "office@shsarch.ch",
     "emergency": "defibrillator",
@@ -402085,6 +402086,21 @@
     "coordinates": [
       7.8930759,
       46.5604142
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14504476861",
+  "properties": {
+    "emergency": "defibrillator",
+    "id": "node/14504476861"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1426624,
+      46.0494578
     ]
   }
 }

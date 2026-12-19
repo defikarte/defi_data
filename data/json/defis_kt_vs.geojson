@@ -7608,6 +7608,21 @@
       46.1134076
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14504476861",
+  "properties": {
+    "emergency": "defibrillator",
+    "id": "node/14504476861"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1426624,
+      46.0494578
+    ]
+  }
 }
 ]
 }
