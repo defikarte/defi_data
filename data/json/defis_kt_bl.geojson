@@ -6112,9 +6112,12 @@
   "type": "Feature",
   "id": "node/11572515969",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "im Fußgängertunnel",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11572515969"
   },
   "geometry": {
@@ -8861,18 +8864,20 @@
   "type": "Feature",
   "id": "node/13609360801",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "MZH Zunzgen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/13609360801"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.8037402,
-      47.4509677
+      7.8037396,
+      47.4509675
     ]
   }
 },

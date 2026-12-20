@@ -262614,9 +262614,12 @@
   "type": "Feature",
   "id": "node/11572515969",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "im Fußgängertunnel",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11572515969"
   },
   "geometry": {
@@ -285812,10 +285815,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Neben dem Eingang unten",
-    "description": "24/7 Verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "KWWB Villnachern",
     "phone": "+41564442811",
     "id": "node/12023191269"
@@ -285823,8 +285826,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.1697368,
-      47.4690981
+      8.1697351,
+      47.4690984
     ]
   }
 },
@@ -317336,6 +317339,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Mönthal",
     "phone": "+41793995032",
     "source": "local_knowledge, defikarte.ch",
@@ -317359,6 +317363,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Mönthal",
     "phone": "+41562841473",
     "source": "local_knowledge, defikarte.ch",
@@ -350127,14 +350132,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Eigentümer Rumermatt",
     "id": "node/13438726001"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.1559088,
-      47.4968913
+      8.1559083,
+      47.4968919
     ]
   }
 },
@@ -355723,18 +355729,20 @@
   "type": "Feature",
   "id": "node/13609360801",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "MZH Zunzgen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/13609360801"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.8037402,
-      47.4509677
+      7.8037396,
+      47.4509675
     ]
   }
 },
@@ -369750,6 +369758,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/13919318168"
   },
   "geometry": {
@@ -375677,16 +375686,19 @@
   "type": "Feature",
   "id": "node/14023654859",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Am Kamin",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14023654859"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5971517,
-      47.527576
+      7.5971518,
+      47.5275761
     ]
   }
 },
@@ -390438,14 +390450,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "phone": "+41 56 200 22 22",
     "id": "node/14411462901"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2930829,
-      47.4842068
+      8.2930818,
+      47.4842069
     ]
   }
 },

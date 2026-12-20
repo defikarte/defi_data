@@ -4458,16 +4458,19 @@
   "type": "Feature",
   "id": "node/14023654859",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Am Kamin",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14023654859"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5971517,
-      47.527576
+      7.5971518,
+      47.5275761
     ]
   }
 },

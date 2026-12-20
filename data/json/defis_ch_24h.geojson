@@ -116288,6 +116288,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/11572515969",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "im Fußgängertunnel",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11572515969"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7351768,
+      47.4847013
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11573239169",
   "properties": {
     "access": "yes",
@@ -125878,6 +125898,28 @@
     "coordinates": [
       8.4693754,
       47.5706764
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12023191269",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Neben dem Eingang unten",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "KWWB Villnachern",
+    "phone": "+41564442811",
+    "id": "node/12023191269"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1697351,
+      47.4690984
     ]
   }
 },
@@ -140762,6 +140804,54 @@
 },
 {
   "type": "Feature",
+  "id": "node/12652470001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Eingang Gemeindehaus Mönthal, Hauptstrasse 166",
+    "description": "immer zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Mönthal",
+    "phone": "+41793995032",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/12652470001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1424731,
+      47.518331
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12652487002",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Haupteingang Schulhaus Mönthal, Schulhausstrasse 103",
+    "description": "immer zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Mönthal",
+    "phone": "+41562841473",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/12652487002"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1405848,
+      47.5197113
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12654258001",
   "properties": {
     "access": "yes",
@@ -155475,6 +155565,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/13438726001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "In Unterstellhalle hinten an der Wand",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Eigentümer Rumermatt",
+    "id": "node/13438726001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1559083,
+      47.4968919
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13439807502",
   "properties": {
     "access": "yes",
@@ -157636,6 +157747,27 @@
     "coordinates": [
       7.592833,
       47.5411323
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13609360801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MZH Zunzgen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/13609360801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8037396,
+      47.4509675
     ]
   }
 },
@@ -164725,6 +164857,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/13919318168",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "an der Hausfassade",
+    "description": "Aussenkassten",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/13919318168"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.306513,
+      47.4780246
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13920039101",
   "properties": {
     "access": "yes",
@@ -167359,6 +167513,26 @@
     "coordinates": [
       8.4056405,
       47.4000226
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14023654859",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Am Kamin",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14023654859"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5971518,
+      47.5275761
     ]
   }
 },
@@ -173218,6 +173392,27 @@
     "coordinates": [
       9.4482006,
       47.4518562
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14411462901",
+  "properties": {
+    "defibrillator:location": "Kraftwerk Kappelerhof",
+    "description": "Schrank zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "phone": "+41 56 200 22 22",
+    "id": "node/14411462901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2930818,
+      47.4842069
     ]
   }
 },
