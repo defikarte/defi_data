@@ -8039,11 +8039,12 @@
   "id": "node/8173672421",
   "properties": {
     "defibrillator:location": "HIL: D10 Halle",
-    "description": "über Alarmzentrale 24h verfügbar, ansonsten während Betriebszeiten",
+    "description": "Ausserhalb Betriebszeiten über Alarmzentrale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "ETH Zürich",
     "phone": "+41 44 342 11 88",
     "id": "node/8173672421"
@@ -29026,6 +29027,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "reavita",
     "phone": "+41444668066",
     "id": "node/9852672118"
@@ -29033,8 +29035,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.496832,
-      47.4229398
+      8.4968318,
+      47.42294
     ]
   }
 },
@@ -49466,10 +49468,11 @@
   "id": "node/11403674670",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Baugenossenschaft Halde Zürich\nSchlierenberg 22\nAn Fassade vor Hauseingängen\n1344LTS",
+    "defibrillator:location": "Baugenossenschaft Halde Zürich Schlierenberg 22 An Fassade vor Hauseingängen 1344LTS",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Lifetec Ag Schweiz",
     "phone": "+41 800 122 144",
     "source": "local_knowledge, defikarte.ch",
@@ -49492,6 +49495,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/11403688369"
   },
@@ -51036,17 +51040,19 @@
   "type": "Feature",
   "id": "node/11595315869",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Draussen an der Hausfassade",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11595315869"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.4450023,
-      47.3971233
+      8.4450021,
+      47.3971237
     ]
   }
 },

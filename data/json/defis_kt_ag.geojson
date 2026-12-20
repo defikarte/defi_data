@@ -9895,10 +9895,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Eingang Turnhalle Ennetbaden",
-    "description": "Das Gerät befindet sich jederzeit zugänglich beim Eingang zur Turnhalle.",
+    "description": "Das Gerät befindet sich beim Eingang zur Turnhalle.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Ennetbaden",
     "phone": "+41 56 200 06 01",
     "id": "node/9315888517"
@@ -9906,8 +9907,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3149447,
-      47.4788271
+      8.3149445,
+      47.4788268
     ]
   }
 },

@@ -39816,6 +39816,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/8173672421",
+  "properties": {
+    "defibrillator:location": "HIL: D10 Halle",
+    "description": "Ausserhalb Betriebszeiten über Alarmzentrale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "ETH Zürich",
+    "phone": "+41 44 342 11 88",
+    "id": "node/8173672421"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5074306,
+      47.4086825
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8182565919",
   "properties": {
     "access": "yes",
@@ -68748,6 +68771,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/9315888517",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Eingang Turnhalle Ennetbaden",
+    "description": "Das Gerät befindet sich beim Eingang zur Turnhalle.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Ennetbaden",
+    "phone": "+41 56 200 06 01",
+    "id": "node/9315888517"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3149445,
+      47.4788268
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9318463429",
   "properties": {
     "access": "yes",
@@ -79819,6 +79865,28 @@
     "coordinates": [
       8.5151902,
       47.4144428
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9852672118",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bei Tiefgaragen Einfahrt",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "reavita",
+    "phone": "+41444668066",
+    "id": "node/9852672118"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4968318,
+      47.42294
     ]
   }
 },
@@ -112626,6 +112694,50 @@
 },
 {
   "type": "Feature",
+  "id": "node/11403674670",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Baugenossenschaft Halde Zürich Schlierenberg 22 An Fassade vor Hauseingängen 1344LTS",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Lifetec Ag Schweiz",
+    "phone": "+41 800 122 144",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11403674670"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4754908,
+      47.3890018
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11403688369",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Chriesiweg 1",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11403688369"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4750187,
+      47.3883408
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11403704869",
   "properties": {
     "access": "yes",
@@ -116687,6 +116799,26 @@
     "coordinates": [
       9.8396208,
       46.4979632
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11595315869",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Draussen an der Hausfassade",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11595315869"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4450021,
+      47.3971237
     ]
   }
 },
@@ -139437,8 +139569,11 @@
   "id": "node/12595459607",
   "properties": {
     "access": "yes",
+    "addr:city": "Uttwil",
+    "addr:country": "CH",
     "addr:housenumber": "2",
-    "addr:street": "Zentrumsplatz",
+    "addr:place": "Zentrumsplatz",
+    "addr:postcode": "8592",
     "defibrillator:location": "Gemeindehaus",
     "description": "Grüner Kasten 24h zugänglich",
     "emergency": "defibrillator",

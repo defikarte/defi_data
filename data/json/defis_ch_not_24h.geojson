@@ -41108,28 +41108,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8173672421",
-  "properties": {
-    "defibrillator:location": "HIL: D10 Halle",
-    "description": "über Alarmzentrale 24h verfügbar, ansonsten während Betriebszeiten",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "operator": "ETH Zürich",
-    "phone": "+41 44 342 11 88",
-    "id": "node/8173672421"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5074306,
-      47.4086825
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8173672422",
   "properties": {
     "access": "no",
@@ -68561,28 +68539,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9315888517",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Eingang Turnhalle Ennetbaden",
-    "description": "Das Gerät befindet sich jederzeit zugänglich beim Eingang zur Turnhalle.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Ennetbaden",
-    "phone": "+41 56 200 06 01",
-    "id": "node/9315888517"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3149447,
-      47.4788271
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9317840941",
   "properties": {
     "access": "permissive",
@@ -84070,27 +84026,6 @@
     "coordinates": [
       7.4147418,
       47.1948742
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9852672118",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Bei Tiefgaragen Einfahrt",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "reavita",
-    "phone": "+41444668066",
-    "id": "node/9852672118"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.496832,
-      47.4229398
     ]
   }
 },
@@ -143310,48 +143245,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11403674670",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Baugenossenschaft Halde Zürich\nSchlierenberg 22\nAn Fassade vor Hauseingängen\n1344LTS",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Lifetec Ag Schweiz",
-    "phone": "+41 800 122 144",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11403674670"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.4754908,
-      47.3890018
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11403688369",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Chriesiweg 1",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11403688369"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.4750187,
-      47.3883408
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11406937169",
   "properties": {
     "defibrillator:location": "Rotes Haus in der Giraffenschule",
@@ -146795,24 +146688,6 @@
     "coordinates": [
       8.0706572,
       46.3906383
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11595315869",
-  "properties": {
-    "defibrillator:location": "Draussen an der Hausfassade",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11595315869"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.4450023,
-      47.3971233
     ]
   }
 },
@@ -225610,6 +225485,30 @@
     "coordinates": [
       8.5191355,
       47.5124811
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14505706001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Physio- und Trainingszentrum Entlebuch",
+    "description": "im Trainingszentrum, in Gestell vis-à-vis von Hochtisch",
+    "email": "info@richtig-trainieren.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "MO-FR 08:00-20:00; SA-SU 08:00-12:00",
+    "operator": "Physio- und Trainingszentrum Entlebuch",
+    "phone": "+41 41 480 08 08",
+    "id": "node/14505706001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0643665,
+      46.9935676
     ]
   }
 }

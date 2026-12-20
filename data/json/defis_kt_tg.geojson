@@ -14221,8 +14221,11 @@
   "id": "node/12595459607",
   "properties": {
     "access": "yes",
+    "addr:city": "Uttwil",
+    "addr:country": "CH",
     "addr:housenumber": "2",
-    "addr:street": "Zentrumsplatz",
+    "addr:place": "Zentrumsplatz",
+    "addr:postcode": "8592",
     "defibrillator:location": "Gemeindehaus",
     "description": "Grüner Kasten 24h zugänglich",
     "emergency": "defibrillator",

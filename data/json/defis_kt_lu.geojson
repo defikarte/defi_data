@@ -25080,6 +25080,30 @@
       47.0391155
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14505706001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Physio- und Trainingszentrum Entlebuch",
+    "description": "im Trainingszentrum, in Gestell vis-à-vis von Hochtisch",
+    "email": "info@richtig-trainieren.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "MO-FR 08:00-20:00; SA-SU 08:00-12:00",
+    "operator": "Physio- und Trainingszentrum Entlebuch",
+    "phone": "+41 41 480 08 08",
+    "id": "node/14505706001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0643665,
+      46.9935676
+    ]
+  }
 }
 ]
 }

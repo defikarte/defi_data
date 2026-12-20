@@ -80924,11 +80924,12 @@
   "id": "node/8173672421",
   "properties": {
     "defibrillator:location": "HIL: D10 Halle",
-    "description": "über Alarmzentrale 24h verfügbar, ansonsten während Betriebszeiten",
+    "description": "Ausserhalb Betriebszeiten über Alarmzentrale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "ETH Zürich",
     "phone": "+41 44 342 11 88",
     "id": "node/8173672421"
@@ -137310,10 +137311,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Eingang Turnhalle Ennetbaden",
-    "description": "Das Gerät befindet sich jederzeit zugänglich beim Eingang zur Turnhalle.",
+    "description": "Das Gerät befindet sich beim Eingang zur Turnhalle.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Ennetbaden",
     "phone": "+41 56 200 06 01",
     "id": "node/9315888517"
@@ -137321,8 +137323,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3149447,
-      47.4788271
+      8.3149445,
+      47.4788268
     ]
   }
 },
@@ -163903,6 +163905,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "reavita",
     "phone": "+41444668066",
     "id": "node/9852672118"
@@ -163910,8 +163913,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.496832,
-      47.4229398
+      8.4968318,
+      47.42294
     ]
   }
 },
@@ -255936,10 +255939,11 @@
   "id": "node/11403674670",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Baugenossenschaft Halde Zürich\nSchlierenberg 22\nAn Fassade vor Hauseingängen\n1344LTS",
+    "defibrillator:location": "Baugenossenschaft Halde Zürich Schlierenberg 22 An Fassade vor Hauseingängen 1344LTS",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Lifetec Ag Schweiz",
     "phone": "+41 800 122 144",
     "source": "local_knowledge, defikarte.ch",
@@ -255962,6 +255966,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/11403688369"
   },
@@ -263491,17 +263496,19 @@
   "type": "Feature",
   "id": "node/11595315869",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Draussen an der Hausfassade",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11595315869"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.4450023,
-      47.3971233
+      8.4450021,
+      47.3971237
     ]
   }
 },
@@ -314215,8 +314222,11 @@
   "id": "node/12595459607",
   "properties": {
     "access": "yes",
+    "addr:city": "Uttwil",
+    "addr:country": "CH",
     "addr:housenumber": "2",
-    "addr:street": "Zentrumsplatz",
+    "addr:place": "Zentrumsplatz",
+    "addr:postcode": "8592",
     "defibrillator:location": "Gemeindehaus",
     "description": "Grüner Kasten 24h zugänglich",
     "emergency": "defibrillator",
@@ -402186,6 +402196,30 @@
     "coordinates": [
       7.6284573,
       46.9257001
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14505706001",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Physio- und Trainingszentrum Entlebuch",
+    "description": "im Trainingszentrum, in Gestell vis-à-vis von Hochtisch",
+    "email": "info@richtig-trainieren.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "MO-FR 08:00-20:00; SA-SU 08:00-12:00",
+    "operator": "Physio- und Trainingszentrum Entlebuch",
+    "phone": "+41 41 480 08 08",
+    "id": "node/14505706001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0643665,
+      46.9935676
     ]
   }
 }
