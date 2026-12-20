@@ -2194,5 +2194,258 @@
       }
     ],
     "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/12423049407",
+    "name": "Kunstrasenspielfeder Thun Süd",
+    "has_name": false,
+    "detail": "Gang bei Toilettenanlagen Zugang über Fussweg Allmendingen Allee benützen",
+    "address": "Weststrasse 12a, 3604 Thun",
+    "lon": 7.6061507,
+    "lat": 46.7458407,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": "08:00-22:00",
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/5490286058",
+    "name": "Camping Aaregg",
+    "has_name": false,
+    "detail": "im Vorraum der Sanitäranlage (Mitte des Camping Platzes) in einem kleinen grünen Schrank. Ist ausgeschildert.",
+    "address": "Seestrasse 22, 3855 Brienz",
+    "lon": 8.048412,
+    "lat": 46.7482097,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Das Gerät befindet sich im Vorraum der Sanitäranlage (Mitte des Camping Platzes) in einem kleinen grünen Schrank. Ist ausgeschildert.",
+        "new": "im Vorraum der Sanitäranlage (Mitte des Camping Platzes) in einem kleinen grünen Schrank. Ist ausgeschildert."
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/6535738669",
+    "name": "Kühni AG",
+    "has_name": false,
+    "detail": null,
+    "address": "Emmentalstrasse 102, 3435 Ramsei",
+    "lon": 7.7015621,
+    "lat": 46.9978274,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Nur während Oeffnungszeiten"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/6624539149",
+    "name": "Coop",
+    "has_name": false,
+    "detail": "nicht öffentlich, nur für Personal",
+    "address": "Sägestrasse 37, 3550 Langnau im Emmental",
+    "lon": 7.7783459,
+    "lat": 46.9404198,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "nicht öffentlich, nur für Personal",
+        "new": null
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "nicht öffentlich, nur für Personal"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/6624539151",
+    "name": "Ilfis-Stadion Langnau",
+    "has_name": false,
+    "detail": "beim Haupteingang Garderoben, Seite Markthalle",
+    "address": "Güterstrasse 14, 3550 Langnau",
+    "lon": 7.7860944,
+    "lat": 46.9361686,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Gerät befindet sich beim Haupteingang Garderoben, Seite Markthalle",
+        "new": "beim Haupteingang Garderoben, Seite Markthalle"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/6633357547",
+    "name": "Niederhornbahn AG",
+    "has_name": false,
+    "detail": "im Betriebsbüro melden",
+    "address": "Schmockenstrasse, 3803 Beatenberg",
+    "lon": 7.7654591,
+    "lat": 46.6905499,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "private",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/6636687576",
+    "name": "Gemeindeverwaltung Port",
+    "has_name": false,
+    "detail": "Lohngasse 12 - links neben grosser Garage von Strasse her sichbar",
+    "address": "Lohngasse 12, 2562 Port",
+    "lon": 7.2553382,
+    "lat": 47.1169305,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/6641800651",
+    "name": "Gebäudeversicherung Bern GVB",
+    "has_name": false,
+    "detail": "Hauptsitz Gebäudeversicherung Bern GVB",
+    "address": "Papiermühlestrasse 130",
+    "lon": 7.472295,
+    "lat": 46.9704805,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/6655454666",
+    "name": "Turnhalle Belp",
+    "has_name": false,
+    "detail": "Turnhalle Dorf Haupteingang",
+    "address": "Dorfstrasse 15, 3123 Belp",
+    "lon": 7.4991123,
+    "lat": 46.8927697,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Turnhalle Dorf Haupteingang, während dem Schulbetrieb, ohne Wochenende",
+        "new": "Turnhalle Dorf Haupteingang"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "während dem Schulbetrieb, ohne Wochenende"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/6661546148",
+    "name": "Stadtverwaltung Thun",
+    "has_name": false,
+    "detail": null,
+    "address": "Industriestrasse 2, 3600 Thun",
+    "lon": 7.6154705,
+    "lat": 46.757115,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/6681287685",
+    "name": "Kirchgemeinde Kaliforni",
+    "has_name": false,
+    "detail": "Vor Haupteingang ersichtlich.",
+    "address": "Lerchenweg 14, 3627 Heimberg",
+    "lon": 7.6066094,
+    "lat": 46.7728588,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h Verfügbar. Vor Haupteingang ersichtlich.",
+        "new": "Vor Haupteingang ersichtlich."
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/6688231277",
+    "name": "KKThun",
+    "has_name": false,
+    "detail": "Rechts beim Haupteingang",
+    "address": "Seestrasse 68, 3604 Thun",
+    "lon": 7.629596,
+    "lat": 46.7429958,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/6688231282",
+    "name": "Gemeindeverwaltung Hilterfingen",
+    "has_name": false,
+    "detail": null,
+    "address": "Staatsstrasse 18, 3652 Hilterfingen",
+    "lon": 7.6582846,
+    "lat": 46.7355386,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Gemeindeverwaltung Hilterfingen, Zeitweise öffentlich",
+        "new": "Gemeindeverwaltung Hilterfingen"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/9375906095",
+    "name": "Schulhaus Lorraine",
+    "has_name": false,
+    "detail": null,
+    "address": "Lorrainestrasse 33, 3013 Bern",
+    "lon": 7.4443685,
+    "lat": 46.9585596,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T16:03:09.297936+00:00"
   }
 ]
