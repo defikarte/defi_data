@@ -22754,13 +22754,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "24/7",
     "operator": "Tauchclub Glaukos",
     "id": "node/9218042517"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.552337,
+      8.5523374,
       47.3198596
     ]
   }
@@ -24729,12 +24730,12 @@
     "contact:postcode": "8803",
     "contact:street": "Pilgerweg",
     "defibrillator:location": "Vor Gemeindehaus hinter Infotafel",
-    "description": "immer verfügbar 24/7",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
     "name": "Gemeindehaus Pilgerweg 29",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Rüschlikon Abt.Liegenschaften",
     "phone": "+41 44 724 72 50",
     "source": "https://www.zh.ch/de/sicherheit-justiz/bevoelkerungsschutz/notfalltreffpunkte.html",
@@ -31235,10 +31236,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "An Wand direkt im Eingangsbereich",
-    "description": "24h Verfügbar (nachts Öffnung des Zugangs nur über Nachtdienst-Klingel)",
+    "description": "Nachts Öffnung des Zugangs nur über Nachtdienst-Klingel",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "24/7",
     "operator": "Stiftung Emilienheim",
     "phone": "+41 44 7154153",
     "id": "node/9994146117"
@@ -31246,8 +31248,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5377655,
-      47.3288082
+      8.5377663,
+      47.3288066
     ]
   }
 },
@@ -54842,11 +54844,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "SNH Soziales Netz Bezirk Horgen",
-    "description": "Gebäude von 6 bis 20 Uhr offen (wochentags)",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
+    "opening_hours": "Mo-Fr 06:00-20:00",
     "operator": "SNH",
     "phone": "+41447181717",
     "id": "node/11840701170"
@@ -54854,8 +54856,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.6067227,
-      47.2569298
+      8.6067226,
+      47.2569296
     ]
   }
 },
@@ -69284,7 +69286,6 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "neben Feuerwehr Depot",
-    "description": "24/24",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -77868,7 +77869,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "RAIFFEISEN Thalwil (Bancomatenraum: Türöffner drücken)",
-    "description": "Bancomatenraum (24/7 zugänglich, Türöffner drücken)",
+    "description": "Bancomatenraum (Türöffner drücken)",
     "email": "thalwil@raiffeisen.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -77882,8 +77883,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5641316,
-      47.2954132
+      8.5641311,
+      47.2954135
     ]
   }
 },
@@ -80013,7 +80014,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
-    "opening_hours": "\"jederzeit\"",
+    "opening_hours": "24/7",
     "operator": "Baugenossenschaft Zürich 2",
     "phone": "+41 44 931 30 10",
     "id": "node/14038920001"
@@ -80021,7 +80022,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.527317,
+      8.5273165,
       47.3507868
     ]
   }
@@ -80038,7 +80039,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
-    "opening_hours": "\"jederzeit\"",
+    "opening_hours": "24/7",
     "operator": "Baugenossenschaft Zürich 2",
     "phone": "+41 44 931 30 10",
     "id": "node/14038924901"
@@ -80046,8 +80047,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.529542,
-      47.3463642
+      8.5295413,
+      47.3463644
     ]
   }
 },
@@ -80333,7 +80334,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "CEIBS Gebäude, Aussenfassade neben dem Schuleingang, direkt an der Strasse",
-    "description": "24/7 Verfügbar in grünem AED Kasten",
+    "description": "In grünem AED Kasten",
     "email": "info.zh@ceibs.edu",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -80346,8 +80347,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.6094252,
-      47.2572408
+      8.6094256,
+      47.2572409
     ]
   }
 },

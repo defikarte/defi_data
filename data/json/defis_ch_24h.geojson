@@ -4194,6 +4194,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/6095068433",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Aussen. Links neben den amtlichen Anzeigen der Gemeinde Hochdorf",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/6095068433"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2918068,
+      47.1664693
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/6126286498",
   "properties": {
     "access": "yes",
@@ -40539,6 +40559,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/8317714106",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Aussenwand Eingang Fuhrwerk",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "name": "Fuhrwerk",
+    "opening_hours": "24/7",
+    "operator": "Einwohnergemeinde Cham",
+    "id": "node/8317714106"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4418324,
+      47.1964963
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8317714108",
   "properties": {
     "access": "yes",
@@ -53945,6 +53988,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/8814162622",
+  "properties": {
+    "access": "yes",
+    "check_date": "22.12.2023",
+    "defibrillator:location": "Aussensäule Nebeneingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "AMAG",
+    "phone": "+41 41 748 57 91",
+    "id": "node/8814162622"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4741396,
+      47.187614
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8816623418",
   "properties": {
     "access": "yes",
@@ -66424,6 +66490,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/9218042517",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Öffentliche Herren Toilette",
+    "description": "ganzjährlich geöffnet",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Tauchclub Glaukos",
+    "id": "node/9218042517"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5523374,
+      47.3198596
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9218989600",
   "properties": {
     "access": "yes",
@@ -71671,6 +71759,38 @@
 },
 {
   "type": "Feature",
+  "id": "node/9417237679",
+  "properties": {
+    "access": "yes",
+    "activation": "blackout;phone_breakdown;evacuation",
+    "contact:city": "Rüschlikon",
+    "contact:country": "CH",
+    "contact:housenumber": "29",
+    "contact:postcode": "8803",
+    "contact:street": "Pilgerweg",
+    "defibrillator:location": "Vor Gemeindehaus hinter Infotafel",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "name": "Gemeindehaus Pilgerweg 29",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Rüschlikon Abt.Liegenschaften",
+    "phone": "+41 44 724 72 50",
+    "source": "https://www.zh.ch/de/sicherheit-justiz/bevoelkerungsschutz/notfalltreffpunkte.html",
+    "temporary": "yes",
+    "id": "node/9417237679"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5555152,
+      47.3082204
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9417911529",
   "properties": {
     "access": "yes",
@@ -73391,6 +73511,26 @@
     "coordinates": [
       8.3909187,
       46.9314137
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9534018364",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sportplatz",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/9534018364"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2880084,
+      47.161992
     ]
   }
 },
@@ -82093,6 +82233,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/9994146117",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "An Wand direkt im Eingangsbereich",
+    "description": "Nachts Öffnung des Zugangs nur über Nachtdienst-Klingel",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Stiftung Emilienheim",
+    "phone": "+41 44 7154153",
+    "id": "node/9994146117"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5377663,
+      47.3288066
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9995101339",
   "properties": {
     "access": "yes",
@@ -84980,6 +85143,27 @@
     "coordinates": [
       7.2861622,
       46.4689021
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10169722694",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Im öffentlichen WC, nähe Staufbergkirche",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Reformierte Kirche Staufberg",
+    "id": "node/10169722694"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1623054,
+      47.3806625
     ]
   }
 },
@@ -97201,6 +97385,30 @@
     "coordinates": [
       8.6324859,
       46.8769332
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10764498406",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Traitafina Turnzentrum Lenzburg",
+    "description": "vor dem Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Turnzentrum Aargau",
+    "phone": "+41795969806",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/10764498406"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1766605,
+      47.3945654
     ]
   }
 },
@@ -143667,7 +143875,6 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "neben Feuerwehr Depot",
-    "description": "24/24",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -144783,6 +144990,29 @@
     "coordinates": [
       9.351172,
       47.2033126
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12899288201",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "FC HITZKIRCH Clubhaus Hegler",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "+41786426538",
+    "phone": "+41786426538",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/12899288201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2537633,
+      47.226574
     ]
   }
 },
@@ -161957,7 +162187,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "RAIFFEISEN Thalwil (Bancomatenraum: Türöffner drücken)",
-    "description": "Bancomatenraum (24/7 zugänglich, Türöffner drücken)",
+    "description": "Bancomatenraum (Türöffner drücken)",
     "email": "thalwil@raiffeisen.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -161971,8 +162201,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5641316,
-      47.2954132
+      8.5641311,
+      47.2954135
     ]
   }
 },
@@ -167054,6 +167284,56 @@
 },
 {
   "type": "Feature",
+  "id": "node/14038920001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mutschellenstrasse 60, 8038 Zürich",
+    "description": "Im Zwischengang",
+    "email": "info@bgz2.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Baugenossenschaft Zürich 2",
+    "phone": "+41 44 931 30 10",
+    "id": "node/14038920001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5273165,
+      47.3507868
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14038924901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "beim Eingang",
+    "description": "links vom Hauseingang",
+    "email": "info@bgz2.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Baugenossenschaft Zürich 2",
+    "phone": "+41 44 931 30 10",
+    "id": "node/14038924901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5295413,
+      47.3463644
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14038934754",
   "properties": {
     "access": "yes",
@@ -167862,7 +168142,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "CEIBS Gebäude, Aussenfassade neben dem Schuleingang, direkt an der Strasse",
-    "description": "24/7 Verfügbar in grünem AED Kasten",
+    "description": "In grünem AED Kasten",
     "email": "info.zh@ceibs.edu",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -167875,8 +168155,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.6094252,
-      47.2572408
+      8.6094256,
+      47.2572409
     ]
   }
 },

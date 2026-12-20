@@ -13637,18 +13637,18 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Im öffentlichen WC, nähe Staufbergkirche",
-    "description": "24h verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "24/7",
     "operator": "Reformierte Kirche Staufberg",
     "id": "node/10169722694"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.1623057,
-      47.3806616
+      8.1623054,
+      47.3806625
     ]
   }
 },
@@ -18224,6 +18224,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Turnzentrum Aargau",
     "phone": "+41795969806",
     "source": "local_knowledge, defikarte.ch",

@@ -3681,19 +3681,19 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Aussenwand Eingang Fuhrwerk",
-    "description": "24h zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
     "name": "Fuhrwerk",
+    "opening_hours": "24/7",
     "operator": "Einwohnergemeinde Cham",
     "id": "node/8317714106"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.4418322,
+      8.4418324,
       47.1964963
     ]
   }
@@ -3991,10 +3991,10 @@
     "access": "yes",
     "check_date": "22.12.2023",
     "defibrillator:location": "Aussensäule Nebeneingang",
-    "description": "24h zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "AMAG",
     "phone": "+41 41 748 57 91",
     "id": "node/8814162622"
@@ -4002,8 +4002,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.4741395,
-      47.1876141
+      8.4741396,
+      47.187614
     ]
   }
 },

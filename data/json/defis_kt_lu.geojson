@@ -275,17 +275,19 @@
   "type": "Feature",
   "id": "node/6095068433",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Aussen. Links neben den amtlichen Anzeigen der Gemeinde Hochdorf",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/6095068433"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2918067,
-      47.1664692
+      8.2918068,
+      47.1664693
     ]
   }
 },
@@ -14402,16 +14404,19 @@
   "type": "Feature",
   "id": "node/9534018364",
   "properties": {
-    "defibrillator:location": "Sportplatz 24/7",
+    "access": "yes",
+    "defibrillator:location": "Sportplatz",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9534018364"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.288009,
-      47.1619921
+      8.2880084,
+      47.161992
     ]
   }
 },
@@ -21886,6 +21891,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "+41786426538",
     "phone": "+41786426538",
     "source": "local_knowledge, defikarte.ch",

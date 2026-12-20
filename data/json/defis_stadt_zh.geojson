@@ -19022,7 +19022,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
-    "opening_hours": "\"jederzeit\"",
+    "opening_hours": "24/7",
     "operator": "Baugenossenschaft Zürich 2",
     "phone": "+41 44 931 30 10",
     "id": "node/14038920001"
@@ -19030,7 +19030,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.527317,
+      8.5273165,
       47.3507868
     ]
   }
@@ -19047,7 +19047,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
-    "opening_hours": "\"jederzeit\"",
+    "opening_hours": "24/7",
     "operator": "Baugenossenschaft Zürich 2",
     "phone": "+41 44 931 30 10",
     "id": "node/14038924901"
@@ -19055,8 +19055,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.529542,
-      47.3463642
+      8.5295413,
+      47.3463644
     ]
   }
 },
