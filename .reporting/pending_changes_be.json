@@ -1914,5 +1914,285 @@
       }
     ],
     "detected_at": "2026-12-20T13:50:03.633037+00:00"
+  },
+  {
+    "key": "node/10973741205",
+    "name": "Zaugg Bau AG",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.5979108,
+    "lat": 46.7446069,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/12154762901",
+    "name": "Gemeinde Orpund",
+    "has_name": false,
+    "detail": "Beim Kundenparkplatz direkt an der Hauptstrasse",
+    "address": null,
+    "lon": 7.2955978,
+    "lat": 47.1410517,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Zumbach Electronic AG, Hauptstrasse 93, 2552 Orpund",
+        "new": "Beim Kundenparkplatz direkt an der Hauptstrasse"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/12669788501",
+    "name": "Wengeneralpbahn",
+    "has_name": false,
+    "detail": "Am Bahnhofgebäude auf Gleis 1",
+    "address": null,
+    "lon": 7.9319636,
+    "lat": 46.5940499,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/13355167801",
+    "name": "Jungfraubahnen",
+    "has_name": false,
+    "detail": "Am Bahnhofgebäude Gleis 1, an der Ecke zum Coop Pronto.",
+    "address": null,
+    "lon": 7.8694041,
+    "lat": 46.6905094,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": "Am Bahnhofgebäude Gleis 1, an der Ecke zum Coop Pronto.",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/13536076601",
+    "name": "Reberhaus Bolligen",
+    "has_name": false,
+    "detail": "Reberhaus Bolligen: Links von der Eingangstüre zum kleinen Saal in einem weissen Aussenkasten",
+    "address": null,
+    "lon": 7.4956734,
+    "lat": 46.9744679,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "René Wittwer",
+        "new": "Reberhaus Bolligen"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/6638770700",
+    "name": "Clubhaus FC Sternenberg",
+    "has_name": false,
+    "detail": "AED ist im Clubhaus",
+    "address": "Büschigasse 120, 3144 Gasel",
+    "lon": 7.4162494,
+    "lat": 46.8922495,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "AED ist im Clubhaus , Zeitweise öffentlich",
+        "new": "AED ist im Clubhaus"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/6661546149",
+    "name": "TC Training Center Thun",
+    "has_name": false,
+    "detail": null,
+    "address": "Panoramastrasse 1, 3600 Thun",
+    "lon": 7.6307888,
+    "lat": 46.7552647,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "TC Training Center Thun, zeitweise öffentlich",
+        "new": "TC Training Center Thun"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/6661546153",
+    "name": "Stadtverwaltung Thun",
+    "has_name": false,
+    "detail": "Gebäudeecke Nord/West, bei den Parkplätzen",
+    "address": "Hofstettenstrasse 14, 3600 Thun",
+    "lon": 7.6338806,
+    "lat": 46.7563254,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/6681661576",
+    "name": "Schulhaus Aebnit",
+    "has_name": false,
+    "detail": "Fassade aussen",
+    "address": "Aebnit 83d, 3614 Unterlangenegg",
+    "lon": 7.6963133,
+    "lat": 46.7967415,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h, Fassade aussen",
+        "new": "Fassade aussen"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/6689510924",
+    "name": "Flower-Power Fitness",
+    "has_name": false,
+    "detail": null,
+    "address": "Weststrasse 14, 3604 Thun",
+    "lon": 7.6044913,
+    "lat": 46.74479,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Flower-Power Fitness, Zeitweise öffentlich",
+        "new": "Flower-Power Fitness"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/6689510929",
+    "name": "Turnhalle Dürrenbühl",
+    "has_name": false,
+    "detail": "Parterre, Eingang.",
+    "address": "Dürrenbühlweg 19, 3700 Spiez",
+    "lon": 7.6651974,
+    "lat": 46.6906,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h, Parterre, Eingang.",
+        "new": "Parterre, Eingang."
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/6987948065",
+    "name": "Volksschule Lenk",
+    "has_name": false,
+    "detail": "Foyer",
+    "address": "Schulhausstrasse 2, 3775 Lenk",
+    "lon": 7.4446295,
+    "lat": 46.45588,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/7908403872",
+    "name": "Alpines Sportzentrum Mürren",
+    "has_name": false,
+    "detail": "rechts von der Rezeption, im Innern des Gebäudes",
+    "address": "Höhematte, 3825 Mürren",
+    "lon": 7.8958671,
+    "lat": 46.5626869,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Der Defi befindet sich rechts von der Rezeption, im Innern des Gebäudes",
+        "new": "rechts von der Rezeption, im Innern des Gebäudes"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/7988636319",
+    "name": "Beim Shop-Fenster",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 8.0963428,
+    "lat": 46.7494355,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Mitte April - Ende Oktober"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
+  },
+  {
+    "key": "node/9105333717",
+    "name": "Glütschbach Zentrum",
+    "has_name": false,
+    "detail": "Portierloge vor dem Arealtor Nord",
+    "address": null,
+    "lon": 7.5826595,
+    "lat": 46.7769178,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "???",
+        "new": "Glütschbach Zentrum"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingang Glütschbachareal (Altes Portierhaus) Aussenfassade gegen Strasse, vor Tor",
+        "new": "Portierloge vor dem Arealtor Nord"
+      }
+    ],
+    "detected_at": "2026-12-20T14:51:29.256502+00:00"
   }
 ]
