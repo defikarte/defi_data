@@ -641,7 +641,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:country,addr:housenumber,addr:post
 10144405464,node,47.3479893,8.2439316,yes,,,,,,,,,,,,,defibrillator,144,,node/10144405464,,no,,,0,,,,24/7,,,,,,,,,yes,
 10146530226,node,47.5243193,8.2420635,,,,,,,,,,"Caporaso AG, im Gebäude",,,,defibrillator,144,,node/10146530226,,yes,,,,,,,"Mo-Fr 08:00-12:00, 13:00-17:00","Caporaso AG, Walter Caporaso",,,+41 56 241 14 94,,,,,,
 10154555917,node,47.3916823,8.1795965,,,,,,,,,,Foyer,,nur während Öffnungszeiten verfügbar,,defibrillator,144,,node/10154555917,,yes,,,,,,,Mo - Fr 08:00-16:00,finnova AG bankware,,,+41764773706,,,,,,
-10169722694,node,47.3806616,8.1623057,yes,,,,,,,,,"Im öffentlichen WC, nähe Staufbergkirche",,24h verfügbar,,defibrillator,144,,node/10169722694,,yes,,,,,,,,Reformierte Kirche Staufberg,,,,,,,,,
+10169722694,node,47.3806625,8.1623054,yes,,,,,,,,,"Im öffentlichen WC, nähe Staufbergkirche",,,,defibrillator,144,,node/10169722694,,yes,,,,,,,24/7,Reformierte Kirche Staufberg,,,,,,,,,
 10169749677,node,47.3892742,8.1912813,yes,,,,,,,,,"Berufsschule Lenzburg, Neuhofstrasse 36, 5600 Lenzburg
 Gebäude A, EG, Eingangshalle, Wandschrank",,während Öffnungszeiten,,defibrillator,144,,node/10169749677,,yes,,,0,,,,Mo-Fr 07:00-18:00; Sa 07:00-13:00,"Berufsschule Lenzburg, Marco Schüepp +41 62 885 39 80",,,+41 62 885 39 80,,,,,,
 10169749678,node,47.389118,8.191689,yes,,,,,,,,,"Berufschule Lenzburg, Neuhofstrasse 38, 5600 Lenzburg,  Gebäude R, UG
@@ -844,7 +844,7 @@ Im Normalfall von Montag - Freitag 07:00-16:00 (während Schulferien evtl. gesch
 10763310644,node,47.29006,8.26488,yes,,,,,,,,,"Empfang / Ausstellung, neben Empfangstheke",,oranger Koffer,,defibrillator,144,,node/10763310644,,yes,,,,,Brunner Küchen AG,,"Mo-Th 08:00-12:00, 13:00-17:30; Fr 08:00-12:00, 13:00-16:00; Sa 09:00-15:00",Lifetec AG Schweiz,,,+41 800 122 144,,,,,,
 10763310645,node,47.38876,8.04839,,,,,,,,,,3.OG Eingangsbereich Lagerraum;2.OG im Eingangsbereich,,oranger Koffer,,defibrillator,144,,node/10763310645,,yes,,,,,Coop Rechtsschutz AG,,Mo-Fr 08:00-18:00,Lifetec AG Schweiz,,,+41 800 122 144,,,,,,
 10763310646,node,47.44308,8.2085,no,,,,,,,,,Im Postbüro,,oranger Koffer,,defibrillator,144,,node/10763310646,,yes,,,,,Futura Vorsorgestiftung,,,Lifetec AG Schweiz,,,+41 800 122 144,,,,,,
-10764498406,node,47.3945654,8.1766605,yes,,,,,,,,,Traitafina Turnzentrum Lenzburg,,vor dem Haupteingang,,defibrillator,144,,node/10764498406,,no,,,,,,,,Turnzentrum Aargau,,,+41795969806,,,"local_knowledge, defikarte.ch",,,
+10764498406,node,47.3945654,8.1766605,yes,,,,,,,,,Traitafina Turnzentrum Lenzburg,,vor dem Haupteingang,,defibrillator,144,,node/10764498406,,no,,,,,,,24/7,Turnzentrum Aargau,,,+41795969806,,,"local_knowledge, defikarte.ch",,,
 10768534305,node,47.5063669,8.0147088,yes,,,,,,,,,"Dörrmattweg 9, 5070 Frick",,,,defibrillator,144,,node/10768534305,,no,,,,,,,24/7,Alterszentrum Bruggbach,,,+41 62 865 22 00,,,"local_knowledge, defikarte.ch",,,
 10774857505,node,47.3493127,8.0504932,yes,,,,,,,,,An Aussenfasade Feuerwehr Entfelden-Muhen,,Bei Notalarm Feuerwehr /Notfallknopf,,defibrillator,144,,node/10774857505,,no,,,,,,,,Verein Sanität Region Entfelden-Muhen /Gabriela Hermann,,,+41 79 283 41 49,,,"local_knowledge, defikarte.ch",,,
 10775784505,node,47.39474,8.0511307,yes,,,,,,,,,Tellistrasse 4; Haeny-Gebäude,,Schulöffnungszeiten 07:00-18:00 / Mo- Fr ohne Schulferien,,defibrillator,144,,node/10775784505,,yes,,,,,,,Mo-Fr 07:00-18:00,Alte Kantonsschule Aarau,,,+41 62 834 67 00,,,"local_knowledge, defikarte.ch",,,

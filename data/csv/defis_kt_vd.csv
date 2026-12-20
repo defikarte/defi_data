@@ -52,7 +52,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 6698791511,node,46.5546263,6.5693252,yes,,,,,,,,A l'entrée de la Migros (au service clientèle),,,,,Pendant les heures d'ouverture,,defibrillator,144,,node/6698791511,,,yes,,,0,,,,,,,Migros,,,,,,,
 6788958396,node,46.4821607,6.4601745,yes,,,,,,,,A l'entrée arrière du bâtiment,,,,,Pendant les heures d'ouverture,,defibrillator,144,,node/6788958396,,,yes,,,0,,,,,,,,,,,,,,
 6810233573,node,46.7793982,6.6595987,yes,,,,,,,,Derrière la loge à gauche du hall d'entrée (niveau E),,,,,Pendant les heures d'ouverture,,defibrillator,144,,node/6810233573,,,yes,,,0,,,,,,,HEIG-VD,,,,,,,
-6984969085,node,46.5235649,6.633645,yes,,,,,,,,Dans l'escalier principal,,,,,Pendant les heures d'ouverture,,defibrillator,144,,node/6984969085,,,yes,,,1,,,,,,,Palais de Rumine,,,,,,,
+6984969085,node,46.5235649,6.633645,yes,,,,,2026-12-19,,,Dans l'escalier principal,,,,,Pendant les heures d'ouverture,,defibrillator,144,,node/6984969085,,,yes,,,1,,,,,,,Palais de Rumine,,,,,,,
 7046673475,node,46.3883193,6.2209879,yes,,,,,,,,A l'accueil du Do It Garden,,,,,Pendant les heures d'ouverture,,defibrillator,144,,node/7046673475,,,yes,,,0,,,,,,,Migros,,,,,,,
 7056515216,node,46.4636618,6.8400089,yes,,,,,,,,A côté des ascenseurs (sortie des caisses Migros),,,,,,,defibrillator,144,,node/7056515216,,,yes,,,-1,,,,,Mo-Th 08:00-18:30; Fr 08:00-20:00; Sa 07:30-17:00,,Migros,,,,,,,
 7198542160,node,46.5040523,6.4513687,yes,,,,,,,,A côté de l'entrée,,,,,,,defibrillator,144,,node/7198542160,,,no,,,,,,,,24/7,,,,,,,,,
