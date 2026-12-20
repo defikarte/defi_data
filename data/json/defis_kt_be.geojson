@@ -68739,6 +68739,27 @@
       46.9257001
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14506172601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "In Garage Nr.12 linke Seite",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14506172601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6048355,
+      47.0602467
+    ]
+  }
 }
 ]
 }
