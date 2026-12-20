@@ -5935,6 +5935,7 @@
     "addr:postcode": "3435",
     "addr:street": "Emmentalstrasse",
     "defibrillator:location": "Kühni AG",
+    "description": "Nur während Oeffnungszeiten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Kühni AG",
@@ -7786,7 +7787,7 @@
     "addr:housenumber": "37",
     "addr:postcode": "3550",
     "addr:street": "Sägestrasse",
-    "defibrillator:location": "nicht öffentlich, nur für Personal",
+    "description": "nicht öffentlich, nur für Personal",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Coop",
@@ -7835,7 +7836,7 @@
     "addr:housenumber": "14",
     "addr:postcode": "3550",
     "addr:street": "Güterstrasse",
-    "defibrillator:location": "Gerät befindet sich beim Haupteingang Garderoben, Seite Markthalle",
+    "defibrillator:location": "beim Haupteingang Garderoben, Seite Markthalle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -8399,7 +8400,7 @@
   "type": "Feature",
   "id": "node/6633357547",
   "properties": {
-    "access": "private",
+    "access": "permissive",
     "addr:city": "Beatenberg",
     "addr:postcode": "3803",
     "addr:street": "Schmockenstrasse",
@@ -11878,6 +11879,7 @@
   "type": "Feature",
   "id": "node/6641800651",
   "properties": {
+    "access": "permissive",
     "addr:housenumber": "130",
     "addr:street": "Papiermühlestrasse",
     "contact:addr": "Papiermühlestrasse 130, 3063 Ittigen",
@@ -13490,7 +13492,8 @@
     "addr:housenumber": "15",
     "addr:postcode": "3123",
     "addr:street": "Dorfstrasse",
-    "defibrillator:location": "Turnhalle Dorf Haupteingang, während dem Schulbetrieb, ohne Wochenende",
+    "defibrillator:location": "Turnhalle Dorf Haupteingang",
+    "description": "während dem Schulbetrieb, ohne Wochenende",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Turnhalle Belp",
@@ -70404,6 +70407,7 @@
     "addr:postcode": "3013",
     "addr:street": "Lorrainestrasse",
     "defibrillator:location": "Schulhaus Lorraine",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -171264,33 +171268,6 @@
     "coordinates": [
       7.2742869,
       47.1432353
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12423049407",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Thun",
-    "addr:postcode": "3604",
-    "addr:street": "Weststrasse 12a",
-    "defibrillator:location": "Gang bei Toilettenanlagen Zugang über Fussweg Allmendingen Allee benützen",
-    "description": "von 19.12.2025 bsi 6.01.2026 geschlossen",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "opening_hours": "08:00-22:00",
-    "operator": "Kunstrasenspielfeder Thun Süd",
-    "phone": "+41 33 225 83 37",
-    "id": "node/12423049407"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6061507,
-      46.7458407
     ]
   }
 },

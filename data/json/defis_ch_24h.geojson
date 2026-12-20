@@ -3319,12 +3319,12 @@
   "type": "Feature",
   "id": "node/5490286058",
   "properties": {
-    "access": "permissive",
+    "access": "yes",
     "addr:city": "Brienz",
     "addr:housenumber": "22",
     "addr:postcode": "3855",
     "addr:street": "Seestrasse",
-    "defibrillator:location": "Das Gerät befindet sich im Vorraum der Sanitäranlage (Mitte des Camping Platzes) in einem kleinen grünen Schrank. Ist ausgeschildert.",
+    "defibrillator:location": "im Vorraum der Sanitäranlage (Mitte des Camping Platzes) in einem kleinen grünen Schrank. Ist ausgeschildert.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "level": "0",
@@ -10478,6 +10478,7 @@
   "type": "Feature",
   "id": "node/6636687576",
   "properties": {
+    "access": "yes",
     "addr:city": "Port",
     "addr:housenumber": "12",
     "addr:postcode": "2562",
@@ -13590,7 +13591,7 @@
   "type": "Feature",
   "id": "node/6661546148",
   "properties": {
-    "access": "permissive",
+    "access": "yes",
     "addr:city": "Thun",
     "addr:housenumber": "2",
     "addr:postcode": "3600",
@@ -13868,7 +13869,7 @@
     "addr:housenumber": "14",
     "addr:postcode": "3627",
     "addr:street": "Lerchenweg",
-    "defibrillator:location": "24h Verfügbar. Vor Haupteingang ersichtlich.",
+    "defibrillator:location": "Vor Haupteingang ersichtlich.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -14693,7 +14694,7 @@
   "type": "Feature",
   "id": "node/6688231277",
   "properties": {
-    "access": "permissive",
+    "access": "yes",
     "addr:city": "Thun",
     "addr:housenumber": "68",
     "addr:postcode": "3604",
@@ -14799,7 +14800,7 @@
     "addr:housenumber": "18",
     "addr:postcode": "3652",
     "addr:street": "Staatsstrasse",
-    "defibrillator:location": "Gemeindeverwaltung Hilterfingen, Zeitweise öffentlich",
+    "defibrillator:location": "Gemeindeverwaltung Hilterfingen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -135843,6 +135844,33 @@
     "coordinates": [
       7.5608022,
       46.8762508
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12423049407",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Thun",
+    "addr:postcode": "3604",
+    "addr:street": "Weststrasse 12a",
+    "defibrillator:location": "Gang bei Toilettenanlagen Zugang über Fussweg Allmendingen Allee benützen",
+    "description": "von 19.12.2025 bsi 6.01.2026 geschlossen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Kunstrasenspielfeder Thun Süd",
+    "phone": "+41 33 225 83 37",
+    "id": "node/12423049407"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6061507,
+      46.7458407
     ]
   }
 },
