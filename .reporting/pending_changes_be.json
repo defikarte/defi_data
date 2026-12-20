@@ -2447,5 +2447,1406 @@
       }
     ],
     "detected_at": "2026-12-20T16:03:09.297936+00:00"
+  },
+  {
+    "key": "node/10537675797",
+    "name": "Mehrzweckhalle ABC-Zentrum- Spiez",
+    "has_name": false,
+    "detail": "auf Seite des Fussball-/ Sportplatzes",
+    "address": "Austrasse 1a, 3700 Spiez",
+    "lon": 7.6470208,
+    "lat": 46.6919899,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Der Defi-Standort ist auf Seite des Fussball-/ Sportplatzes platziert",
+        "new": "auf Seite des Fussball-/ Sportplatzes"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Der Defi ist nur bei Betrieb der Sportanlage verfügbar (tagsüber)"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/10540334277",
+    "name": "Tennisclub Muri-Gümligen",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4799778,
+    "lat": 46.9327893,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/10548955164",
+    "name": "Schule Aare-Önz, Schulhaus Kreuzfeld, Heimenhausen",
+    "has_name": false,
+    "detail": "Eingangsbereich zu Turnhalle und Schulhaus, aussen",
+    "address": "Röthenbachstrasse 6, 3373 Heimenhausen",
+    "lon": 7.6926895,
+    "lat": 47.2056221,
+    "changes": [
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "no"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/11483377379",
+    "name": "Schulanlage Kandermatte",
+    "has_name": false,
+    "detail": "Im Foyer zur Mehrzweckhalle",
+    "address": "Bachweg 9, 3634 Thierachern",
+    "lon": 7.5765747,
+    "lat": 46.7571086,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Während den Schulzeiten der Primarschule Kandermatte"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6564797311",
+    "name": "Oberstufenzentrum Oberhasli",
+    "has_name": false,
+    "detail": "Eingang Ostseite. AED vor Eingang in Aula links.",
+    "address": "Kapellen 4, 3860 Meiringen",
+    "lon": 8.1894589,
+    "lat": 46.7287174,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingang Ostseite. AED vor Eingang in Aula links. Verfügbarkeit während Schulbetrieb.",
+        "new": "Eingang Ostseite. AED vor Eingang in Aula links."
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Verfügbarkeit während Schulbetrieb"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6589804381",
+    "name": "Samariterverein Buchsibärge",
+    "has_name": false,
+    "detail": "24h verfügbar bei Fam. Ryser",
+    "address": "Dörfli 9, 3476 Oschwand",
+    "lon": 7.712554,
+    "lat": 47.1411108,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6629722076",
+    "name": "Kirche Würzbrunnen",
+    "has_name": false,
+    "detail": "auf der WC Anlage bei der Kirche",
+    "address": "Würzbrunnen, 3538 Röthenbach im Emmental",
+    "lon": 7.7358394,
+    "lat": 46.86301,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "öffentlich, auf der WC Anlage bei der Kirche",
+        "new": "auf der WC Anlage bei der Kirche"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6633263824",
+    "name": "Hallen u. Freibad Burgdorf Wellnesszentrum",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Sägegasse 15c, 3400 Burgdorf",
+    "lon": 7.6313702,
+    "lat": 47.0554453,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6636649994",
+    "name": "Gemeinde Mirchel",
+    "has_name": false,
+    "detail": "Holzschopf",
+    "address": "Appenbergstrasse 2a, 3532 Mirchel",
+    "lon": 7.6571594,
+    "lat": 46.88282,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Holzschopf",
+        "new": "Gemeinde Mirchel"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6636650009",
+    "name": "Feuerwehr",
+    "has_name": false,
+    "detail": "Feuerwehrmagazin",
+    "address": "Moosweg 28, 3506 Grosshöchstetten",
+    "lon": 7.6358199,
+    "lat": 46.9012069,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "nicht öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6637982898",
+    "name": "Ar Sunnsyste (Wohnen, Begleiten, Pflegen)",
+    "has_name": false,
+    "detail": "Eingangsbereich-Empfang 06.00 - 21.00, Nachts via Türklingel",
+    "address": "Schlüchtern 14, 3150 Schwarzenburg",
+    "lon": 7.3457353,
+    "lat": 46.8220791,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Standort: Eingangsbereich-Empfang 06.00 - 21.00, Nachts via Türklingel",
+        "new": "Eingangsbereich-Empfang 06.00 - 21.00, Nachts via Türklingel"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6641800655",
+    "name": "Centre Patronal Bern",
+    "has_name": false,
+    "detail": "Rezeption im ersten Schrank im Erdgeschoss",
+    "address": "Kapellenstrasse 14, 3011 Bern",
+    "lon": 7.4356241,
+    "lat": 46.9447501,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Das AED befindet sich an der Rezeption im ersten Schrank im Erdgeschoss",
+        "new": "Rezeption im ersten Schrank im Erdgeschoss"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6644785298",
+    "name": "Polizeiinspektorat Stadt Bern",
+    "has_name": false,
+    "detail": "Im Korridor EG. Beschilderung beachten",
+    "address": null,
+    "lon": 7.4462769,
+    "lat": 46.9495354,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "AED befindet sich im Korridor EG. Beschilderung beachten",
+        "new": "Im Korridor EG. Beschilderung beachten"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6646758380",
+    "name": "Eidgenössische Elektrizitätskommission ElCom",
+    "has_name": false,
+    "detail": "grosse Holzeingangstür (automatisch, sehr langsam), Badge-gesicherte Türen (Haupteingang, 2. Eingang)",
+    "address": null,
+    "lon": 7.4411013,
+    "lat": 46.946927,
+    "changes": [
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 58 462 27 43"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6654818342",
+    "name": "Frutiger AG Generalunternehmung",
+    "has_name": false,
+    "detail": "Iim 2. OG",
+    "address": "Bahnhofstrasse 2a, 3073 Gümligen",
+    "lon": 7.5064777,
+    "lat": 46.9341332,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Das Gerät befindet sich im 2. OG, Zeitweise öffentlich",
+        "new": "Iim 2. OG"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6655019843",
+    "name": "Belwag AG Bern Betrieb Belp",
+    "has_name": false,
+    "detail": "Während den Öffnungzeiten der Garage",
+    "address": "Viehweidstrasse 12, 3123 Belp",
+    "lon": 7.5096069,
+    "lat": 46.8911532,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Während den Öffnungzeiten der Garage",
+        "new": null
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Während den Öffnungzeiten der Garage"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6655454659",
+    "name": "ABAG Nutzfahrzeuge AG",
+    "has_name": false,
+    "detail": "Werkstattbüro",
+    "address": "Hühnerbühlstrasse 87, 3123 Belp",
+    "lon": 7.4931278,
+    "lat": 46.9057164,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Gerät ist im Werkstattbüro",
+        "new": "Werkstattbüro"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6655454662",
+    "name": "Gemeinde Belp",
+    "has_name": false,
+    "detail": "Treppenhaus im EG",
+    "address": "Güterstrasse 13, 3123 Belp",
+    "lon": 7.4996047,
+    "lat": 46.8878216,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Treppenhaus im EG, Öffnungszeiten der Verwaltung",
+        "new": "Treppenhaus im EG"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Öffnungszeiten der Verwaltung"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6655454665",
+    "name": "Schulhaus Belp",
+    "has_name": false,
+    "detail": "Haupteingang am Ende des Ganges",
+    "address": null,
+    "lon": 7.4990974,
+    "lat": 46.8918068,
+    "changes": [
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 8182235"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Haupteingang am Ende des Ganges, Während Schulbetrieb, ohne Schulferien und Wochenende",
+        "new": "Haupteingang am Ende des Ganges"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Während Schulbetrieb, ohne Schulferien und Wochenende"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6655454667",
+    "name": "Turnhalle Belp",
+    "has_name": false,
+    "detail": "Turnhalle Haupteingang",
+    "address": "Gurnigelweg 4, 3123 Belp",
+    "lon": 7.5035763,
+    "lat": 46.8845632,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Turnhalle Haupteingang, Während dem Schulbetrieb, ohne Wochenende",
+        "new": "Turnhalle Haupteingang"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Während dem Schulbetrieb, ohne Wochenende"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6655454669",
+    "name": "Viktoria-Stiftung Richigen",
+    "has_name": false,
+    "detail": "Für Externe nur während Bürozeiten erreichbar",
+    "address": "Richigengrabenweg 202, 3078 Richigen",
+    "lon": 7.5825385,
+    "lat": 46.9216512,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Für Externe nur während Bürozeiten erreichbar",
+        "new": null
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Für Externe nur während Bürozeiten erreichbar"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6658344646",
+    "name": "Spital Riggisberg Inselgruppe AG",
+    "has_name": false,
+    "detail": "Empfang Haupteingang",
+    "address": "Eyweg 2, 3132 Riggisberg",
+    "lon": 7.4777494,
+    "lat": 46.81381,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "6.00 - 19.30. Nachts via Türklingel Empfang Haupteingang",
+        "new": "Empfang Haupteingang"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "6.00 - 19.30. Nachts via Türklingel"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6658344647",
+    "name": "Belwag AG Bern Betrieb Münsingen",
+    "has_name": false,
+    "detail": null,
+    "address": "Thunstrasse 7, 3110 Münsingen",
+    "lon": 7.5626953,
+    "lat": 46.8734686,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Belwag AG Bern Betrieb Münsingen, Zeitweise öffentlich",
+        "new": "Belwag AG Bern Betrieb Münsingen"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6661361772",
+    "name": "Gemeinde Kaufdorf",
+    "has_name": false,
+    "detail": "Eingang, roter Schlüsselkasten mit Scheibe vor Tür, Scheibe muss eingeschlagen werden.",
+    "address": "Dorfstrasse 10, 3126 Kaufdorf",
+    "lon": 7.4984194,
+    "lat": 46.83929,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "AED ist im Eingang, roter Schlüsselkasten mit Scheibe vor Tür, Scheibe muss eingeschlagen werden.",
+        "new": "Eingang, roter Schlüsselkasten mit Scheibe vor Tür, Scheibe muss eingeschlagen werden."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6661448687",
+    "name": "Bank SLM AG",
+    "has_name": false,
+    "detail": "in der 24-h Zone in der Nähe der Bancomaten",
+    "address": "Bernstrasse 40, 3114 Wichtrach",
+    "lon": 7.5762014,
+    "lat": 46.8496624,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Die AED befinden sich bei allen Standorten jeweils in der 24-H Zone in der Nähe der Bancomaten und diese sind rund um die Uhr zugänglich.",
+        "new": "in der 24-h Zone in der Nähe der Bancomaten"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6661546143",
+    "name": "Mehrzweckgebäude / Gemeinde Forst-Längenbühl",
+    "has_name": false,
+    "detail": "Eingang Turnhalle.",
+    "address": "Dittligegg 1, 3636 Längenbühl",
+    "lon": 7.5280294,
+    "lat": 46.7575,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h. Eingang Turnhalle.",
+        "new": "Eingang Turnhalle."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6661546161",
+    "name": "Bäckerei Linder",
+    "has_name": false,
+    "detail": "An Hausfassade.",
+    "address": "Bernstrasse 309a, 3627 Heimberg",
+    "lon": 7.6060494,
+    "lat": 46.7917,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h. An Hausfassade.",
+        "new": "An Hausfassade."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6661546165",
+    "name": "Turnhalle Hasenäscht Heimenschwand",
+    "has_name": false,
+    "detail": "Ausserhalb Gebäude.",
+    "address": "Badhus 39, 3615 Heimenschwand",
+    "lon": 7.6940194,
+    "lat": 46.82181,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h. Ausserhalb Gebäude.",
+        "new": "Ausserhalb Gebäude."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6661546166",
+    "name": "Feuerwehrmagazin",
+    "has_name": false,
+    "detail": "Ausserhalb Gebäude.",
+    "address": "Hauptstrasse 3h, 3616 Schwarzenegg",
+    "lon": 7.7167294,
+    "lat": 46.79536,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h. Ausserhalb Gebäude.",
+        "new": "Ausserhalb Gebäude."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6661546169",
+    "name": "Privat Beat Dick",
+    "has_name": false,
+    "detail": "Im Hauseingang.",
+    "address": "Eichelackerweg 9, 3612 Steffisburg",
+    "lon": 7.6403394,
+    "lat": 46.78252,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "nicht 24h zugänglich. Im Hauseingang.",
+        "new": "Im Hauseingang."
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "nicht 24h zugänglich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6681238484",
+    "name": "Gefängnis Thun",
+    "has_name": false,
+    "detail": null,
+    "address": "Allmendstrasse 34, 3600 Thun",
+    "lon": 7.6201874,
+    "lat": 46.7600774,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Gefängnis Thun, Zeitweise öffentlich",
+        "new": "Gefängnis Thun"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6681287686",
+    "name": "Mehrzweckhalle Bach",
+    "has_name": false,
+    "detail": "Mehrzweckhalle Bach, Zeitweise öffentlich",
+    "address": "Allmendstrasse 26, 3661 Uetendorf",
+    "lon": 7.5827434,
+    "lat": 46.772357,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6681287687",
+    "name": "Aula Oberstufenzentrum Untere Au",
+    "has_name": false,
+    "detail": "vor Haupteingang ersichtlich",
+    "address": "Schulstrasse 14, 3627 Heimberg",
+    "lon": 7.6009594,
+    "lat": 46.78998,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h Verfügbar, vor Haupteingang ersichtlich",
+        "new": "vor Haupteingang ersichtlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6681661577",
+    "name": "Schulhaus/ Turnhalle",
+    "has_name": false,
+    "detail": "Fassade aussen. Eingang Turnhalle",
+    "address": "Racholtern 66, 3617 Fahrni",
+    "lon": 7.6570394,
+    "lat": 46.7942,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h, Fassade aussen. Eingang Turnhalle",
+        "new": "Fassade aussen. Eingang Turnhalle"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6681661580",
+    "name": "Gemeindeverwaltung Heimberg",
+    "has_name": false,
+    "detail": "Vor Haupteingang links, ersichtlich",
+    "address": "Alpenstrasse 26, 3627 Heimberg",
+    "lon": 7.6030094,
+    "lat": 46.78966,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h Verfügbar. Vor Haupteingang links, ersichtlich",
+        "new": "Vor Haupteingang links, ersichtlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6681661581",
+    "name": "Arztpraxis Dr. med. Schneider",
+    "has_name": false,
+    "detail": "Arztpraxis Dr. med. Schneide",
+    "address": null,
+    "lon": 7.6270409,
+    "lat": 46.7585102,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Arztpraxis Dr. med. Schneider, Zeitweise öffentlich",
+        "new": "Arztpraxis Dr. med. Schneide"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6681672388",
+    "name": "Sportzentrum Heimberg",
+    "has_name": false,
+    "detail": "Hallenbad Heimberg",
+    "address": "Schützenstrasse 70, 3627 Heimberg",
+    "lon": 7.5958567,
+    "lat": 46.7918715,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Hallenbad Heimberg, zu Öffnungszeiten",
+        "new": "Hallenbad Heimberg"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "zu Öffnungszeiten"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6681672393",
+    "name": "Gemeindehaus",
+    "has_name": false,
+    "detail": "Rechts neben der Gemeindehaus Eingangstür.",
+    "address": "Schulstrasse 2, 3671 Brenzikofen",
+    "lon": 7.6140494,
+    "lat": 46.81766,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h. Rechts neben der Gemeindehaus Eingangstür.",
+        "new": "Rechts neben der Gemeindehaus Eingangstür."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6681672394",
+    "name": "Primarschulhaus Obere Au",
+    "has_name": false,
+    "detail": "Vor Haupteingang",
+    "address": "Niesenstrasse 38, 3627 Heimberg",
+    "lon": 7.6051594,
+    "lat": 46.77904,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h Zugänglich, Vor Haupteingang",
+        "new": "Vor Haupteingang"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6681672395",
+    "name": "Restaurant Kreuzweg",
+    "has_name": false,
+    "detail": "Fassade aussen.",
+    "address": "Kreuzweg 118, 3614 Unterlangenegg",
+    "lon": 7.6842794,
+    "lat": 46.79771,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h, Fassade aussen.",
+        "new": "Fassade aussen."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6687203158",
+    "name": "Genossenschaft Migros Aare",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.6266669,
+    "lat": 46.760121,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Genossenschaft Migros Aare, Nicht 24h",
+        "new": "Genossenschaft Migros Aare"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "nur zeitweise zugänglich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6687203159",
+    "name": "MUR-Halle",
+    "has_name": false,
+    "detail": "Haupteingang EG",
+    "address": "Rütlistrasse 19, 3600 Thun",
+    "lon": 7.6144081,
+    "lat": 46.7579635,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Haupteingang EG, Zeitweise öffentlich",
+        "new": "Haupteingang EG"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6687203160",
+    "name": "Praxis Dr. med. Gilles Froment",
+    "has_name": false,
+    "detail": "im Pflegeheim",
+    "address": "Otterbachstrasse 24, 3673 Linden",
+    "lon": 7.6805378,
+    "lat": 46.8508931,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Während Öffnungszeiten der Praxis, im Pflegeheim",
+        "new": "im Pflegeheim"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Während Öffnungszeiten der Praxis"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6687203166",
+    "name": "Kirchgemeindehaus Uetendorf-Allmend",
+    "has_name": false,
+    "detail": null,
+    "address": "Uttigenstrasse 31, 3661 Uetendorf",
+    "lon": 7.5943666,
+    "lat": 46.7745746,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6688231267",
+    "name": "Gartenbauschule Hünibach",
+    "has_name": false,
+    "detail": "Im Hof, vor Eingang Sekretariat",
+    "address": "Chartreusestrasse 7, 3626 Hünibach",
+    "lon": 7.6451367,
+    "lat": 46.746497,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h, Im Hof, vor Eingang Sekretariat, Defi-Kasten Code: 0000",
+        "new": "Im Hof, vor Eingang Sekretariat"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Defi-Kasten Code: 0000"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6688231272",
+    "name": "Schwimm- und Seepark, Hotel Beatus",
+    "has_name": false,
+    "detail": null,
+    "address": "Seestrasse 300, 3658 Merligen",
+    "lon": 7.7375252,
+    "lat": 46.6964197,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Schwimm- und Seepark, Hotel Beatus, Zeitweise öffentlich",
+        "new": "Schwimm- und Seepark, Hotel Beatus"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6688231279",
+    "name": "Einwohnergemeinde Heiligenschwendi",
+    "has_name": false,
+    "detail": "Links, Haupteingang, Schulhaus",
+    "address": "bim Schuelhus 199a, 3625 Heiligenschwendi",
+    "lon": 7.6755594,
+    "lat": 46.75359,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h, Links, Haupteingang, Schulhaus",
+        "new": "Links, Haupteingang, Schulhaus"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6688231280",
+    "name": "Liegenschaft Niesenblick",
+    "has_name": false,
+    "detail": "Haupteingang rechts",
+    "address": "Schwendi 321, 3625 Heiligenschwendi",
+    "lon": 7.6874394,
+    "lat": 46.7498,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h, Haupteingang rechts",
+        "new": "Haupteingang rechts"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689134290",
+    "name": "Wehrdienstgebäude / SV Blumenstein und Umgebung",
+    "has_name": false,
+    "detail": "In Eingang rechte Seite",
+    "address": "Stockentalstrasse 5, 3638 Blumenstein",
+    "lon": 7.5224694,
+    "lat": 46.73846,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h. In Eingang rechte Seite",
+        "new": "In Eingang rechte Seite"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689134291",
+    "name": "Kindergarten / Gemeinde Blumenstein",
+    "has_name": false,
+    "detail": "Bei Gebäude Ecke.",
+    "address": "Stockentalstrasse 4, 3638 Blumenstein",
+    "lon": 7.5206694,
+    "lat": 46.74052,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h. Bei Gebäude Ecke.",
+        "new": "Bei Gebäude Ecke."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689134292",
+    "name": "Pfrundscheune, Kirche / Kirchgemeinde Blumenstein",
+    "has_name": false,
+    "detail": "Signalisiert. Pfrundscheune.",
+    "address": "Kirchenstrasse 26, 3638 Blumenstein",
+    "lon": 7.5136994,
+    "lat": 46.72601,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h. Signalisiert. Pfrundscheune.",
+        "new": "Signalisiert. Pfrundscheune."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689134293",
+    "name": "Lifetec AG",
+    "has_name": false,
+    "detail": "an der Reception melden 1474LTM",
+    "address": "Schachenstrasse 39, 3700 Spiez",
+    "lon": 7.6895162,
+    "lat": 46.6852389,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h verfügbar, an der Reception melden\n1474LTM",
+        "new": "an der Reception melden 1474LTM"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689477377",
+    "name": "Hallenbad Aeschi",
+    "has_name": false,
+    "detail": null,
+    "address": "Mülenenstrasse 4, 3703 Aeschi",
+    "lon": 7.6957918,
+    "lat": 46.6579505,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Hallenbad Aeschi, Nur während den Öffnungszeiten verfügbar",
+        "new": "Hallenbad Aeschi"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Nur während den Öffnungszeiten verfügbar"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689477380",
+    "name": "Gemeindeverwaltung Uebeschi",
+    "has_name": false,
+    "detail": "Beim Eingang bei Briefkästen sichtbar.",
+    "address": "Dorf 32, 3635 Uebeschi",
+    "lon": 7.5548494,
+    "lat": 46.73802,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h Verfügbar. Beim Eingang bei Briefkästen sichtbar.",
+        "new": "Beim Eingang bei Briefkästen sichtbar."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689499490",
+    "name": "Schulhaus Reutigen",
+    "has_name": false,
+    "detail": "Pausenhalle. Linke Seite.",
+    "address": "Schulhausstrasse 10, 3647 Reutigen",
+    "lon": 7.6236894,
+    "lat": 46.69521,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h. Pausenhalle. Linke Seite.",
+        "new": "Pausenhalle. Linke Seite."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689499491",
+    "name": "Peter Holzbau AG",
+    "has_name": false,
+    "detail": "Signalisiert. Am Gebäude.",
+    "address": "Thunstrasse 9, 3638 Blumenstein",
+    "lon": 7.5209394,
+    "lat": 46.74234,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h. Signalisiert. Am Gebäude.",
+        "new": "Signalisiert. Am Gebäude."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689499492",
+    "name": "Samariterverein",
+    "has_name": false,
+    "detail": "Nicht öffentlich Zugänglich / abgeklärt am 02.01.2016 aash",
+    "address": "Balmweg 29, 3604 Thun",
+    "lon": 7.6182542,
+    "lat": 46.7415678,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Nicht öffentlich Zugänglich / abgeklärt am 02.01.2016 aash",
+        "new": null
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Nicht öffentlich Zugänglich / abgeklärt am 02.01.2016 aash"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689510923",
+    "name": "Arztpraxis Dr. med Schuhmacher",
+    "has_name": false,
+    "detail": "Arztpraxis Dr. med Schuhmacher, Zeitweise öffentlich",
+    "address": "Blumensteinstrasse 7, 3634 Thierachern",
+    "lon": 7.5718136,
+    "lat": 46.7515531,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689510926",
+    "name": "Kantonspolizei Bern, Stützpunkt Gesigen",
+    "has_name": false,
+    "detail": "vor Haupteingang links",
+    "address": null,
+    "lon": 7.6397864,
+    "lat": 46.699004,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h verfügbar; vor Haupteingang links",
+        "new": "vor Haupteingang links"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6689510930",
+    "name": "Turnhalle Seematte",
+    "has_name": false,
+    "detail": "Parterre, Eingang.",
+    "address": "Asylstrasse 4, 3700 Spiez",
+    "lon": 7.6747794,
+    "lat": 46.69132,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h, Parterre, Eingang.",
+        "new": "Parterre, Eingang."
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6986767545",
+    "name": "Wandfluh AG",
+    "has_name": false,
+    "detail": "beim Empfang",
+    "address": "Helkenstrasse 13, 3714 Frutigen",
+    "lon": 7.6503351,
+    "lat": 46.5780317,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Tagsüber verfügbar, Bitte beim Empfang melden",
+        "new": "beim Empfang"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Tagsüber verfügbar"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6986767555",
+    "name": "Sportzentrum Frutigen",
+    "has_name": false,
+    "detail": "Befindet sich im Sanitätsraum im Eingangsbereich - Erreichbar über Haupteingang - Bitte am Empfang melden!",
+    "address": "Sportweg 1, 3714 Frutigen",
+    "lon": 7.6529457,
+    "lat": 46.5935316,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Nur zu Öffnungszeiten verfügbar! Befindet sich im Sanitätsraum im Eingangsbereich - Erreichbar über Haupteingang - Bitte am Empfang melden!",
+        "new": "Befindet sich im Sanitätsraum im Eingangsbereich - Erreichbar über Haupteingang - Bitte am Empfang melden!"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Nur zu Öffnungszeiten verfügbar!"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6997169203",
+    "name": "Freibad",
+    "has_name": false,
+    "detail": "Im Kassenhäuschen",
+    "address": "Dennigkofenweg 120, 3072 Ostermundigen",
+    "lon": 7.4918809,
+    "lat": 46.9461865,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Im Kassenhäuschen, Während Badeöffnungszeiten",
+        "new": "Im Kassenhäuschen"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Während Badeöffnungszeiten"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/6997169204",
+    "name": "Werkhof",
+    "has_name": false,
+    "detail": "Empfang 1. OG",
+    "address": "Forelstrasse 5, 3072 Ostermundigen",
+    "lon": 7.4834083,
+    "lat": 46.9616437,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Empfang 1. OG, Während Büroöffnungszeiten",
+        "new": "Empfang 1. OG"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Während Büroöffnungszeiten"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/7534004734",
+    "name": "Samariterverein Melchnau",
+    "has_name": false,
+    "detail": "Eingang Turnhalle, im abgeschlossenen Eingangsbereich, Der Schlüsselkasten ist gut sichtbar vor der Türe markiert",
+    "address": "Dorfstrasse 95, 4917 Melchnau",
+    "lon": 7.8533594,
+    "lat": 47.18139,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingang Turnhalle AED Befindet sich im abgeschlossenen Eingangsbereich, Der Schlüsselkasten ist gut sichtbar vor der Türe markiert",
+        "new": "Eingang Turnhalle, im abgeschlossenen Eingangsbereich, Der Schlüsselkasten ist gut sichtbar vor der Türe markiert"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/7534004738",
+    "name": "Kirchgemeindehaus Worb",
+    "has_name": false,
+    "detail": "Während den Öffnungszeiten",
+    "address": "Bühliweg 1, 3076 Worb",
+    "lon": 7.5645616,
+    "lat": 46.9296385,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Während den Öffnungszeiten",
+        "new": null
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Während den Öffnungszeiten"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/7541010567",
+    "name": "Eissportzentrum Jungfrau AG",
+    "has_name": false,
+    "detail": "Zwischengang Curling und Eishalle",
+    "address": "Tellweg 7, 3800 Matten b. Interlaken",
+    "lon": 7.8626949,
+    "lat": 46.6794829,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Zwischengang Curling und Eishalle, Zeitweise öffentlich",
+        "new": "Zwischengang Curling und Eishalle"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/7554018289",
+    "name": "Tea Room Liechti",
+    "has_name": false,
+    "detail": "Bei Oeffnungszeiten Tea Room",
+    "address": "Bahnhofstrasse 4, 3436 Zollbrück",
+    "lon": 7.7395852,
+    "lat": 46.9746359,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Bei Oeffnungszeiten Tea Room",
+        "new": null
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Bei Oeffnungszeiten Tea Room"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/8154312153",
+    "name": "Gemeindeverwaltung Port",
+    "has_name": false,
+    "detail": "MZH vor Haupteingang West - Allmendstrasse 23",
+    "address": "Allmendstrasse 23, 2562 Port",
+    "lon": 7.2502202,
+    "lat": 47.1186932,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/8728490399",
+    "name": "Kirchgemeindehaus Stettlen",
+    "has_name": false,
+    "detail": "im Sitzungszimmer 1. Stock",
+    "address": "Kirchgasse 2, 3066 Stettlen",
+    "lon": 7.5223577,
+    "lat": 46.959008,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "im Sitzungszimmer 1. Stock, während den Öffnungszeiten des Kirchgemeindehauses oder wenn Mitarbeitende der Kirchgemeinde vor Ort sind",
+        "new": "im Sitzungszimmer 1. Stock"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "während den Öffnungszeiten des Kirchgemeindehauses oder wenn Mitarbeitende der Kirchgemeinde vor Ort sind"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/8728835639",
+    "name": "Polizeiwache Riggisberg",
+    "has_name": false,
+    "detail": "Beim Eingang zur Polizei auf der rechten Seite",
+    "address": "Vordere Gasse 4, 3132 Riggisberg",
+    "lon": 7.4763385,
+    "lat": 46.8093926,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Der Defibrillator befindet sich beim Eingang zur Polizei auf der rechten Seite",
+        "new": "Beim Eingang zur Polizei auf der rechten Seite"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/9367990458",
+    "name": "Raiffeisenbank Zweisimmen",
+    "has_name": false,
+    "detail": "Raiffeisenbank Provisorium",
+    "address": "Schützenstrasse 1a, 3770 Zweisimmen",
+    "lon": 7.3730768,
+    "lat": 46.5546586,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Raiffeisenbank Provisorium, Verfügbar während Schalteröffnungszeiten",
+        "new": "Raiffeisenbank Provisorium"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Verfügbar während Schalteröffnungszeiten"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/9375906096",
+    "name": "Scout & Sport AG",
+    "has_name": false,
+    "detail": "Bei der Brandmeldeanlage im Gebäude",
+    "address": null,
+    "lon": 7.4718212,
+    "lat": 46.9586254,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Bei der Brandmeldeanlage im Gebäude, Zu Büroöffnungszeiten",
+        "new": "Bei der Brandmeldeanlage im Gebäude"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zu Büroöffnungszeiten"
+      }
+    ],
+    "detected_at": "2026-12-20T17:50:00.498302+00:00"
   }
 ]
