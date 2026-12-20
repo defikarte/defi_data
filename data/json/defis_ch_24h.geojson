@@ -9652,8 +9652,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.358359,
-      47.1446648
+      7.3583652,
+      47.1446665
     ]
   }
 },
@@ -9769,7 +9769,7 @@
     "addr:housenumber": "30",
     "addr:postcode": "2552",
     "addr:street": "Mittelstrasse",
-    "defibrillator:location": "Befindet sich neben der Eingangstüre zur Turnhalle im Erdgeschoss",
+    "defibrillator:location": "Neben der Eingangstüre zur Turnhalle im Erdgeschoss",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -10908,8 +10908,11 @@
     "addr:housenumber": "9",
     "addr:postcode": "3236",
     "addr:street": "Insstrasse",
+    "defibrillator:location": "Aussenwand Gebäude",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
     "opening_hours": "24/7",
     "operator": "Insstrasse 9",
     "phone": "+41 79 346 08 35",
@@ -10918,8 +10921,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0597651,
-      47.0152087
+      7.0599928,
+      47.0150666
     ]
   }
 },
@@ -11047,6 +11050,32 @@
     "coordinates": [
       7.3058385,
       47.0737672
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/6636906419",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Busswil BE",
+    "addr:housenumber": "23",
+    "addr:postcode": "3292",
+    "addr:street": "Bahnhofstrasse",
+    "defibrillator:location": "Schule Busswil",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Lyss",
+    "phone": "+41 32 387 01 11",
+    "id": "node/6636906419"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3233955,
+      47.0999362
     ]
   }
 },
@@ -11938,8 +11967,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.379984,
-      46.9465967
+      7.3800348,
+      46.9464622
     ]
   }
 },
@@ -12147,7 +12176,7 @@
     "addr:housenumber": "98",
     "addr:postcode": "3008",
     "addr:street": "Murtenstrasse",
-    "defibrillator:location": "24 Stunden zugänglich - Kontakt mit Einsatzzentrale der Feuerwehr",
+    "defibrillator:location": "Kontakt mit Einsatzzentrale der Feuerwehr",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -15206,7 +15235,7 @@
     "addr:housenumber": "2",
     "addr:postcode": "3703",
     "addr:street": "Scheidgasse",
-    "defibrillator:location": "Eingang Gemeindeverwaltung 24/std. verfügbar",
+    "defibrillator:location": "Eingang Gemeindeverwaltung",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -22477,6 +22506,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
+    "operator": "Wenger Landmaschienen AG",
     "phone": "+41 333561214",
     "id": "node/7545982212"
   },
@@ -120309,28 +120339,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11809689692",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Bei der Unterführung, bei den Liften",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "-1",
-    "opening_hours": "24/7",
-    "wheelchair": "limited",
-    "id": "node/11809689692"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4381622,
-      46.9495143
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11810431569",
   "properties": {
     "access": "yes",
@@ -130646,29 +130654,6 @@
     "coordinates": [
       7.3093522,
       47.0691645
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12218676101",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Schule Busswil",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "Gemeinde Lyss",
-    "phone": "+41 32 387 01 11",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12218676101"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3234391,
-      47.0999388
     ]
   }
 },
@@ -151077,26 +151062,6 @@
     "coordinates": [
       6.9568254,
       46.7203559
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13186478923",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Hanging on the wall on the outside of the building",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "level": "0",
-    "opening_hours": "24/7",
-    "id": "node/13186478923"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0599925,
-      47.0150446
     ]
   }
 },

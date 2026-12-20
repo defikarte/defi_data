@@ -4225,18 +4225,24 @@
   "type": "Feature",
   "id": "node/4753150743",
   "properties": {
+    "access": "permissive",
     "addr:full": "Hochschulstrasse 6, 3012 Bern",
-    "defibrillator:location": "Sanitätszimmer",
+    "defibrillator:location": "Eingang",
+    "email": "sicherheit@unibe.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 07:00-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
     "id": "node/4753150743"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4369239,
-      46.9500826
+      7.436962,
+      46.9500884
     ]
   }
 },
@@ -18618,8 +18624,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.358359,
-      47.1446648
+      7.3583652,
+      47.1446665
     ]
   }
 },
@@ -18784,7 +18790,7 @@
     "addr:housenumber": "30",
     "addr:postcode": "2552",
     "addr:street": "Mittelstrasse",
-    "defibrillator:location": "Befindet sich neben der Eingangstüre zur Turnhalle im Erdgeschoss",
+    "defibrillator:location": "Neben der Eingangstüre zur Turnhalle im Erdgeschoss",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -20940,7 +20946,8 @@
     "addr:housenumber": "9",
     "addr:postcode": "2563",
     "addr:street": "Höhestrasse",
-    "defibrillator:location": "Eingang Hallenbad Ipsach. Die Öffnungszeiten ändern von Zeit zu Zeit, da das Hallenbad bzw. der Eingang vom Hallenba",
+    "defibrillator:location": "Eingang Hallenbad Ipsach",
+    "description": "Die Öffnungszeiten ändern von Zeit zu Zeit, da das Hallenbad bzw. der Eingang vom Hallenba",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Primarschule Ipsach",
@@ -21412,8 +21419,11 @@
     "addr:housenumber": "9",
     "addr:postcode": "3236",
     "addr:street": "Insstrasse",
+    "defibrillator:location": "Aussenwand Gebäude",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
     "opening_hours": "24/7",
     "operator": "Insstrasse 9",
     "phone": "+41 79 346 08 35",
@@ -21422,8 +21432,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0597651,
-      47.0152087
+      7.0599928,
+      47.0150666
     ]
   }
 },
@@ -21436,7 +21446,8 @@
     "addr:housenumber": "6",
     "addr:postcode": "2557",
     "addr:street": "Wydengasse",
-    "defibrillator:location": "Im Sommer 06.30 - 17.30 Im Winter 07.00 - 17.00 In der Werkstatt, neben Kaffeautomat und Toilette",
+    "defibrillator:location": "In der Werkstatt, neben Kaffeautomat und Toilette",
+    "description": "Im Sommer 06.30 - 17.30 Im Winter 07.00 - 17.00",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Stettler AG, Bauunternehmung, Werkhof",
@@ -21588,7 +21599,7 @@
     "addr:housenumber": "1",
     "addr:postcode": "3273",
     "addr:street": "Schulweg",
-    "defibrillator:location": "während Schulzeiten und Anlässen in der MZH",
+    "description": "während Schulzeiten und Anlässen in der MZH",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Gemeinde Kappelen",
@@ -21730,15 +21741,18 @@
   "type": "Feature",
   "id": "node/6636906419",
   "properties": {
-    "access": "permissive",
+    "access": "yes",
     "addr:city": "Busswil BE",
     "addr:housenumber": "23",
     "addr:postcode": "3292",
     "addr:street": "Bahnhofstrasse",
-    "defibrillator:location": "Bei Schulfundgrube, Zeitweise öffentlich",
+    "defibrillator:location": "Schule Busswil",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Lyss",
+    "phone": "+41 32 387 01 11",
     "id": "node/6636906419"
   },
   "geometry": {
@@ -21999,9 +22013,11 @@
     "addr:housenumber": "15",
     "addr:postcode": "2557",
     "addr:street": "Längackerweg",
-    "defibrillator:location": "Oberstufenzentrum Mehrzweckgebäude (im Gebäude). Öffnungszeiten des Gebäudes (tagsüber Schulbetrieb, abends und an Wochenenden oft zugänglich.",
+    "defibrillator:location": "Oberstufenzentrum Mehrzweckgebäude (im Gebäude)",
+    "description": "Öffnungszeiten des Gebäudes (tagsüber Schulbetrieb, abends und an Wochenenden oft zugänglich.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "operator": "Gemeinde Studen (Oberstufenzentrum)",
     "phone": "+41 32 372 20 20",
     "id": "node/6637199791"
@@ -22396,7 +22412,8 @@
     "addr:housenumber": "10",
     "addr:postcode": "3053",
     "addr:street": "Oberdorfstrasse",
-    "defibrillator:location": "Restaurant Schützenhaus, nur während Öffnungszeiten",
+    "defibrillator:location": "Restaurant Schützenhaus",
+    "description": "nur während Öffnungszeiten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Restaurant Häberli’s Schützenhaus",
@@ -23545,8 +23562,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.379984,
-      46.9465967
+      7.3800348,
+      46.9464622
     ]
   }
 },
@@ -23732,7 +23749,8 @@
     "access": "permissive",
     "contact:addr": "Kornweg 17, 3027 Bern",
     "contact:phone": "+41 31 9974722",
-    "defibrillator:location": "Eingangsbereich, mit Nachtglocke wäre dieser 24 Std benutzbar",
+    "defibrillator:location": "Eingangsbereich",
+    "description": "mit Nachtglocke wäre dieser 24 Std benutzbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "06:30-18:00",
@@ -24106,8 +24124,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4692992,
-      46.9649315
+      7.4692869,
+      46.9649349
     ]
   }
 },
@@ -25010,7 +25028,7 @@
     "addr:housenumber": "98",
     "addr:postcode": "3008",
     "addr:street": "Murtenstrasse",
-    "defibrillator:location": "24 Stunden zugänglich - Kontakt mit Einsatzzentrale der Feuerwehr",
+    "defibrillator:location": "Kontakt mit Einsatzzentrale der Feuerwehr",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -30378,7 +30396,7 @@
     "addr:housenumber": "2",
     "addr:postcode": "3703",
     "addr:street": "Scheidgasse",
-    "defibrillator:location": "Eingang Gemeindeverwaltung 24/std. verfügbar",
+    "defibrillator:location": "Eingang Gemeindeverwaltung",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -40477,6 +40495,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
+    "operator": "Wenger Landmaschienen AG",
     "phone": "+41 333561214",
     "id": "node/7545982212"
   },
@@ -79178,6 +79197,7 @@
     "addr:postcode": "3013",
     "addr:street": "Lorrainestrasse",
     "defibrillator:location": "Korridor, 1. Obergeschoss (Zimmer Lehrpersonen)",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "gibb Berufsfachschule Bern",
@@ -79202,6 +79222,7 @@
     "addr:postcode": "3013",
     "addr:street": "Viktoriastrasse",
     "defibrillator:location": "Schulhaus Altbau, Korridor Erdgeschoss und 3. Obergeschoss",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -140907,6 +140928,7 @@
     "addr:postcode": "3012",
     "addr:street": "Hochfeldstrasse",
     "defibrillator:location": "eingang links",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -140931,6 +140953,7 @@
     "addr:housenumber": "55b",
     "addr:postcode": "3008",
     "addr:street": "Steigerhubelstrasse",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Sportanlage Steigerhubel",
@@ -141353,6 +141376,7 @@
     "addr:housenumber": "42",
     "addr:postcode": "3013",
     "addr:street": "Breitenrainstrasse",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schulhaus Breitenrain",
@@ -141446,6 +141470,7 @@
     "addr:housenumber": "61",
     "addr:postcode": "3006",
     "addr:street": "Standstrasse",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schulhaus Breitfeld",
@@ -141773,6 +141798,7 @@
     "addr:housenumber": "21",
     "addr:postcode": "3008",
     "addr:street": "Effingerstrasse",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Verwaltungsgebäude Meerhaus",
@@ -141821,6 +141847,7 @@
     "addr:housenumber": "71f",
     "addr:postcode": "3005",
     "addr:street": "Brückenstrasse",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schulanlage Marzili",
@@ -141914,6 +141941,7 @@
     "addr:city": "Bern",
     "addr:postcode": "3011",
     "addr:street": "Schifflaube",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schulanlage Matte",
@@ -141960,6 +141988,7 @@
     "addr:housenumber": "15",
     "addr:postcode": "3006",
     "addr:street": "Bitziusstrasse",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -142076,6 +142105,7 @@
     "addr:housenumber": "9",
     "addr:postcode": "3018",
     "addr:street": "Wangenstrasse",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schulhaus Statthalter",
@@ -142478,6 +142508,7 @@
     "addr:postcode": "3425",
     "addr:street": "Waltersmattstrasse",
     "defibrillator:location": "nicht öffentlich",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Choppiger Praxis",
@@ -218574,6 +218605,7 @@
   "type": "Feature",
   "id": "node/10763310462",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Vor Lift, Links",
     "description": "In weissem Kasten",
     "emergency": "defibrillator",
@@ -273235,28 +273267,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11809689692",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Bei der Unterführung, bei den Liften",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "-1",
-    "opening_hours": "24/7",
-    "wheelchair": "limited",
-    "id": "node/11809689692"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4381622,
-      46.9495143
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11809690980",
   "properties": {
     "defibrillator:location": "Uetlibergstrasse 132",
@@ -286071,54 +286081,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12027792669",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Strassenverkehrsamt, Haupteingang, Schalterhalle",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "1",
-    "opening_hours": "Mo-Fr 07:30-16:30",
-    "operator": "Strassenverkehrsamt Kanton Bern",
-    "phone": "+41316358080",
-    "id": "node/12027792669"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4693084,
-      46.965274
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12027792670",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Nebentreppenhaus, Hintereingang",
-    "description": "während den Öffnunszeiten verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "1",
-    "opening_hours": "Mo-Fr 07:30-16:00",
-    "operator": "Strassenverkehrsamt",
-    "phone": "+41316358080",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12027792670"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4696302,
-      46.9655083
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12027968169",
   "properties": {
     "defibrillator:location": "PHBern Institut für Weiterbildung und Dienstlestungen",
@@ -295599,29 +295561,6 @@
     "coordinates": [
       7.3093522,
       47.0691645
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12218676101",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Schule Busswil",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "Gemeinde Lyss",
-    "phone": "+41 32 387 01 11",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12218676101"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3234391,
-      47.0999388
     ]
   }
 },
@@ -340157,26 +340096,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13186478923",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Hanging on the wall on the outside of the building",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "level": "0",
-    "opening_hours": "24/7",
-    "id": "node/13186478923"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0599925,
-      47.0150446
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13188352101",
   "properties": {
     "access": "yes",
@@ -359001,21 +358920,6 @@
     "coordinates": [
       6.8713028,
       46.1749202
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13665654301",
-  "properties": {
-    "emergency": "defibrillator",
-    "id": "node/13665654301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4354057,
-      46.9528498
     ]
   }
 },
@@ -392276,31 +392180,6 @@
     "coordinates": [
       7.4265742,
       46.9485458
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14442445601",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Hochschulstrasse 6, 3012 Bern",
-    "description": "Eingang",
-    "email": "sicherheit@unibe.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Fr 07:00-18:00",
-    "operator": "Universität Bern",
-    "phone": "+41 31 684 81 11",
-    "id": "node/14442445601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4369705,
-      46.9501035
     ]
   }
 },
