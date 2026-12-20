@@ -7179,7 +7179,9 @@
   "type": "Feature",
   "id": "node/6565920770",
   "properties": {
-    "defibrillator:location": "Zahnarztpraxis Dr.med.dent. Amir Gadzo, verfügbar zu Öffnungszeiten",
+    "access": "permissive",
+    "defibrillator:location": "Zahnarztpraxis Dr.med.dent. Amir Gadzo",
+    "description": "verfügbar zu Öffnungszeiten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "07:30-12:00, 13:30-17:00",
@@ -200198,8 +200200,8 @@
   "id": "node/13680958301",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "BBZ Biel, Gebäude 5",
-    "description": "Eingang Süd, bei den Briefkästen",
+    "defibrillator:location": "Gebäude 5, Eingang Süd, bei den Briefkästen",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
