@@ -1770,5 +1770,149 @@
       }
     ],
     "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/13503343901",
+    "name": "FC Büren an der Aare",
+    "has_name": false,
+    "detail": "Ist durch geschlossenes Gitter erreichbar!",
+    "address": null,
+    "lon": 7.355945,
+    "lat": 47.142976,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Fussballplatz Lachen, Büren an der Aare",
+        "new": "Ist durch geschlossenes Gitter erreichbar!"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Ist durch geschlossenes Gitter erreichbar!",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-20T13:50:03.633037+00:00"
+  },
+  {
+    "key": "node/13680958301",
+    "name": "BBZ-Biel",
+    "has_name": false,
+    "detail": "Gebäude 5, Eingang Süd, bei den Briefkästen",
+    "address": null,
+    "lon": 7.2546327,
+    "lat": 47.1450859,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "BBZ Biel, Gebäude 5",
+        "new": "Gebäude 5, Eingang Süd, bei den Briefkästen"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Eingang Süd, bei den Briefkästen",
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T13:50:03.633037+00:00"
+  },
+  {
+    "key": "node/6565920770",
+    "name": "Zahnarztpraxis Dr.med.dent. Amir Gadzo",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.8548604,
+    "lat": 46.6843359,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Zahnarztpraxis Dr.med.dent. Amir Gadzo, verfügbar zu Öffnungszeiten",
+        "new": "Zahnarztpraxis Dr.med.dent. Amir Gadzo"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "verfügbar zu Öffnungszeiten"
+      }
+    ],
+    "detected_at": "2026-12-20T13:50:03.633037+00:00"
+  },
+  {
+    "key": "node/6589804380",
+    "name": "Samariterverein Buchsibärge",
+    "has_name": false,
+    "detail": "bei Fam. Hofer",
+    "address": "91c, 3476 Oschwand",
+    "lon": 7.7261119,
+    "lat": 47.1235125,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h verfügbar bei Fam. Hofer",
+        "new": "bei Fam. Hofer"
+      }
+    ],
+    "detected_at": "2026-12-20T13:50:03.633037+00:00"
+  },
+  {
+    "key": "node/6633334886",
+    "name": "Feuerwehr Ersigen",
+    "has_name": false,
+    "detail": "Eingang ins Feuerwehr-Magazin",
+    "address": "Rumendingenstrasse 1, 3423 Ersigen",
+    "lon": 7.5965693,
+    "lat": 47.0942184,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "während 24h verfügbar, beim Eingang ins Feuerwehr-Magazin",
+        "new": "Eingang ins Feuerwehr-Magazin"
+      }
+    ],
+    "detected_at": "2026-12-20T13:50:03.633037+00:00"
+  },
+  {
+    "key": "node/6636649996",
+    "name": "Josshaus",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.6467102,
+    "lat": 46.8945399,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": null,
+        "new": "Josshaus"
+      }
+    ],
+    "detected_at": "2026-12-20T13:50:03.633037+00:00"
+  },
+  {
+    "key": "node/6689477378",
+    "name": "Spritzenhaus Aeschiried",
+    "has_name": false,
+    "detail": "Damen-Toilette links",
+    "address": "Aeschiriedstrasse 55a, 3703 Aeschi",
+    "lon": 7.7240699,
+    "lat": 46.6450879,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "AED 24h verfügbar, in der Damen-Toilette links",
+        "new": "Damen-Toilette links"
+      }
+    ],
+    "detected_at": "2026-12-20T13:50:03.633037+00:00"
   }
 ]
