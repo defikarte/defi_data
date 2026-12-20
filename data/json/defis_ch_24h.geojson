@@ -54130,11 +54130,13 @@
   "properties": {
     "access": "yes",
     "check_date": "2026-02-07",
-    "defibrillator:location": "Neben den Haupteingang",
+    "defibrillator:location": "In der Haupthalle, westlich am Nordausgang zum Centralbahnplatz, im grünen Schrank am Steinpfeiler.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "manufacturer": "ZOLL",
+    "model": "AED Plus",
     "opening_hours": "24/7",
     "wheelchair": "yes",
     "id": "node/8820880778"
