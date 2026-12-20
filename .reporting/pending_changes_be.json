@@ -3848,5 +3848,537 @@
       }
     ],
     "detected_at": "2026-12-20T17:50:00.498302+00:00"
+  },
+  {
+    "key": "node/10763310462",
+    "name": "Pensionskasse der W. Gassmann AG",
+    "has_name": true,
+    "detail": "Vor Lift, Links",
+    "address": null,
+    "lon": 7.24129,
+    "lat": 47.13155,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/4753150743",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Eingang",
+    "address": null,
+    "lon": 7.436962,
+    "lat": 46.9500884,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Universität Bern"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 684 81 11"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Mo-Fr 07:00-18:00"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Sanitätszimmer",
+        "new": "Eingang"
+      },
+      {
+        "label": "Stockwerk",
+        "old": null,
+        "new": "0"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/6635239461",
+    "name": "Oberstufenzentrum Orpund",
+    "has_name": false,
+    "detail": "Neben der Eingangstüre zur Turnhalle im Erdgeschoss",
+    "address": "Mittelstrasse 30, 2552 Orpund",
+    "lon": 7.3035911,
+    "lat": 47.1382964,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Befindet sich neben der Eingangstüre zur Turnhalle im Erdgeschoss",
+        "new": "Neben der Eingangstüre zur Turnhalle im Erdgeschoss"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/6636784167",
+    "name": "Primarschule Ipsach",
+    "has_name": false,
+    "detail": "Eingang Hallenbad Ipsach",
+    "address": "Höhestrasse 9, 2563 Ipsach",
+    "lon": 7.2359977,
+    "lat": 47.1128759,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingang Hallenbad Ipsach. Die Öffnungszeiten ändern von Zeit zu Zeit, da das Hallenbad bzw. der Eingang vom Hallenba",
+        "new": "Eingang Hallenbad Ipsach"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Die Öffnungszeiten ändern von Zeit zu Zeit, da das Hallenbad bzw. der Eingang vom Hallenba"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/6636838643",
+    "name": "Insstrasse 9",
+    "has_name": false,
+    "detail": "Aussenwand Gebäude",
+    "address": "Insstrasse 9, 3236 Gampelen",
+    "lon": 7.0599928,
+    "lat": 47.0150666,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": null,
+        "new": "Aussenwand Gebäude"
+      },
+      {
+        "label": "Stockwerk",
+        "old": null,
+        "new": "0"
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "no"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/6636906407",
+    "name": "Stettler AG, Bauunternehmung, Werkhof",
+    "has_name": false,
+    "detail": "In der Werkstatt, neben Kaffeautomat und Toilette",
+    "address": "Wydengasse 6, 2557 Studen",
+    "lon": 7.3031625,
+    "lat": 47.109935,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Im Sommer 06.30 - 17.30 Im Winter 07.00 - 17.00 In der Werkstatt, neben Kaffeautomat und Toilette",
+        "new": "In der Werkstatt, neben Kaffeautomat und Toilette"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Im Sommer 06.30 - 17.30 Im Winter 07.00 - 17.00"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/6636906413",
+    "name": "Gemeinde Kappelen",
+    "has_name": false,
+    "detail": "während Schulzeiten und Anlässen in der MZH",
+    "address": "Schulweg 1, 3273 Kappelen",
+    "lon": 7.2709189,
+    "lat": 47.0610496,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "während Schulzeiten und Anlässen in der MZH",
+        "new": null
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "während Schulzeiten und Anlässen in der MZH"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/6636906419",
+    "name": "Gemeinde Lyss",
+    "has_name": false,
+    "detail": "Schule Busswil",
+    "address": "Bahnhofstrasse 23, 3292 Busswil BE",
+    "lon": 7.3233955,
+    "lat": 47.0999362,
+    "changes": [
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 32 387 01 11"
+      },
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Bei Schulfundgrube, Zeitweise öffentlich",
+        "new": "Schule Busswil"
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "no"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/6637199791",
+    "name": "Gemeinde Studen (Oberstufenzentrum)",
+    "has_name": false,
+    "detail": "Oberstufenzentrum Mehrzweckgebäude (im Gebäude)",
+    "address": "Längackerweg 15, 2557 Studen",
+    "lon": 7.3037413,
+    "lat": 47.1154856,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Oberstufenzentrum Mehrzweckgebäude (im Gebäude). Öffnungszeiten des Gebäudes (tagsüber Schulbetrieb, abends und an Wochenenden oft zugänglich.",
+        "new": "Oberstufenzentrum Mehrzweckgebäude (im Gebäude)"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Öffnungszeiten des Gebäudes (tagsüber Schulbetrieb, abends und an Wochenenden oft zugänglich."
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/6637217939",
+    "name": "Restaurant Häberli’s Schützenhaus",
+    "has_name": false,
+    "detail": "Restaurant Schützenhaus",
+    "address": "Oberdorfstrasse 10, 3053 Münchenbuchsee",
+    "lon": 7.4477721,
+    "lat": 47.0210375,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Restaurant Schützenhaus, nur während Öffnungszeiten",
+        "new": "Restaurant Schützenhaus"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "nur während Öffnungszeiten"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/6638770710",
+    "name": "Domicil Bethlehemacker",
+    "has_name": false,
+    "detail": "Eingangsbereich",
+    "address": null,
+    "lon": 7.3924068,
+    "lat": 46.9500116,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingangsbereich, mit Nachtglocke wäre dieser 24 Std benutzbar",
+        "new": "Eingangsbereich"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "mit Nachtglocke wäre dieser 24 Std benutzbar"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/6646804898",
+    "name": "Berufsfeuerwehr der Stadt Bern",
+    "has_name": false,
+    "detail": "Kontakt mit Einsatzzentrale der Feuerwehr",
+    "address": "Murtenstrasse 98, 3008 Bern",
+    "lon": 7.4169332,
+    "lat": 46.9528576,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24 Stunden zugänglich - Kontakt mit Einsatzzentrale der Feuerwehr",
+        "new": "Kontakt mit Einsatzzentrale der Feuerwehr"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/6689477381",
+    "name": "Gemeindeverwaltung Aeschi",
+    "has_name": false,
+    "detail": "Eingang Gemeindeverwaltung",
+    "address": "Scheidgasse 2, 3703 Aeschi",
+    "lon": 7.6967061,
+    "lat": 46.6582373,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingang Gemeindeverwaltung 24/std. verfügbar",
+        "new": "Eingang Gemeindeverwaltung"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/7545982212",
+    "name": "Wenger Landmaschienen AG",
+    "has_name": false,
+    "detail": null,
+    "address": "Traubengasse 4, 3665 Wattenwil",
+    "lon": 7.5111632,
+    "lat": 46.7543918,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Wenger Landmaschienen AG"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/8151924538",
+    "name": "gibb Berufsfachschule Bern",
+    "has_name": false,
+    "detail": "Korridor, 1. Obergeschoss (Zimmer Lehrpersonen)",
+    "address": "Lorrainestrasse 3e, 3013 Bern",
+    "lon": 7.4432325,
+    "lat": 46.9544982,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/8151924539",
+    "name": "gibb Berufsfachschule Bern",
+    "has_name": false,
+    "detail": "Schulhaus Altbau, Korridor Erdgeschoss und 3. Obergeschoss",
+    "address": "Viktoriastrasse 71, 3013 Bern",
+    "lon": 7.451803,
+    "lat": 46.9539451,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/9373986243",
+    "name": "Schulanlage Hochfeld",
+    "has_name": false,
+    "detail": "eingang links",
+    "address": "Hochfeldstrasse 42, 3012 Bern",
+    "lon": 7.4287785,
+    "lat": 46.957208,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/9373986244",
+    "name": "Sportanlage Steigerhubel",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Steigerhubelstrasse 55b, 3008 Bern",
+    "lon": 7.4145209,
+    "lat": 46.9471055,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/9375906094",
+    "name": "Schulhaus Breitenrain",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Breitenrainstrasse 42, 3013 Bern",
+    "lon": 7.4477949,
+    "lat": 46.9568763,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/9375906098",
+    "name": "Schulhaus Breitfeld",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Standstrasse 61, 3006 Bern",
+    "lon": 7.4533225,
+    "lat": 46.9625424,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/9376215936",
+    "name": "Verwaltungsgebäude Meerhaus",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Effingerstrasse 21, 3008 Bern",
+    "lon": 7.4340873,
+    "lat": 46.9457035,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/9376215938",
+    "name": "Schulanlage Marzili",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Brückenstrasse 71f, 3005 Bern",
+    "lon": 7.4402343,
+    "lat": 46.9421056,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/9376215942",
+    "name": "Schulanlage Matte",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Schifflaube, 3011 Bern",
+    "lon": 7.4555923,
+    "lat": 46.9466806,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/9376215944",
+    "name": "Schulhaus Bitzius",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Bitziusstrasse 15, 3006 Bern",
+    "lon": 7.4667169,
+    "lat": 46.9511875,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/9376257936",
+    "name": "Schulhaus Statthalter",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Wangenstrasse 9, 3018 Bern",
+    "lon": 7.3918493,
+    "lat": 46.9383938,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
+  },
+  {
+    "key": "node/9389349936",
+    "name": "Choppiger Praxis",
+    "has_name": false,
+    "detail": "nicht öffentlich",
+    "address": "Waltersmattstrasse 2, 3425 Koppigen",
+    "lon": 7.6067966,
+    "lat": 47.1311762,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-20T22:50:24.864343+00:00"
   }
 ]
