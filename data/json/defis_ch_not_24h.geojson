@@ -3348,7 +3348,7 @@
   "type": "Feature",
   "id": "node/5321981037",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "check_date": "2026-07-03",
     "defibrillator:location": "Deck 2, hinter Liftschacht gleisseitig",
     "emergency": "defibrillator",
@@ -4903,7 +4903,8 @@
     "addr:housenumber": "26a",
     "addr:postcode": "4950",
     "addr:street": "Luzernstrasse",
-    "defibrillator:location": "Eingang Kasse: 09.00 Uhr - 19.00 Uhr während den Sommermonaten",
+    "defibrillator:location": "Eingang Kasse",
+    "description": "09.00 Uhr - 19.00 Uhr während den Sommermonaten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schwimmbad",
@@ -6812,7 +6813,8 @@
     "addr:housenumber": "477b",
     "addr:postcode": "3822",
     "addr:street": "Tripfi",
-    "defibrillator:location": "Hoteleingang rechts im Flur / Zugänglich von 6:00 - Mitternacht",
+    "defibrillator:location": "Hoteleingang rechts im Flur",
+    "description": "Zugänglich von 6:00 - Mitternacht",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "06:00-24:00",
@@ -16389,7 +16391,8 @@
     "addr:housenumber": "1089a",
     "addr:postcode": "3715",
     "addr:street": "Sillerenbühl",
-    "defibrillator:location": "Zu Betriebszeiten verfügbar. Sanitätsraum, Bergstation Sillerenbühl, abrufbar über SOS (s. Tel.) oder direkt fragen",
+    "defibrillator:location": "Sanitätsraum, Bergstation Sillerenbühl, abrufbar über SOS (s. Tel.) oder direkt fragen",
+    "description": "Zu Betriebszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Bergbahnen Adelboden AG (BAAG)",
@@ -21074,22 +21077,6 @@
     "coordinates": [
       8.3060878,
       47.0409371
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/7620538507",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/7620538507"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5638218,
-      46.8772946
     ]
   }
 },
@@ -38125,26 +38112,6 @@
     "coordinates": [
       6.4878658,
       46.5138664
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/7988491845",
-  "properties": {
-    "access": "customers",
-    "defibrillator:location": "Am Unterstand",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "wheelchair": "limited",
-    "id": "node/7988491845"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.0886418,
-      46.748526
     ]
   }
 },
@@ -61930,6 +61897,7 @@
   "type": "Feature",
   "id": "node/9105953672",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Nach Eingang zu Bahn, nicht Gebäude",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -65751,7 +65719,8 @@
   "type": "Feature",
   "id": "node/9238121155",
   "properties": {
-    "defibrillator:location": "Der Defibrillator befindet sich im Büro hinter der Eingangstüre beim Lift.",
+    "access": "permissive",
+    "defibrillator:location": "Büro hinter der Eingangstüre beim Lift.",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -69774,7 +69743,7 @@
   "type": "Feature",
   "id": "node/9367107204",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "access:conditional": "yes @ opening_hours",
     "addr:street": "Station Eigergletscher",
     "defibrillator:location": "Im Bahnhof Gleis 1",
@@ -138540,7 +138509,8 @@
   "type": "Feature",
   "id": "node/11201889737",
   "properties": {
-    "defibrillator:location": "Lagerhausstrasse 16, Bei Abholmarkt im EG",
+    "access": "permissive",
+    "defibrillator:location": "Bei Abholmarkt im EG",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",

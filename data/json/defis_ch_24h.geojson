@@ -5253,7 +5253,7 @@
     "addr:housenumber": "38a",
     "addr:place": "Dornegg",
     "addr:postcode": "3367",
-    "defibrillator:location": "24h verfügbar bei Fam. Loosli",
+    "defibrillator:location": "bei Fam. Loosli",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -8520,7 +8520,7 @@
     "addr:housenumber": "36b",
     "addr:postcode": "3508",
     "addr:street": "Arnisägestrasse",
-    "defibrillator:location": "öffentlich , Turnhalleneingang",
+    "defibrillator:location": "Turnhalleneingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -25659,6 +25659,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/7620538507",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Münsingen",
+    "addr:postcode": "3110",
+    "addr:street": "Turnhallenweg 7",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Schulanlage Rebacker",
+    "phone": "0317217047",
+    "id": "node/7620538507"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5638218,
+      46.8772946
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/7622149323",
   "properties": {
     "access": "yes",
@@ -37519,6 +37542,33 @@
     "coordinates": [
       6.5004049,
       46.5144263
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/7988491845",
+  "properties": {
+    "access": "permissive",
+    "addr:city": "Hofstetten bei Brienz",
+    "addr:postcode": "3858",
+    "addr:street": "Museumsstrasse 100",
+    "defibrillator:location": "Standort Balm",
+    "description": "Mitte April - Ende Oktober",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Ballenberg, Freilichtmuseum der Schweiz",
+    "phone": "+4133 952 10 30",
+    "wheelchair": "limited",
+    "id": "node/7988491845"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0886418,
+      46.748526
     ]
   }
 },
@@ -106137,12 +106187,14 @@
   "type": "Feature",
   "id": "node/11109081053",
   "properties": {
-    "defibrillator:location": "FC Wattenwil",
+    "access": "yes",
+    "defibrillator:location": "Beim Bistro",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "name": "Defibrillator",
     "opening_hours": "24/7",
+    "operator": "FC Wattenwil",
     "id": "node/11109081053"
   },
   "geometry": {
@@ -128521,8 +128573,7 @@
   "id": "node/12143959501",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Eingang Gemeindehaus",
-    "description": "in aussen Kasten",
+    "defibrillator:location": "Eingang Gemeindehaus, in aussen Kasten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -130414,7 +130465,8 @@
   "type": "Feature",
   "id": "node/12218676101",
   "properties": {
-    "defibrillator:location": "Bahnhofstrasse 23, 3292 Busswil, Schule Busswil",
+    "access": "yes",
+    "defibrillator:location": "Schule Busswil",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -158673,7 +158725,7 @@
   "id": "node/13664261601",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Bei Kleingebäude Zimmerwaldstrasse 6a, Veloständer",
+    "defibrillator:location": "Veloständer",
     "description": "https://www.firstresponder.be/images/attach/20260320_280/StandortDefiBlumenhof.jpg",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -176497,6 +176549,29 @@
     "coordinates": [
       9.5561826,
       46.7401698
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14505260750",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Biglen",
+    "addr:postcode": "3507",
+    "addr:street": "Bahnhofstrasse",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Zahnarzt Wälti",
+    "phone": "+41 76 512 54 89",
+    "id": "node/14505260750"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6284573,
+      46.9257001
     ]
   }
 }

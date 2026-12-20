@@ -6372,7 +6372,7 @@
   "type": "Feature",
   "id": "node/5321981037",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "check_date": "2026-07-03",
     "defibrillator:location": "Deck 2, hinter Liftschacht gleisseitig",
     "emergency": "defibrillator",
@@ -9920,7 +9920,8 @@
     "addr:housenumber": "26a",
     "addr:postcode": "4950",
     "addr:street": "Luzernstrasse",
-    "defibrillator:location": "Eingang Kasse: 09.00 Uhr - 19.00 Uhr während den Sommermonaten",
+    "defibrillator:location": "Eingang Kasse",
+    "description": "09.00 Uhr - 19.00 Uhr während den Sommermonaten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schwimmbad",
@@ -10371,7 +10372,7 @@
     "addr:housenumber": "38a",
     "addr:place": "Dornegg",
     "addr:postcode": "3367",
-    "defibrillator:location": "24h verfügbar bei Fam. Loosli",
+    "defibrillator:location": "bei Fam. Loosli",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -13447,7 +13448,8 @@
     "addr:housenumber": "477b",
     "addr:postcode": "3822",
     "addr:street": "Tripfi",
-    "defibrillator:location": "Hoteleingang rechts im Flur / Zugänglich von 6:00 - Mitternacht",
+    "defibrillator:location": "Hoteleingang rechts im Flur",
+    "description": "Zugänglich von 6:00 - Mitternacht",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "06:00-24:00",
@@ -17131,7 +17133,7 @@
     "addr:housenumber": "36b",
     "addr:postcode": "3508",
     "addr:street": "Arnisägestrasse",
-    "defibrillator:location": "öffentlich , Turnhalleneingang",
+    "defibrillator:location": "Turnhalleneingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -35231,7 +35233,8 @@
     "addr:housenumber": "1089a",
     "addr:postcode": "3715",
     "addr:street": "Sillerenbühl",
-    "defibrillator:location": "Zu Betriebszeiten verfügbar. Sanitätsraum, Bergstation Sillerenbühl, abrufbar über SOS (s. Tel.) oder direkt fragen",
+    "defibrillator:location": "Sanitätsraum, Bergstation Sillerenbühl, abrufbar über SOS (s. Tel.) oder direkt fragen",
+    "description": "Zu Betriebszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Bergbahnen Adelboden AG (BAAG)",
@@ -46737,8 +46740,15 @@
   "type": "Feature",
   "id": "node/7620538507",
   "properties": {
+    "access": "yes",
+    "addr:city": "Münsingen",
+    "addr:postcode": "3110",
+    "addr:street": "Turnhallenweg 7",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Schulanlage Rebacker",
+    "phone": "0317217047",
     "id": "node/7620538507"
   },
   "geometry": {
@@ -75653,11 +75663,18 @@
   "type": "Feature",
   "id": "node/7988491845",
   "properties": {
-    "access": "customers",
-    "defibrillator:location": "Am Unterstand",
+    "access": "permissive",
+    "addr:city": "Hofstetten bei Brienz",
+    "addr:postcode": "3858",
+    "addr:street": "Museumsstrasse 100",
+    "defibrillator:location": "Standort Balm",
+    "description": "Mitte April - Ende Oktober",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Ballenberg, Freilichtmuseum der Schweiz",
+    "phone": "+4133 952 10 30",
     "wheelchair": "limited",
     "id": "node/7988491845"
   },
@@ -123473,6 +123490,7 @@
   "type": "Feature",
   "id": "node/9105953672",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Nach Eingang zu Bahn, nicht Gebäude",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -132676,7 +132694,8 @@
   "type": "Feature",
   "id": "node/9238121155",
   "properties": {
-    "defibrillator:location": "Der Defibrillator befindet sich im Büro hinter der Eingangstüre beim Lift.",
+    "access": "permissive",
+    "defibrillator:location": "Büro hinter der Eingangstüre beim Lift.",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -139445,7 +139464,7 @@
   "type": "Feature",
   "id": "node/9367107204",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "access:conditional": "yes @ opening_hours",
     "addr:street": "Station Eigergletscher",
     "defibrillator:location": "Im Bahnhof Gleis 1",
@@ -243087,12 +243106,14 @@
   "type": "Feature",
   "id": "node/11109081053",
   "properties": {
-    "defibrillator:location": "FC Wattenwil",
+    "access": "yes",
+    "defibrillator:location": "Beim Bistro",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "name": "Defibrillator",
     "opening_hours": "24/7",
+    "operator": "FC Wattenwil",
     "id": "node/11109081053"
   },
   "geometry": {
@@ -246084,7 +246105,8 @@
   "type": "Feature",
   "id": "node/11201889737",
   "properties": {
-    "defibrillator:location": "Lagerhausstrasse 16, Bei Abholmarkt im EG",
+    "access": "permissive",
+    "defibrillator:location": "Bei Abholmarkt im EG",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -291892,8 +291914,7 @@
   "id": "node/12143959501",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Eingang Gemeindehaus",
-    "description": "in aussen Kasten",
+    "defibrillator:location": "Eingang Gemeindehaus, in aussen Kasten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -295544,7 +295565,8 @@
   "type": "Feature",
   "id": "node/12218676101",
   "properties": {
-    "defibrillator:location": "Bahnhofstrasse 23, 3292 Busswil, Schule Busswil",
+    "access": "yes",
+    "defibrillator:location": "Schule Busswil",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -358748,7 +358770,7 @@
   "id": "node/13664261601",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Bei Kleingebäude Zimmerwaldstrasse 6a, Veloständer",
+    "defibrillator:location": "Veloständer",
     "description": "https://www.firstresponder.be/images/attach/20260320_280/StandortDefiBlumenhof.jpg",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -402139,6 +402161,29 @@
     "coordinates": [
       8.5191355,
       47.5124811
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14505260750",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Biglen",
+    "addr:postcode": "3507",
+    "addr:street": "Bahnhofstrasse",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Zahnarzt Wälti",
+    "phone": "+41 76 512 54 89",
+    "id": "node/14505260750"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6284573,
+      46.9257001
     ]
   }
 }
