@@ -1383,5 +1383,392 @@
       }
     ],
     "detected_at": "2026-12-19T22:48:37.523641+00:00"
+  },
+  {
+    "key": "node/11109081053",
+    "name": "Defibrillator",
+    "has_name": true,
+    "detail": "Beim Bistro",
+    "address": null,
+    "lon": 7.5122023,
+    "lat": 46.7715786,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "FC Wattenwil"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "FC Wattenwil",
+        "new": "Beim Bistro"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/11201889737",
+    "name": "Schwab-Guillod AG",
+    "has_name": false,
+    "detail": "Bei Abholmarkt im EG",
+    "address": null,
+    "lon": 7.1507156,
+    "lat": 46.9932653,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Lagerhausstrasse 16, Bei Abholmarkt im EG",
+        "new": "Bei Abholmarkt im EG"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/12143959501",
+    "name": "Gemeinde Schwarzhäusern",
+    "has_name": false,
+    "detail": "Eingang Gemeindehaus, in aussen Kasten",
+    "address": null,
+    "lon": 7.7664328,
+    "lat": 47.2520433,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingang Gemeindehaus",
+        "new": "Eingang Gemeindehaus, in aussen Kasten"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "in aussen Kasten",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/12218676101",
+    "name": "Gemeinde Lyss",
+    "has_name": false,
+    "detail": "Schule Busswil",
+    "address": null,
+    "lon": 7.3234391,
+    "lat": 47.0999388,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Bahnhofstrasse 23, 3292 Busswil, Schule Busswil",
+        "new": "Schule Busswil"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/13664261601",
+    "name": "Gemeindeverwaltung Kehrsatz",
+    "has_name": false,
+    "detail": "Veloständer",
+    "address": null,
+    "lon": 7.4696131,
+    "lat": 46.9095085,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Bei Kleingebäude Zimmerwaldstrasse 6a, Veloständer",
+        "new": "Veloständer"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/5321981037",
+    "name": "Genossenschaft Migros, Aare Welle7",
+    "has_name": false,
+    "detail": "Deck 2, hinter Liftschacht gleisseitig",
+    "address": null,
+    "lon": 7.4362902,
+    "lat": 46.9479568,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/6516286740",
+    "name": "Schwimmbad",
+    "has_name": false,
+    "detail": "Eingang Kasse",
+    "address": "Luzernstrasse 26a, 4950 Huttwil",
+    "lon": 7.8559053,
+    "lat": 47.112877,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingang Kasse: 09.00 Uhr - 19.00 Uhr während den Sommermonaten",
+        "new": "Eingang Kasse"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "09.00 Uhr - 19.00 Uhr während den Sommermonaten"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/6516402315",
+    "name": "Samariterverein Buchsibärge",
+    "has_name": false,
+    "detail": "bei Fam. Loosli",
+    "address": "38a, 3367 Ochlenberg",
+    "lon": 7.7502751,
+    "lat": 47.158903,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h verfügbar bei Fam. Loosli",
+        "new": "bei Fam. Loosli"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/6565869509",
+    "name": "Hotel Steinbock",
+    "has_name": false,
+    "detail": "Hoteleingang rechts im Flur",
+    "address": "Tripfi 477b, 3822 Lauterbrunnen",
+    "lon": 7.9075017,
+    "lat": 46.5992704,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Hoteleingang rechts im Flur / Zugänglich von 6:00 - Mitternacht",
+        "new": "Hoteleingang rechts im Flur"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zugänglich von 6:00 - Mitternacht"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/6635047512",
+    "name": "Gemeinde",
+    "has_name": false,
+    "detail": "Turnhalleneingang",
+    "address": "Arnisägestrasse 36b, 3508 Arni",
+    "lon": 7.6518882,
+    "lat": 46.9338103,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "öffentlich , Turnhalleneingang",
+        "new": "Turnhalleneingang"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/6987868231",
+    "name": "Bergbahnen Adelboden AG (BAAG)",
+    "has_name": false,
+    "detail": "Sanitätsraum, Bergstation Sillerenbühl, abrufbar über SOS (s. Tel.) oder direkt fragen",
+    "address": "Sillerenbühl 1089a, 3715 Adelboden",
+    "lon": 7.5178987,
+    "lat": 46.471793,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Zu Betriebszeiten verfügbar. Sanitätsraum, Bergstation Sillerenbühl, abrufbar über SOS (s. Tel.) oder direkt fragen",
+        "new": "Sanitätsraum, Bergstation Sillerenbühl, abrufbar über SOS (s. Tel.) oder direkt fragen"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zu Betriebszeiten verfügbar"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/7620538507",
+    "name": "Schulanlage Rebacker",
+    "has_name": false,
+    "detail": null,
+    "address": "Turnhallenweg 7, 3110 Münsingen",
+    "lon": 7.5638218,
+    "lat": 46.8772946,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Schulanlage Rebacker"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "0317217047"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Turnhallenweg 7"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3110"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Münsingen"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/7988491845",
+    "name": "Ballenberg, Freilichtmuseum der Schweiz",
+    "has_name": false,
+    "detail": "Standort Balm",
+    "address": "Museumsstrasse 100, 3858 Hofstetten bei Brienz",
+    "lon": 8.0886418,
+    "lat": 46.748526,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Ballenberg, Freilichtmuseum der Schweiz"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+4133 952 10 30"
+      },
+      {
+        "label": "Zugang",
+        "old": "customers",
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Am Unterstand",
+        "new": "Standort Balm"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Mitte April - Ende Oktober"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Museumsstrasse 100"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3858"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Hofstetten bei Brienz"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/9105953672",
+    "name": "Gurtenbahn AG",
+    "has_name": false,
+    "detail": "Nach Eingang zu Bahn, nicht Gebäude",
+    "address": null,
+    "lon": 7.4396787,
+    "lat": 46.919532,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/9238121155",
+    "name": "Axept Buisness Software AG",
+    "has_name": false,
+    "detail": "Büro hinter der Eingangstüre beim Lift.",
+    "address": null,
+    "lon": 7.5110422,
+    "lat": 47.0219038,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Der Defibrillator befindet sich im Büro hinter der Eingangstüre beim Lift.",
+        "new": "Büro hinter der Eingangstüre beim Lift."
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
+  },
+  {
+    "key": "node/9367107204",
+    "name": "Jungfraubahn",
+    "has_name": false,
+    "detail": "Im Bahnhof Gleis 1",
+    "address": "Station Eigergletscher",
+    "lon": 7.9746831,
+    "lat": 46.5747338,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-20T09:50:22.443614+00:00"
   }
 ]
