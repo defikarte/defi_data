@@ -1925,9 +1925,11 @@
   "id": "node/6976909952",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-20",
     "defibrillator:location": "Gemeindehaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "SEE Tuggen",
     "phone": "+41 55 465 65 14",
@@ -24003,6 +24005,7 @@
   "id": "node/8599976517",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-20",
     "defibrillator:location": "Schulhaus Enenda",
     "emergency": "defibrillator",
     "emergency:phone": "144",
