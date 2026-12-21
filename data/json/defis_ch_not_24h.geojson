@@ -6507,7 +6507,8 @@
     "addr:housenumber": "1",
     "addr:postcode": "3855",
     "addr:street": "Schleegasse",
-    "defibrillator:location": "Nach dem Haupteingang an der Wand rechts - Tagsüber, Mo. - Fr. (ausgenommen Schulferien)",
+    "defibrillator:location": "Nach dem Haupteingang an der Wand rechts",
+    "description": "Tagsüber, Mo. - Fr. (ausgenommen Schulferien)",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schule für Holzbildhauerei",
@@ -6651,7 +6652,7 @@
   "type": "Feature",
   "id": "node/6565703796",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Grindelwald",
     "addr:postcode": "3818",
     "defibrillator:location": "Station Bort, vor Kommandoraum",
@@ -7973,6 +7974,7 @@
     "addr:postcode": "3425",
     "addr:street": "Bläjiweg",
     "defibrillator:location": "im Sommer im Schwimmbad , im Winter auf der Gemeindeverwaltung",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Gemeinde Koppigen",
@@ -8320,7 +8322,8 @@
     "addr:housenumber": "23",
     "addr:postcode": "3400",
     "addr:street": "Sägegasse",
-    "defibrillator:location": "Bei Haupteingang im Sanitätszimmer, Öffnungszeiten Freibad",
+    "defibrillator:location": "Bei Haupteingang im Sanitätszimmer",
+    "description": "Öffnungszeiten Freibad",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -10678,7 +10681,8 @@
     "addr:housenumber": "5",
     "addr:postcode": "3250",
     "addr:street": "Kirchenfeldstrasse",
-    "defibrillator:location": "Turnhalle Sanitätsraum, Zeitweise öffentlich",
+    "defibrillator:location": "Turnhalle Sanitätsraum",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Gemeinde Lyss",
@@ -16370,7 +16374,8 @@
     "addr:city": "Adelboden",
     "addr:postcode": "3715",
     "addr:street": "Unter dem Birg",
-    "defibrillator:location": "Im Sommer (Anfang Mai - Anfang Dez.) zu Betriebszeiten Büro Bergstation - Abrufbar über SOS (s.Tel.)",
+    "defibrillator:location": "Büro Bergstation - Abrufbar über SOS (s.Tel.)",
+    "description": "Im Sommer (Anfang Mai - Anfang Dez.) zu Betriebszeiten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Bergbahnen Engstligenalp AG",
@@ -16751,6 +16756,7 @@
     "addr:postcode": "3053",
     "addr:street": "Oberdorfstrasse",
     "defibrillator:location": "Haupttüre rein, rechts vor den Toiletten",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Kirchgemeindehaus",
@@ -21904,23 +21910,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7637818406",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "name": "Formis Architektur & Realisation",
-    "id": "node/7637818406"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.1068728,
-      47.1715608
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7637818407",
   "properties": {
     "description": "Eingangsbereich",
@@ -23865,25 +23854,6 @@
     "coordinates": [
       8.3913574,
       46.9957939
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/7637818589",
-  "properties": {
-    "description": "Aussenwand Gebäude neben dem Restaurant",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "name": "Badi Nottwil",
-    "id": "node/7637818589"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.1358525,
-      47.1411561
     ]
   }
 },
@@ -71214,6 +71184,7 @@
     "addr:postcode": "2560",
     "addr:street": "Burgerallee",
     "defibrillator:location": "Sporthalle",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schule Burgerbeunden",
@@ -144269,6 +144240,7 @@
     "addr:postcode": "3634",
     "addr:street": "Alter Eggstutz 1",
     "defibrillator:location": "Pfruendschüür an der Wand beim Eingang",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Kirchgemeinde Thierachern",
@@ -208314,30 +208286,6 @@
     "coordinates": [
       7.4194677,
       46.9340194
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14089123301",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Sporthalle",
-    "description": "nur zu Betriebszeiten der Halle verfügbar",
-    "email": "aesche24@besonet.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "operator": "unihoc-Arena",
-    "phone": "+41 79 254 23 63",
-    "id": "node/14089123301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6300104,
-      46.9234957
     ]
   }
 },

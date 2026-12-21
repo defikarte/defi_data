@@ -2908,16 +2908,21 @@
   "type": "Feature",
   "id": "node/7637818406",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindeverwaltung Sursee",
+    "description": "Nach Eingangstreppe rechts (AED Symbol)",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "name": "Formis Architektur & Realisation",
+    "opening_hours": "24/7",
     "id": "node/7637818406"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       8.1068728,
-      47.1715608
+      47.1715609
     ]
   }
 },
@@ -4750,18 +4755,21 @@
   "type": "Feature",
   "id": "node/7637818589",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Aussenwand Gebäude neben dem Restaurant",
     "description": "Aussenwand Gebäude neben dem Restaurant",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "name": "Badi Nottwil",
+    "opening_hours": "24/7",
     "id": "node/7637818589"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.1358525,
-      47.1411561
+      8.1358524,
+      47.1411562
     ]
   }
 },

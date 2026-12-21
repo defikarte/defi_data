@@ -5455,7 +5455,8 @@
     "addr:housenumber": "1",
     "addr:postcode": "3855",
     "addr:street": "Schleegasse",
-    "defibrillator:location": "Nach dem Haupteingang an der Wand rechts - Tagsüber, Mo. - Fr. (ausgenommen Schulferien)",
+    "defibrillator:location": "Nach dem Haupteingang an der Wand rechts",
+    "description": "Tagsüber, Mo. - Fr. (ausgenommen Schulferien)",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schule für Holzbildhauerei",
@@ -5776,7 +5777,7 @@
   "type": "Feature",
   "id": "node/6565703796",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Grindelwald",
     "addr:postcode": "3818",
     "defibrillator:location": "Station Bort, vor Kommandoraum",
@@ -6818,7 +6819,7 @@
     "addr:housenumber": "6",
     "addr:postcode": "3852",
     "addr:street": "Kappelistrasse",
-    "defibrillator:location": "Am Haupteingang gut sichtbar 24 h zugänglich.",
+    "defibrillator:location": "Am Haupteingang gut sichtbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -8201,6 +8202,7 @@
     "addr:postcode": "3425",
     "addr:street": "Bläjiweg",
     "defibrillator:location": "im Sommer im Schwimmbad , im Winter auf der Gemeindeverwaltung",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Gemeinde Koppigen",
@@ -8778,7 +8780,8 @@
     "addr:housenumber": "23",
     "addr:postcode": "3400",
     "addr:street": "Sägegasse",
-    "defibrillator:location": "Bei Haupteingang im Sanitätszimmer, Öffnungszeiten Freibad",
+    "defibrillator:location": "Bei Haupteingang im Sanitätszimmer",
+    "description": "Öffnungszeiten Freibad",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -13877,7 +13880,8 @@
     "addr:housenumber": "5",
     "addr:postcode": "3250",
     "addr:street": "Kirchenfeldstrasse",
-    "defibrillator:location": "Turnhalle Sanitätsraum, Zeitweise öffentlich",
+    "defibrillator:location": "Turnhalle Sanitätsraum",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Gemeinde Lyss",
@@ -19280,7 +19284,7 @@
     "addr:housenumber": "3",
     "addr:postcode": "3600",
     "addr:street": "Freienhofgasse",
-    "defibrillator:location": "24h verfügbar, bei der Reception melden",
+    "defibrillator:location": "bei der Reception melden",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -24212,7 +24216,8 @@
     "addr:city": "Adelboden",
     "addr:postcode": "3715",
     "addr:street": "Unter dem Birg",
-    "defibrillator:location": "Im Sommer (Anfang Mai - Anfang Dez.) zu Betriebszeiten Büro Bergstation - Abrufbar über SOS (s.Tel.)",
+    "defibrillator:location": "Büro Bergstation - Abrufbar über SOS (s.Tel.)",
+    "description": "Im Sommer (Anfang Mai - Anfang Dez.) zu Betriebszeiten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Bergbahnen Engstligenalp AG",
@@ -24969,6 +24974,7 @@
     "addr:postcode": "3053",
     "addr:street": "Oberdorfstrasse",
     "defibrillator:location": "Haupttüre rein, rechts vor den Toiletten",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Kirchgemeindehaus",
@@ -35878,8 +35884,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4556202,
-      46.4552352
+      7.4555164,
+      46.455261
     ]
   }
 },
@@ -37720,6 +37726,7 @@
     "addr:postcode": "2560",
     "addr:street": "Burgerallee",
     "defibrillator:location": "Sporthalle",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schule Burgerbeunden",
@@ -49855,6 +49862,7 @@
     "addr:postcode": "3634",
     "addr:street": "Alter Eggstutz 1",
     "defibrillator:location": "Pfruendschüür an der Wand beim Eingang",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Kirchgemeinde Thierachern",
@@ -64861,30 +64869,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14089123301",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Sporthalle",
-    "description": "nur zu Betriebszeiten der Halle verfügbar",
-    "email": "aesche24@besonet.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "operator": "unihoc-Arena",
-    "phone": "+41 79 254 23 63",
-    "id": "node/14089123301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6300104,
-      46.9234957
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14096359401",
   "properties": {
     "defibrillator:location": "Schule Matten",
@@ -68517,6 +68501,29 @@
     "coordinates": [
       7.6048355,
       47.0602467
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14508882101",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Der AED befindet sich direkt vis-à-vis des Eingangs des Gesundheitsamtes, montiert an einem Laubenpfeiler.",
+    "email": "info.kata@bern.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gesundheitsamt Kanton Bern",
+    "phone": "+41 31 635 59 24",
+    "id": "node/14508882101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4531988,
+      46.948238
     ]
   }
 }
