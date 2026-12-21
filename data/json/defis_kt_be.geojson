@@ -33724,6 +33724,7 @@
   "type": "Feature",
   "id": "node/9045489039",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "In der Apotheke",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -36926,6 +36927,7 @@
   "type": "Feature",
   "id": "node/9376215931",
   "properties": {
+    "access": "permissive",
     "addr:city": "Bern",
     "addr:housenumber": "22",
     "addr:postcode": "3027",
@@ -38101,30 +38103,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9403147256",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Sumiswald",
-    "addr:housenumber": "16",
-    "addr:postcode": "3454",
-    "addr:street": "Spitalstrasse",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "DLZ Sumiswald AG",
-    "id": "node/9403147256"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7477476,
-      47.0297189
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9406766190",
   "properties": {
     "access": "yes",
@@ -38482,6 +38460,7 @@
   "type": "Feature",
   "id": "node/9515808379",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Tscharnergut-Apotheke",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -40576,27 +40555,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9976967017",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "BEKB Schalterhalle",
-    "description": "Während Öffnungszeiten",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "operator": "BEKB",
-    "id": "node/9976967017"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4432455,
-      46.9470279
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9995133717",
   "properties": {
     "defibrillator:location": "AED prive , possibilite de me joindre par tel , si present je me deplace avec l’AED a votre rencontre",
@@ -41395,11 +41353,12 @@
   "id": "node/10139406856",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "AED im Vorraum der Sporthalle neben dem Sanitätsraum",
+    "defibrillator:location": "im Vorraum der Sporthalle neben dem Sanitätsraum",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Köniz, Personalbereichsleiterin, Rebecca Werlitz",
     "phone": "+41 31 970 92 08",
     "id": "node/10139406856"
@@ -41544,29 +41503,6 @@
     "coordinates": [
       7.6068427,
       46.8290675
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10173354617",
-  "properties": {
-    "access": "private",
-    "defibrillator:location": "Sanitätszimmer",
-    "description": "Für Kundschaft und Belegschaft",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "opening_hours": "Mo-Fr 08:00-17:00",
-    "operator": "Burgergemeinde Bern, DC Bank Deposito-Cassa der Stadt Bern",
-    "phone": "+41 800 122 144",
-    "id": "node/10173354617"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4425585,
-      46.9472844
     ]
   }
 },
@@ -43995,6 +43931,7 @@
   "type": "Feature",
   "id": "node/10709142807",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Arztpraxis - Ringstrasse 23",
     "description": "während Öffnungszeiten",
     "emergency": "defibrillator",
@@ -44319,6 +44256,7 @@
   "type": "Feature",
   "id": "node/10763310439",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "In der Küche",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -44388,6 +44326,7 @@
   "type": "Feature",
   "id": "node/10763310442",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Produktionshalle, bei Stempeluhr/Kaffeemaschine",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -45728,7 +45667,7 @@
   "type": "Feature",
   "id": "node/10763310504",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "access:conditional": "yes @ opening_hours",
     "defibrillator:location": "Schalterzone",
     "description": "schwarzer Koffer",
@@ -45744,8 +45683,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4425253,
-      46.9473434
+      7.4425479,
+      46.9473223
     ]
   }
 },
@@ -59674,7 +59613,7 @@
   "type": "Feature",
   "id": "node/13132757101",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Pfister Zentrale Bern",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -59723,7 +59662,7 @@
   "type": "Feature",
   "id": "node/13135941301",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Im Eingang bei Infotafel",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -59895,7 +59834,7 @@
     "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
-    "operator": "Restaurant neuhaus zum see",
+    "operator": "Restaurant Neuhaus zum See",
     "phone": "+41 33 822 82 82",
     "wheelchair": "yes",
     "id": "node/13158492202"
@@ -59952,28 +59891,9 @@
 },
 {
   "type": "Feature",
-  "id": "node/13162045502",
-  "properties": {
-    "defibrillator:location": "Verkaufsraum bei vor Toilette",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "id": "node/13162045502"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4324347,
-      46.937142
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13162087001",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsraum vor Toilette",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -60060,7 +59980,7 @@
   "type": "Feature",
   "id": "node/13185899979",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Rüdtlingen",
     "addr:housenumber": "20",
     "addr:postcode": "3422",
@@ -60236,7 +60156,7 @@
   "type": "Feature",
   "id": "node/13240807101",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Bahnhofstrasse 11",
     "description": "während den Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -60318,12 +60238,14 @@
   "type": "Feature",
   "id": "node/13261132001",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Sekundarschulstrasse 09",
     "description": "Jederzeit verfügbar, in der Nacht klingeln",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/13261132001"
   },
   "geometry": {
@@ -60338,12 +60260,14 @@
   "type": "Feature",
   "id": "node/13261137001",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Hofmattenweg 3",
     "description": "Jederzeit Verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/13261137001"
   },
   "geometry": {
@@ -60358,7 +60282,7 @@
   "type": "Feature",
   "id": "node/13261185201",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Institut für Metrologie METAS Lindenweg 50 3084 Wabern",
     "description": "während den Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -60399,29 +60323,6 @@
     "coordinates": [
       7.149876,
       46.9921722
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13264974001",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Bahnhofgebäude Kleine Scheidegg",
-    "description": "Ja. In einem Rucksack",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "24/7",
-    "operator": "Jungfraubahn AG",
-    "id": "node/13264974001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.9604457,
-      46.5849093
     ]
   }
 },
@@ -66846,9 +66747,8 @@
   "type": "Feature",
   "id": "node/14415178401",
   "properties": {
-    "access": "private",
-    "defibrillator:location": "Spitalstrasse 21 3454 Sumiswald",
-    "description": "Schrank mit Alarm vor WC Besucher",
+    "access": "permissive",
+    "defibrillator:location": "Schrank mit Alarm vor WC Besucher",
     "email": "technik@sumia.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -66864,56 +66764,6 @@
     "coordinates": [
       7.7469774,
       47.0302886
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14442028701",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Hochschulstrasse 6, 3012 Bern",
-    "description": "Eingang Foyer",
-    "email": "sicherheit@unibe.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "07:00-18:00",
-    "operator": "Universität Bern",
-    "phone": "+41 31 684 81 11",
-    "id": "node/14442028701"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.1199999,
-      46.75
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14442053801",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Murtenstrasse 31, 3008 Bern",
-    "description": "Eingang zum CAF",
-    "email": "sicherheit@unibe.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "07:30-18:00",
-    "operator": "Universität Bern",
-    "phone": "+41 31 684 81 11",
-    "id": "node/14442053801"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.12,
-      46.75
     ]
   }
 },
@@ -68304,31 +68154,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14495265001",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Gebäude Riverside",
-    "description": "Zugang ins Gebäude über Meldung (Klingeln) 1. OG Quality1",
-    "email": "brigitte.kessler@quality1.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Fr \"08:00 - 17.00\"",
-    "operator": "Quality1 AG",
-    "phone": "+41 55 254 30 55",
-    "id": "node/14495265001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.12,
-      46.75
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14498845301",
   "properties": {
     "defibrillator:location": "Gebäude 15 C",
@@ -68350,7 +68175,7 @@
   "type": "Feature",
   "id": "node/14499184471",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Spiez",
     "addr:housenumber": "12",
     "addr:postcode": "3700",

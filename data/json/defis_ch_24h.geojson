@@ -71955,30 +71955,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9403147256",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Sumiswald",
-    "addr:housenumber": "16",
-    "addr:postcode": "3454",
-    "addr:street": "Spitalstrasse",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "DLZ Sumiswald AG",
-    "id": "node/9403147256"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7477476,
-      47.0297189
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9406766190",
   "properties": {
     "access": "yes",
@@ -85101,6 +85077,29 @@
     "coordinates": [
       8.8218749,
       47.4452556
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10139406856",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "im Vorraum der Sporthalle neben dem Sanitätsraum",
+    "description": "während Öffnungszeiten verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Köniz, Personalbereichsleiterin, Rebecca Werlitz",
+    "phone": "+41 31 970 92 08",
+    "id": "node/10139406856"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4134862,
+      46.919637
     ]
   }
 },
@@ -151128,7 +151127,7 @@
     "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
-    "operator": "Restaurant neuhaus zum see",
+    "operator": "Restaurant Neuhaus zum See",
     "phone": "+41 33 822 82 82",
     "wheelchair": "yes",
     "id": "node/13158492202"
@@ -152625,6 +152624,50 @@
 },
 {
   "type": "Feature",
+  "id": "node/13261132001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sekundarschulstrasse 09",
+    "description": "Jederzeit verfügbar, in der Nacht klingeln",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/13261132001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8235571,
+      47.2420542
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13261137001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Hofmattenweg 3",
+    "description": "Jederzeit Verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/13261137001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.82428,
+      47.2415905
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13261481099",
   "properties": {
     "access": "yes",
@@ -152761,29 +152804,6 @@
     "coordinates": [
       8.2450559,
       46.8682939
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13264974001",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Bahnhofgebäude Kleine Scheidegg",
-    "description": "Ja. In einem Rucksack",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "24/7",
-    "operator": "Jungfraubahn AG",
-    "id": "node/13264974001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.9604457,
-      46.5849093
     ]
   }
 },
