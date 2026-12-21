@@ -6824,7 +6824,8 @@
     "addr:housenumber": "11",
     "addr:postcode": "3852",
     "addr:street": "Schulhausweg",
-    "defibrillator:location": "Stationszimmer Erster Stock - 24h zugänglich. Nachts (20:00 - 6:00) über Nachtglocke klingeln. Nachtglocke gut sichtbar beim Haupteingang.",
+    "defibrillator:location": "Stationszimmer Erster Stock",
+    "description": "24h zugänglich. Nachts (20:00 - 6:00) über Nachtglocke klingeln. Nachtglocke gut sichtbar beim Haupteingang.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -20621,9 +20622,10 @@
     "addr:postcode": "3116",
     "addr:street": "Dorf",
     "defibrillator:location": "Gasthof Dörfli, Dorf 48, 3116 Mühledorf BE",
-    "description": "Der AED ist neben dem Haupteingang aussen angebracht.",
+    "description": "neben dem Haupteingang aussen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Gemeindeverwaltung Kirchdorf BE",
     "phone": "+41 31 780 00 10",
@@ -41417,9 +41419,11 @@
   "id": "node/8393447295",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Sur la façade des WC",
+    "defibrillator:location": "Gare",
+    "description": "Sur la façade des WC",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
     "wheelchair": "limited",
@@ -41428,8 +41432,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.6330631,
-      46.6396902
+      6.6330627,
+      46.6396906
     ]
   }
 },
@@ -66755,7 +66759,7 @@
     "addr:housenumber": "2a",
     "addr:postcode": "3360",
     "addr:street": "Bernstrasse",
-    "defibrillator:location": "Der Defibrillator befindet sich an der Aussenseite des Gebäudes (Seite zur Gemeindeverwaltung).",
+    "defibrillator:location": "Aussenseite des Gebäudes (Seite zur Gemeindeverwaltung).",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -80860,6 +80864,7 @@
   "type": "Feature",
   "id": "node/9873930934",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Treppenhaus, Gemeindehaus GfC Bern",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -80904,19 +80909,24 @@
   "id": "node/9874670318",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Bahnhof Twann ",
-    "description": "neben Reiffeisenbankomat",
+    "addr:city": "Twann",
+    "addr:housenumber": "34",
+    "addr:postcode": "2513",
+    "addr:street": "Im Moos",
+    "defibrillator:location": "neben Reiffeisenbankomat",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Bahnhof Twann",
+    "phone": "+41 32 315 03 30",
     "id": "node/9874670318"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1566613,
-      47.0938597
+      7.156504,
+      47.093781
     ]
   }
 },
@@ -80991,8 +81001,11 @@
   "id": "node/9879159217",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Breitacker 49 4917 Busswil b. Melchnau",
-    "description": "Innen an Garagentor",
+    "addr:city": "Bsswil b Melchnau",
+    "addr:housenumber": "49",
+    "addr:postcode": "4917",
+    "addr:street": "Breitacker",
+    "defibrillator:location": "Innen an Garagentor",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -81004,8 +81017,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.8228899,
-      47.1844275
+      7.8222849,
+      47.1845472
     ]
   }
 },
@@ -81568,8 +81581,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3369607,
-      46.9539861
+      7.3369234,
+      46.9539493
     ]
   }
 },
@@ -82031,6 +82044,7 @@
   "type": "Feature",
   "id": "node/9952313617",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "hans hugi strasse 2",
     "description": "VZB",
     "emergency": "defibrillator",
@@ -82062,7 +82076,6 @@
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
-    "operator": "-",
     "phone": "+41 31 710 21 10",
     "id": "node/9955243218"
   },
@@ -90238,7 +90251,7 @@
     "addr:postcode": "3662",
     "addr:street": "Sunneguetweg",
     "defibrillator:location": "Haupteingang Pflegezentrum",
-    "description": "jederzeit zugänglich 20.00-08.00 Uhr, Eingangstüre geschlossen, Nachtglocke betätigen, Türöffnung erfolgt durch Pflegepersonal",
+    "description": "jederzeit zugänglich, 20.00-08.00 Uhr Eingangstüre geschlossen, Nachtglocke betätigen, Türöffnung erfolgt durch Pflegepersonal",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -127228,6 +127241,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/12060518051",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Admistration Communale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12060518051"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6387939,
+      46.656669
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12060871969",
   "properties": {
     "access": "yes",
@@ -130053,6 +130086,26 @@
     "coordinates": [
       6.6115161,
       46.7974639
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12180790958",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Pharmacie de l'Hôtel de Ville",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12180790958"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6317477,
+      46.6412481
     ]
   }
 },

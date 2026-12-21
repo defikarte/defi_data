@@ -1146,23 +1146,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/4753150748",
-  "properties": {
-    "defibrillator:location": "Kraftraum",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/4753150748"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.432024,
-      46.9616599
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/4753150749",
   "properties": {
     "emergency": "defibrillator",
@@ -6358,7 +6341,8 @@
     "addr:housenumber": "11",
     "addr:postcode": "3852",
     "addr:street": "Schulhausweg",
-    "defibrillator:location": "Stationszimmer Erster Stock - 24h zugänglich. Nachts (20:00 - 6:00) über Nachtglocke klingeln. Nachtglocke gut sichtbar beim Haupteingang.",
+    "defibrillator:location": "Stationszimmer Erster Stock",
+    "description": "24h zugänglich. Nachts (20:00 - 6:00) über Nachtglocke klingeln. Nachtglocke gut sichtbar beim Haupteingang.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -14072,6 +14056,7 @@
   "type": "Feature",
   "id": "node/6637199786",
   "properties": {
+    "access": "permissive",
     "addr:city": "Lyss",
     "addr:housenumber": "7",
     "addr:postcode": "3250",
@@ -24288,7 +24273,8 @@
     "addr:city": "Adelboden",
     "addr:postcode": "3715",
     "addr:street": "Risetensträssli",
-    "defibrillator:location": "Schwimmbad Adelboden, Sommer (Anfang Juni - Anfang Sept.) zu Betriebszeiten verfügbar. Bitte beim Bademeister oder Empfang melden.",
+    "defibrillator:location": "Schwimmbad Adelboden, beim Bademeister oder Empfang melden.",
+    "description": "Sommer (Anfang Juni - Anfang Sept.) zu Betriebszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Samariterverein Adelboden",
@@ -26291,9 +26277,10 @@
     "addr:postcode": "3116",
     "addr:street": "Dorf",
     "defibrillator:location": "Gasthof Dörfli, Dorf 48, 3116 Mühledorf BE",
-    "description": "Der AED ist neben dem Haupteingang aussen angebracht.",
+    "description": "neben dem Haupteingang aussen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Gemeindeverwaltung Kirchdorf BE",
     "phone": "+41 31 780 00 10",
@@ -34404,7 +34391,7 @@
     "addr:housenumber": "2a",
     "addr:postcode": "3360",
     "addr:street": "Bernstrasse",
-    "defibrillator:location": "Der Defibrillator befindet sich an der Aussenseite des Gebäudes (Seite zur Gemeindeverwaltung).",
+    "defibrillator:location": "Aussenseite des Gebäudes (Seite zur Gemeindeverwaltung).",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -39108,6 +39095,7 @@
   "type": "Feature",
   "id": "node/9687645017",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Verwaltungsgebäude EDA, 5. Stock, bei Dienst Rapid Response",
     "description": "intern, zu Bürozeiten verfügbar",
     "emergency": "defibrillator",
@@ -39429,6 +39417,7 @@
   "type": "Feature",
   "id": "node/9761595017",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "walk-In-lyss",
     "description": "während Öffnungszeiten",
     "emergency": "defibrillator",
@@ -39544,6 +39533,7 @@
   "type": "Feature",
   "id": "node/9803819817",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "vor WC Eingang links VW Gebäude",
     "description": "während Öffnungszeiten",
     "emergency": "defibrillator",
@@ -39559,24 +39549,6 @@
     "coordinates": [
       7.4671075,
       46.9657766
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9813183854",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9813183854"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1565018,
-      47.0937637
     ]
   }
 },
@@ -39911,6 +39883,7 @@
   "type": "Feature",
   "id": "node/9873930934",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Treppenhaus, Gemeindehaus GfC Bern",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -39955,19 +39928,24 @@
   "id": "node/9874670318",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Bahnhof Twann ",
-    "description": "neben Reiffeisenbankomat",
+    "addr:city": "Twann",
+    "addr:housenumber": "34",
+    "addr:postcode": "2513",
+    "addr:street": "Im Moos",
+    "defibrillator:location": "neben Reiffeisenbankomat",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Bahnhof Twann",
+    "phone": "+41 32 315 03 30",
     "id": "node/9874670318"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1566613,
-      47.0938597
+      7.156504,
+      47.093781
     ]
   }
 },
@@ -39975,6 +39953,7 @@
   "type": "Feature",
   "id": "node/9878516768",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Fabrikladen Reber Ernst Sutter AG",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -39997,8 +39976,11 @@
   "id": "node/9879159217",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Breitacker 49 4917 Busswil b. Melchnau",
-    "description": "Innen an Garagentor",
+    "addr:city": "Bsswil b Melchnau",
+    "addr:housenumber": "49",
+    "addr:postcode": "4917",
+    "addr:street": "Breitacker",
+    "defibrillator:location": "Innen an Garagentor",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -40010,8 +39992,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.8228899,
-      47.1844275
+      7.8222849,
+      47.1845472
     ]
   }
 },
@@ -40019,7 +40001,7 @@
   "type": "Feature",
   "id": "node/9891665217",
   "properties": {
-    "access": "no",
+    "access": "permissive",
     "defibrillator:location": "Im Haus beim Empfang fenaco",
     "description": "während Bürozeiten zugänglich",
     "emergency": "defibrillator",
@@ -40040,7 +40022,7 @@
   "type": "Feature",
   "id": "node/9907162823",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Kasse Marzilibad",
     "description": "Während Öffnungszeiten",
     "emergency": "defibrillator",
@@ -40094,8 +40076,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3369607,
-      46.9539861
+      7.3369234,
+      46.9539493
     ]
   }
 },
@@ -40125,7 +40107,7 @@
   "type": "Feature",
   "id": "node/9917843280",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -40236,7 +40218,7 @@
   "type": "Feature",
   "id": "node/9917845017",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -40258,7 +40240,7 @@
   "type": "Feature",
   "id": "node/9917845018",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "check_date": "2024-03-21",
     "defibrillator:location": "Nach den Kassen links an der Wand / Après les caisses, à gauche sur le mur",
     "description": "Während Öffnungszeiten verfügbar / Disponible pendant les heures d'ouverture",
@@ -40282,7 +40264,7 @@
   "type": "Feature",
   "id": "node/9917845019",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -40304,7 +40286,7 @@
   "type": "Feature",
   "id": "node/9917845031",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -40326,7 +40308,7 @@
   "type": "Feature",
   "id": "node/9917845041",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -40348,7 +40330,7 @@
   "type": "Feature",
   "id": "node/9917845046",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -40370,7 +40352,7 @@
   "type": "Feature",
   "id": "node/9917845060",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -40392,7 +40374,7 @@
   "type": "Feature",
   "id": "node/9917845067",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -40414,7 +40396,7 @@
   "type": "Feature",
   "id": "node/9917845085",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -40461,8 +40443,9 @@
   "type": "Feature",
   "id": "node/9937530164",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Im Gebäude (bei Haupteingang) geradeaus an der Wand.",
+    "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -40483,6 +40466,7 @@
   "type": "Feature",
   "id": "node/9952313617",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "hans hugi strasse 2",
     "description": "VZB",
     "emergency": "defibrillator",
@@ -40514,7 +40498,6 @@
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
-    "operator": "-",
     "phone": "+41 31 710 21 10",
     "id": "node/9955243218"
   },
@@ -41282,28 +41265,6 @@
     "coordinates": [
       7.4998105,
       47.0256444
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10118886917",
-  "properties": {
-    "defibrillator:location": "Büro gkaufmann Verbandsmanagement",
-    "description": "während de Öffnungszeiten verfügbat",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "opening_hours": "Mo-Fr 08:00-18:00",
-    "operator": "Privatfirma",
-    "phone": "+41313324110",
-    "id": "node/10118886917"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4638452,
-      46.9477906
     ]
   }
 },
@@ -42803,7 +42764,7 @@
     "addr:postcode": "3662",
     "addr:street": "Sunneguetweg",
     "defibrillator:location": "Haupteingang Pflegezentrum",
-    "description": "jederzeit zugänglich 20.00-08.00 Uhr, Eingangstüre geschlossen, Nachtglocke betätigen, Türöffnung erfolgt durch Pflegepersonal",
+    "description": "jederzeit zugänglich, 20.00-08.00 Uhr Eingangstüre geschlossen, Nachtglocke betätigen, Türöffnung erfolgt durch Pflegepersonal",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -43512,6 +43473,7 @@
   "properties": {
     "access": "permissive",
     "defibrillator:location": "Souterrain, Eingang hinter dem Haus",
+    "description": "während de Öffnungszeiten verfügbat",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -43523,8 +43485,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4639094,
-      46.9476455
+      7.4639722,
+      46.9476379
     ]
   }
 },
@@ -67433,7 +67395,6 @@
   "type": "Feature",
   "id": "node/14442306701",
   "properties": {
-    "access": "permissive",
     "defibrillator:location": "Bremgartenstrasse 145a, 3012 Bern",
     "description": "LOGE EG, Raum A 027",
     "email": "sicherheit@unibe.ch",
@@ -67474,8 +67435,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4321822,
-      46.9617758
+      7.4320656,
+      46.9616848
     ]
   }
 },

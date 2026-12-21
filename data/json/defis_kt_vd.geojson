@@ -2344,9 +2344,11 @@
   "id": "node/8393447295",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Sur la façade des WC",
+    "defibrillator:location": "Gare",
+    "description": "Sur la façade des WC",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
     "wheelchair": "limited",
@@ -2355,8 +2357,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.6330631,
-      46.6396902
+      6.6330627,
+      46.6396906
     ]
   }
 },
@@ -9533,16 +9535,19 @@
   "type": "Feature",
   "id": "node/12060518051",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Admistration Communale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12060518051"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.6387937,
-      46.6566691
+      6.6387939,
+      46.656669
     ]
   }
 },
@@ -10148,9 +10153,11 @@
   "id": "node/12180790958",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Pharmacie de l'Hôtel de Ville",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12180790958"
   },
   "geometry": {

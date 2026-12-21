@@ -2160,23 +2160,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/4753150748",
-  "properties": {
-    "defibrillator:location": "Kraftraum",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/4753150748"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.432024,
-      46.9616599
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/4753150749",
   "properties": {
     "emergency": "defibrillator",
@@ -10797,6 +10780,7 @@
   "type": "Feature",
   "id": "node/6637199786",
   "properties": {
+    "access": "permissive",
     "addr:city": "Lyss",
     "addr:housenumber": "7",
     "addr:postcode": "3250",
@@ -16423,7 +16407,8 @@
     "addr:city": "Adelboden",
     "addr:postcode": "3715",
     "addr:street": "Risetensträssli",
-    "defibrillator:location": "Schwimmbad Adelboden, Sommer (Anfang Juni - Anfang Sept.) zu Betriebszeiten verfügbar. Bitte beim Bademeister oder Empfang melden.",
+    "defibrillator:location": "Schwimmbad Adelboden, beim Bademeister oder Empfang melden.",
+    "description": "Sommer (Anfang Juni - Anfang Sept.) zu Betriebszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Samariterverein Adelboden",
@@ -79743,6 +79728,7 @@
   "type": "Feature",
   "id": "node/9687645017",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Verwaltungsgebäude EDA, 5. Stock, bei Dienst Rapid Response",
     "description": "intern, zu Bürozeiten verfügbar",
     "emergency": "defibrillator",
@@ -81905,6 +81891,7 @@
   "type": "Feature",
   "id": "node/9761595017",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "walk-In-lyss",
     "description": "während Öffnungszeiten",
     "emergency": "defibrillator",
@@ -82744,6 +82731,7 @@
   "type": "Feature",
   "id": "node/9803819817",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "vor WC Eingang links VW Gebäude",
     "description": "während Öffnungszeiten",
     "emergency": "defibrillator",
@@ -83093,24 +83081,6 @@
     "coordinates": [
       7.7340277,
       47.484951
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9813183854",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9813183854"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1565018,
-      47.0937637
     ]
   }
 },
@@ -84510,6 +84480,7 @@
   "type": "Feature",
   "id": "node/9878516768",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Fabrikladen Reber Ernst Sutter AG",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -84889,7 +84860,7 @@
   "type": "Feature",
   "id": "node/9891665217",
   "properties": {
-    "access": "no",
+    "access": "permissive",
     "defibrillator:location": "Im Haus beim Empfang fenaco",
     "description": "während Bürozeiten zugänglich",
     "emergency": "defibrillator",
@@ -85203,7 +85174,7 @@
   "type": "Feature",
   "id": "node/9907162823",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Kasse Marzilibad",
     "description": "Während Öffnungszeiten",
     "emergency": "defibrillator",
@@ -86232,7 +86203,7 @@
   "type": "Feature",
   "id": "node/9917843280",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -87007,7 +86978,7 @@
   "type": "Feature",
   "id": "node/9917845017",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -87029,7 +87000,7 @@
   "type": "Feature",
   "id": "node/9917845018",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "check_date": "2024-03-21",
     "defibrillator:location": "Nach den Kassen links an der Wand / Après les caisses, à gauche sur le mur",
     "description": "Während Öffnungszeiten verfügbar / Disponible pendant les heures d'ouverture",
@@ -87053,7 +87024,7 @@
   "type": "Feature",
   "id": "node/9917845019",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -87317,7 +87288,7 @@
   "type": "Feature",
   "id": "node/9917845031",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -87538,7 +87509,7 @@
   "type": "Feature",
   "id": "node/9917845041",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -87648,7 +87619,7 @@
   "type": "Feature",
   "id": "node/9917845046",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -87957,7 +87928,7 @@
   "type": "Feature",
   "id": "node/9917845060",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -88089,7 +88060,7 @@
   "type": "Feature",
   "id": "node/9917845067",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -88487,7 +88458,7 @@
   "type": "Feature",
   "id": "node/9917845085",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -89455,8 +89426,9 @@
   "type": "Feature",
   "id": "node/9937530164",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Im Gebäude (bei Haupteingang) geradeaus an der Wand.",
+    "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -94961,28 +94933,6 @@
     "coordinates": [
       9.2768329,
       47.3908649
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10118886917",
-  "properties": {
-    "defibrillator:location": "Büro gkaufmann Verbandsmanagement",
-    "description": "während de Öffnungszeiten verfügbat",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "opening_hours": "Mo-Fr 08:00-18:00",
-    "operator": "Privatfirma",
-    "phone": "+41313324110",
-    "id": "node/10118886917"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4638452,
-      46.9477906
     ]
   }
 },
@@ -104809,6 +104759,7 @@
   "properties": {
     "access": "permissive",
     "defibrillator:location": "Souterrain, Eingang hinter dem Haus",
+    "description": "während de Öffnungszeiten verfügbat",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -104820,8 +104771,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4639094,
-      46.9476455
+      7.4639722,
+      46.9476379
     ]
   }
 },
@@ -160571,23 +160522,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12060518051",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12060518051"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.6387937,
-      46.6566691
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12060650728",
   "properties": {
     "access": "yes",
@@ -163912,24 +163846,6 @@
     "coordinates": [
       6.2232033,
       46.2260694
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12180790958",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12180790958"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.6317477,
-      46.6412481
     ]
   }
 },
@@ -217492,7 +217408,6 @@
   "type": "Feature",
   "id": "node/14442306701",
   "properties": {
-    "access": "permissive",
     "defibrillator:location": "Bremgartenstrasse 145a, 3012 Bern",
     "description": "LOGE EG, Raum A 027",
     "email": "sicherheit@unibe.ch",
@@ -217533,8 +217448,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4321822,
-      46.9617758
+      7.4320656,
+      46.9616848
     ]
   }
 },
