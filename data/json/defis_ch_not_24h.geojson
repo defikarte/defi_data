@@ -2425,10 +2425,14 @@
   "type": "Feature",
   "id": "node/4753150762",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Werkstatt UG1",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "level": "-1",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
     "id": "node/4753150762"
   },
   "geometry": {
@@ -2444,8 +2448,11 @@
   "id": "node/4753150763",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "Sidlerstrasse 5, 3012 Bern",
-    "description": "vor Raum C33",
+    "addr:city": "Bern",
+    "addr:housenumber": "5",
+    "addr:postcode": "3012",
+    "addr:street": "Sidlerstrasse",
+    "defibrillator:location": "vor Raum C33",
     "email": "sicherheit@unibe.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -16869,31 +16876,6 @@
     "coordinates": [
       7.7318347,
       46.0015896
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/7019116009",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Bern",
-    "addr:country": "CH",
-    "addr:floor": "-1",
-    "addr:postcode": "3012",
-    "addr:street": "Schanzeneckstrasse",
-    "defibrillator:location": "Rechts nach dem Haupteingang UniS von der Schanzeneckstrasse her",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "id": "node/7019116009"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4357561,
-      46.9502045
     ]
   }
 },
@@ -198882,8 +198864,11 @@
   "id": "node/13651593001",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "Sidlerstrasse 5, 3012 Bern",
-    "description": "Haupeingang, neben Personenlift und Sanitätszimmer",
+    "addr:city": "Bern",
+    "addr:housenumber": "5",
+    "addr:postcode": "3012",
+    "addr:street": "Sidlerstrasse",
+    "defibrillator:location": "Haupeingang, neben Personenlift und Sanitätszimmer",
     "email": "sicherheit@unibe.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",

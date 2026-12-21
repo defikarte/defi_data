@@ -10228,30 +10228,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6636649998",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Biglen",
-    "addr:postcode": "3507",
-    "addr:street": "Syrengasse",
-    "defibrillator:location": "Haupteingang links",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "Espace Arena",
-    "id": "node/6636649998"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.628636,
-      46.922322
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6636649999",
   "properties": {
     "access": "yes",
@@ -10369,30 +10345,6 @@
     "coordinates": [
       7.6275388,
       46.9286222
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6636650006",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Biglen",
-    "addr:housenumber": "7",
-    "addr:postcode": "3507",
-    "addr:street": "Bahnhofstrasse",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "opening_hours": "24/7",
-    "operator": "Raiffeisenbank",
-    "phone": "+41 76 512 54 89",
-    "id": "node/6636650006"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6281795,
-      46.9254883
     ]
   }
 },
@@ -82458,6 +82410,7 @@
   "id": "node/9981543918",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-21",
     "defibrillator:location": "Im Sihlhof 40 bei Briefkästen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -136010,29 +135963,6 @@
     "coordinates": [
       8.5374981,
       47.4200699
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12422554166",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Biglen",
-    "addr:postcode": "3507",
-    "addr:street": "Bahnhofstrasse",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "opening_hours": "24/7",
-    "operator": "Drogerie Fehr",
-    "phone": "+41 76 512 54 89",
-    "id": "node/12422554166"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6284399,
-      46.9252747
     ]
   }
 },
