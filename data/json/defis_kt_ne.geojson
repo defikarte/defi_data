@@ -2735,6 +2735,28 @@
       46.997274
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14507939801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Postfiliale durch die Schiebetüre, gleich links neben dem Briefkasten",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "5:30 - 20:00",
+    "operator": "Post IMS",
+    "id": "node/14507939801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9321464,
+      46.9908269
+    ]
+  }
 }
 ]
 }

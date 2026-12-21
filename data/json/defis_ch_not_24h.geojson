@@ -93056,7 +93056,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Su 10:00-18:00",
+    "opening_hours": "Mo-Su 09:30-19:00",
     "operator": "Lindt Home of Chocolate",
     "phone": "+41447162000",
     "id": "node/10044605917"
@@ -93064,8 +93064,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5511524,
-      47.3183866
+      8.5511526,
+      47.3183868
     ]
   }
 },
@@ -93078,7 +93078,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo-Su 10:00-18:00",
+    "opening_hours": "Mo-Su 09:30-19:00",
     "operator": "Lindt Home of Chocolate",
     "phone": "+41 44 716 20 00",
     "id": "node/10044605918"
@@ -156637,7 +156637,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "name": "AMMANN AG Schmiede- und Bearbeitungstechnik",
+    "name": "Ammann AG Schmiede- und Bearbeitungstechnik",
     "opening_hours": "Mo-Fr 07:00-12:00, 13:00-17:00",
     "operator": "Lifetec Schweiz AG",
     "phone": "+41 800 122 144",
@@ -224873,6 +224873,28 @@
     "coordinates": [
       8.0643665,
       46.9935676
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14507939801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Postfiliale durch die Schiebetüre, gleich links neben dem Briefkasten",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "5:30 - 20:00",
+    "operator": "Post IMS",
+    "id": "node/14507939801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9321464,
+      46.9908269
     ]
   }
 }
