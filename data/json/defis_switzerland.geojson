@@ -74876,14 +74876,19 @@
   "type": "Feature",
   "id": "node/7948765536",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bureau Communal",
+    "description": "Sous le couvert extérieur à l' entrée du bâtiment de l'administration communale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/7948765536"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.5782211,
+      6.578221,
       46.6432368
     ]
   }
@@ -314577,6 +314582,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12603354001"
   },
@@ -322766,8 +322772,10 @@
     "access": "yes",
     "addr:housenumber": "4",
     "addr:street": "Chemin du Grésaley",
+    "defibrillator:location": "Weinmann Energies",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "id": "node/12779274301"
   },
@@ -322775,7 +322783,7 @@
     "type": "Point",
     "coordinates": [
       6.6424933,
-      46.6429713
+      46.6429712
     ]
   }
 },
@@ -401987,6 +401995,192 @@
     "coordinates": [
       7.4531988,
       46.948238
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510583901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison de quartier Osiris",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510583901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6323607,
+      46.634973
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510587501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "SDIS",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510587501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6221949,
+      46.6426745
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510592801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Stade de foot, Les 3 Sapins",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510592801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6485988,
+      46.6405891
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510616701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Grande Salle",
+    "description": "En façade de la grande salle, sous abri",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510616701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5765708,
+      46.6392134
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510619601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune de Bettens",
+    "description": "A droite dans la montée escalier",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510619601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5764277,
+      46.6260958
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510647701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison Communale",
+    "description": "Hall d'entrée",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14510647701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5913603,
+      46.6515169
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510653801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle du battoir",
+    "description": "Contre mur du porche d'entrée extérieur de la salle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510653801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6068704,
+      46.6600869
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510658701",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Techniques Laser SA",
+    "description": "A la réception",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "Mo-Fr 07:30-17:00",
+    "id": "node/14510658701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6031148,
+      46.6609294
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510669601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison communale-Commune de Penthéréaz",
+    "description": "Sur façade ouest du bâtiment administratif",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510669601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.603762,
+      46.6821171
     ]
   }
 }

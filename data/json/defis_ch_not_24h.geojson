@@ -37638,22 +37638,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7948765536",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/7948765536"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.5782211,
-      46.6432368
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7954053185",
   "properties": {
     "emergency": "defibrillator",
@@ -174185,27 +174169,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12603354001",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Cabinet médical Clos de la Pépinière, Im Gebäude",
-    "description": "Cabinet médical Clos de la Pépinière, Im Gebäude",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12603354001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.6376251,
-      46.6425164
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12603659501",
   "properties": {
     "access": "permissive",
@@ -224410,6 +224373,27 @@
     "coordinates": [
       6.6063174,
       46.778475
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510658701",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Techniques Laser SA",
+    "description": "A la réception",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "Mo-Fr 07:30-17:00",
+    "id": "node/14510658701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6031148,
+      46.6609294
     ]
   }
 }
