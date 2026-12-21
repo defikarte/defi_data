@@ -54176,28 +54176,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8865651897",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Rechts von der Eingangstüre (Seestrasse) Gemeindehaus. Defi ist draussen angebracht und damit zugänglich.",
-    "description": "24h verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Erlenbach",
-    "phone": "+41 44 913 88 18",
-    "id": "node/8865651897"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5910786,
-      47.30403
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8865651898",
   "properties": {
     "defibrillator:location": "Sporthalle Allmendli",
@@ -73031,25 +73009,6 @@
     "coordinates": [
       8.5844032,
       47.3501094
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9468433917",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Gemeindeverwaltung Siglistorf",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9468433917"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3797083,
-      47.5454103
     ]
   }
 },
@@ -153590,26 +153549,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11831526269",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Schulhaus Hüebli",
-    "description": "Draussen vor dem Eingang frei zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11831526269"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9295459,
-      47.2909779
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11832435285",
   "properties": {
     "access": "private",
@@ -163300,18 +163239,18 @@
   "id": "node/12146352001",
   "properties": {
     "defibrillator:location": "Neben dem Lift",
-    "description": "Montag bis Freitag von 7.00 - 17.00 Uhr",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "1",
+    "opening_hours": "Mo-Fr 07:00-17:00",
     "id": "node/12146352001"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.6655892,
-      47.2626685
+      8.6655897,
+      47.2626682
     ]
   }
 },
@@ -165395,29 +165334,6 @@
     "coordinates": [
       6.1629406,
       46.2876423
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12231862904",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Eingang Truppengebäude",
-    "description": "Zugang links - öffentlich zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "ALC-H",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12231862904"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.8348424,
-      47.3018101
     ]
   }
 },
@@ -170469,26 +170385,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12401675401",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Neuweg 16",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12401675401"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.6004764,
-      47.3476665
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12403380101",
   "properties": {
     "access": "private",
@@ -174271,29 +174167,6 @@
     "coordinates": [
       6.2207937,
       46.3872311
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12576134302",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Vor Haupteingang kath. Kirche",
-    "description": "öffentlich zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Kath. Kirche",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12576134302"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.6021018,
-      47.3480336
     ]
   }
 },
@@ -188334,25 +188207,6 @@
     "coordinates": [
       8.6865026,
       47.6052317
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13156127001",
-  "properties": {
-    "defibrillator:location": "Hadlikon Im tobel",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/13156127001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.8566113,
-      47.2889234
     ]
   }
 },
@@ -224422,27 +224276,6 @@
     "coordinates": [
       6.1466258,
       46.1601738
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14472089601",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Bahnhof Hettlingen",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Hettlingen",
-    "phone": "+41 52 305 05 05",
-    "id": "node/14472089601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.6949582,
-      47.5454928
     ]
   }
 },
