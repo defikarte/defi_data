@@ -14777,11 +14777,13 @@
   "type": "Feature",
   "id": "node/7637819101",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Gegenüber der Rezeption, Richtung Ankunftsplatz",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "name": "TCS Camping Haupteingang",
+    "opening_hours": "24/7",
     "id": "node/7637819101"
   },
   "geometry": {
@@ -27487,15 +27489,18 @@
   "type": "Feature",
   "id": "node/11932949817",
   "properties": {
+    "defibrillator:location": "Rütliwiese",
+    "description": "In der WC-Hütte",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "id": "node/11932949817"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5924427,
-      46.9684307
+      8.5924432,
+      46.9684315
     ]
   }
 },
@@ -33579,16 +33584,18 @@
   "type": "Feature",
   "id": "node/14390523301",
   "properties": {
-    "defibrillator:location": "Schulhaus beckenried Veloständer",
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Beckenried Veloständer",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14390523301"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.4698184,
+      8.4698186,
       46.9669475
     ]
   }

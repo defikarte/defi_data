@@ -29875,6 +29875,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/7637819101",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gegenüber der Rezeption, Richtung Ankunftsplatz",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "name": "TCS Camping Haupteingang",
+    "opening_hours": "24/7",
+    "id": "node/7637819101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.417938,
+      46.9795149
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/7637819103",
   "properties": {
     "access": "yes",
@@ -116749,7 +116770,7 @@
     "addr:street": "Bahnhofplatz",
     "contact:email": "defi@samariterhinwil.ch",
     "defibrillator:location": "Bäckerei Steiner Hauswand",
-    "description": "Öffentlich 24h zugänglich",
+    "description": "Öffentlich zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -116762,8 +116783,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.840212,
-      47.3001468
+      8.8402122,
+      47.3001466
     ]
   }
 },
@@ -145559,6 +145580,31 @@
 },
 {
   "type": "Feature",
+  "id": "node/12888026601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ausstellungsraum an Hauswand",
+    "description": "Öffentlich zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "-1",
+    "opening_hours": "24/7",
+    "operator": "Gerber Utzigen AG",
+    "phone": "+41318396888",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/12888026601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5734907,
+      46.9658781
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12888882911",
   "properties": {
     "access": "yes",
@@ -155807,6 +155853,26 @@
     "coordinates": [
       6.8759752,
       46.2404238
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13418731424",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Am Ecken des Gebäude vom Schwimmbad, ausserhalb des Zaunes",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13418731424"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5320989,
+      47.0917402
     ]
   }
 },
@@ -173766,6 +173832,26 @@
     "coordinates": [
       7.2106643,
       46.1872827
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14390523301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Beckenried Veloständer",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14390523301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4698186,
+      46.9669475
     ]
   }
 },

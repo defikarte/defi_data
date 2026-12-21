@@ -30038,25 +30038,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7637819101",
-  "properties": {
-    "defibrillator:location": "Gegenüber der Rezeption, Richtung Ankunftsplatz",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "name": "TCS Camping Haupteingang",
-    "id": "node/7637819101"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.417938,
-      46.9795149
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7637819102",
   "properties": {
     "emergency": "defibrillator",
@@ -156770,15 +156751,18 @@
   "type": "Feature",
   "id": "node/11932949817",
   "properties": {
+    "defibrillator:location": "Rütliwiese",
+    "description": "In der WC-Hütte",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "id": "node/11932949817"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5924427,
-      46.9684307
+      8.5924432,
+      46.9684315
     ]
   }
 },
@@ -181733,30 +181717,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12888026601",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Ausstellungsraum an Hauswand",
-    "description": "Öffentlich zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "-1",
-    "operator": "Gerber Utzigen AG",
-    "phone": "+41318396888",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12888026601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5734906,
-      46.9658779
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12888120283",
   "properties": {
     "access": "yes",
@@ -193649,24 +193609,6 @@
     "coordinates": [
       9.8531457,
       46.5127843
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13418731424",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Am Ecken des Gebäude vom Schwimmbad, ausserhalb des Zaunes",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13418731424"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5320979,
-      47.0917396
     ]
   }
 },
@@ -215943,24 +215885,6 @@
     "coordinates": [
       8.4804239,
       47.3958905
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14390523301",
-  "properties": {
-    "defibrillator:location": "Schulhaus beckenried Veloständer",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/14390523301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.4698184,
-      46.9669475
     ]
   }
 },

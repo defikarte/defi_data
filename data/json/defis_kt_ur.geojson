@@ -2242,15 +2242,18 @@
   "type": "Feature",
   "id": "node/11932949817",
   "properties": {
+    "defibrillator:location": "Rütliwiese",
+    "description": "In der WC-Hütte",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "id": "node/11932949817"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5924427,
-      46.9684307
+      8.5924432,
+      46.9684315
     ]
   }
 },

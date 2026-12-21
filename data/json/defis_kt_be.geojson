@@ -58586,6 +58586,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "-1",
+    "opening_hours": "24/7",
     "operator": "Gerber Utzigen AG",
     "phone": "+41318396888",
     "source": "local_knowledge, defikarte.ch",
@@ -58594,8 +58595,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5734906,
-      46.9658779
+      7.5734907,
+      46.9658781
     ]
   }
 },
@@ -61225,14 +61226,16 @@
     "access": "yes",
     "defibrillator:location": "Am Ecken des Gebäude vom Schwimmbad, ausserhalb des Zaunes",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13418731424"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5320979,
-      47.0917396
+      7.5320989,
+      47.0917402
     ]
   }
 },

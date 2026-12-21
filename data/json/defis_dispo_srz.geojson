@@ -67222,7 +67222,7 @@
     "addr:street": "Bahnhofplatz",
     "contact:email": "defi@samariterhinwil.ch",
     "defibrillator:location": "Bäckerei Steiner Hauswand",
-    "description": "Öffentlich 24h zugänglich",
+    "description": "Öffentlich zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -67235,8 +67235,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.840212,
-      47.3001468
+      8.8402122,
+      47.3001466
     ]
   }
 },
