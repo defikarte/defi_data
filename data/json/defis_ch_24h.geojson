@@ -2103,6 +2103,33 @@
 },
 {
   "type": "Feature",
+  "id": "node/4738423504",
+  "properties": {
+    "access": "yes",
+    "bicycle": "no",
+    "defibrillator:location": "Raiffeisenbank Heitenried",
+    "description": "Türautomat Knopf links von Türe",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "foot": "yes",
+    "horse": "no",
+    "indoor": "yes",
+    "motor_vehicle": "no",
+    "name": "Defibrillator",
+    "opening_hours": "24/7",
+    "operator": "Raiffeisen",
+    "id": "node/4738423504"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3010105,
+      46.8258119
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/4745088306",
   "properties": {
     "access": "yes",
@@ -132648,6 +132675,27 @@
     "coordinates": [
       6.829788,
       47.1029844
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12309603101",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Eglise de Villars-sur-Glâne",
+    "description": "Entré de L'église",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12309603101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1157879,
+      46.7909406
     ]
   }
 },
