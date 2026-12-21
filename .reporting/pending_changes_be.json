@@ -131,5 +131,144 @@
       }
     ],
     "detected_at": "2026-12-21T11:50:39.349834+00:00"
+  },
+  {
+    "key": "node/6566220012",
+    "name": "Gemeinde Unterseen",
+    "has_name": false,
+    "detail": "Eingang zur Turnhalle, in Kasten vor der Turnhalle",
+    "address": "Steindlerstrasse 8, 3800 Unterseen",
+    "lon": 7.839391,
+    "lat": 46.6865248,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingang zur Turnhalle, in Kasten vor der Turnhalle 24h verfügbar",
+        "new": "Eingang zur Turnhalle, in Kasten vor der Turnhalle"
+      }
+    ],
+    "detected_at": "2026-12-21T14:49:54.868807+00:00"
+  },
+  {
+    "key": "node/6637199785",
+    "name": "Gemeinde Lyss",
+    "has_name": false,
+    "detail": "Eingangsbereich Seelandhalle",
+    "address": "Sägeweg 10, 3250 Lyss",
+    "lon": 7.3127149,
+    "lat": 47.0674471,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Eingangsbereich Seelandhalle, Zeitweise öffentlich",
+        "new": "Eingangsbereich Seelandhalle"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-21T14:49:54.868807+00:00"
+  },
+  {
+    "key": "node/6681672390",
+    "name": "Arnold AG",
+    "has_name": false,
+    "detail": "Beim Haupteingang",
+    "address": "Altelsweg 2, 3661 Uetendorf",
+    "lon": 7.5933837,
+    "lat": 46.7795649,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Beim Haupteingang 24/Std. verfügbar",
+        "new": "Beim Haupteingang"
+      }
+    ],
+    "detected_at": "2026-12-21T14:49:54.868807+00:00"
+  },
+  {
+    "key": "node/6987868229",
+    "name": "Bergbahnen Engstligenalp AG",
+    "has_name": false,
+    "detail": "Im Winter (Anfang Dez. - Anfang Mai) zur Betriebszeiten verfügbar. Ist über SOS (s.Tel.) abrufbar.",
+    "address": "Unter dem Birg, 3715 Adelboden",
+    "lon": 7.5687867,
+    "lat": 46.4377629,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Im Winter (Anfang Dez. - Anfang Mai) zur Betriebszeiten verfügbar. Ist über SOS (s.Tel.) abrufbar.",
+        "new": null
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Im Winter (Anfang Dez. - Anfang Mai) zur Betriebszeiten verfügbar. Ist über SOS (s.Tel.) abrufbar."
+      }
+    ],
+    "detected_at": "2026-12-21T14:49:54.868807+00:00"
+  },
+  {
+    "key": "node/7553510819",
+    "name": "OLWO AG",
+    "has_name": false,
+    "detail": "Vor Eingangstüre ins Treppenhaus Lagerhaus",
+    "address": "Bollstrasse 70, 3076 Worb",
+    "lon": 7.5586242,
+    "lat": 46.9392964,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Vor Eingangstüre ins Treppenhaus Lagerhaus Beim Öffnen der Abdeckung des Kastens ertönt ein schriller Alarmton, welcher sich nach dem schliessen wieder abstellt",
+        "new": "Vor Eingangstüre ins Treppenhaus Lagerhaus"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Beim Öffnen der Abdeckung des Kastens ertönt ein schriller Alarmton, welcher sich nach dem schliessen wieder abstellt"
+      }
+    ],
+    "detected_at": "2026-12-21T14:49:54.868807+00:00"
+  },
+  {
+    "key": "node/7554018290",
+    "name": "Lehmann Baumschulen AG",
+    "has_name": false,
+    "detail": "Maschinenhalle, Aussenwand Ecke Süd-Ost, bei Schild \"Privatverkauf/Lieferanten...etc)",
+    "address": "Jurastrasse 33b, 3294 Büren an der Aare",
+    "lon": 7.3730702,
+    "lat": 47.1464299,
+    "changes": [
+      {
+        "label": "Telefon",
+        "old": "+41 32 351 15 19",
+        "new": "+41 79 744 85 88"
+      }
+    ],
+    "detected_at": "2026-12-21T14:49:54.868807+00:00"
+  },
+  {
+    "key": "node/9367107201",
+    "name": "Berner Oberland-Bahn",
+    "has_name": false,
+    "detail": "Büro Fahrdienst",
+    "address": "Bahnstation, 3815 Zweilütschienen",
+    "lon": 7.9047906,
+    "lat": 46.6311266,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Büro Fahrdienst, zugänglich 04.30 - 23.15",
+        "new": "Büro Fahrdienst"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "zugänglich 04.30 - 23.15"
+      }
+    ],
+    "detected_at": "2026-12-21T14:49:54.868807+00:00"
   }
 ]
