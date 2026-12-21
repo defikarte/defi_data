@@ -3092,22 +3092,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/5155762989",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/5155762989"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3509259,
-      46.5334145
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/5168730522",
   "properties": {
     "defibrillator:location": "Eingang geradeaus an Wand",
@@ -224394,6 +224378,25 @@
     "coordinates": [
       6.6031148,
       46.6609294
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510690002",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Migros Partenaire",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "id": "node/14510690002"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.508825,
+      46.6543934
     ]
   }
 }

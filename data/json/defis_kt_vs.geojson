@@ -147,6 +147,7 @@
   "type": "Feature",
   "id": "node/4793510704",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "an der Aussenwand neben der Tourist-Information und der Ladestation für Elektrofahrzeuge",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -157,7 +158,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3093992,
+      8.309399,
       46.5059999
     ]
   }
@@ -250,15 +251,19 @@
   "type": "Feature",
   "id": "node/5155762989",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Dorfstrasse 9",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/5155762989"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3509259,
-      46.5334145
+      8.350926,
+      46.5334146
     ]
   }
 },

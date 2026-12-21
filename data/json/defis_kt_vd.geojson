@@ -15628,6 +15628,169 @@
       46.6821171
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14510671102",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Golf Club Domaine du Brésil",
+    "description": "Proche du secrétariat",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510671102"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5913687,
+      46.6739471
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510687801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "La Sarraz Centre, Maison Galatà",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510687801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5141213,
+      46.6593574
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510690002",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Migros Partenaire",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "id": "node/14510690002"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.508825,
+      46.6543934
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510701201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Terrain de La Sarraz En Gravey",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510701201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5094694,
+      46.652803
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510707501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison Communale",
+    "description": "Entre boîte aux lettres et véranda",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510707501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5259165,
+      46.667341
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510711801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle Communale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14510711801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5141635,
+      46.6895697
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510723004",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bâtiment communal",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14510723004"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.4987232,
+      46.7041171
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14510731201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison Communale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14510731201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.5102823,
+      46.733207
+    ]
+  }
 }
 ]
 }
