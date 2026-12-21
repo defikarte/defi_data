@@ -477,5 +477,39 @@
       }
     ],
     "detected_at": "2026-12-21T17:49:27.638641+00:00"
+  },
+  {
+    "key": "node/12888026601",
+    "name": "Gerber Utzigen AG",
+    "has_name": false,
+    "detail": "Ausstellungsraum an Hauswand",
+    "address": null,
+    "lon": 7.5734907,
+    "lat": 46.9658781,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-21T18:50:23.227305+00:00"
+  },
+  {
+    "key": "node/13418731424",
+    "name": "Am Ecken des Gebäude vom Schwimmbad, ausserhalb des Zaunes",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.5320989,
+    "lat": 47.0917402,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-21T18:50:23.227305+00:00"
   }
 ]
