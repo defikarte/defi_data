@@ -663,11 +663,13 @@
   "type": "Feature",
   "id": "node/8455386840",
   "properties": {
+    "access": "yes",
     "check_date": "2024-09-17",
     "defibrillator:location": "neben dem Selecta-Automat",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/8455386840"
   },
   "geometry": {

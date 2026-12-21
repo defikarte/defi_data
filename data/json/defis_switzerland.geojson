@@ -72119,8 +72119,12 @@
   "type": "Feature",
   "id": "node/7925417085",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Mehrzweckgebäude",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/7925417085"
   },
   "geometry": {
@@ -78903,8 +78907,11 @@
   "type": "Feature",
   "id": "node/8146588933",
   "properties": {
+    "defibrillator:location": "Zoll Koblenz",
+    "description": "Wenn Zollpersonal anwesend",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "id": "node/8146588933"
   },
   "geometry": {
@@ -87608,11 +87615,13 @@
   "type": "Feature",
   "id": "node/8455386840",
   "properties": {
+    "access": "yes",
     "check_date": "2024-09-17",
     "defibrillator:location": "neben dem Selecta-Automat",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/8455386840"
   },
   "geometry": {
@@ -111478,14 +111487,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Koblenz",
     "id": "node/8890475818"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2335886,
-      47.6071603
+      8.2335891,
+      47.6071604
     ]
   }
 },
@@ -144978,10 +144988,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Fremo Nord EG",
-    "description": "24 h verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Regionalpolizei Muri",
     "phone": "+41566755225",
     "id": "node/9449384817"
@@ -144989,8 +144999,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3368124,
-      47.2788157
+      8.3368126,
+      47.2788155
     ]
   }
 },
@@ -194704,10 +194714,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Velounterstand, Eingang Schulhaus Badweiher",
-    "description": "24/7 Verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Muri",
     "phone": "+41566755210",
     "source": "local_knowledge, defikarte.ch",
@@ -194716,8 +194726,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3368887,
-      47.2704244
+      8.3368877,
+      47.2704247
     ]
   }
 },
@@ -225196,14 +225206,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "SC Zurzach",
     "id": "node/10794877705"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2933957,
-      47.5974681
+      8.2933956,
+      47.597468
     ]
   }
 },
@@ -230301,6 +230312,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Muri",
     "phone": "+41 56 675 52 40",
     "id": "node/10901435478"
@@ -230308,8 +230320,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3384476,
-      47.2743071
+      8.3384477,
+      47.274307
     ]
   }
 },
@@ -265446,12 +265458,13 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11653306869"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3037669,
+      8.3037667,
       47.3350196
     ]
   }
@@ -265465,13 +265478,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11653330869"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3017985,
-      47.3334582
+      8.301799,
+      47.3334586
     ]
   }
 },

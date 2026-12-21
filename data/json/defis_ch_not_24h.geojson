@@ -36036,22 +36036,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7925417085",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/7925417085"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3517352,
-      47.5664902
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7925859050",
   "properties": {
     "defibrillator:location": "Nordseite, zum Tennisplatz",
@@ -40301,8 +40285,11 @@
   "type": "Feature",
   "id": "node/8146588933",
   "properties": {
+    "defibrillator:location": "Zoll Koblenz",
+    "description": "Wenn Zollpersonal anwesend",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "id": "node/8146588933"
   },
   "geometry": {
@@ -43515,25 +43502,6 @@
     "coordinates": [
       8.29107,
       47.5869592
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8455386840",
-  "properties": {
-    "check_date": "2024-09-17",
-    "defibrillator:location": "neben dem Selecta-Automat",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/8455386840"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.9063963,
-      47.3499199
     ]
   }
 },
@@ -54892,26 +54860,6 @@
     "coordinates": [
       8.3187093,
       47.0417097
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8890475818",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Ehemalige Post",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Koblenz",
-    "id": "node/8890475818"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2335886,
-      47.6071603
     ]
   }
 },
@@ -72680,28 +72628,6 @@
     "coordinates": [
       8.5491645,
       47.4922726
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9449384817",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Fremo Nord EG",
-    "description": "24 h verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Regionalpolizei Muri",
-    "phone": "+41566755225",
-    "id": "node/9449384817"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3368124,
-      47.2788157
     ]
   }
 },
@@ -103775,29 +103701,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10554318109",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Velounterstand, Eingang Schulhaus Badweiher",
-    "description": "24/7 Verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Muri",
-    "phone": "+41566755210",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/10554318109"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3368887,
-      47.2704244
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10556968274",
   "properties": {
     "access": "private",
@@ -126589,26 +126492,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10794877705",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Fussballplatz Barz Zurzach",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "SC Zurzach",
-    "id": "node/10794877705"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2933957,
-      47.5974681
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10795126048",
   "properties": {
     "access": "customers",
@@ -128947,27 +128830,6 @@
     "coordinates": [
       8.4395063,
       47.1974513
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10901435478",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Eingang Gemeindeverwaltung",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Muri",
-    "phone": "+41 56 675 52 40",
-    "id": "node/10901435478"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3384476,
-      47.2743071
     ]
   }
 },
@@ -148009,44 +147871,6 @@
     "coordinates": [
       8.149538,
       47.4465417
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11653306869",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Altes Schuhlhaus",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11653306869"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3037669,
-      47.3350196
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11653330869",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Banneghalle Myra",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11653330869"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3017985,
-      47.3334582
     ]
   }
 },
