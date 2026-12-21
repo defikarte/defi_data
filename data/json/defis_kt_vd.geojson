@@ -15386,6 +15386,24 @@
       46.7399759
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14508413501",
+  "properties": {
+    "defibrillator:location": "Entrée de l’administration communale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "id": "node/14508413501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9575804,
+      46.3322782
+    ]
+  }
 }
 ]
 }

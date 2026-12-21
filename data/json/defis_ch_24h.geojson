@@ -7093,7 +7093,7 @@
     "addr:housenumber": "8",
     "addr:postcode": "3800",
     "addr:street": "Steindlerstrasse",
-    "defibrillator:location": "Eingang zur Turnhalle, in Kasten vor der Turnhalle 24h verfügbar",
+    "defibrillator:location": "Eingang zur Turnhalle, in Kasten vor der Turnhalle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -9730,33 +9730,6 @@
     "coordinates": [
       7.3463499,
       47.1596756
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6635239460",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Büren an der Aare",
-    "addr:housenumber": "35",
-    "addr:postcode": "3294",
-    "addr:street": "Jurastrasse",
-    "defibrillator:location": "Lehmann Baumschulen AG",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "1",
-    "opening_hours": "24/7",
-    "operator": "Lehmann Baumschulen AG",
-    "phone": "+41 79 744 85 88",
-    "id": "node/6635239460"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3730776,
-      47.1464448
     ]
   }
 },
@@ -14199,7 +14172,7 @@
     "addr:housenumber": "2",
     "addr:postcode": "3661",
     "addr:street": "Altelsweg",
-    "defibrillator:location": "Beim Haupteingang 24/Std. verfügbar",
+    "defibrillator:location": "Beim Haupteingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -22653,7 +22626,8 @@
     "addr:housenumber": "70",
     "addr:postcode": "3076",
     "addr:street": "Bollstrasse",
-    "defibrillator:location": "Vor Eingangstüre ins Treppenhaus Lagerhaus Beim Öffnen der Abdeckung des Kastens ertönt ein schriller Alarmton, welcher sich nach dem schliessen wieder abstellt",
+    "defibrillator:location": "Vor Eingangstüre ins Treppenhaus Lagerhaus",
+    "description": "Beim Öffnen der Abdeckung des Kastens ertönt ein schriller Alarmton, welcher sich nach dem schliessen wieder abstellt",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -23073,7 +23047,7 @@
     "emergency:phone": "144",
     "opening_hours": "24/7",
     "operator": "Lehmann Baumschulen AG",
-    "phone": "+41 32 351 15 19",
+    "phone": "+41 79 744 85 88",
     "id": "node/7554018290"
   },
   "geometry": {

@@ -10796,7 +10796,8 @@
     "addr:housenumber": "10",
     "addr:postcode": "3250",
     "addr:street": "Sägeweg",
-    "defibrillator:location": "Eingangsbereich Seelandhalle, Zeitweise öffentlich",
+    "defibrillator:location": "Eingangsbereich Seelandhalle",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -16392,7 +16393,7 @@
     "addr:city": "Adelboden",
     "addr:postcode": "3715",
     "addr:street": "Unter dem Birg",
-    "defibrillator:location": "Im Winter (Anfang Dez. - Anfang Mai) zur Betriebszeiten verfügbar. Ist über SOS (s.Tel.) abrufbar.",
+    "description": "Im Winter (Anfang Dez. - Anfang Mai) zur Betriebszeiten verfügbar. Ist über SOS (s.Tel.) abrufbar.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Bergbahnen Engstligenalp AG",
@@ -69612,7 +69613,8 @@
     "addr:city": "Zweilütschienen",
     "addr:postcode": "3815",
     "addr:street": "Bahnstation",
-    "defibrillator:location": "Büro Fahrdienst, zugänglich 04.30 - 23.15",
+    "defibrillator:location": "Büro Fahrdienst",
+    "description": "zugänglich 04.30 - 23.15",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "Mo-Su 04:30-23:15",
@@ -224919,6 +224921,24 @@
     "coordinates": [
       8.1447574,
       47.4477879
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14508413501",
+  "properties": {
+    "defibrillator:location": "Entrée de l’administration communale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "id": "node/14508413501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9575804,
+      46.3322782
     ]
   }
 }
