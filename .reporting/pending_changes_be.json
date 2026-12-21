@@ -1106,5 +1106,795 @@
       }
     ],
     "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/10139406856",
+    "name": "Gemeinde Köniz, Personalbereichsleiterin, Rebecca Werlitz",
+    "has_name": false,
+    "detail": "im Vorraum der Sporthalle neben dem Sanitätsraum",
+    "address": null,
+    "lon": 7.4134862,
+    "lat": 46.919637,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "AED im Vorraum der Sporthalle neben dem Sanitätsraum",
+        "new": "im Vorraum der Sporthalle neben dem Sanitätsraum"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/10709142807",
+    "name": "Arztpraxis Lichthof AG",
+    "has_name": false,
+    "detail": "Arztpraxis - Ringstrasse 23",
+    "address": null,
+    "lon": 7.7824187,
+    "lat": 47.2134467,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/10763310439",
+    "name": "Kölla AG",
+    "has_name": true,
+    "detail": "In der Küche",
+    "address": null,
+    "lon": 7.50062,
+    "lat": 46.93434,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/10763310442",
+    "name": "RUFALEX Rollladen-Systeme AG",
+    "has_name": true,
+    "detail": "Produktionshalle, bei Stempeluhr/Kaffeemaschine",
+    "address": null,
+    "lon": 7.56959,
+    "lat": 47.09363,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/10763310504",
+    "name": "Burgergemeinde Bern, DC Bank Deposito-Cassa der Stadt Bern",
+    "has_name": true,
+    "detail": "Schalterzone",
+    "address": null,
+    "lon": 7.4425479,
+    "lat": 46.9473223,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/13132757101",
+    "name": "Möbel Pfister AG",
+    "has_name": false,
+    "detail": "Pfister Zentrale Bern",
+    "address": null,
+    "lon": 7.441864,
+    "lat": 46.9471495,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/13135941301",
+    "name": "Restaurant Fähribeizli",
+    "has_name": false,
+    "detail": "Im Eingang bei Infotafel",
+    "address": null,
+    "lon": 7.4714005,
+    "lat": 46.9254946,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/13158492202",
+    "name": "Restaurant Neuhaus zum See",
+    "has_name": false,
+    "detail": "Seestrasse 123, gegenüber Haupteingang Restaurant neuhaus zum see, aussen/westlich am Gebäude",
+    "address": null,
+    "lon": 7.8165914,
+    "lat": 46.6790433,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Restaurant neuhaus zum see",
+        "new": "Restaurant Neuhaus zum See"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/13162087001",
+    "name": "Verkaufsraum vor Toilette",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4324213,
+    "lat": 46.9371372,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/13185899979",
+    "name": "Rent.Group Swiss BRN AG",
+    "has_name": true,
+    "detail": "Lager EG neben der Stempeluhr",
+    "address": "Industriestrasse 20, 3422 Rüdtlingen",
+    "lon": 7.5659343,
+    "lat": 47.0937868,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/13240807101",
+    "name": "Coop Center Aarberg / TopPharm Apotheke",
+    "has_name": false,
+    "detail": "Bahnhofstrasse 11",
+    "address": null,
+    "lon": 7.2761263,
+    "lat": 47.0427174,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/13261132001",
+    "name": "Sekundarschulstrasse 09",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.8235571,
+    "lat": 47.2420542,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/13261137001",
+    "name": "Hofmattenweg 3",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.82428,
+    "lat": 47.2415905,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/13261185201",
+    "name": "Institut für Metrologie METAS",
+    "has_name": false,
+    "detail": "Institut für Metrologie METAS Lindenweg 50 3084 Wabern",
+    "address": null,
+    "lon": 7.4637896,
+    "lat": 46.9238572,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/13673575302",
+    "name": "Thommen AG",
+    "has_name": false,
+    "detail": "Johann-Renfer-Strasse 57 im Büro",
+    "address": null,
+    "lon": 7.2880436,
+    "lat": 47.1571608,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "private",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/13678589201",
+    "name": "Gemeindeverwaltung Lauenen",
+    "has_name": false,
+    "detail": "Im Vorraum der Saanen Bank",
+    "address": null,
+    "lon": 7.3224387,
+    "lat": 46.4247269,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/14415178401",
+    "name": "Alterszentrum Sumiswald AG",
+    "has_name": false,
+    "detail": "Schrank mit Alarm vor WC Besucher",
+    "address": null,
+    "lon": 7.7469774,
+    "lat": 47.0302886,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "private",
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Spitalstrasse 21 3454 Sumiswald",
+        "new": "Schrank mit Alarm vor WC Besucher"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Schrank mit Alarm vor WC Besucher",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/14499184471",
+    "name": "Lifetec AG",
+    "has_name": false,
+    "detail": "Auto Marti AG",
+    "address": "Gygerweg 12, 3700 Spiez",
+    "lon": 7.6639726,
+    "lat": 46.6841925,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9045489039",
+    "name": "Claudia Thalmann",
+    "has_name": false,
+    "detail": "In der Apotheke",
+    "address": null,
+    "lon": 7.432711,
+    "lat": 46.9368009,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9089247071",
+    "name": "Gemeindeverwaltung Bremgarten",
+    "has_name": false,
+    "detail": "Gemeindezentrum: Beim Haupteingang",
+    "address": null,
+    "lon": 7.4355085,
+    "lat": 46.977743,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9089247072",
+    "name": "Gemeindeverwaltung Bremgarten",
+    "has_name": false,
+    "detail": "Schulhaus Oberstufe: Vor den Garderoben im 1. UG",
+    "address": null,
+    "lon": 7.436173,
+    "lat": 46.9767873,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9089247073",
+    "name": "Gemeindeverwaltung Bremgarten",
+    "has_name": false,
+    "detail": "Schulhaus Unterstufe: Vor dem Turnhalleneingang",
+    "address": null,
+    "lon": 7.4382873,
+    "lat": 46.9760827,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9095087117",
+    "name": "Migros",
+    "has_name": false,
+    "detail": "In Migros",
+    "address": null,
+    "lon": 7.3395344,
+    "lat": 46.8176911,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9097083413",
+    "name": "Migros Aare",
+    "has_name": false,
+    "detail": "Migros bei den Kassen / Kalchackermärit",
+    "address": null,
+    "lon": 7.4375428,
+    "lat": 46.9750913,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9097102110",
+    "name": "Dr. med. Ernst und Elisabeth Schürch",
+    "has_name": false,
+    "detail": "Praxis 1. OG links",
+    "address": null,
+    "lon": 7.6241216,
+    "lat": 47.052246,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9105937398",
+    "name": "Gurtenbahn AG",
+    "has_name": false,
+    "detail": "Gurtenbahn Talstation im Kassenraum",
+    "address": null,
+    "lon": 7.4460484,
+    "lat": 46.9278146,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9111725017",
+    "name": "Asic Robotics AG",
+    "has_name": false,
+    "detail": "Asic Robotics AG Umkleide",
+    "address": null,
+    "lon": 7.6086455,
+    "lat": 47.0637743,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9136165483",
+    "name": "Rechts vor dem Migros-Kundendienst",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4957347,
+    "lat": 46.9567693,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9141272959",
+    "name": "Haflinger Zentrum AG",
+    "has_name": false,
+    "detail": "In Gebäude",
+    "address": null,
+    "lon": 7.7332516,
+    "lat": 47.0140221,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9153662522",
+    "name": "Naturex AG",
+    "has_name": false,
+    "detail": "Treppenhaus Gebäude Eingang Südseite",
+    "address": "Kirchbergstrasse 209, 3400 Burgdorf",
+    "lon": 7.6042128,
+    "lat": 47.0672728,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9207275554",
+    "name": "Abteilung Soziales Biel",
+    "has_name": false,
+    "detail": "2. Stock - Bereich Mitarbeitende",
+    "address": null,
+    "lon": 7.2486699,
+    "lat": 47.1362715,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9207277698",
+    "name": "Abteilung Soziales Biel",
+    "has_name": false,
+    "detail": "Erdgeschoss Empfangshalle",
+    "address": null,
+    "lon": 7.2486779,
+    "lat": 47.1361967,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9215589334",
+    "name": "Lukas Graf",
+    "has_name": false,
+    "detail": "Rampe runter, nach 10m Rechts neben dem Feuerlöscher",
+    "address": null,
+    "lon": 7.6290272,
+    "lat": 47.0490837,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9236323617",
+    "name": "Wohnbaugenossenschaft Bantiger",
+    "has_name": false,
+    "detail": "Einstellhalle",
+    "address": null,
+    "lon": 7.5085558,
+    "lat": 46.9561488,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": "Einstellhalle",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9245642792",
+    "name": "SPITEX BERN",
+    "has_name": false,
+    "detail": "Im 1. OG rechts",
+    "address": null,
+    "lon": 7.433125,
+    "lat": 46.9539586,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9245642793",
+    "name": "SPITEX BERN",
+    "has_name": false,
+    "detail": "im 1. OG links bei Empfang",
+    "address": null,
+    "lon": 7.3909755,
+    "lat": 46.945174,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9245662450",
+    "name": "SPITEX BERN",
+    "has_name": false,
+    "detail": "Haupteingang SPITEX BERN",
+    "address": null,
+    "lon": 7.4635765,
+    "lat": 46.9356345,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9245662451",
+    "name": "SPITEX BERN",
+    "has_name": false,
+    "detail": "Haupteingang SPITEX BERN",
+    "address": null,
+    "lon": 7.4511808,
+    "lat": 46.953103,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9245662452",
+    "name": "SPITEX BERN",
+    "has_name": false,
+    "detail": "Haupteingang SPITEX BERN Standort Erdgeschoss Durchgang / Innenhof zu Caritas und Buchstaben Nacht AG",
+    "address": null,
+    "lon": 7.4265223,
+    "lat": 46.9432335,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9249220117",
+    "name": "die Mobiliar Versicherung, Generalagentur Lyss",
+    "has_name": false,
+    "detail": "Empfang",
+    "address": null,
+    "lon": 7.3063232,
+    "lat": 47.0747053,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9263289825",
+    "name": "Tim Schwaar",
+    "has_name": false,
+    "detail": "Der Defibrillator befindet sich links neben der Eingangstür.",
+    "address": null,
+    "lon": 7.4570906,
+    "lat": 46.9473631,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9327279652",
+    "name": "Procamed AG",
+    "has_name": false,
+    "detail": "Eurohaus Gebäude, Firma SSE Engineering AG, 1. OG, Empfang",
+    "address": null,
+    "lon": 7.4853225,
+    "lat": 46.9495253,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9332347019",
+    "name": "Solviva Berntor Thun",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.6287209,
+    "lat": 46.7624414,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9376215931",
+    "name": "Schulhaus Tscharnergut",
+    "has_name": false,
+    "detail": null,
+    "address": "Fellerstrasse 22, 3027 Bern",
+    "lon": 7.3901555,
+    "lat": 46.947707,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/9515808379",
+    "name": "Tscharnergut-Apotheke",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.3897111,
+    "lat": 46.9475565,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T21:50:41.696174+00:00"
   }
 ]
