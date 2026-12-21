@@ -46739,7 +46739,7 @@
     "emergency:phone": "144",
     "opening_hours": "24/7",
     "operator": "Schulanlage Rebacker",
-    "phone": "0317217047",
+    "phone": "+41 31 721 70 47",
     "id": "node/7620538507"
   },
   "geometry": {
@@ -402033,29 +402033,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14505260750",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Biglen",
-    "addr:postcode": "3507",
-    "addr:street": "Bahnhofstrasse",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "opening_hours": "24/7",
-    "operator": "Zahnarzt Wälti",
-    "phone": "+41 76 512 54 89",
-    "id": "node/14505260750"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6284573,
-      46.9257001
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14505706001",
   "properties": {
     "access": "permissive",
@@ -402118,6 +402095,30 @@
     "coordinates": [
       6.9321464,
       46.9908269
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14508127201",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Alters- und Pflegeheim Schenkenbergertal AG",
+    "description": "Haupteingang",
+    "email": "info@aph-schenkenbergertal.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Alters- und Pflegeheim",
+    "phone": "+41 56 463 67 67",
+    "id": "node/14508127201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1447574,
+      47.4477879
     ]
   }
 }

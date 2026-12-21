@@ -25657,7 +25657,7 @@
     "emergency:phone": "144",
     "opening_hours": "24/7",
     "operator": "Schulanlage Rebacker",
-    "phone": "0317217047",
+    "phone": "+41 31 721 70 47",
     "id": "node/7620538507"
   },
   "geometry": {
@@ -177177,29 +177177,6 @@
     "coordinates": [
       9.5561826,
       46.7401698
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14505260750",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Biglen",
-    "addr:postcode": "3507",
-    "addr:street": "Bahnhofstrasse",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "opening_hours": "24/7",
-    "operator": "Zahnarzt Wälti",
-    "phone": "+41 76 512 54 89",
-    "id": "node/14505260750"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6284573,
-      46.9257001
     ]
   }
 },

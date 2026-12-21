@@ -32504,6 +32504,30 @@
       47.4929043
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14508127201",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Alters- und Pflegeheim Schenkenbergertal AG",
+    "description": "Haupteingang",
+    "email": "info@aph-schenkenbergertal.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "Alters- und Pflegeheim",
+    "phone": "+41 56 463 67 67",
+    "id": "node/14508127201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1447574,
+      47.4477879
+    ]
+  }
 }
 ]
 }
