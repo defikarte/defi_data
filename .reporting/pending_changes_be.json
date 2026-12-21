@@ -1,1 +1,118 @@
-[]
+[
+  {
+    "key": "node/13651593001",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Haupeingang, neben Personenlift und Sanitätszimmer",
+    "address": "Sidlerstrasse 5, 3012 Bern",
+    "lon": 7.4385455,
+    "lat": 46.9513628,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Sidlerstrasse 5, 3012 Bern",
+        "new": "Haupeingang, neben Personenlift und Sanitätszimmer"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Haupeingang, neben Personenlift und Sanitätszimmer",
+        "new": null
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Sidlerstrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "5"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3012"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Bern"
+      }
+    ],
+    "detected_at": "2026-12-21T08:48:37.017321+00:00"
+  },
+  {
+    "key": "node/4753150762",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Werkstatt UG1",
+    "address": null,
+    "lon": 7.4390047,
+    "lat": 46.9509125,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Universität Bern"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 684 81 11"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Stockwerk",
+        "old": null,
+        "new": "-1"
+      }
+    ],
+    "detected_at": "2026-12-21T08:48:37.017321+00:00"
+  },
+  {
+    "key": "node/4753150763",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "vor Raum C33",
+    "address": "Sidlerstrasse 5, 3012 Bern",
+    "lon": 7.4384718,
+    "lat": 46.9513338,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Sidlerstrasse 5, 3012 Bern",
+        "new": "vor Raum C33"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "vor Raum C33",
+        "new": null
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Sidlerstrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "5"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3012"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Bern"
+      }
+    ],
+    "detected_at": "2026-12-21T08:48:37.017321+00:00"
+  }
+]
