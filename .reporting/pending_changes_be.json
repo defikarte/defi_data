@@ -114,5 +114,22 @@
       }
     ],
     "detected_at": "2026-12-21T08:48:37.017321+00:00"
+  },
+  {
+    "key": "node/7620538507",
+    "name": "Schulanlage Rebacker",
+    "has_name": false,
+    "detail": null,
+    "address": "Turnhallenweg 7, 3110 Münsingen",
+    "lon": 7.5638218,
+    "lat": 46.8772946,
+    "changes": [
+      {
+        "label": "Telefon",
+        "old": "0317217047",
+        "new": "+41 31 721 70 47"
+      }
+    ],
+    "detected_at": "2026-12-21T11:50:39.349834+00:00"
   }
 ]
