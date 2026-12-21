@@ -29,7 +29,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:country,addr:housenumber,addr:post
 8327384164,node,47.3163325,7.6931437,yes,,,,,,,,,,,,EG vis à vis Sekretariat im Altersheim,24h über Nachtklingel verfügbar,,,,defibrillator,144,,node/8327384164,,,yes,,,,,,24/7,Altersheim Inseli,,,,,,,
 8376504166,node,47.2062953,7.4529922,yes,,,,,,,,,,,,Haupteingang zur Pfarrei (vis-a-vis Kirche).,,,,,defibrillator,144,,node/8376504166,,,no,,,,,,24/7,,,,,,,,
 8376533542,node,47.3968085,7.5811502,yes,,,,,,,,,,,,neben dem Eingang des Gemeindesaals,,,,,defibrillator,144,,node/8376533542,,,no,,,,,,24/7,Einwohnergemeinde Fehren,,,+41 61 791 91 11,,,,
-8455386840,node,47.3499199,7.9063963,,,,,,,,2024-09-17,,,,,neben dem Selecta-Automat,,,,,defibrillator,144,,node/8455386840,,,no,,,,,,,,,,,,,,
+8455386840,node,47.3499199,7.9063963,yes,,,,,,,2024-09-17,,,,,neben dem Selecta-Automat,,,,,defibrillator,144,,node/8455386840,,,no,,,,,,24/7,,,,,,,,
 8481830237,node,47.3508555,7.901254,yes,,,,,,,,,,,,Aussen beim Haupteingang,,,,,defibrillator,144,,node/8481830237,,,no,,,,,,24/7,,,,,,,,
 8521981892,node,47.1611994,7.6870491,yes,,,,,,,,,,,,Unter dem Vordach. Von aussen sichtbar.,,,,,defibrillator,144,,node/8521981892,,,no,,,,,,,,,,,,,,
 8540385917,node,47.348489,7.9268927,yes,,,,,,,,,,,,"Gemeindeverwaltung Starrkirch-Wil, Eingang",durchgehend erreichbar,,,,defibrillator,144,,node/8540385917,,,no,,,,,,24/7,Gemeinde,,,,,,,

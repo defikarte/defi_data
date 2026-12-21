@@ -58,7 +58,7 @@ osm_id,osm_type,lat,lon,access,access:note,addr:city,addr:floor,addr:housenumber
 8173672418,node,47.4068164,8.5092437,no,,,,,,,,,HCI: D379.2 Gang,,,"über Alarmzentrale 24h verfügbar, ansonsten während Betriebszeiten",,defibrillator,144,,,node/8173672418,yes,,,,,,,,ETH Zürich,+41 44 342 11 88,,,,,,,,
 8173672419,node,47.4070415,8.5085195,no,,,,,,,,,HCI: E473.2 Gang,,,"über Alarmzentrale 24h verfügbar, ansonsten während Betriebszeiten",,defibrillator,144,,,node/8173672419,yes,,,,,,,,ETH Zürich,+41 44 342 11 88,,,,,,,,
 8173672420,node,47.4077494,8.5074198,yes,,,,,,,,,"HCI: E30 Halle, Infokasten, links vom Mensa-Eingang",,,"über Alarmzentrale (siehe Telefonnummer) 24h verfügbar, ansonsten während Betriebszeiten",,defibrillator,144,,,node/8173672420,yes,,0,,,,,24/7,ETH Zürich,+41 44 342 11 88,,,,,,,yes,
-8173672421,node,47.4086825,8.5074306,,,,,,,,,,HIL: D10 Halle,,,"über Alarmzentrale 24h verfügbar, ansonsten während Betriebszeiten",,defibrillator,144,,,node/8173672421,yes,,0,,,,,,ETH Zürich,+41 44 342 11 88,,,,,,,,
+8173672421,node,47.4086825,8.5074306,,,,,,,,,,HIL: D10 Halle,,,Ausserhalb Betriebszeiten über Alarmzentrale,,defibrillator,144,,,node/8173672421,yes,,0,,,,,24/7,ETH Zürich,+41 44 342 11 88,,,,,,,,
 8173672422,node,47.4097571,8.5065561,no,,,,,,,,,HIF: C80.0011 im Treppenhaus,,,"über Alarmzentrale 24h verfügbar, ansonsten während Betriebszeiten",,defibrillator,144,,,node/8173672422,yes,,,,,,,,ETH Zürich,+41 44 342 11 88,,,,,,,,
 8173672423,node,47.4094526,8.5093778,,,,,,,,,,HPF: C10 beim Eingang,,,"über Alarmzentrale 24h verfügbar, ansonsten während Betriebszeiten",,defibrillator,144,,,node/8173672423,yes,,0,,,,,07:00-19:00,ETH Zürich,+41 44 342 11 88,,,,,,,yes,
 8173672424,node,47.410192,8.5084887,private,,,,,,,,,"HIT: E10 Eingang, bei Postfächer",,,"über Alarmzentrale 24h verfügbar, ansonsten während Betriebszeiten",,defibrillator,144,,,node/8173672424,yes,,0,,,,,Mo-Fr 07:00-18:00; Sa-Su closed; PH closed,ETH Zürich,+41 44 342 11 88,,,,,,,yes,
@@ -257,7 +257,7 @@ Während Öffnungszeiten verfügbar",,defibrillator,144,,,node/9700152317,yes,,,
 9833011917,node,47.3623226,8.5147972,,,,,,,,,,"Empfang INFRAS, 5. Stock, Binzstrasse 23, 8045 Zürich",,,Während Bürozeiten,,defibrillator,144,,,node/9833011917,yes,,,,,,,Mo-Fr 08:00-17:00,INFRAS AG,+41 44 205 95 95,,,,,,,,
 9837879717,node,47.3755338,8.5460613,no,,,,,,,,,Katholische Kirche im Kanton Zürich,,,"neben Haupteingangstür im Gebäude, während Öffnungszeiten verfügbar",,defibrillator,144,,,node/9837879717,yes,,,,,,,,"Hauswart, kath. Kirche im Kanton Zürich",+41442661224,,,,,,,,
 9852432218,node,47.4144428,8.5151902,yes,,,,,,,,,Tiefgaragen Einfahrt,,,,,defibrillator,144,,,node/9852432218,no,,,,,,,24/7,reavita,+41444668066,,,,,,,,
-9852672118,node,47.4229398,8.496832,yes,,,,,,,,,Bei Tiefgaragen Einfahrt,,,,,defibrillator,144,,,node/9852672118,no,,,,,,,,reavita,+41444668066,,,,,,,,
+9852672118,node,47.42294,8.4968318,yes,,,,,,,,,Bei Tiefgaragen Einfahrt,,,,,defibrillator,144,,,node/9852672118,no,,,,,,,24/7,reavita,+41444668066,,,,,,,,
 9860078807,node,47.3752136,8.5649995,,,,,,,,,,Wandschrank Reception,,,,,defibrillator,144,,,node/9860078807,yes,,,,,,,24/7,Operation / FM - Zurich Development Center,+41 44 626 75 75,,,,,,,,
 9860341170,node,47.3720944,8.5339187,yes,,,,,,,,,Nach der zweiten Schiebetüre links um die Ecke in einem Indoor Wandkasten weiss.,,,,,defibrillator,144,,,node/9860341170,yes,,,,,,,Mo-Fr 06:30-18:30,Tanova AG / U. Altenbach,+41 44 227 70 70,,,,,,,,
 9868114230,node,47.3915557,8.5067299,,,,,,,,,,"SIX Group AG, ask at Reception Direkt beim Empfang nachfragen",,,,,defibrillator,144,,,node/9868114230,yes,,,,,,,Mo-Fr 07:00-19:00,SIX Group AG,,,,,,,,,
@@ -502,11 +502,8 @@ Rettungstasche beim Empfang.",,,,,defibrillator,144,,,node/10139353688,yes,,,,,,
 11355728069,node,47.3328787,8.5161093,yes,,,,,,,,,Reformierte Kirche Zürich Leimbach,,,Während der Öffnungszeiten zugänglich.,,defibrillator,144,,,node/11355728069,yes,,0,,,,,Mo - Su 08:00 - 17:00,Evang. -ref. Kirchgemeinde Zürich,+41 44 481 27 17,,,"local_knowledge, defikarte.ch",,,,,
 11383562069,node,47.4105902,8.5432591,no,,,,,,,,,adliswil,,,,,defibrillator,144,,,node/11383562069,no,,,,,,,,,,,,,,,,,
 11394056869,node,47.3620802,8.5626874,private,,,,,,,,,Hofackerstrasse 13a,,,Available during opening time,fabian.theiler@railpool.eu,defibrillator,144,,,node/11394056869,yes,,0,,,,,Mo-Fr 08:00-17:00,Railpool GmbH - Zwiegniederlassung ZH,+41432178201,,,,,,,,
-11403674670,node,47.3890018,8.4754908,yes,,,,,,,,,"Baugenossenschaft Halde Zürich
-Schlierenberg 22
-An Fassade vor Hauseingängen
-1344LTS",,,,,defibrillator,144,,,node/11403674670,no,,,,,,,,Lifetec Ag Schweiz,+41 800 122 144,,,"local_knowledge, defikarte.ch",,,,,
-11403688369,node,47.3883408,8.4750187,yes,,,,,,,,,Chriesiweg 1,,,,,defibrillator,144,,,node/11403688369,no,,,,,,,,,,,,"local_knowledge, defikarte.ch",,,,,
+11403674670,node,47.3890018,8.4754908,yes,,,,,,,,,Baugenossenschaft Halde Zürich Schlierenberg 22 An Fassade vor Hauseingängen 1344LTS,,,,,defibrillator,144,,,node/11403674670,no,,,,,,,24/7,Lifetec Ag Schweiz,+41 800 122 144,,,"local_knowledge, defikarte.ch",,,,,
+11403688369,node,47.3883408,8.4750187,yes,,,,,,,,,Chriesiweg 1,,,,,defibrillator,144,,,node/11403688369,no,,,,,,,24/7,,,,,"local_knowledge, defikarte.ch",,,,,
 11403704869,node,47.3883299,8.4750134,yes,,,,,,,,,"Baugenossenschaft Halde Zürich
 Chriesiweg 1
 An Fassade, links von Eingang
