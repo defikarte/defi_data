@@ -56908,15 +56908,18 @@
   "type": "Feature",
   "id": "node/7637818922",
   "properties": {
-    "defibrillator:location": "Neben den BriefkÃ¤sten",
+    "access": "yes",
+    "defibrillator:location": "Neben den Briefkästen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/7637818922"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.222512,
+      8.2225121,
       47.1532463
     ]
   }
@@ -148675,15 +148678,18 @@
   "type": "Feature",
   "id": "node/9534028106",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Neues Schulhaus (24)",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9534028106"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3168709,
+      8.316871,
       47.1805687
     ]
   }
@@ -241132,14 +241138,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Einwohnergemeinde Cham",
     "id": "node/11059373952"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.4514111,
-      47.1784276
+      8.4514113,
+      47.1784275
     ]
   }
 },
@@ -246614,19 +246621,19 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Hauswand",
-    "description": "Tag und Nacht erreichbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Privat",
     "id": "node/11215179037"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3234972,
-      47.173634
+      8.3234954,
+      47.1736333
     ]
   }
 },
@@ -273790,6 +273797,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Römerswil",
     "phone": "+41 41 914 20 60",
     "source": "local_knowledge, defikarte.ch",
@@ -311117,6 +311125,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Alfred Müller AG",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12526086001"
@@ -402113,6 +402122,29 @@
     "coordinates": [
       6.9575804,
       46.3322782
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14508600602",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison de commune, Rue du Village 1, 1436 Chamblon",
+    "email": "adm@chamblon.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "operator": "Municipalité",
+    "phone": "+41 24 445 35 75",
+    "id": "node/14508600602"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6063174,
+      46.778475
     ]
   }
 }

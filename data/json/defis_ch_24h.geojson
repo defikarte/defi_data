@@ -28543,6 +28543,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/7637818922",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Neben den Briefkästen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/7637818922"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2225121,
+      47.1532463
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/7637818923",
   "properties": {
     "access": "yes",
@@ -73725,6 +73745,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/9534028106",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Neues Schulhaus (24)",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/9534028106"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.316871,
+      47.1805687
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9534148503",
   "properties": {
     "access": "yes",
@@ -105378,6 +105418,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/11059373952",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Aussenwand Eingang Chinderhuus",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Einwohnergemeinde Cham",
+    "id": "node/11059373952"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4514113,
+      47.1784275
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11062952505",
   "properties": {
     "access": "yes",
@@ -108100,6 +108161,28 @@
     "coordinates": [
       8.1820806,
       47.2447448
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11215179037",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Hauswand",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Privat",
+    "id": "node/11215179037"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3234954,
+      47.1736333
     ]
   }
 },
@@ -120721,6 +120804,29 @@
     "coordinates": [
       7.4397873,
       47.4574731
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11821259970",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Niffel 25, 6280 Hochdorf",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Römerswil",
+    "phone": "+41 41 914 20 60",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11821259970"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2750654,
+      47.1609051
     ]
   }
 },
@@ -138422,6 +138528,28 @@
     "coordinates": [
       8.9211229,
       47.5044051
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12526086001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Lindenbergstrasse 10b, Eingang Quartierhallenbad",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Alfred Müller AG",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/12526086001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4277529,
+      47.1800765
     ]
   }
 },

@@ -61647,14 +61647,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Einwohnergemeinde Cham",
     "id": "node/11059373952"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.4514111,
-      47.1784276
+      8.4514113,
+      47.1784275
     ]
   }
 },
@@ -84225,6 +84226,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Alfred Müller AG",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12526086001"

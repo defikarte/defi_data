@@ -15404,6 +15404,29 @@
       46.3322782
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14508600602",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison de commune, Rue du Village 1, 1436 Chamblon",
+    "email": "adm@chamblon.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "operator": "Municipalité",
+    "phone": "+41 24 445 35 75",
+    "id": "node/14508600602"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6063174,
+      46.778475
+    ]
+  }
 }
 ]
 }

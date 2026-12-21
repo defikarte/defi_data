@@ -11783,15 +11783,18 @@
   "type": "Feature",
   "id": "node/7637818922",
   "properties": {
-    "defibrillator:location": "Neben den BriefkÃ¤sten",
+    "access": "yes",
+    "defibrillator:location": "Neben den Briefkästen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/7637818922"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.222512,
+      8.2225121,
       47.1532463
     ]
   }
@@ -19566,15 +19569,18 @@
   "type": "Feature",
   "id": "node/9534028106",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Neues Schulhaus (24)",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9534028106"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3168709,
+      8.316871,
       47.1805687
     ]
   }
@@ -25578,19 +25584,19 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Hauswand",
-    "description": "Tag und Nacht erreichbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Privat",
     "id": "node/11215179037"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3234972,
-      47.173634
+      8.3234954,
+      47.1736333
     ]
   }
 },
@@ -26963,6 +26969,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Römerswil",
     "phone": "+41 41 914 20 60",
     "source": "local_knowledge, defikarte.ch",

@@ -28366,23 +28366,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7637818922",
-  "properties": {
-    "defibrillator:location": "Neben den BriefkÃ¤sten",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/7637818922"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.222512,
-      47.1532463
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7637818929",
   "properties": {
     "access": "no",
@@ -74946,23 +74929,6 @@
     "coordinates": [
       8.4313846,
       47.0652791
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9534028106",
-  "properties": {
-    "defibrillator:location": "Neues Schulhaus (24)",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/9534028106"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3168709,
-      47.1805687
     ]
   }
 },
@@ -135750,26 +135716,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11059373952",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Aussenwand Eingang Chinderhuus",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Einwohnergemeinde Cham",
-    "id": "node/11059373952"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.4514111,
-      47.1784276
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11061383905",
   "properties": {
     "access": "yes",
@@ -138503,28 +138449,6 @@
     "coordinates": [
       7.3628622,
       47.142774
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11215179037",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Hauswand",
-    "description": "Tag und Nacht erreichbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Privat",
-    "id": "node/11215179037"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.3234972,
-      47.173634
     ]
   }
 },
@@ -153055,28 +152979,6 @@
     "coordinates": [
       6.6514584,
       46.5272784
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11821259970",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Niffel 25, 6280 Hochdorf",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Römerswil",
-    "phone": "+41 41 914 20 60",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11821259970"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2750654,
-      47.1609051
     ]
   }
 },
@@ -172681,27 +172583,6 @@
     "coordinates": [
       7.4879396,
       46.9364815
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12526086001",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Lindenbergstrasse 10b, Eingang Quartierhallenbad",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Alfred Müller AG",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12526086001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.4277529,
-      47.1800765
     ]
   }
 },
@@ -224939,6 +224820,29 @@
     "coordinates": [
       6.9575804,
       46.3322782
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14508600602",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison de commune, Rue du Village 1, 1436 Chamblon",
+    "email": "adm@chamblon.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "operator": "Municipalité",
+    "phone": "+41 24 445 35 75",
+    "id": "node/14508600602"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6063174,
+      46.778475
     ]
   }
 }
