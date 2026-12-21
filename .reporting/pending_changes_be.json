@@ -270,5 +270,212 @@
       }
     ],
     "detected_at": "2026-12-21T14:49:54.868807+00:00"
+  },
+  {
+    "key": "node/11483377380",
+    "name": "Kirchgemeinde Thierachern",
+    "has_name": false,
+    "detail": "Pfruendschüür an der Wand beim Eingang",
+    "address": "Alter Eggstutz 1, 3634 Thierachern",
+    "lon": 7.57359,
+    "lat": 46.753756,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-21T17:49:27.638641+00:00"
+  },
+  {
+    "key": "node/6564810243",
+    "name": "Schule für Holzbildhauerei",
+    "has_name": false,
+    "detail": "Nach dem Haupteingang an der Wand rechts",
+    "address": "Schleegasse 1, 3855 Brienz",
+    "lon": 8.0247714,
+    "lat": 46.7559614,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Nach dem Haupteingang an der Wand rechts - Tagsüber, Mo. - Fr. (ausgenommen Schulferien)",
+        "new": "Nach dem Haupteingang an der Wand rechts"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Tagsüber, Mo. - Fr. (ausgenommen Schulferien)"
+      }
+    ],
+    "detected_at": "2026-12-21T17:49:27.638641+00:00"
+  },
+  {
+    "key": "node/6565703796",
+    "name": "Firstbahn",
+    "has_name": false,
+    "detail": "Station Bort, vor Kommandoraum",
+    "address": "3818 Grindelwald",
+    "lon": 8.0517223,
+    "lat": 46.646687,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T17:49:27.638641+00:00"
+  },
+  {
+    "key": "node/6565920776",
+    "name": "Altersheim Suunsyta",
+    "has_name": false,
+    "detail": "Am Haupteingang gut sichtbar",
+    "address": "Kappelistrasse 6, 3852 Ringgenberg",
+    "lon": 7.892862,
+    "lat": 46.702028,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Am Haupteingang gut sichtbar 24 h zugänglich.",
+        "new": "Am Haupteingang gut sichtbar"
+      }
+    ],
+    "detected_at": "2026-12-21T17:49:27.638641+00:00"
+  },
+  {
+    "key": "node/6629819524",
+    "name": "Gemeinde Koppigen",
+    "has_name": false,
+    "detail": "im Sommer im Schwimmbad , im Winter auf der Gemeindeverwaltung",
+    "address": "Bläjiweg 2a, 3425 Koppigen",
+    "lon": 7.5953739,
+    "lat": 47.1296255,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-21T17:49:27.638641+00:00"
+  },
+  {
+    "key": "node/6633263846",
+    "name": "Freibad Burgdorf",
+    "has_name": false,
+    "detail": "Bei Haupteingang im Sanitätszimmer",
+    "address": "Sägegasse 23, 3400 Burgdorf",
+    "lon": 7.6317341,
+    "lat": 47.054807,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Bei Haupteingang im Sanitätszimmer, Öffnungszeiten Freibad",
+        "new": "Bei Haupteingang im Sanitätszimmer"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Öffnungszeiten Freibad"
+      }
+    ],
+    "detected_at": "2026-12-21T17:49:27.638641+00:00"
+  },
+  {
+    "key": "node/6636906417",
+    "name": "Gemeinde Lyss",
+    "has_name": false,
+    "detail": "Turnhalle Sanitätsraum",
+    "address": "Kirchenfeldstrasse 5, 3250 Lyss",
+    "lon": 7.3094667,
+    "lat": 47.0691882,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Turnhalle Sanitätsraum, Zeitweise öffentlich",
+        "new": "Turnhalle Sanitätsraum"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-21T17:49:27.638641+00:00"
+  },
+  {
+    "key": "node/6661546144",
+    "name": "Hotel Freienhof Thun AG",
+    "has_name": false,
+    "detail": "bei der Reception melden",
+    "address": "Freienhofgasse 3, 3600 Thun",
+    "lon": 7.631455,
+    "lat": 46.7574341,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h verfügbar, bei der Reception melden",
+        "new": "bei der Reception melden"
+      }
+    ],
+    "detected_at": "2026-12-21T17:49:27.638641+00:00"
+  },
+  {
+    "key": "node/6987868228",
+    "name": "Bergbahnen Engstligenalp AG",
+    "has_name": false,
+    "detail": "Büro Bergstation - Abrufbar über SOS (s.Tel.)",
+    "address": "Unter dem Birg, 3715 Adelboden",
+    "lon": 7.565155,
+    "lat": 46.4494238,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Im Sommer (Anfang Mai - Anfang Dez.) zu Betriebszeiten Büro Bergstation - Abrufbar über SOS (s.Tel.)",
+        "new": "Büro Bergstation - Abrufbar über SOS (s.Tel.)"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Im Sommer (Anfang Mai - Anfang Dez.) zu Betriebszeiten"
+      }
+    ],
+    "detected_at": "2026-12-21T17:49:27.638641+00:00"
+  },
+  {
+    "key": "node/6997169212",
+    "name": "Kirchgemeindehaus",
+    "has_name": false,
+    "detail": "Haupttüre rein, rechts vor den Toiletten",
+    "address": "Oberdorfstrasse 6, 3053 Münchenbuchsee",
+    "lon": 7.4484939,
+    "lat": 47.021182,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-21T17:49:27.638641+00:00"
+  },
+  {
+    "key": "node/9392889963",
+    "name": "Schule Burgerbeunden",
+    "has_name": false,
+    "detail": "Sporthalle",
+    "address": "Burgerallee 17a, 2560 Nidau",
+    "lon": 7.2377807,
+    "lat": 47.1211102,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-21T17:49:27.638641+00:00"
   }
 ]
