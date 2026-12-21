@@ -511,5 +511,600 @@
       }
     ],
     "detected_at": "2026-12-21T18:50:23.227305+00:00"
+  },
+  {
+    "key": "node/10537818053",
+    "name": "Pflegezentrum Chappele",
+    "has_name": false,
+    "detail": "Haupteingang Pflegezentrum",
+    "address": "Sunneguetweg 2, 3662 Seftigen",
+    "lon": 7.5376974,
+    "lat": 46.788781,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": "jederzeit zugänglich 20.00-08.00 Uhr, Eingangstüre geschlossen, Nachtglocke betätigen, Türöffnung erfolgt durch Pflegepersonal",
+        "new": "jederzeit zugänglich, 20.00-08.00 Uhr Eingangstüre geschlossen, Nachtglocke betätigen, Türöffnung erfolgt durch Pflegepersonal"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/10591151805",
+    "name": "Privatperson",
+    "has_name": false,
+    "detail": "Souterrain, Eingang hinter dem Haus",
+    "address": null,
+    "lon": 7.4639722,
+    "lat": 46.9476379,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "während de Öffnungszeiten verfügbat"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/14442306701",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Bremgartenstrasse 145a, 3012 Bern",
+    "address": null,
+    "lon": 7.4316404,
+    "lat": 46.9621383,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/6565920756",
+    "name": "Reha- und Pflegeklinik Eden",
+    "has_name": false,
+    "detail": "Stationszimmer Erster Stock",
+    "address": "Schulhausweg 11, 3852 Ringgenberg",
+    "lon": 7.8927676,
+    "lat": 46.70007,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Stationszimmer Erster Stock - 24h zugänglich. Nachts (20:00 - 6:00) über Nachtglocke klingeln. Nachtglocke gut sichtbar beim Haupteingang.",
+        "new": "Stationszimmer Erster Stock"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "24h zugänglich. Nachts (20:00 - 6:00) über Nachtglocke klingeln. Nachtglocke gut sichtbar beim Haupteingang."
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/6637199786",
+    "name": "Gemeinde Lyss",
+    "has_name": false,
+    "detail": "An der Eingangskasse, Zeitweise öffentlich",
+    "address": "Werdtstrasse 7, 3250 Lyss",
+    "lon": 7.2957178,
+    "lat": 47.080632,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/6987868232",
+    "name": "Samariterverein Adelboden",
+    "has_name": false,
+    "detail": "Schwimmbad Adelboden, beim Bademeister oder Empfang melden.",
+    "address": "Risetensträssli, 3715 Adelboden",
+    "lon": 7.5544047,
+    "lat": 46.4877564,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Schwimmbad Adelboden, Sommer (Anfang Juni - Anfang Sept.) zu Betriebszeiten verfügbar. Bitte beim Bademeister oder Empfang melden.",
+        "new": "Schwimmbad Adelboden, beim Bademeister oder Empfang melden."
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Sommer (Anfang Juni - Anfang Sept.) zu Betriebszeiten verfügbar"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/7001084954",
+    "name": "Gemeindeverwaltung Kirchdorf BE",
+    "has_name": false,
+    "detail": "Gasthof Dörfli, Dorf 48, 3116 Mühledorf BE",
+    "address": "Dorf 48, 3116 Mühledorf",
+    "lon": 7.5386709,
+    "lat": 46.8293317,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": "Der AED ist neben dem Haupteingang aussen angebracht.",
+        "new": "neben dem Haupteingang aussen"
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "no"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9218989600",
+    "name": "Gemeindeverwaltung Herzogenbuchsee",
+    "has_name": false,
+    "detail": "Aussenseite des Gebäudes (Seite zur Gemeindeverwaltung).",
+    "address": "Bernstrasse 2a, 3360 Herzogenbuchsee",
+    "lon": 7.7055307,
+    "lat": 47.187998,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Der Defibrillator befindet sich an der Aussenseite des Gebäudes (Seite zur Gemeindeverwaltung).",
+        "new": "Aussenseite des Gebäudes (Seite zur Gemeindeverwaltung)."
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9687645017",
+    "name": "DEZA, Hh",
+    "has_name": false,
+    "detail": "Verwaltungsgebäude EDA, 5. Stock, bei Dienst Rapid Response",
+    "address": null,
+    "lon": 7.4329872,
+    "lat": 46.9457872,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9761595017",
+    "name": "walk-in-lyss AG",
+    "has_name": false,
+    "detail": "walk-In-lyss",
+    "address": null,
+    "lon": 7.3058696,
+    "lat": 47.0742971,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9803819817",
+    "name": "AMAG Bern",
+    "has_name": false,
+    "detail": "vor WC Eingang links VW Gebäude",
+    "address": null,
+    "lon": 7.4671075,
+    "lat": 46.9657766,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9873930934",
+    "name": "Pascal Gyger",
+    "has_name": false,
+    "detail": "Treppenhaus, Gemeindehaus GfC Bern",
+    "address": null,
+    "lon": 7.4345711,
+    "lat": 46.9491028,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9874670318",
+    "name": "Bahnhof Twann",
+    "has_name": false,
+    "detail": "neben Reiffeisenbankomat",
+    "address": "Im Moos 34, 2513 Twann",
+    "lon": 7.156504,
+    "lat": 47.093781,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Bahnhof Twann"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 32 315 03 30"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Bahnhof Twann ",
+        "new": "neben Reiffeisenbankomat"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "neben Reiffeisenbankomat",
+        "new": null
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Im Moos"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "34"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "2513"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Twann"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9878516768",
+    "name": "Ernst Sutter AG 3550 Langnau i.E.",
+    "has_name": false,
+    "detail": "Fabrikladen Reber Ernst Sutter AG",
+    "address": null,
+    "lon": 7.7853772,
+    "lat": 46.9371747,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9879159217",
+    "name": "Privatpersonen",
+    "has_name": false,
+    "detail": "Innen an Garagentor",
+    "address": "Breitacker 49, 4917 Bsswil b Melchnau",
+    "lon": 7.8222849,
+    "lat": 47.1845472,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "47.184427,7.822890",
+        "new": "47.184547,7.822285"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Breitacker 49 4917 Busswil b. Melchnau",
+        "new": "Innen an Garagentor"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Innen an Garagentor",
+        "new": null
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Breitacker"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "49"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "4917"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Bsswil b Melchnau"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9891665217",
+    "name": "fenaco",
+    "has_name": false,
+    "detail": "Im Haus beim Empfang fenaco",
+    "address": null,
+    "lon": 7.4340281,
+    "lat": 46.9513845,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "no",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9907162823",
+    "name": "Sportamt der Stadt Bern",
+    "has_name": false,
+    "detail": "Kasse Marzilibad",
+    "address": null,
+    "lon": 7.4437808,
+    "lat": 46.9422934,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9917843280",
+    "name": "LIDL Schweiz",
+    "has_name": false,
+    "detail": "Verkaufsfläche LIDL",
+    "address": null,
+    "lon": 7.3771944,
+    "lat": 46.9484436,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9917845017",
+    "name": "LIDL Schweiz",
+    "has_name": false,
+    "detail": "Verkaufsfläche LIDL",
+    "address": null,
+    "lon": 7.2529599,
+    "lat": 47.1312365,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9917845018",
+    "name": "Lidl",
+    "has_name": false,
+    "detail": "Nach den Kassen links an der Wand / Après les caisses, à gauche sur le mur",
+    "address": null,
+    "lon": 7.2460248,
+    "lat": 47.138407,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9917845019",
+    "name": "LIDL Schweiz",
+    "has_name": false,
+    "detail": "Verkaufsfläche LIDL",
+    "address": null,
+    "lon": 7.6735425,
+    "lat": 46.6900923,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9917845031",
+    "name": "LIDL Schweiz",
+    "has_name": false,
+    "detail": "Verkaufsfläche LIDL",
+    "address": null,
+    "lon": 7.2290596,
+    "lat": 47.2347018,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9917845041",
+    "name": "LIDL Schweiz",
+    "has_name": false,
+    "detail": "Verkaufsfläche LIDL",
+    "address": null,
+    "lon": 7.2917032,
+    "lat": 47.1183808,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9917845046",
+    "name": "LIDL Schweiz",
+    "has_name": false,
+    "detail": "Verkaufsfläche LIDL",
+    "address": null,
+    "lon": 7.612822,
+    "lat": 46.7561134,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9917845060",
+    "name": "LIDL Schweiz",
+    "has_name": false,
+    "detail": "Verkaufsfläche LIDL",
+    "address": null,
+    "lon": 7.2861135,
+    "lat": 47.0524778,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9917845067",
+    "name": "LIDL Schweiz",
+    "has_name": false,
+    "detail": "Verkaufsfläche LIDL",
+    "address": null,
+    "lon": 7.8576031,
+    "lat": 46.6812009,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9917845085",
+    "name": "LIDL Schweiz",
+    "has_name": false,
+    "detail": "Verkaufsfläche LIDL",
+    "address": null,
+    "lon": 7.6172317,
+    "lat": 46.7257323,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9937530164",
+    "name": "HGC",
+    "has_name": false,
+    "detail": "Im Gebäude (bei Haupteingang) geradeaus an der Wand.",
+    "address": null,
+    "lon": 7.7097255,
+    "lat": 47.1970941,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "während Öffnungszeiten verfügbar"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9952313617",
+    "name": "hans hugi strasse 2",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.2457528,
+    "lat": 47.1331275,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
+  },
+  {
+    "key": "node/9955243218",
+    "name": "Erlessenweg 2, Garage links",
+    "has_name": false,
+    "detail": null,
+    "address": "Erlessenweg 2, 3506 Grosshöchstetten",
+    "lon": 7.6414481,
+    "lat": 46.9023455,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "-",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-21T19:50:18.224007+00:00"
   }
 ]
