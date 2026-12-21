@@ -61227,7 +61227,7 @@
   "type": "Feature",
   "id": "node/9089247071",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Gemeindezentrum: Beim Haupteingang",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -61249,7 +61249,7 @@
   "type": "Feature",
   "id": "node/9089247072",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Schulhaus Oberstufe: Vor den Garderoben im 1. UG",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -61271,7 +61271,7 @@
   "type": "Feature",
   "id": "node/9089247073",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Schulhaus Unterstufe: Vor dem Turnhalleneingang",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -61403,6 +61403,7 @@
   "type": "Feature",
   "id": "node/9095087117",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "In Migros",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -61423,7 +61424,7 @@
   "type": "Feature",
   "id": "node/9097083413",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Migros bei den Kassen / Kalchackermärit",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -61445,6 +61446,7 @@
   "type": "Feature",
   "id": "node/9097102110",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Praxis 1. OG links",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -61684,6 +61686,7 @@
   "type": "Feature",
   "id": "node/9105937398",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Gurtenbahn Talstation im Kassenraum",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -61838,6 +61841,7 @@
   "type": "Feature",
   "id": "node/9111725017",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Asic Robotics AG Umkleide",
     "description": "während Betriebszeiten verfügbar",
     "emergency": "defibrillator",
@@ -62490,6 +62494,7 @@
   "type": "Feature",
   "id": "node/9136165483",
   "properties": {
+    "access": "permissive",
     "check_date:opening_hours": "2021-09-30",
     "defibrillator:location": "Rechts vor dem Migros-Kundendienst",
     "emergency": "defibrillator",
@@ -62641,6 +62646,7 @@
   "type": "Feature",
   "id": "node/9141272959",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "In Gebäude",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -62890,7 +62896,7 @@
   "type": "Feature",
   "id": "node/9153662522",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Burgdorf",
     "addr:housenumber": "209",
     "addr:postcode": "3400",
@@ -64911,6 +64917,7 @@
   "type": "Feature",
   "id": "node/9207275554",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "2. Stock - Bereich Mitarbeitende",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -64932,6 +64939,7 @@
   "type": "Feature",
   "id": "node/9207277698",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Erdgeschoss Empfangshalle",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -65212,6 +65220,7 @@
   "type": "Feature",
   "id": "node/9215589334",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Rampe runter, nach 10m Rechts neben dem Feuerlöscher",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -65508,7 +65517,6 @@
   "properties": {
     "access": "no",
     "defibrillator:location": "Einstellhalle",
-    "description": "Einstellhalle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -65680,6 +65688,7 @@
   "type": "Feature",
   "id": "node/9245642792",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Im 1. OG rechts",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -65701,6 +65710,7 @@
   "type": "Feature",
   "id": "node/9245642793",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "im 1. OG links bei Empfang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -65722,6 +65732,7 @@
   "type": "Feature",
   "id": "node/9245662450",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Haupteingang SPITEX BERN",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -65743,6 +65754,7 @@
   "type": "Feature",
   "id": "node/9245662451",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Haupteingang SPITEX BERN",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -65764,6 +65776,7 @@
   "type": "Feature",
   "id": "node/9245662452",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Haupteingang SPITEX BERN Standort Erdgeschoss Durchgang / Innenhof zu Caritas und Buchstaben Nacht AG",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -65959,6 +65972,7 @@
   "type": "Feature",
   "id": "node/9249220117",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Empfang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -66217,6 +66231,7 @@
   "type": "Feature",
   "id": "node/9263289825",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Der Defibrillator befindet sich links neben der Eingangstür.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -68556,6 +68571,7 @@
   "type": "Feature",
   "id": "node/9327279652",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Eurohaus Gebäude, Firma SSE Engineering AG, 1. OG, Empfang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -199205,7 +199221,7 @@
   "type": "Feature",
   "id": "node/13673575302",
   "properties": {
-    "access": "private",
+    "access": "permissive",
     "defibrillator:location": "Johann-Renfer-Strasse 57 im Büro",
     "description": "Ja",
     "emergency": "defibrillator",
@@ -199320,6 +199336,7 @@
   "type": "Feature",
   "id": "node/13678589201",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Im Vorraum der Saanen Bank",
     "emergency": "defibrillator",
     "emergency:phone": "144",
