@@ -131535,25 +131535,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10981353699",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Dehors / Outside",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "wheelchair": "yes",
-    "id": "node/10981353699"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.2333082,
-      46.0936129
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10982044106",
   "properties": {
     "defibrillator:location": "Sartorius Stedim Switzerland AG",
@@ -136533,24 +136514,6 @@
     "coordinates": [
       8.2556462,
       46.9794984
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11117359220",
-  "properties": {
-    "defibrillator:location": "Sur la facade du bâtiment",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11117359220"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3501724,
-      46.2507093
     ]
   }
 },
@@ -156238,28 +156201,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11919687169",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "TCS Camping Beizli rechte Seite am Gebäude",
-    "description": "immer verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "TCS Camping",
-    "id": "node/11919687169"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3839115,
-      46.9641154
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11922048671",
   "properties": {
     "access": "yes",
@@ -173780,24 +173721,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12590021570",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12590021570"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5011927,
-      46.2642007
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12590249601",
   "properties": {
     "defibrillator:location": "Sporthalle Heuel",
@@ -175028,27 +174951,6 @@
     "coordinates": [
       7.5699014,
       46.311217
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12630319102",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Place de la Chapelle, 1867 Ollon",
-    "description": "aussen an der Fassade",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "keine Angaben",
-    "id": "node/12630319102"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4775538,
-      46.2737831
     ]
   }
 },

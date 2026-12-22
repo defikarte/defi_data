@@ -3518,9 +3518,11 @@
   "id": "node/10981353699",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Dehors / Outside",
+    "defibrillator:location": "Terrasse Médran café",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "wheelchair": "yes",
     "id": "node/10981353699"
   },
@@ -3811,17 +3813,19 @@
   "type": "Feature",
   "id": "node/11117359220",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Sur la facade du bâtiment",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11117359220"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3501724,
-      46.2507093
+      7.3501727,
+      46.2507094
     ]
   }
 },
@@ -5095,15 +5099,17 @@
   "id": "node/12590021570",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "École primaire communale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12590021570"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5011927,
+      7.5011926,
       46.2642007
     ]
   }
@@ -5140,14 +5146,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "keine Angaben",
     "id": "node/12630319102"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4775538,
-      46.2737831
+      7.4775481,
+      46.2737814
     ]
   }
 },

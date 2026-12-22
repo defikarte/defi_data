@@ -52234,6 +52234,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "TCS Camping",
     "id": "node/11919687169"
   },
