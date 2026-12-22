@@ -71317,6 +71317,7 @@
   "properties": {
     "access": "private",
     "defibrillator:location": "In der Badi",
+    "description": "nur im Sommer zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
