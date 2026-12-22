@@ -402360,6 +402360,81 @@
       46.733207
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14511725301",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Stiftung Blumenrain, Alters- und Pflegeheim",
+    "description": "EG, rechts neben Empfang",
+    "email": "bzm@blumenrain.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo - Su 8:00 - 20:00",
+    "operator": "Stiftung Blumenrain",
+    "phone": "+41 61 725 25 25",
+    "id": "node/14511725301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5604085,
+      47.5015022
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14511728601",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Stiftung Blumenrain",
+    "description": "Eingangsbereich, links nach den Glastüren",
+    "email": "bzm@blumenrain.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo - Su 8:00 - 20:00",
+    "operator": "Stiftung Blumenrain",
+    "phone": "+41 61 725 25 25",
+    "id": "node/14511728601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5464991,
+      47.4860263
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14511735501",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Stiftung Blumenrain",
+    "description": "Eingangsbereich, gegenüber vom Treppenaufgang rechts",
+    "email": "bzm@blumenrain.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo - Su 8:00 - 20:00",
+    "operator": "Stiftung Blumenrain",
+    "phone": "+41 61 725 25 25",
+    "id": "node/14511735501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4975938,
+      47.4858086
+    ]
+  }
 }
 ]
 }
