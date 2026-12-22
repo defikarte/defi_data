@@ -1896,5 +1896,22 @@
       }
     ],
     "detected_at": "2026-12-21T21:50:41.696174+00:00"
+  },
+  {
+    "key": "node/11919687169",
+    "name": "TCS Camping",
+    "has_name": false,
+    "detail": "TCS Camping Beizli rechte Seite am Gebäude",
+    "address": null,
+    "lon": 7.3839115,
+    "lat": 46.9641154,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-22T00:49:53.394374+00:00"
   }
 ]
