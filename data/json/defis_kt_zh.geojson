@@ -80095,14 +80095,18 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "im Unterstand bei der Ludibadi",
+    "description": "Nur im Sommer verfügbar",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "operator": "Gemeinde Thalwil",
     "id": "node/14051928335"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5638617,
-      47.2998805
+      8.5638615,
+      47.2998802
     ]
   }
 },
