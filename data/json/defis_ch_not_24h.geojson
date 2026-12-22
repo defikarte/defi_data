@@ -35494,6 +35494,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/7865291250",
+  "properties": {
+    "access": "private",
+    "defibrillator:location": "In der Badi",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "operator": "Gemeinde Wildhaus",
+    "id": "node/7865291250"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.3660915,
+      47.2075014
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/7871604517",
   "properties": {
     "access": "customers",

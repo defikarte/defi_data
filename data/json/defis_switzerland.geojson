@@ -63675,7 +63675,7 @@
   "id": "node/7682689975",
   "properties": {
     "defibrillator:location": "beim Eingang an der Wand",
-    "description": "öffentlich zugänglich",
+    "description": "Aussenkasten immer zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -63685,7 +63685,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.3107652,
+      9.3107649,
       47.1961938
     ]
   }
@@ -71293,20 +71293,21 @@
   "id": "node/7865291248",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Im Curlingzentrum, Eingang Nordseitig",
+    "defibrillator:location": "Nordwand gegen Munzenrietstrasse",
+    "description": "Aussenkasten immer zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
-    "operator": "Gemeinde Wildhaus",
-    "phone": "+41793554300",
+    "operator": "Gemeinde Wildhaus - Alt St. Johann",
+    "phone": "+41 58 228 71 00",
     "id": "node/7865291248"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.3433222,
-      47.2007791
+      9.3429226,
+      47.2009048
     ]
   }
 },
@@ -71314,7 +71315,7 @@
   "type": "Feature",
   "id": "node/7865291249",
   "properties": {
-    "access": "yes",
+    "access": "private",
     "defibrillator:location": "Foto Forrer beim Kiosk an der Nordwand",
     "description": "AED ist 24h verfügbar",
     "emergency": "defibrillator",
@@ -71322,13 +71323,13 @@
     "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Gemeinde Wildhaus",
-    "phone": "+41793554300",
+    "phone": "+41 79 355 43 00",
     "id": "node/7865291249"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.350337,
+      9.3503369,
       47.2032793
     ]
   }
@@ -71337,12 +71338,11 @@
   "type": "Feature",
   "id": "node/7865291250",
   "properties": {
-    "access": "yes",
-    "defibrillator:location": "Im Kiosk der Badi an einem Aussenkasten",
+    "access": "private",
+    "defibrillator:location": "In der Badi",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
+    "indoor": "yes",
     "operator": "Gemeinde Wildhaus",
     "id": "node/7865291250"
   },
@@ -190729,6 +190729,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Eingang Lebensmittelgeschäft, rechts an der Wand",
+    "description": "Aussenkasten immer zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -190740,8 +190741,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.284126,
-      47.1935707
+      9.2841323,
+      47.1936234
     ]
   }
 },
@@ -327685,6 +327686,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Bushaltestelle Wildhaus Dorf",
+    "description": "Aussenkasten immer zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
