@@ -71313,29 +71313,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7865291249",
-  "properties": {
-    "access": "private",
-    "defibrillator:location": "Foto Forrer beim Kiosk an der Nordwand",
-    "description": "AED ist 24h verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "Gemeinde Wildhaus",
-    "phone": "+41 79 355 43 00",
-    "id": "node/7865291249"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.3503369,
-      47.2032793
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7865291250",
   "properties": {
     "access": "private",
