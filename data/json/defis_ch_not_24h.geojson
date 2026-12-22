@@ -224423,6 +224423,24 @@
       46.7929347
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14513236001",
+  "properties": {
+    "defibrillator:location": "Neben Schaufenster",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "id": "node/14513236001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6402307,
+      46.9060682
+    ]
+  }
 }
 ]
 }
