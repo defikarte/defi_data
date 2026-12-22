@@ -224401,6 +224401,27 @@
       47.4858086
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14512300201",
+  "properties": {
+    "defibrillator:location": "SOS Alp Dado",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "Dec-Mar 8:30-16:00",
+    "operator": "Bergbahnen Brigels",
+    "phone": "+41 81 920 14 34",
+    "id": "node/14512300201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.0803398,
+      46.7929347
+    ]
+  }
 }
 ]
 }
