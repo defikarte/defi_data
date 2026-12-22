@@ -25387,6 +25387,7 @@
     "defibrillator:location": "on wall outside building",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "outdoor": "yes",
     "id": "node/11166859723"
   },
