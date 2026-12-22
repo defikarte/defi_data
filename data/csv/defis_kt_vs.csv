@@ -6,13 +6,13 @@ osm_id,osm_type,lat,lon,access,access:conditional,addr:city,addr:housenumber,add
 4011377616,node,46.3404511,7.633475,,,,,,,,,,,,Im Eingangsbereich links an der Wand.,,,,defibrillator,144,,node/4011377616,yes,,,,,,,,,,,,,,,,,,,,,,,
 4011377622,node,46.3796532,7.6267375,,,,,,,,,,,,,,,,defibrillator,144,,node/4011377622,yes,,,,,,,,,,,,,,,,,,,,,,,
 4393108726,node,46.4111666,7.7743399,,,,,,,,,,,,Neben der Kasse,,,,defibrillator,144,,node/4393108726,no,,,,,,24/7,,,,,,,,,,,,,,,,,
-4793510704,node,46.5059999,8.3093992,,,,,,,,,,,,an der Aussenwand neben der Tourist-Information und der Ladestation für Elektrofahrzeuge,,,,defibrillator,144,,node/4793510704,no,,,,,,24/7,,,,,,,,,,,,,,,,,
+4793510704,node,46.5059999,8.309399,yes,,,,,,,,,,,an der Aussenwand neben der Tourist-Information und der Ladestation für Elektrofahrzeuge,,,,defibrillator,144,,node/4793510704,no,,,,,,24/7,,,,,,,,,,,,,,,,,
 5013618784,node,46.0894706,7.0970107,,,,,,,,,,,,,,,,defibrillator,144,,node/5013618784,,,,,,,,,,,,,,,,,,,,,,,,
 5021724835,node,46.3139409,7.7814809,,,,,,,,,,,,,,,,defibrillator,144,,node/5021724835,,,,,,,,,,,,,,,,,,,,,,,,
 5038382251,node,46.3121476,7.7842571,,,,,,,,,,,,,,,,defibrillator,144,,node/5038382251,,,,,,,,,,,,,,,,,,,,,,,,
 5038382252,node,46.3105658,7.7906659,yes,,,,,,,,,,,Bushaltestelle Niedergesteln,,,,defibrillator,144,,node/5038382252,no,,,,,,24/7,,,,,,,,,,,,,,,,,
 5049932224,node,46.2930714,7.7135607,,,,,,,,,,,,,,,,defibrillator,144,,node/5049932224,,,,,,,,,,,,,,,,,,,,,,,,
-5155762989,node,46.5334145,8.3509259,,,,,,,,,,,,,,,,defibrillator,144,,node/5155762989,,,,,,,,,,,,,,,,,,,,,,,,
+5155762989,node,46.5334146,8.350926,yes,,,,,,,,,,,Dorfstrasse 9,,,,defibrillator,144,,node/5155762989,no,,,,,,24/7,,,,,,,,,,,,,,,,,
 5168993421,node,46.0172917,7.7700962,,,,,,,,,,,,,,,,defibrillator,144,,node/5168993421,,,,,,,,,,,,,,,,,,,,,,,,
 5314952023,node,46.3746721,8.2918675,,,,,,,,,,,,,,,,defibrillator,144,,node/5314952023,,,,,,,,,,,,,,,,,,,,,,,,
 5409196565,node,46.1437417,7.1255545,,,,,,,,,,,,,,,,defibrillator,144,,node/5409196565,,,,,,,,,,,,,yes,yes,yes,yes,yes,yes,yes,yes,,,,
@@ -174,7 +174,7 @@ Horaires accès",node/9210122062,yes,0,,,,,,,,,,,,,,,,,,,,,,
 10976347858,node,46.0312059,7.3095282,permissive,,,,,,,,,,,A côté de l'entrée / Next to entrance,,,,defibrillator,144,,node/10976347858,,,,,,,,,,,,,,,,,,,,,,,,no
 10976347859,node,45.9996874,7.3504982,no,,,,,,,,,,,Dans la centrale électrique,,,,defibrillator,144,,node/10976347859,yes,-1,,,,,,,,,,,,,,,,,,,,,,no
 10978232233,node,46.0511124,7.2642199,yes,,,,,,,,,,,Dehors / Outside,,,,defibrillator,144,,node/10978232233,,,,,,,,,,,,,,,,,,,,,,,,limited
-10981353699,node,46.0936129,7.2333082,yes,,,,,,,,,,,Dehors / Outside,,,,defibrillator,144,,node/10981353699,,,,,,,,,,,,,,,,,,,,,,,,yes
+10981353699,node,46.0936129,7.2333082,yes,,,,,,,,,,,Terrasse Médran café,,,,defibrillator,144,,node/10981353699,no,,,,,,24/7,,,,,,,,,,,,,,,,,yes
 11043620889,node,46.082184,7.9566582,no,,,,,,,,,,,In Empfangshalle / Inside entrance hall,,,,defibrillator,144,,node/11043620889,yes,,,,,,,,,,,,,,,,,,,,,,,
 11063043005,node,46.3439916,6.8338966,yes,,,,,,,,,,,Draussen an der Wand beim öffentlichen WC,,,,defibrillator,144,,node/11063043005,no,0,,,,,24/7,Lac de Tanay?,,,,,,,,,,,,,,,,
 11104988050,node,46.3121546,7.7129951,yes,,,,,,,,,,,Eingang Primarschulhaus,,,,defibrillator,144,,node/11104988050,no,0,,,,,24/7,Gemeinde Gampel-Bratsch,,,,,,,,,,,,,,,,
@@ -188,7 +188,7 @@ Horaires accès",node/9210122062,yes,0,,,,,,,,,,,,,,,,,,,,,,
 11104988058,node,46.3278964,7.7099508,yes,,,,,,,,,,,Engersch Dorf,,,,defibrillator,144,,node/11104988058,no,,,,,,24/7,Gemeinde Gampel-Bratsch,,,,,,,,,,,,,,,,
 11104988059,node,46.3195389,7.744436,yes,,,,,,,,,,,Kraftwerk Lötschen,,,,defibrillator,144,,node/11104988059,no,,,,,,24/7,Kraftwerk Lötschen,,,,,,,,,,,,,,,,
 11104988060,node,46.3160266,7.748006,permissive,,,,,,,,,,,Haus der Generationen St. Anna,,während den Öffnungszeiten verfügbar,,defibrillator,144,,node/11104988060,yes,,,,,,,Haus der Generationen Steg,,,,+41 27 933 19 19,,,,,,,,,,,,
-11117359220,node,46.2507093,7.3501724,,,,,,,,,,,,Sur la facade du bâtiment,,,,defibrillator,144,,node/11117359220,no,,,,,,,,,,,,,,,,,,,,,,,
+11117359220,node,46.2507094,7.3501727,yes,,,,,,,,,,,Sur la facade du bâtiment,,,,defibrillator,144,,node/11117359220,no,,,,,,24/7,,,,,,,,,,,,,,,,,
 11120023517,node,46.0030431,7.3429799,customers,,,,,,,,,,,Dans le restaurant / Inside restaurant,,,,defibrillator,144,,node/11120023517,yes,,,,,,"Jun-Oct 12:00-14:30, 18:30-20:30",,,,,,,,,,,,,,,,,no
 11180998840,node,46.0292273,7.7529625,yes,,,,,,,,,,,Heliport Zermatt;Hangar bei der Treppe,,,,defibrillator,144,,node/11180998840,yes,0,,,,,Mo-Su 08:00-18:00,Air Zermatt,,,,+41 27 970 70 00,,,,,,,,,,,,
 11191574437,node,46.410398,8.0770213,no,,,,,,,,,,,Gondelstation Bettmerhorn,,"Personal nach Defi fragen.
@@ -249,9 +249,9 @@ Achtung: Betriebszeiten beachten (saisonal unterschiedlich!)",,defibrillator,144
 12465387323,node,46.1311961,7.1769691,yes,,,,,,,,,,,Sur un poteau au bord de la route,,,,defibrillator,144,,node/12465387323,no,,,,,,24/7,,,,,,,,,,,,,,,,,
 12469084000,node,46.2028944,7.1679562,yes,,,,,,,,,,,On an exterior wall.,,,,defibrillator,144,,node/12469084000,no,,,,,,24/7,,,,,,,,,,,,,,,,,
 12484331334,node,46.3167826,7.7427215,private,,,,,,,,,,,Garage,,,,defibrillator,144,,node/12484331334,,,,,,,,,,,,,,,,,,,,,,,,
-12590021570,node,46.2642007,7.5011927,yes,,,,,,,,,,,,,,,defibrillator,144,,node/12590021570,no,,,,,,,,,,,,,,,,,,,,,,,
+12590021570,node,46.2642007,7.5011926,yes,,,,,,,,,,,École primaire communale,,,,defibrillator,144,,node/12590021570,no,,,,,,24/7,,,,,,,,,,,,,,,,,
 12630221401,node,46.311217,7.5699014,yes,,,,,,,,,,,"Johanniterkonturei, 3970 Salgesch, Wallis",,immer zugänglich,,defibrillator,144,,node/12630221401,no,0,,,,,,www.schiller.ch,,,,,,,,,,,,,,,,
-12630319102,node,46.2737831,7.4775538,yes,,,,,,,,,,,"Place de la Chapelle, 1867 Ollon",,aussen an der Fassade,,defibrillator,144,,node/12630319102,no,,,,,,,keine Angaben,,,,,,,,,,,,,,,,
+12630319102,node,46.2737814,7.4775481,yes,,,,,,,,,,,"Place de la Chapelle, 1867 Ollon",,aussen an der Fassade,,defibrillator,144,,node/12630319102,no,,,,,,24/7,keine Angaben,,,,,,,,,,,,,,,,
 12677518071,node,46.2291511,7.6098376,yes,,,,,,,,,,,,,,,defibrillator,144,,node/12677518071,yes,,,,,,,,,,,,,,,,,,,,,,,limited
 12731408601,node,46.1487143,7.042585,yes,,,,,,,,,,,"Rue de la Mairie 17, 1905 Dorénaz",,à l'entrée de la maison communale,,defibrillator,144,,node/12731408601,no,1,,,,,24/7,Commune de Dorénaz,,,,+41 27 764 16 48,,,,,,,,,,"local_knowledge, defikarte.ch",,
 12731894612,node,46.2599472,6.9612206,yes,,,,,,,,,,,"Outside, facing the playground",,,,defibrillator,144,,node/12731894612,no,,,,,,,,,,,,,,,,,,,,,,,

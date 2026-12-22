@@ -105,7 +105,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 11076083174,node,46.9604735,8.5730264,,,,,,,,,,,defibrillator,144,,node/11076083174,yes,,,,,,,,,,,,,
 11285446669,node,46.7766345,8.6682716,yes,,,,,,,Eingang zum Ärztezentrum Silenen,24 Stunden/7 Tage (Aussenmontage),,defibrillator,144,,node/11285446669,no,0,,,,,,24/7,Ärztezentrum Silenen,+41 41 244 40 50,,"local_knowledge, defikarte.ch",,
 11813297697,node,46.8701789,8.6514947,yes,,,,,2025-06-29,,"Fussballplatz Grüner Wald, Eingang",öffentlich zugänglich,,defibrillator,144,,node/11813297697,no,,,,,,,24/7,FC Schattdorf,+41 79 390 42 01,,"local_knowledge, defikarte.ch",,
-11932949817,node,46.9684307,8.5924427,,,,,,,,,,,defibrillator,144,,node/11932949817,,,,,,,,,,,,,,
+11932949817,node,46.9684315,8.5924432,,,,,,,,Rütliwiese,In der WC-Hütte,,defibrillator,144,,node/11932949817,yes,,,,,,,,,,,,,
 11989632669,node,46.8342257,8.6381614,yes,,,,,,,"Rega Basis, Haupteingang",24/7,,defibrillator,144,,node/11989632669,no,,,,,,,24/7,Schweizerische Rettungsflugwacht,+41 333 333 333,,"local_knowledge, defikarte.ch",,
 12188041001,node,46.904474,8.6445198,,,,,,,,"Berg Lodge 37, Haupteingang",Türe kann via Notfallnummer geöffnet werden,,defibrillator,144,,node/12188041001,yes,,,,,,,,Berg Lodge 37,+41415152137,,,,
 12338838101,node,46.5957088,8.5021631,private,,,,,,,Pausenraum 1. OG Baustelle Sanierung Furkatunnel,24/7 verfügbar,,defibrillator,144,,node/12338838101,no,0,,,,,,24/7,ARGE Marti Furkatunnel,+41795612240,,"local_knowledge, defikarte.ch",,

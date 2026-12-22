@@ -1,7 +1,7 @@
 osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:street,bicycle,check_date,check_date:opening_hours,colour,covered,defibrillator:location,defibrillator:location:fr,description,email,emergency,emergency:phone,foot,horse,id,indoor,latitude,layer,level,longitude,motor_vehicle,name,name:en,opening_hours,operator,operator:phone,operator:wikidata,phone,phone:CH,ref,source,support,survey:date,wheelchair
 2246047716,node,46.8547972,7.2297071,yes,,,,,,,,,,Am Gebäude der Firma Jörg & Co. Metallbau AG,,,,defibrillator,144,,,node/2246047716,no,,,,,,,,24/7,,,,,,,,,,
 2861933760,node,46.9749165,7.198529,yes,Kerzers,5,3210,Vordere Gasse,,,,,,Eingang Gebäude,,Grüner Kasten,,defibrillator,144,,,node/2861933760,no,,,0,,,Gemeinde Kerzers FR,,24/7,Lifetec AG,,,,0800122144,1625LTS,,,,
-4738423504,node,46.8258118,7.3010113,,,,,,no,,,,,,,Türautomat Knopf links von Türe,,defibrillator,144,yes,no,node/4738423504,yes,,,,,no,Defibrillator,,,,,,,,,,,,
+4738423504,node,46.8258119,7.3010105,yes,,,,,no,,,,,Raiffeisenbank Heitenried,,Türautomat Knopf links von Türe,,defibrillator,144,yes,no,node/4738423504,yes,,,,,no,Defibrillator,,24/7,Raiffeisen,,,,,,,,,
 4783026180,node,46.7937048,7.1568377,yes,,,,,,,,,,Rez Haute ecole de gestion / unifr PER14,,"Rez, au mur dans le hall d entrée, a côté de la cage d escaliers",,defibrillator,144,,,node/4783026180,yes,,,0,,,,,Mo-Fr 07:00-17:30,,,,,,,,,,yes
 4783196007,node,46.8021295,7.1655386,yes,,,,,,,,,,"outside, next to building entry",,,,defibrillator,144,,,node/4783196007,,,,0,,,,,,,,,+41 21 637 02 30,,,,,,yes
 5141600056,node,46.9240925,6.9542825,,,,,,,,,,,,,,,defibrillator,144,,,node/5141600056,,,,,,,,,,,,,,,,,,,
@@ -243,7 +243,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 12309309359,node,46.8565998,7.2488781,yes,,,,,,,,,,Bei den Toiletten des Begegnungszentrums. Nur bei Anlässen zugänglich.,,,,defibrillator,144,,,node/12309309359,yes,,,,,,,,,,,,,,,,,,
 12309332856,node,46.8555404,7.2509244,yes,,,,,,,,,,Im Schulhaus Orange. Nur bei Anlässen / während der Schule zugänglich.,,,,defibrillator,144,,,node/12309332856,yes,,,0,,,,,,,,,,,,,,,
 12309408101,node,46.6709559,7.2852284,permissive,,,,,,,,,,"Hostellerie am Schwarzsee, Rezeption",,07:30 bis 21:00,,defibrillator,144,,,node/12309408101,yes,,,0,,,,,Mo-Su 07:30-21:00,Hostellerie am Schwarzsee,,,+4126 412 74 74,,,"local_knowledge, defikarte.ch",,,
-12309603101,node,46.7909404,7.1157875,,,,,,,,,,,Eglise de Villars-sur-Glâne ,,Entré de L'église ,,defibrillator,144,,,node/12309603101,no,,,,,,,,,,,,,,,,,,
+12309603101,node,46.7909406,7.1157879,yes,,,,,,,,,,Eglise de Villars-sur-Glâne,,Entré de L'église,,defibrillator,144,,,node/12309603101,no,,,,,,,,24/7,,,,,,,,,,
 12339549401,node,46.7407718,7.2894663,yes,,,,,,,,,,"Feuerwehrlokal Kompanie Oberland, Tor 1",,,,defibrillator,144,,,node/12339549401,no,,,,,,,,24/7,Feuerwehr,,,,,,"local_knowledge, defikarte.ch",,,
 12369798801,node,46.5628808,7.1029562,,,,,,,,,,,Estavannens Village d'En bas,,mur exterieur école primaire,,defibrillator,144,,,node/12369798801,no,,,54,,,,,24/7,,,,,,,"local_knowledge, defikarte.ch",,,
 12378651201,node,46.7877268,7.0710915,yes,,,,,,,,,,Ancienne école primaire,,Porche d'entrée,,defibrillator,144,,,node/12378651201,no,,,,,,,,24/7,Commune d'Avry,,,,,,"local_knowledge, defikarte.ch",,,
