@@ -5282,8 +5282,12 @@
   "type": "Feature",
   "id": "node/5013618784",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle communale Juliette Porret",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/5013618784"
   },
   "geometry": {
@@ -6842,17 +6846,24 @@
   "type": "Feature",
   "id": "node/5490286059",
   "properties": {
-    "access": "no",
+    "access": "yes",
+    "addr:city": "Brienz",
+    "addr:postcode": "3855",
+    "addr:street": "Bahnhof Brienz",
+    "defibrillator:location": "Achtung neuer Standort auf der Westseite vom Gebäude Hauptstrasse 148a, Rechts neben dem Bankomaten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Bahnhof Brienz",
+    "phone": "+41 33 952 22 40",
     "id": "node/5490286059"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0408254,
-      46.7549595
+      8.0384656,
+      46.7548201
     ]
   }
 },
@@ -7201,9 +7212,15 @@
   "type": "Feature",
   "id": "node/5704149038",
   "properties": {
+    "access": "permissive",
+    "addr:city": "Mürren",
+    "addr:postcode": "3825",
     "defibrillator:location": "In the stairway from railway platform to restaurant.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "opening_hours": "09:00 - 16:30 Uhr",
+    "operator": "Schilthornbahn",
+    "phone": "033 826 00 07",
     "id": "node/5704149038"
   },
   "geometry": {
@@ -9383,7 +9400,7 @@
   "properties": {
     "access": "yes",
     "colour": "green",
-    "defibrillator:location": "The defibrillator is located by the stairs leading down into the pit of the old bear pit. Der Defibrillator befindet sich bei der Treppe, welche runter in die Grube des alten Bärengrabens führt",
+    "defibrillator:location": "Bei der Treppe, welche runter in die Grube des alten Bärengrabens führt. By the stairs leading down into the pit of the old bear pit.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -13410,8 +13427,7 @@
     "addr:housenumber": "1349b",
     "addr:postcode": "3823",
     "addr:street": "Wengiboden",
-    "defibrillator:location": "Tourist Center Wengen",
-    "description": "Vor Haupteingang Tourist Center, neben Briefkästen",
+    "defibrillator:location": "Vor Haupteingang, Informationstafel Lauberhornrennen, Rückseite",
     "email": "info@wengen.swiss",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -13426,8 +13442,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9218956,
-      46.6060521
+      7.9217181,
+      46.6058984
     ]
   }
 },
@@ -14690,7 +14706,6 @@
   "id": "node/6566220020",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "Tagsüber: 7.30-19.00 Turnhalle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -14737,7 +14752,7 @@
   "properties": {
     "access": "yes",
     "check_date": "2025-09-18",
-    "defibrillator:location": "24h. Aussen, rechts neben Eingangstüre.",
+    "defibrillator:location": "Aussen, rechts neben Eingangstüre.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -14748,8 +14763,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6770188,
-      46.6892377
+      7.6768914,
+      46.6892507
     ]
   }
 },
@@ -15476,8 +15491,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7851294,
-      46.88472
+      7.7851365,
+      46.8844046
     ]
   }
 },
@@ -16018,8 +16033,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6947144,
-      46.9869542
+      7.6947502,
+      46.9868469
     ]
   }
 },
@@ -21799,7 +21814,7 @@
   "type": "Feature",
   "id": "node/6637199785",
   "properties": {
-    "access": "permissive",
+    "access": "yes",
     "addr:city": "Lyss",
     "addr:housenumber": "10",
     "addr:postcode": "3250",
@@ -21809,7 +21824,9 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Lyss",
+    "phone": "+41323870111",
     "id": "node/6637199785"
   },
   "geometry": {
@@ -26740,7 +26757,7 @@
     "addr:housenumber": "6",
     "addr:postcode": "3114",
     "addr:street": "Bernstrasse",
-    "defibrillator:location": "Bei Eingang Coiffeursalon",
+    "defibrillator:location": "Bei Eingang Coiffeursalon, Bei durchgang von Bäkerei Bruderer",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -26751,8 +26768,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5765965,
-      46.8444199
+      7.5767879,
+      46.8444134
     ]
   }
 },
@@ -29438,8 +29455,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6902977,
-      46.6850064
+      7.6902301,
+      46.6849942
     ]
   }
 },
@@ -36793,7 +36810,8 @@
     "addr:housenumber": "17",
     "addr:postcode": "3700",
     "addr:street": "Schachenstrasse",
-    "defibrillator:location": "Bei Bademeisterkabine, während Öffnungszeiten Schwimmbad",
+    "defibrillator:location": "Bei Bademeisterkabine",
+    "description": "während Öffnungszeiten Schwimmbad",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Freibad Spiez",
@@ -39954,6 +39972,7 @@
     "addr:place": "Bärenplatz",
     "addr:postcode": "3550",
     "defibrillator:location": "Haupteingang Kirche, Eingangsbereich links, Zeitweise öffentlich",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Ev. Kirche",
@@ -40099,13 +40118,12 @@
   "type": "Feature",
   "id": "node/7538783592",
   "properties": {
-    "access": "permissive",
+    "access": "yes",
     "addr:city": "Gümligen",
     "addr:housenumber": "29",
     "addr:postcode": "3073",
     "addr:street": "Seidenberggässchen",
-    "defibrillator:location": "Schulanlage Seidenberg",
-    "description": "Eingang Sporthalle",
+    "defibrillator:location": "Eingang Sporthalle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -79840,29 +79858,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8154591432",
-  "properties": {
-    "access": "permissive",
-    "addr:city": "Mürren",
-    "addr:postcode": "3825",
-    "defibrillator:location": "Atemschutzmagazin Feuerwehr Mürren",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "operator": "Feuerwehr Mürren",
-    "phone": "+41 79 775 72 38",
-    "id": "node/8154591432"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.8928125,
-      46.5592726
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8154591433",
   "properties": {
     "access": "yes",
@@ -79906,8 +79901,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6292384,
-      47.0531361
+      7.6293027,
+      47.0531913
     ]
   }
 },
@@ -80159,6 +80154,7 @@
   "type": "Feature",
   "id": "node/8154591446",
   "properties": {
+    "access": "yes",
     "addr:city": "Gimmelwald",
     "addr:housenumber": "754a",
     "addr:postcode": "3826",
@@ -177533,21 +177529,21 @@
   "id": "node/10068616769",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "neben Tankstelle",
+    "defibrillator:location": "Bei Tankstelle Fissco AG - rechts der Tanksäule",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
-    "operator": "Gemeindeverwaltung Worb",
-    "phone": "+41 31 838 07 82",
+    "operator": "Fissco AG",
+    "phone": "+41796522818",
     "id": "node/10068616769"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5914589,
-      46.9291214
+      7.5918014,
+      46.9289256
     ]
   }
 },
@@ -181409,7 +181405,6 @@
     "addr:postcode": "3780",
     "addr:street": "Gsteigstrasse",
     "defibrillator:location": "Haupteingang rechte Seite",
-    "description": "Defi befindet sich beim Haupteingang der HPS",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -183225,13 +183220,15 @@
   "type": "Feature",
   "id": "node/10204252080",
   "properties": {
-    "defibrillator:location": "Kapellenweg 2, Atelier Ginkjo",
-    "description": "Beim Hauseingang / strassenseitig",
+    "access": "yes",
+    "defibrillator:location": "Beim Hauseingang strassenseitig, Atelier Ginkjo",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
+    "operator": "Atelier Pinocchio / BASPO",
+    "phone": "032 323 30 02 / 058",
     "id": "node/10204252080"
   },
   "geometry": {
@@ -193154,7 +193151,7 @@
     "addr:city": "Wengen",
     "addr:postcode": "3823",
     "addr:street": "Bahnhof",
-    "defibrillator:location": "AED befindet sich am Bahnhofgebäude beim Gleis 1.",
+    "defibrillator:location": "Bahnhofgebäude beim Gleis 1",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -193166,8 +193163,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9207276,
-      46.6050891
+      7.9206128,
+      46.6051802
     ]
   }
 },
@@ -193723,8 +193720,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3177803,
-      46.9016484
+      7.3176735,
+      46.9016865
     ]
   }
 },
@@ -196751,6 +196748,7 @@
   "type": "Feature",
   "id": "node/10586644805",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "bitte Klingeln, Defi ist in der Bürofläche",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -199727,28 +199725,6 @@
     "coordinates": [
       7.5779187,
       46.8425758
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10653240805",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Bei durchgang von Bäkerei Bruderer",
-    "description": "Direkt bei eingang Coiffeur",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "gemeinde",
-    "id": "node/10653240805"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.576886,
-      46.8443723
     ]
   }
 },
@@ -248527,30 +248503,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11250901537",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Filzfabrik Fissco AG - Biglenstrasse 507",
-    "description": "Bei Tankstelle Fissco AG - rechts der Tanksäule",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "Fissco AG",
-    "phone": "+41796522818",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/11250901537"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5918585,
-      46.928887
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11250997137",
   "properties": {
     "access": "yes",
@@ -252743,8 +252695,8 @@
   "type": "Feature",
   "id": "node/11348602869",
   "properties": {
-    "access": "no",
-    "defibrillator:location": "Waldeggstrasse 51, 2. OG, gegenüber Lift",
+    "access": "permissive",
+    "defibrillator:location": "2. OG, gegenüber Lift",
     "description": "nur während der Öffnungszeiten, Zutritt zum Gebäude beschränkt",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -309444,30 +309396,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12498279801",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Eingang Seelandhalle Lyss",
-    "description": "Haupteingang Seelandhalle",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "Gemeinde Lyss",
-    "phone": "+41323870111",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12498279801"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3128176,
-      47.0676299
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12498359301",
   "properties": {
     "access": "yes",
@@ -310196,10 +310124,16 @@
   "type": "Feature",
   "id": "node/12507620705",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Nach dem Eingang, nach der Kasse frontal an der Wand",
+    "description": "Zutritt rund um die Uhr für Clubmitglieder mit Zutrittscode",
+    "email": "info@tcneufeld.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Tennisclub Neufeld",
     "id": "node/12507620705"
   },
   "geometry": {
@@ -311034,7 +310968,7 @@
   "type": "Feature",
   "id": "node/12526081195",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:housenumber": "75",
     "addr:street": "Worbstrasse",
     "defibrillator:location": "Im Verkauf bei Brandlöscher",
@@ -334757,7 +334691,7 @@
   "type": "Feature",
   "id": "node/13077725226",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Wengen BE",
     "addr:housenumber": "1350a",
     "addr:postcode": "3823",
@@ -341716,14 +341650,19 @@
   "type": "Feature",
   "id": "node/13240772753",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Place de la Télécabine",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13240772753"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0065933,
-      46.1109787
+      7.0065935,
+      46.1109786
     ]
   }
 },
@@ -382223,30 +382162,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14175315401",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Im Clubhaus, im Eingangsbereich zu den Garderoben, rechts",
-    "description": "Zutritt rund um die Uhr für Clubmitglieder mit Zutrittscode",
-    "email": "info@tcneufeld.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "24/7",
-    "operator": "Tennisclub Neufeld",
-    "id": "node/14175315401"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4329855,
-      46.9606075
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14175873001",
   "properties": {
     "access": "permissive",
@@ -402618,6 +402533,30 @@
 },
 {
   "type": "Feature",
+  "id": "node/14516252452",
+  "properties": {
+    "access": "permissive",
+    "addr:city": "Gimmelwald",
+    "addr:housenumber": "754a",
+    "addr:postcode": "3826",
+    "addr:street": "Chilchstatt",
+    "description": "Zeitweise öffentlich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "operator": "Schulhaus",
+    "phone": "+41 33 855 10 82",
+    "id": "node/14516252452"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.892762,
+      46.5474358
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14516257801",
   "properties": {
     "access": "yes",
@@ -402633,6 +402572,136 @@
     "coordinates": [
       7.1150884,
       46.030742
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516281501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sur le petit cabanon",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516281501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0789082,
+      46.06007
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516293901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Nouveau Bâtiment Scolaire",
+    "description": "A gauche de l'entrée principale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516293901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0782671,
+      46.077226
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516297701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle polyvalente Entrée sud",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516297701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0863607,
+      46.0798594
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516306892",
+  "properties": {
+    "access": "permissive",
+    "addr:city": "Frutigen",
+    "addr:postcode": "3714",
+    "addr:street": "Paralelstrasse 60",
+    "defibrillator:location": "EG beim Lift",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "08:00-17:00",
+    "operator": "ARWO Frutigland",
+    "phone": "+41 33 672 32 15",
+    "id": "node/14516306892"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6537912,
+      46.5912787
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516306893",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Burgäschi",
+    "addr:housenumber": "26",
+    "addr:postcode": "4556",
+    "addr:street": "Hauptstrasse",
+    "defibrillator:location": "neben Restaurant, aussenerhalb Eingang Kasse Strandbad",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Strandbad Burgäschisee",
+    "phone": "+41 62 955 70 80",
+    "id": "node/14516306893"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6712177,
+      47.1708539
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516314801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "A droite du guichet de l'hotel et de la billeterie du Zoo, coté bassin de la piscine, façade sud",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516314801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0098214,
+      46.1098424
     ]
   }
 }

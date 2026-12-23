@@ -167,8 +167,12 @@
   "type": "Feature",
   "id": "node/5013618784",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle communale Juliette Porret",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/5013618784"
   },
   "geometry": {
@@ -5857,14 +5861,19 @@
   "type": "Feature",
   "id": "node/13240772753",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Place de la Télécabine",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13240772753"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0065933,
-      46.1109787
+      7.0065935,
+      46.1109786
     ]
   }
 },
@@ -7738,6 +7747,87 @@
     "coordinates": [
       7.1150884,
       46.030742
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516281501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sur le petit cabanon",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516281501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0789082,
+      46.06007
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516293901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Nouveau Bâtiment Scolaire",
+    "description": "A gauche de l'entrée principale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516293901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0782671,
+      46.077226
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516297701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle polyvalente Entrée sud",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516297701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0863607,
+      46.0798594
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516314801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "A droite du guichet de l'hotel et de la billeterie du Zoo, coté bassin de la piscine, façade sud",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516314801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0098214,
+      46.1098424
     ]
   }
 }

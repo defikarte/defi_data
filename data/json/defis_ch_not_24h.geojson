@@ -2807,22 +2807,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/5013618784",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/5013618784"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0970107,
-      46.0894706
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/5021724835",
   "properties": {
     "emergency": "defibrillator",
@@ -3452,24 +3436,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/5490286059",
-  "properties": {
-    "access": "no",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "level": "0",
-    "id": "node/5490286059"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.0408254,
-      46.7549595
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/5490286061",
   "properties": {
     "access": "no",
@@ -3647,9 +3613,15 @@
   "type": "Feature",
   "id": "node/5704149038",
   "properties": {
+    "access": "permissive",
+    "addr:city": "Mürren",
+    "addr:postcode": "3825",
     "defibrillator:location": "In the stairway from railway platform to restaurant.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "opening_hours": "09:00 - 16:30 Uhr",
+    "operator": "Schilthornbahn",
+    "phone": "033 826 00 07",
     "id": "node/5704149038"
   },
   "geometry": {
@@ -7441,7 +7413,6 @@
   "id": "node/6566220020",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "Tagsüber: 7.30-19.00 Turnhalle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -10714,31 +10685,6 @@
     "coordinates": [
       7.2946721,
       47.0760021
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6637199785",
-  "properties": {
-    "access": "permissive",
-    "addr:city": "Lyss",
-    "addr:housenumber": "10",
-    "addr:postcode": "3250",
-    "addr:street": "Sägeweg",
-    "defibrillator:location": "Eingangsbereich Seelandhalle",
-    "description": "Zeitweise öffentlich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Lyss",
-    "id": "node/6637199785"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3127149,
-      47.0674471
     ]
   }
 },
@@ -14591,8 +14537,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6902977,
-      46.6850064
+      7.6902301,
+      46.6849942
     ]
   }
 },
@@ -16733,7 +16679,8 @@
     "addr:housenumber": "17",
     "addr:postcode": "3700",
     "addr:street": "Schachenstrasse",
-    "defibrillator:location": "Bei Bademeisterkabine, während Öffnungszeiten Schwimmbad",
+    "defibrillator:location": "Bei Bademeisterkabine",
+    "description": "während Öffnungszeiten Schwimmbad",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Freibad Spiez",
@@ -17868,6 +17815,7 @@
     "addr:place": "Bärenplatz",
     "addr:postcode": "3550",
     "defibrillator:location": "Haupteingang Kirche, Eingangsbereich links, Zeitweise öffentlich",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Ev. Kirche",
@@ -40419,29 +40367,6 @@
     "coordinates": [
       7.4466322,
       46.9547706
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8154591432",
-  "properties": {
-    "access": "permissive",
-    "addr:city": "Mürren",
-    "addr:postcode": "3825",
-    "defibrillator:location": "Atemschutzmagazin Feuerwehr Mürren",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "operator": "Feuerwehr Mürren",
-    "phone": "+41 79 775 72 38",
-    "id": "node/8154591432"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.8928125,
-      46.5592726
     ]
   }
 },
@@ -104601,6 +104526,7 @@
   "type": "Feature",
   "id": "node/10586644805",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "bitte Klingeln, Defi ist in der Bürofläche",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -141270,8 +141196,8 @@
   "type": "Feature",
   "id": "node/11348602869",
   "properties": {
-    "access": "no",
-    "defibrillator:location": "Waldeggstrasse 51, 2. OG, gegenüber Lift",
+    "access": "permissive",
+    "defibrillator:location": "2. OG, gegenüber Lift",
     "description": "nur während der Öffnungszeiten, Zutritt zum Gebäude beschränkt",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -171756,24 +171682,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12507620705",
-  "properties": {
-    "defibrillator:location": "Nach dem Eingang, nach der Kasse frontal an der Wand",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "id": "node/12507620705"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4332512,
-      46.9608409
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12508850201",
   "properties": {
     "access": "yes",
@@ -172228,7 +172136,7 @@
   "type": "Feature",
   "id": "node/12526081195",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:housenumber": "75",
     "addr:street": "Worbstrasse",
     "defibrillator:location": "Im Verkauf bei Brandlöscher",
@@ -185490,7 +185398,7 @@
   "type": "Feature",
   "id": "node/13077725226",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Wengen BE",
     "addr:housenumber": "1350a",
     "addr:postcode": "3823",
@@ -189120,21 +189028,6 @@
     "coordinates": [
       6.1149699,
       46.1674246
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13240772753",
-  "properties": {
-    "emergency": "defibrillator",
-    "id": "node/13240772753"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0065933,
-      46.1109787
     ]
   }
 },
@@ -224355,6 +224248,54 @@
     "coordinates": [
       7.5967623,
       47.4695043
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516252452",
+  "properties": {
+    "access": "permissive",
+    "addr:city": "Gimmelwald",
+    "addr:housenumber": "754a",
+    "addr:postcode": "3826",
+    "addr:street": "Chilchstatt",
+    "description": "Zeitweise öffentlich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "operator": "Schulhaus",
+    "phone": "+41 33 855 10 82",
+    "id": "node/14516252452"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.892762,
+      46.5474358
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516306892",
+  "properties": {
+    "access": "permissive",
+    "addr:city": "Frutigen",
+    "addr:postcode": "3714",
+    "addr:street": "Paralelstrasse 60",
+    "defibrillator:location": "EG beim Lift",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "08:00-17:00",
+    "operator": "ARWO Frutigland",
+    "phone": "+41 33 672 32 15",
+    "id": "node/14516306892"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6537912,
+      46.5912787
     ]
   }
 }

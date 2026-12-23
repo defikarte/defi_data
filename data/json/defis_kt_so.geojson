@@ -11401,6 +11401,31 @@
       47.4858086
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14516306893",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Burgäschi",
+    "addr:housenumber": "26",
+    "addr:postcode": "4556",
+    "addr:street": "Hauptstrasse",
+    "defibrillator:location": "neben Restaurant, aussenerhalb Eingang Kasse Strandbad",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Strandbad Burgäschisee",
+    "phone": "+41 62 955 70 80",
+    "id": "node/14516306893"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6712177,
+      47.1708539
+    ]
+  }
 }
 ]
 }
