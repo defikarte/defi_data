@@ -2404,10 +2404,18 @@
   "type": "Feature",
   "id": "node/6215955524",
   "properties": {
+    "access": "yes",
+    "addr:city": "Köniz",
+    "addr:postcode": "3098",
+    "addr:street": "Stapfenstrasse 13",
     "defibrillator:location": "2. Stock",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "level": "2",
+    "opening_hours": "24/7",
+    "operator": "Abteilung Bildung Soziales und Sport",
+    "phone": "0792003243",
+    "wheelchair": "no",
     "id": "node/6215955524"
   },
   "geometry": {
@@ -25912,8 +25920,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0879805,
-      47.0602
+      7.0884895,
+      47.0603742
     ]
   }
 },
@@ -26097,7 +26105,7 @@
   "type": "Feature",
   "id": "node/7001070917",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Lützelflüh",
     "addr:housenumber": "50",
     "addr:postcode": "3432",
@@ -26236,8 +26244,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.2364221,
-      47.0532894
+      7.2364883,
+      47.0532378
     ]
   }
 },
@@ -26304,7 +26312,8 @@
     "addr:housenumber": "13",
     "addr:postcode": "3752",
     "addr:street": "Schulhausstrasse",
-    "defibrillator:location": "AED im Gebäude Aula/Singsaal. Schlüssel ist im Schlüsselkästli bei Tür. Scheibe einschlagen um Schlüssel zu entnehmen. AED befindet sich direkt hinter Tür links an der Wand.",
+    "defibrillator:location": "Gebäude Aula/Singsaal, direkt hinter Tür links an der Wand",
+    "description": "Schlüssel ist im Schlüsselkästli bei Tür. Scheibe einschlagen um Schlüssel zu entnehmen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -39161,7 +39170,7 @@
     "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
-    "operator": "Lara Villars",
+    "operator": "Schulanlage Selhofen_Oberstufenturnhalle",
     "phone": "+41 31 960 00 30",
     "id": "node/9705153575"
   },
@@ -41719,7 +41728,7 @@
   "type": "Feature",
   "id": "node/10210568717",
   "properties": {
-    "access": "no",
+    "access": "permissive",
     "defibrillator:location": "Eingangsbereich Tennishalle, linke Wand",
     "description": "Während Öffnungszeiten erreichbar",
     "emergency": "defibrillator",
@@ -41740,7 +41749,7 @@
   "type": "Feature",
   "id": "node/10210582817",
   "properties": {
-    "access": "no",
+    "access": "permissive",
     "defibrillator:location": "Stützpunkt Büro",
     "description": "während Büroöffnungszeiten",
     "emergency": "defibrillator",
@@ -41784,11 +41793,12 @@
   "type": "Feature",
   "id": "node/10210588917",
   "properties": {
-    "access": "no",
+    "access": "permissive",
     "defibrillator:location": "Hinter der Theke, links vom Eingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "operator": "Ökumenisches Zentrum",
     "id": "node/10210588917"
   },
   "geometry": {
@@ -41803,7 +41813,7 @@
   "type": "Feature",
   "id": "node/10225774918",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Empfang Loge",
     "description": "Während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -41827,7 +41837,7 @@
   "type": "Feature",
   "id": "node/10225951105",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Vis a Vis Haupteingang, im Haus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -50032,8 +50042,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0058165,
-      47.1556829
+      7.0058022,
+      47.1557
     ]
   }
 },
@@ -50349,30 +50359,6 @@
     "coordinates": [
       7.4,
       47
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11499819121",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Spiez",
-    "addr:postcode": "3700",
-    "addr:street": "Oberlandstrasse 89",
-    "defibrillator:location": "Vor Eingang Turnhalle, bei Ausgang zum Rasenplatz neben Lehrergarderobe",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "opening_hours": "24/7",
-    "operator": "Schulhaus Hofachern",
-    "phone": "+41 79 730 91 77",
-    "id": "node/11499819121"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6888324,
-      46.6834404
     ]
   }
 },
@@ -58843,21 +58829,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12973314171",
-  "properties": {
-    "emergency": "defibrillator",
-    "id": "node/12973314171"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0884885,
-      47.0603843
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12987122502",
   "properties": {
     "access": "yes",
@@ -58932,8 +58903,7 @@
   "id": "node/12998845801",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Gemeindeverwaltung Mühleberg, Kirchweg 4, 3203 Mühleberg",
-    "description": "An der Aussenfassade beim Haupteingang",
+    "defibrillator:location": "An der Aussenfassade beim Haupteingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -58979,26 +58949,9 @@
 },
 {
   "type": "Feature",
-  "id": "node/13009165830",
-  "properties": {
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "wheelchair": "no",
-    "id": "node/13009165830"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4160019,
-      46.9225528
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13017539701",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Energie Thun AG, Aarewerke",
     "description": "Während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -59023,12 +58976,13 @@
   "id": "node/13022357001",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Gasthof Kreuz, Murtenstrasse 71, 3205 Gümmenen",
-    "description": "An der Aussenfassade des Gebäudes",
+    "defibrillator:location": "An der Aussenfassade des Gebäudes",
+    "description": "Gasthof Kreuz",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Einwohnergemeinde Mühleberg",
     "phone": "+41 31 754 14 14",
     "source": "local_knowledge, defikarte.ch",
@@ -59048,7 +59002,7 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Garage Stooss AG, Stationsstrasse 62, 3204 Rosshäusern",
-    "description": "An der Aussenfassade des Gebäudes",
+    "description": "Aussenfassade neben Werkstatttor",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -59097,8 +59051,7 @@
   "id": "node/13022365501",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Laupenstrasse 24, 3204 Rosshäusern",
-    "description": "An der Aussenfassade des Gebäudes",
+    "defibrillator:location": "An der Aussenfassade des Gebäudes",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -59121,6 +59074,7 @@
   "type": "Feature",
   "id": "node/13039186002",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "TopPharm SchlossApotheke",
     "description": "Während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -59166,8 +59120,8 @@
   "type": "Feature",
   "id": "node/13039197101",
   "properties": {
-    "defibrillator:location": "Empfangshalle Valiant Bank",
-    "description": "Auf der rechten Seite der Empfangshalle an der Wand",
+    "access": "yes",
+    "defibrillator:location": "Auf der rechten Seite der Empfangshalle an der Wand",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -59188,6 +59142,7 @@
   "type": "Feature",
   "id": "node/13039199101",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Kleine und Grosse Turnhalle",
     "description": "Nur zu Schulzeiten erreichbar",
     "emergency": "defibrillator",
@@ -59229,8 +59184,8 @@
   "id": "node/13055592201",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Einfahrt Kuster Gärten AG, Brandstrasse 24, 3203 Mühleberg",
-    "description": "Direkt bei Einfahrt neben Firmenlogo",
+    "defibrillator:location": "Direkt bei Einfahrt neben Firmenlogo",
+    "description": "Einfahrt Kuster Gärten AG",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -62649,12 +62604,12 @@
   "properties": {
     "access": "permissive",
     "defibrillator:location": "Im Gang Richtung Schwimmbecken",
-    "description": "Das AED-Gerät befindet sich im Gebäude der Schulanlage. Während Schulbetrieb ist dieser zugänglich. Nach Schulbetrieb sowie am Wochenende nicht zugänglich.",
+    "description": "Während Schulbetrieb ist dieser zugänglich. Nach Schulbetrieb sowie am Wochenende nicht zugänglich.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "operator": "Lara Villars",
+    "operator": "Schulanlage Selhofen_Oberstufenturnhalle",
     "phone": "+41 31 960 00 30",
     "id": "node/13695011701"
   },
@@ -62677,7 +62632,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "operator": "Lara Villars",
+    "operator": "Schulanlage Selhofen_Oberstufenturnhalle",
     "phone": "+41 31 960 00 30",
     "id": "node/13695014501"
   },
@@ -64344,9 +64299,9 @@
   "type": "Feature",
   "id": "node/13995302801",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "In der Velostation PostParc beim Empfang",
-    "description": "23:00 - 05:00 Uhr Code erhältlich via Pikett-Nummer 051 220 18 20",
+    "description": "Code erhältlich via Pikett-Nummer 051 220 18 20",
     "email": "velostation.pp@bern.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -64362,30 +64317,6 @@
     "coordinates": [
       7.4375125,
       46.9478556
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13996096601",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "route de Tramelan 16, 2610 SaintImier",
-    "description": "Disponible à toute heure",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "opening_hours": "24/7",
-    "operator": "Société des Forces électriques de La Goule SA",
-    "phone": "+41329424111",
-    "id": "node/13996096601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0058176,
-      47.1557296
     ]
   }
 },

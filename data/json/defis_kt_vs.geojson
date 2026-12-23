@@ -7680,6 +7680,66 @@
       46.0212395
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14516210501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Reppaz",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516210501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1558497,
+      46.0305428
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516234501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Arrêt de Bus sur le mur",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516234501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1340667,
+      46.0201186
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516257801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Office de Tourisme",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516257801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1150884,
+      46.030742
+    ]
+  }
 }
 ]
 }

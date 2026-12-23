@@ -4158,24 +4158,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6215955524",
-  "properties": {
-    "defibrillator:location": "2. Stock",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "level": "2",
-    "id": "node/6215955524"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4159653,
-      46.9225107
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6219026385",
   "properties": {
     "access": "yes",
@@ -16770,7 +16752,7 @@
   "type": "Feature",
   "id": "node/7001070917",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Lützelflüh",
     "addr:housenumber": "50",
     "addr:postcode": "3432",
@@ -96980,7 +96962,7 @@
   "type": "Feature",
   "id": "node/10210568717",
   "properties": {
-    "access": "no",
+    "access": "permissive",
     "defibrillator:location": "Eingangsbereich Tennishalle, linke Wand",
     "description": "Während Öffnungszeiten erreichbar",
     "emergency": "defibrillator",
@@ -97001,7 +96983,7 @@
   "type": "Feature",
   "id": "node/10210582817",
   "properties": {
-    "access": "no",
+    "access": "permissive",
     "defibrillator:location": "Stützpunkt Büro",
     "description": "während Büroöffnungszeiten",
     "emergency": "defibrillator",
@@ -97022,11 +97004,12 @@
   "type": "Feature",
   "id": "node/10210588917",
   "properties": {
-    "access": "no",
+    "access": "permissive",
     "defibrillator:location": "Hinter der Theke, links vom Eingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "operator": "Ökumenisches Zentrum",
     "id": "node/10210588917"
   },
   "geometry": {
@@ -97382,7 +97365,7 @@
   "type": "Feature",
   "id": "node/10225774918",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Empfang Loge",
     "description": "Während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -97430,7 +97413,7 @@
   "type": "Feature",
   "id": "node/10225951105",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Vis a Vis Haupteingang, im Haus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -183085,21 +183068,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12973314171",
-  "properties": {
-    "emergency": "defibrillator",
-    "id": "node/12973314171"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0884885,
-      47.0603843
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12977874113",
   "properties": {
     "emergency": "defibrillator",
@@ -184400,6 +184368,7 @@
   "type": "Feature",
   "id": "node/13017539701",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Energie Thun AG, Aarewerke",
     "description": "Während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -184442,30 +184411,6 @@
     "coordinates": [
       8.3635247,
       47.0935261
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13022357001",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Gasthof Kreuz, Murtenstrasse 71, 3205 Gümmenen",
-    "description": "An der Aussenfassade des Gebäudes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Einwohnergemeinde Mühleberg",
-    "phone": "+41 31 754 14 14",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/13022357001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.2441284,
-      46.9445058
     ]
   }
 },
@@ -184665,6 +184610,7 @@
   "type": "Feature",
   "id": "node/13039186002",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "TopPharm SchlossApotheke",
     "description": "Während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -184710,6 +184656,7 @@
   "type": "Feature",
   "id": "node/13039199101",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Kleine und Grosse Turnhalle",
     "description": "Nur zu Schulzeiten erreichbar",
     "emergency": "defibrillator",
@@ -199377,12 +199324,12 @@
   "properties": {
     "access": "permissive",
     "defibrillator:location": "Im Gang Richtung Schwimmbecken",
-    "description": "Das AED-Gerät befindet sich im Gebäude der Schulanlage. Während Schulbetrieb ist dieser zugänglich. Nach Schulbetrieb sowie am Wochenende nicht zugänglich.",
+    "description": "Während Schulbetrieb ist dieser zugänglich. Nach Schulbetrieb sowie am Wochenende nicht zugänglich.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "operator": "Lara Villars",
+    "operator": "Schulanlage Selhofen_Oberstufenturnhalle",
     "phone": "+41 31 960 00 30",
     "id": "node/13695011701"
   },
@@ -199405,7 +199352,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "operator": "Lara Villars",
+    "operator": "Schulanlage Selhofen_Oberstufenturnhalle",
     "phone": "+41 31 960 00 30",
     "id": "node/13695014501"
   },
@@ -206631,9 +206578,9 @@
   "type": "Feature",
   "id": "node/13995302801",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "In der Velostation PostParc beim Empfang",
-    "description": "23:00 - 05:00 Uhr Code erhältlich via Pikett-Nummer 051 220 18 20",
+    "description": "Code erhältlich via Pikett-Nummer 051 220 18 20",
     "email": "velostation.pp@bern.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
