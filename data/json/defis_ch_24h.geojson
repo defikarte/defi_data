@@ -29961,15 +29961,15 @@
   "id": "node/7637819108",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Bankschalter, Luzerner Kantonalbank",
-    "description": "Vorraum Bankomat",
+    "defibrillator:location": "Gemeindeverwaltung Beromünster, Fläcke 1, 6215 Beromünster",
+    "description": "Windfang beim Haupteingang der Gemeindeverwaltung",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
     "name": "Luzerner Kantonalbank",
     "opening_hours": "24/7",
-    "operator": "Luzerner Kantonalbank AG",
+    "operator": "Gemeinde Beromünster",
     "phone": "+41 844 822 811",
     "wheelchair": "limited",
     "id": "node/7637819108"
@@ -29977,8 +29977,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.1919112,
-      47.2063163
+      8.1930028,
+      47.2066426
     ]
   }
 },
@@ -178038,6 +178038,29 @@
     "coordinates": [
       8.0490037,
       47.4434499
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14514415201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Badi Bachheim, 6215 Beromünster",
+    "description": "Neben dem Haupteingang der Badi",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/14514415201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.191241,
+      47.200781
     ]
   }
 }
