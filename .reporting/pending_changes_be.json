@@ -1930,5 +1930,27 @@
       }
     ],
     "detected_at": "2026-12-23T10:50:05.672197+00:00"
+  },
+  {
+    "key": "node/12201064373",
+    "name": "Gemeinde Madiswil",
+    "has_name": false,
+    "detail": "Schulhaus Madiswil",
+    "address": null,
+    "lon": 7.7985133,
+    "lat": 47.1620239,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": null,
+        "new": "Schulhaus Madiswil"
+      }
+    ],
+    "detected_at": "2026-12-23T15:52:44.966086+00:00"
   }
 ]
