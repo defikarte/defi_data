@@ -1913,5 +1913,37 @@
       }
     ],
     "detected_at": "2026-12-22T00:49:53.394374+00:00"
+  },
+  {
+    "key": "node/14365451201",
+    "name": "Schulhaus Mattstetten, vis-à-vis Haupteingang",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.5141217,
+    "lat": 47.0284209,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": "24/7",
+        "new": null
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Schulhaus Mattstetten, in der Eingangsschleuse",
+        "new": "Schulhaus Mattstetten, vis-à-vis Haupteingang"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Die erste Tür ist nicht verschlossen, Defi erreichbar",
+        "new": null
+      },
+      {
+        "label": "Innenbereich",
+        "old": "yes",
+        "new": "no"
+      }
+    ],
+    "detected_at": "2026-12-23T08:49:57.469409+00:00"
   }
 ]
