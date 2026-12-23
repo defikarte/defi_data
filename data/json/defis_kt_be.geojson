@@ -66314,13 +66314,14 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/14365451201"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5141217,
-      47.0284209
+      7.5141227,
+      47.0284202
     ]
   }
 },

@@ -32528,6 +32528,28 @@
       47.4477879
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14514276301",
+  "properties": {
+    "defibrillator:location": "Gebäude Handlung Windisch, links vom Eingang",
+    "email": "gemeindeverwaltung@densbueren.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Densbüren",
+    "phone": "+41 62 867 87 67",
+    "id": "node/14514276301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0490037,
+      47.4434499
+    ]
+  }
 }
 ]
 }
