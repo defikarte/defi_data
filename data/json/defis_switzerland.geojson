@@ -70408,6 +70408,7 @@
   "id": "node/7863766186",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-23",
     "defibrillator:location": "Haupteingang Stadtsaal",
     "description": "AED ist 24h verfügbar",
     "emergency": "defibrillator",
