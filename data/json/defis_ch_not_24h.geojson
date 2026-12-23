@@ -224441,6 +224441,25 @@
       46.9060682
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14514768301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Trammschlaufe, Endstation 11er, strassenseitig",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "id": "node/14514768301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5967623,
+      47.4695043
+    ]
+  }
 }
 ]
 }

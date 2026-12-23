@@ -33871,6 +33871,50 @@
       47.200781
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14515363501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "MZH Linde, Grasweg 10, 6222 Gunzwil",
+    "description": "Neben dem Haupteingang der Lindehalle auf der Seite des Schulhauses",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/14515363501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1823424,
+      47.2078869
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14515397701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Luzernerstrasse 16, 6025 Neudorf",
+    "description": "An der Fassadenseite zur Hauptstrasse hin",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/14515397701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2089736,
+      47.1799678
+    ]
+  }
 }
 ]
 }
