@@ -1952,5 +1952,464 @@
       }
     ],
     "detected_at": "2026-12-23T15:52:44.966086+00:00"
+  },
+  {
+    "key": "node/10210568717",
+    "name": "Sportcenter Kehrsatz",
+    "has_name": false,
+    "detail": "Eingangsbereich Tennishalle, linke Wand",
+    "address": null,
+    "lon": 7.469308,
+    "lat": 46.9102146,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "no",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/10210582817",
+    "name": "Spitex",
+    "has_name": false,
+    "detail": "Stützpunkt Büro",
+    "address": null,
+    "lon": 7.4687404,
+    "lat": 46.9136494,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "no",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/10210588917",
+    "name": "Ökumenisches Zentrum",
+    "has_name": false,
+    "detail": "Hinter der Theke, links vom Eingang",
+    "address": null,
+    "lon": 7.4735617,
+    "lat": 46.9125691,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Ökumenisches Zentrum"
+      },
+      {
+        "label": "Zugang",
+        "old": "no",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/10225774918",
+    "name": "RUAG AG",
+    "has_name": false,
+    "detail": "Empfang Loge",
+    "address": null,
+    "lon": 7.6133024,
+    "lat": 46.7607046,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/10225951105",
+    "name": "Peter Gassmann",
+    "has_name": false,
+    "detail": "Vis a Vis Haupteingang, im Haus",
+    "address": null,
+    "lon": 7.4518593,
+    "lat": 46.977199,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/12998845801",
+    "name": "Einwohnergemeinde Mühleberg",
+    "has_name": false,
+    "detail": "An der Aussenfassade beim Haupteingang",
+    "address": null,
+    "lon": 7.2607183,
+    "lat": 46.9527669,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Gemeindeverwaltung Mühleberg, Kirchweg 4, 3203 Mühleberg",
+        "new": "An der Aussenfassade beim Haupteingang"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "An der Aussenfassade beim Haupteingang",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/13017539701",
+    "name": "Energie Thun AG",
+    "has_name": false,
+    "detail": "Energie Thun AG, Aarewerke",
+    "address": null,
+    "lon": 7.621275,
+    "lat": 46.7613526,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/13022357001",
+    "name": "Einwohnergemeinde Mühleberg",
+    "has_name": false,
+    "detail": "An der Aussenfassade des Gebäudes",
+    "address": null,
+    "lon": 7.2441284,
+    "lat": 46.9445058,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Gasthof Kreuz, Murtenstrasse 71, 3205 Gümmenen",
+        "new": "An der Aussenfassade des Gebäudes"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "An der Aussenfassade des Gebäudes",
+        "new": "Gasthof Kreuz"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/13022358203",
+    "name": "Einwohnergemeinde Mühleberg",
+    "has_name": false,
+    "detail": "Garage Stooss AG, Stationsstrasse 62, 3204 Rosshäusern",
+    "address": null,
+    "lon": 7.2965848,
+    "lat": 46.9339828,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": "An der Aussenfassade des Gebäudes",
+        "new": "Aussenfassade neben Werkstatttor"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/13022365501",
+    "name": "Einwohnergemeinde Mühleberg",
+    "has_name": false,
+    "detail": "An der Aussenfassade des Gebäudes",
+    "address": null,
+    "lon": 7.262789,
+    "lat": 46.9255792,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Laupenstrasse 24, 3204 Rosshäusern",
+        "new": "An der Aussenfassade des Gebäudes"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "An der Aussenfassade des Gebäudes",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/13039186002",
+    "name": "TopPharm SchlossApotheke",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.2396952,
+    "lat": 46.9027569,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/13039197101",
+    "name": "Valiant Bank",
+    "has_name": false,
+    "detail": "Auf der rechten Seite der Empfangshalle an der Wand",
+    "address": null,
+    "lon": 7.2380859,
+    "lat": 46.9039408,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Empfangshalle Valiant Bank",
+        "new": "Auf der rechten Seite der Empfangshalle an der Wand"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Auf der rechten Seite der Empfangshalle an der Wand",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/13039199101",
+    "name": "Gemeinde Laupen",
+    "has_name": false,
+    "detail": "Kleine und Grosse Turnhalle",
+    "address": null,
+    "lon": 7.241385,
+    "lat": 46.9077047,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/13055592201",
+    "name": "Einwohnergemeinde Mühleberg",
+    "has_name": false,
+    "detail": "Direkt bei Einfahrt neben Firmenlogo",
+    "address": null,
+    "lon": 7.2770262,
+    "lat": 46.9619389,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Einfahrt Kuster Gärten AG, Brandstrasse 24, 3203 Mühleberg",
+        "new": "Direkt bei Einfahrt neben Firmenlogo"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Direkt bei Einfahrt neben Firmenlogo",
+        "new": "Einfahrt Kuster Gärten AG"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/13695011701",
+    "name": "Schulanlage Selhofen_Oberstufenturnhalle",
+    "has_name": false,
+    "detail": "Im Gang Richtung Schwimmbecken",
+    "address": null,
+    "lon": 7.4738204,
+    "lat": 46.9159024,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Lara Villars",
+        "new": "Schulanlage Selhofen_Oberstufenturnhalle"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Das AED-Gerät befindet sich im Gebäude der Schulanlage. Während Schulbetrieb ist dieser zugänglich. Nach Schulbetrieb sowie am Wochenende nicht zugänglich.",
+        "new": "Während Schulbetrieb ist dieser zugänglich. Nach Schulbetrieb sowie am Wochenende nicht zugänglich."
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/13695014501",
+    "name": "Schulanlage Selhofen_Oberstufenturnhalle",
+    "has_name": false,
+    "detail": "Im Eingangsbereich der Aula",
+    "address": null,
+    "lon": 7.4735336,
+    "lat": 46.9155626,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Lara Villars",
+        "new": "Schulanlage Selhofen_Oberstufenturnhalle"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/13995302801",
+    "name": "Velostation Bern",
+    "has_name": false,
+    "detail": "In der Velostation PostParc beim Empfang",
+    "address": null,
+    "lon": 7.4375125,
+    "lat": 46.9478556,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "23:00 - 05:00 Uhr Code erhältlich via Pikett-Nummer 051 220 18 20",
+        "new": "Code erhältlich via Pikett-Nummer 051 220 18 20"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/6215955524",
+    "name": "Abteilung Bildung Soziales und Sport",
+    "has_name": false,
+    "detail": "2. Stock",
+    "address": "Stapfenstrasse 13, 3098 Köniz",
+    "lon": 7.4159653,
+    "lat": 46.9225107,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Abteilung Bildung Soziales und Sport"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "0792003243"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Stapfenstrasse 13"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3098"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Köniz"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/7001070909",
+    "name": "Municipalité de La Neuveville",
+    "has_name": false,
+    "detail": "Contre la station de pompage sur la façade sud, côté est. En face du mur du Restaurant de la Plage",
+    "address": "Chemin de la Plage 10, 2520 La Neuveville",
+    "lon": 7.0884895,
+    "lat": 47.0603742,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "47.060200,7.087980",
+        "new": "47.060374,7.088489"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/7001070917",
+    "name": "Stiftung Passaggio",
+    "has_name": false,
+    "detail": "1. Stock",
+    "address": "Bahnhofstrasse 50, 3432 Lützelflüh",
+    "lon": 7.6817943,
+    "lat": 47.0049626,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/7001084955",
+    "name": "Schulanlage Chrümig",
+    "has_name": false,
+    "detail": "Gebäude Aula/Singsaal, direkt hinter Tür links an der Wand",
+    "address": "Schulhausstrasse 13, 3752 Wimmis",
+    "lon": 7.6418307,
+    "lat": 46.6801252,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "AED im Gebäude Aula/Singsaal. Schlüssel ist im Schlüsselkästli bei Tür. Scheibe einschlagen um Schlüssel zu entnehmen. AED befindet sich direkt hinter Tür links an der Wand.",
+        "new": "Gebäude Aula/Singsaal, direkt hinter Tür links an der Wand"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Schlüssel ist im Schlüsselkästli bei Tür. Scheibe einschlagen um Schlüssel zu entnehmen"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/9705153575",
+    "name": "Schulanlage Selhofen_Oberstufenturnhalle",
+    "has_name": false,
+    "detail": "Eingang Turnhalle links",
+    "address": null,
+    "lon": 7.4725057,
+    "lat": 46.915817,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Lara Villars",
+        "new": "Schulanlage Selhofen_Oberstufenturnhalle"
+      }
+    ],
+    "detected_at": "2026-12-23T20:49:42.296073+00:00"
   }
 ]
