@@ -214706,6 +214706,25 @@
 },
 {
   "type": "Feature",
+  "id": "node/14365451201",
+  "properties": {
+    "defibrillator:location": "Schulhaus Mattstetten, vis-à-vis Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "id": "node/14365451201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5141217,
+      47.0284209
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14366688001",
   "properties": {
     "access": "permissive",

@@ -335569,8 +335569,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.6883539,
-      46.7700454
+      6.6883489,
+      46.7700379
     ]
   }
 },
@@ -387912,19 +387912,17 @@
   "type": "Feature",
   "id": "node/14365451201",
   "properties": {
-    "defibrillator:location": "Schulhaus Mattstetten, in der Eingangsschleuse",
-    "description": "Die erste Tür ist nicht verschlossen, Defi erreichbar",
+    "defibrillator:location": "Schulhaus Mattstetten, vis-à-vis Haupteingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "yes",
+    "indoor": "no",
     "level": "0",
-    "opening_hours": "24/7",
     "id": "node/14365451201"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5141218,
+      7.5141217,
       47.0284209
     ]
   }
@@ -401987,6 +401985,7 @@
     "opening_hours": "24/7",
     "operator": "Gesundheitsamt Kanton Bern",
     "phone": "+41 31 635 59 24",
+    "wikimedia_commons": "File:AED_GSI_GA.jpg",
     "id": "node/14508882101"
   },
   "geometry": {
