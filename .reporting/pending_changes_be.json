@@ -159,17 +159,22 @@
     "lat": 47.0674471,
     "changes": [
       {
-        "label": "Standortbeschreibung",
-        "old": "Eingangsbereich Seelandhalle, Zeitweise öffentlich",
-        "new": "Eingangsbereich Seelandhalle"
+        "label": "Telefon",
+        "old": null,
+        "new": "+41323870111"
       },
       {
-        "label": "Beschreibung",
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
         "old": null,
-        "new": "Zeitweise öffentlich"
+        "new": "24/7"
       }
     ],
-    "detected_at": "2026-12-21T14:49:54.868807+00:00"
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
   },
   {
     "key": "node/6681672390",
@@ -2411,5 +2416,507 @@
       }
     ],
     "detected_at": "2026-12-23T20:49:42.296073+00:00"
+  },
+  {
+    "key": "node/10068616769",
+    "name": "Fissco AG",
+    "has_name": false,
+    "detail": "Bei Tankstelle Fissco AG - rechts der Tanksäule",
+    "address": null,
+    "lon": 7.5918014,
+    "lat": 46.9289256,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "46.929121,7.591459",
+        "new": "46.928926,7.591801"
+      },
+      {
+        "label": "Betreiber",
+        "old": "Gemeindeverwaltung Worb",
+        "new": "Fissco AG"
+      },
+      {
+        "label": "Telefon",
+        "old": "+41 31 838 07 82",
+        "new": "+41796522818"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "neben Tankstelle",
+        "new": "Bei Tankstelle Fissco AG - rechts der Tanksäule"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/10168543618",
+    "name": "Heilpädg. Schule, Gsteigstr. 15, 3780 Gstaad und Gemeinde Saanen",
+    "has_name": false,
+    "detail": "Haupteingang rechte Seite",
+    "address": "Gsteigstrasse 15, 3780 Gstaad",
+    "lon": 7.2861622,
+    "lat": 46.4689021,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": "Defi befindet sich beim Haupteingang der HPS",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/10204252080",
+    "name": "Atelier Pinocchio / BASPO",
+    "has_name": false,
+    "detail": "Beim Hauseingang strassenseitig, Atelier Ginkjo",
+    "address": null,
+    "lon": 7.2148767,
+    "lat": 47.1413199,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Atelier Pinocchio / BASPO"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "032 323 30 02 / 058"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Kapellenweg 2, Atelier Ginkjo",
+        "new": "Beim Hauseingang strassenseitig, Atelier Ginkjo"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Beim Hauseingang / strassenseitig",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/10537777078",
+    "name": "Wengeneralpbahn Bahnhof Wengen",
+    "has_name": false,
+    "detail": "Bahnhofgebäude beim Gleis 1",
+    "address": "Bahnhof, 3823 Wengen",
+    "lon": 7.9206128,
+    "lat": 46.6051802,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "AED befindet sich am Bahnhofgebäude beim Gleis 1.",
+        "new": "Bahnhofgebäude beim Gleis 1"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/10586644805",
+    "name": "Netcloud AG",
+    "has_name": false,
+    "detail": "bitte Klingeln, Defi ist in der Bürofläche",
+    "address": null,
+    "lon": 7.4197847,
+    "lat": 46.9321113,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/11348602869",
+    "name": "Firma Livesystem",
+    "has_name": false,
+    "detail": "2. OG, gegenüber Lift",
+    "address": null,
+    "lon": 7.418282,
+    "lat": 46.9328286,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "no",
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Waldeggstrasse 51, 2. OG, gegenüber Lift",
+        "new": "2. OG, gegenüber Lift"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/12507620705",
+    "name": "Tennisclub Neufeld",
+    "has_name": false,
+    "detail": "Nach dem Eingang, nach der Kasse frontal an der Wand",
+    "address": null,
+    "lon": 7.4332512,
+    "lat": 46.9608409,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Tennisclub Neufeld"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zutritt rund um die Uhr für Clubmitglieder mit Zutrittscode"
+      },
+      {
+        "label": "Stockwerk",
+        "old": null,
+        "new": "0"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/12526081195",
+    "name": "Lifetec AG",
+    "has_name": false,
+    "detail": "Im Verkauf bei Brandlöscher",
+    "address": "Worbstrasse 75",
+    "lon": 7.4879396,
+    "lat": 46.9364815,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/13077725226",
+    "name": "Hotel Victoria-Lauberhorn",
+    "has_name": true,
+    "detail": "hinter der Reception / Empfang",
+    "address": "Wengiboden 1350a, 3823 Wengen BE",
+    "lon": 7.9205256,
+    "lat": 46.6056565,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/5490286059",
+    "name": "Bahnhof Brienz",
+    "has_name": false,
+    "detail": "Achtung neuer Standort auf der Westseite vom Gebäude Hauptstrasse 148a, Rechts neben dem Bankomaten",
+    "address": "Bahnhof Brienz, 3855 Brienz",
+    "lon": 8.0384656,
+    "lat": 46.7548201,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "46.754959,8.040825",
+        "new": "46.754820,8.038466"
+      },
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Bahnhof Brienz"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 33 952 22 40"
+      },
+      {
+        "label": "Zugang",
+        "old": "no",
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": null,
+        "new": "Achtung neuer Standort auf der Westseite vom Gebäude Hauptstrasse 148a, Rechts neben dem Bankomaten"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Bahnhof Brienz"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3855"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Brienz"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/5704149038",
+    "name": "Schilthornbahn",
+    "has_name": false,
+    "detail": "In the stairway from railway platform to restaurant.",
+    "address": "3825 Mürren",
+    "lon": 7.8891126,
+    "lat": 46.5638822,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Schilthornbahn"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "033 826 00 07"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "09:00 - 16:30 Uhr"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3825"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Mürren"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/6447441511",
+    "name": "Bärenpark",
+    "has_name": false,
+    "detail": "Bei der Treppe, welche runter in die Grube des alten Bärengrabens führt. By the stairs leading down into the pit of the old bear pit.",
+    "address": null,
+    "lon": 7.4594051,
+    "lat": 46.9478656,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "The defibrillator is located by the stairs leading down into the pit of the old bear pit. Der Defibrillator befindet sich bei der Treppe, welche runter in die Grube des alten Bärengrabens führt",
+        "new": "Bei der Treppe, welche runter in die Grube des alten Bärengrabens führt. By the stairs leading down into the pit of the old bear pit."
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/6565869507",
+    "name": "Wengen Tourismus",
+    "has_name": false,
+    "detail": "Vor Haupteingang, Informationstafel Lauberhornrennen, Rückseite",
+    "address": "Wengiboden 1349b, 3823 Wengen",
+    "lon": 7.9217181,
+    "lat": 46.6058984,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Tourist Center Wengen",
+        "new": "Vor Haupteingang, Informationstafel Lauberhornrennen, Rückseite"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Vor Haupteingang Tourist Center, neben Briefkästen",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/6566220020",
+    "name": "Gymnasium Interlaken",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.8714066,
+    "lat": 46.6848006,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Tagsüber: 7.30-19.00 Turnhalle",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/6570579086",
+    "name": "Apotheke Drogerie Spiez",
+    "has_name": false,
+    "detail": "Aussen, rechts neben Eingangstüre.",
+    "address": null,
+    "lon": 7.6768914,
+    "lat": 46.6892507,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h. Aussen, rechts neben Eingangstüre.",
+        "new": "Aussen, rechts neben Eingangstüre."
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/6629722074",
+    "name": "Firma Zaugg AG",
+    "has_name": false,
+    "detail": "Laderampe, durch Treppe erreichbar",
+    "address": "Untere Schmiede 651b, 3537 Eggiwil",
+    "lon": 7.7851365,
+    "lat": 46.8844046,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "46.884720,7.785129",
+        "new": "46.884405,7.785137"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/6661361775",
+    "name": "Coiffeur Solid Hair",
+    "has_name": false,
+    "detail": "Bei Eingang Coiffeursalon, Bei durchgang von Bäkerei Bruderer",
+    "address": "Bernstrasse 6, 3114 Wichtrach",
+    "lon": 7.5767879,
+    "lat": 46.8444134,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Bei Eingang Coiffeursalon",
+        "new": "Bei Eingang Coiffeursalon, Bei durchgang von Bäkerei Bruderer"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/7001070897",
+    "name": "Freibad Spiez",
+    "has_name": false,
+    "detail": "Bei Bademeisterkabine",
+    "address": "Schachenstrasse 17, 3700 Spiez",
+    "lon": 7.6859745,
+    "lat": 46.6871733,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Bei Bademeisterkabine, während Öffnungszeiten Schwimmbad",
+        "new": "Bei Bademeisterkabine"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "während Öffnungszeiten Schwimmbad"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/7538737732",
+    "name": "Ev. Kirche",
+    "has_name": false,
+    "detail": "Haupteingang Kirche, Eingangsbereich links, Zeitweise öffentlich",
+    "address": "5, 3550 Langnau",
+    "lon": 7.7848464,
+    "lat": 46.9417499,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/7538783592",
+    "name": "Schulanlage Seidenberg",
+    "has_name": false,
+    "detail": "Eingang Sporthalle",
+    "address": "Seidenberggässchen 29, 3073 Gümligen",
+    "lon": 7.4950066,
+    "lat": 46.9330979,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Schulanlage Seidenberg",
+        "new": "Eingang Sporthalle"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Eingang Sporthalle",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/8154591446",
+    "name": "Gemeinde",
+    "has_name": false,
+    "detail": "Kehrichthaus",
+    "address": "Chilchstatt 754a, 3826 Gimmelwald",
+    "lon": 7.8929512,
+    "lat": 46.5470038,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-23T21:51:17.473405+00:00"
   }
 ]
