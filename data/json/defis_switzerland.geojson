@@ -84399,15 +84399,20 @@
   "type": "Feature",
   "id": "node/8418047182",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Reigoldswil Dorfplatz",
+    "description": "Bei dein Infotafeln /neben Postfächern unter dem Dach",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/8418047182"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6917776,
-      47.3973166
+      7.6917788,
+      47.3973161
     ]
   }
 },
@@ -294732,16 +294737,18 @@
   "id": "node/12201064373",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Schulhaus Madiswil",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Madiswil",
     "id": "node/12201064373"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.798513,
+      7.7985133,
       47.1620239
     ]
   }
@@ -401805,7 +401812,12 @@
   "type": "Feature",
   "id": "node/14504476861",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Poste de transformation",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14504476861"
   },
   "geometry": {
@@ -402590,6 +402602,46 @@
     "coordinates": [
       8.2089736,
       47.1799678
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14515580201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune d'Orsières",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14515580201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1462312,
+      46.030243
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14515596301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Usine des forces motrices",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14515596301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1420535,
+      46.0212395
     ]
   }
 }

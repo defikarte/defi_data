@@ -381,15 +381,20 @@
   "type": "Feature",
   "id": "node/8418047182",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Reigoldswil Dorfplatz",
+    "description": "Bei dein Infotafeln /neben Postfächern unter dem Dach",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/8418047182"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6917776,
-      47.3973166
+      7.6917788,
+      47.3973161
     ]
   }
 },

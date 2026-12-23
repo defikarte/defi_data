@@ -42851,22 +42851,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8418047182",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/8418047182"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6917776,
-      47.3973166
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8418047183",
   "properties": {
     "emergency": "defibrillator",
@@ -163990,25 +163974,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12201064373",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Madiswil",
-    "id": "node/12201064373"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.798513,
-      47.1620239
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12203630201",
   "properties": {
     "defibrillator:location": "Empfang Truvag AG",
@@ -224134,21 +224099,6 @@
     "coordinates": [
       7.8930759,
       46.5604142
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14504476861",
-  "properties": {
-    "emergency": "defibrillator",
-    "id": "node/14504476861"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1426624,
-      46.0494578
     ]
   }
 },

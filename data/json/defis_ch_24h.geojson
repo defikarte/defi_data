@@ -41549,6 +41549,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/8418047182",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Reigoldswil Dorfplatz",
+    "description": "Bei dein Infotafeln /neben Postfächern unter dem Dach",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/8418047182"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6917788,
+      47.3973161
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8418455532",
   "properties": {
     "access": "yes",
@@ -130742,6 +130763,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/12201064373",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Madiswil",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Madiswil",
+    "id": "node/12201064373"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7985133,
+      47.1620239
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12201483301",
   "properties": {
     "access": "yes",
@@ -177667,6 +177709,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/14504476861",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Poste de transformation",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14504476861"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1426624,
+      46.0494578
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14506172601",
   "properties": {
     "access": "yes",
@@ -178130,6 +178192,46 @@
     "coordinates": [
       8.2089736,
       47.1799678
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14515580201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune d'Orsières",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14515580201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1462312,
+      46.030243
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14515596301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Usine des forces motrices",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14515596301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1420535,
+      46.0212395
     ]
   }
 }

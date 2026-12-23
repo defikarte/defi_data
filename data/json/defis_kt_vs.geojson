@@ -7625,7 +7625,12 @@
   "type": "Feature",
   "id": "node/14504476861",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Poste de transformation",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14504476861"
   },
   "geometry": {
@@ -7633,6 +7638,46 @@
     "coordinates": [
       7.1426624,
       46.0494578
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14515580201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune d'Orsières",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14515580201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1462312,
+      46.030243
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14515596301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Usine des forces motrices",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14515596301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1420535,
+      46.0212395
     ]
   }
 }

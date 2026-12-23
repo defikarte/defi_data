@@ -53813,16 +53813,18 @@
   "id": "node/12201064373",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Schulhaus Madiswil",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Madiswil",
     "id": "node/12201064373"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.798513,
+      7.7985133,
       47.1620239
     ]
   }
