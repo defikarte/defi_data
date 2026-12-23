@@ -198,6 +198,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/738927042",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ex cabina telefonica",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/738927042"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8056111,
+      46.4866564
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/1024130902",
   "properties": {
     "access": "yes",
@@ -1141,6 +1161,26 @@
     "coordinates": [
       8.9645033,
       45.950207
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/3664433041",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Casa comunale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/3664433041"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4928903,
+      46.3163563
     ]
   }
 },
@@ -140390,7 +140430,6 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "atrio chiesa di Carì",
-    "description": "24/24h",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -178404,6 +178443,46 @@
     "coordinates": [
       7.0098214,
       46.1098424
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516482601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centro scolastico",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14516482601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8009381,
+      46.4767791
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516491101",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Interno casa comunale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14516491101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4969882,
+      46.2887862
     ]
   }
 }

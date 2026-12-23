@@ -46,22 +46,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/738927042",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/738927042"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.8056112,
-      46.4866565
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/873925262",
   "properties": {
     "access": "yes",
@@ -848,22 +832,6 @@
     "coordinates": [
       8.5092532,
       47.3934371
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/3664433041",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/3664433041"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.4928902,
-      46.3163563
     ]
   }
 },
