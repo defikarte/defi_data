@@ -68352,6 +68352,31 @@
       46.9060682
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14514530401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "neben Eingang Endfertigung",
+    "description": "Schrank mit Alarm",
+    "email": "info@dietrich-isol.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Dietrich Isol AG",
+    "phone": "+41 33 655 60 60",
+    "id": "node/14514530401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6495477,
+      46.6930147
+    ]
+  }
 }
 ]
 }
