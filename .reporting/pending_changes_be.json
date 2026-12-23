@@ -1920,30 +1920,15 @@
     "has_name": false,
     "detail": null,
     "address": null,
-    "lon": 7.5141217,
-    "lat": 47.0284209,
+    "lon": 7.5141227,
+    "lat": 47.0284202,
     "changes": [
       {
         "label": "Öffnungszeiten",
-        "old": "24/7",
-        "new": null
-      },
-      {
-        "label": "Standortbeschreibung",
-        "old": "Schulhaus Mattstetten, in der Eingangsschleuse",
-        "new": "Schulhaus Mattstetten, vis-à-vis Haupteingang"
-      },
-      {
-        "label": "Beschreibung",
-        "old": "Die erste Tür ist nicht verschlossen, Defi erreichbar",
-        "new": null
-      },
-      {
-        "label": "Innenbereich",
-        "old": "yes",
-        "new": "no"
+        "old": null,
+        "new": "24/7"
       }
     ],
-    "detected_at": "2026-12-23T08:49:57.469409+00:00"
+    "detected_at": "2026-12-23T10:50:05.672197+00:00"
   }
 ]
