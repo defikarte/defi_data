@@ -5933,8 +5933,10 @@
   "id": "node/12094913433",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Nuovo Centro Nautico",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
     "id": "node/12094913433"
@@ -5942,7 +5944,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7136095,
+      8.7136096,
       46.122981
     ]
   }
@@ -7480,6 +7482,26 @@
     "coordinates": [
       8.4969882,
       46.2887862
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14519376102",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Pompieri Brissago",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14519376102"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7125718,
+      46.1211311
     ]
   }
 }
