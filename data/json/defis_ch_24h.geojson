@@ -178450,6 +178450,27 @@
       46.2887862
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14518406801",
+  "properties": {
+    "defibrillator:location": "Gemeindehaus Reckingen",
+    "description": "Am Eingang rechts vor dem Gemeindehaus",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14518406801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2419005,
+      46.4697512
+    ]
+  }
 }
 ]
 }
