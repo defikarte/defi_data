@@ -154633,25 +154633,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11884797769",
-  "properties": {
-    "access": "no",
-    "defibrillator:location": "schützenmattstrasse 39",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11884797769"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4,
-      47
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11884802869",
   "properties": {
     "access": "yes",
@@ -157344,28 +157325,6 @@
     "coordinates": [
       8.544498,
       47.379815
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11955378369",
-  "properties": {
-    "defibrillator:location": "KIFA AG",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Th 06:00-17:00, Fr 06:00-16:00",
-    "operator": "KIFA",
-    "phone": "+41523684121",
-    "id": "node/11955378369"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4,
-      47
     ]
   }
 },

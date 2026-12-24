@@ -52793,8 +52793,12 @@
     "addr:housenumber": "2",
     "addr:postcode": "3005",
     "addr:street": "Jubiläumsplatz",
+    "defibrillator:location": "Next to hall door, outside. Currently defective, waiting new pads",
+    "email": "office@stursula.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
     "opening_hours": "24/7",
     "operator": "St Ursula Kirche",
     "id": "node/8734513571"
@@ -115486,26 +115490,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11497259470",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "u pm",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "opening_hours": "24/7",
-    "id": "node/11497259470"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4,
-      47
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11499816469",
   "properties": {
     "access": "yes",
@@ -148827,25 +148811,6 @@
     "coordinates": [
       6.8770931,
       46.4773852
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13048803801",
-  "properties": {
-    "defibrillator:location": "Fehraltorf Hüttenwies",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "id": "node/13048803801"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4,
-      47
     ]
   }
 },
