@@ -64167,9 +64167,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Bogn Engiadina",
-    "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "Mo-Su 08:00-21:45",
     "id": "node/7720904260"
   },
   "geometry": {
@@ -70165,7 +70166,6 @@
   "id": "node/7863551413",
   "properties": {
     "defibrillator:location": "bei der Postauto Haltestelle",
-    "description": "AEF Öffentlich 24h verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -70175,8 +70175,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.3196683,
-      46.5521555
+      9.3196678,
+      46.5521558
     ]
   }
 },
@@ -289072,12 +289072,13 @@
     "access": "yes",
     "addr:housenumber": "31",
     "addr:street": "Via Pas-chs",
-    "defibrillator:location": "Neben Kassenautomat von Parkplatz.\nFurtschellas Talstation\n1447LTS",
+    "defibrillator:location": "Neben Kassenautomat von Parkplatz. Furtschellas Talstation 1447LTS",
     "description": "Grüner Kasten / Oranger Koffer",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Lifetec AG Schweiz",
     "phone": "+41 800 122 144",
     "postal_code": "7514",
@@ -289087,8 +289088,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.7727508,
-      46.4326212
+      9.7727519,
+      46.4326219
     ]
   }
 },

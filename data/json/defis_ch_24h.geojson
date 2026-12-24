@@ -35396,7 +35396,6 @@
   "id": "node/7863551413",
   "properties": {
     "defibrillator:location": "bei der Postauto Haltestelle",
-    "description": "AEF Öffentlich 24h verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -35406,8 +35405,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.3196683,
-      46.5521555
+      9.3196678,
+      46.5521558
     ]
   }
 },
@@ -128265,6 +128264,34 @@
     "coordinates": [
       9.7648191,
       46.4136482
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12093245333",
+  "properties": {
+    "access": "yes",
+    "addr:housenumber": "31",
+    "addr:street": "Via Pas-chs",
+    "defibrillator:location": "Neben Kassenautomat von Parkplatz. Furtschellas Talstation 1447LTS",
+    "description": "Grüner Kasten / Oranger Koffer",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Lifetec AG Schweiz",
+    "phone": "+41 800 122 144",
+    "postal_code": "7514",
+    "ref": "1447LTS",
+    "id": "node/12093245333"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.7727519,
+      46.4326219
     ]
   }
 },
