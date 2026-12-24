@@ -3884,22 +3884,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/5960695148",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/5960695148"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.8194204,
-      46.3129467
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/5981613289",
   "properties": {
     "defibrillator:location": "Dans l'entrée du bâtiment principal",
@@ -55100,22 +55084,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8918944974",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/8918944974"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.8278425,
-      46.2707886
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8921602887",
   "properties": {
     "defibrillator:location": "rechter Eingang Windfang, Wand rechts",
@@ -71420,25 +71388,6 @@
     "coordinates": [
       6.6596714,
       46.511481
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9405572930",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "level": "0",
-    "wheelchair": "yes",
-    "id": "node/9405572930"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5740912,
-      46.1761047
     ]
   }
 },
@@ -102256,23 +102205,6 @@
     "coordinates": [
       8.4378679,
       47.2716721
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10300250531",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/10300250531"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6333866,
-      46.3189397
     ]
   }
 },
@@ -159990,26 +159922,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12046613791",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "An Gebäudewand montiert",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "operator": "Samariterverein Bürchen",
-    "id": "node/12046613791"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.814319,
-      46.2836863
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12047180369",
   "properties": {
     "access": "permissive",
@@ -206687,23 +206599,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14006225745",
-  "properties": {
-    "defibrillator:location": "Links neben Eingang",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/14006225745"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6252669,
-      46.1370526
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14007959004",
   "properties": {
     "emergency": "defibrillator",
@@ -223788,60 +223683,6 @@
     "coordinates": [
       8.4891117,
       47.1894714
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14503812201",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Laiterie des Haudères",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/14503812201"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5086569,
-      46.0828797
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14503816401",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Poste d’Arolla et office du tourisme",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/14503816401"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4813101,
-      46.0257893
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14503821301",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Raiffeisen Evolène",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/14503821301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4940527,
-      46.1134076
     ]
   }
 },

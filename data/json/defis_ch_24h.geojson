@@ -4113,6 +4113,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/5960695148",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus St. German",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/5960695148"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8194205,
+      46.3129466
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/5964461841",
   "properties": {
     "access": "yes",
@@ -57856,6 +57876,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/8918944974",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bushaltestelle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/8918944974"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8278426,
+      46.2707886
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8919169317",
   "properties": {
     "access": "yes",
@@ -72114,6 +72154,28 @@
     "coordinates": [
       8.6246398,
       47.4165688
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9405572930",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Station Telecabine",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "wheelchair": "yes",
+    "id": "node/9405572930"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5740912,
+      46.1761047
     ]
   }
 },
@@ -89777,6 +89839,26 @@
     "coordinates": [
       9.2872345,
       47.4802335
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10300250531",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "beim Haupteingang OS Schulhaus",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10300250531"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6333866,
+      46.3189397
     ]
   }
 },
@@ -127079,6 +127161,27 @@
     "coordinates": [
       8.0036525,
       47.1470095
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12046613791",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "An Gebäudewand montiert",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Samariterverein Bürchen",
+    "id": "node/12046613791"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8143189,
+      46.2836863
     ]
   }
 },
@@ -168172,6 +168275,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/14006225745",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Links neben Eingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14006225745"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6252668,
+      46.1370528
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14011053002",
   "properties": {
     "defibrillator:location": "Schützenhaus",
@@ -177698,6 +177821,66 @@
 },
 {
   "type": "Feature",
+  "id": "node/14503812201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Laiterie des Haudères",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14503812201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5086564,
+      46.0828796
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503816401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Poste d’Arolla et office du tourisme",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14503816401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4813032,
+      46.0257834
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14503821301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Raiffeisen Evolène",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14503821301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4940491,
+      46.1134082
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14503880801",
   "properties": {
     "defibrillator:location": "Neben Eingang Kasse Rothorn",
@@ -178530,6 +178713,86 @@
     "coordinates": [
       7.1795957,
       46.0048891
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14519228501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Raiffeisen beim Bancomat",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14519228501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8163934,
+      46.2817291
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14519231901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Innen auf der linken Seite an der Wand, in einem Kasten",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14519231901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8223024,
+      46.2799162
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14519239001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Raiffeisenbank beim Bancomat",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14519239001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7988662,
+      46.2849748
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14519255701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Entrée du local du feu",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14519255701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5969412,
+      46.2205119
     ]
   }
 }
