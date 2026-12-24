@@ -32784,14 +32784,15 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "id": "node/14209479801"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.5169474,
-      47.2599968
+      9.5169497,
+      47.2599951
     ]
   }
 },

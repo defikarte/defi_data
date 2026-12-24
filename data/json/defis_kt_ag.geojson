@@ -2245,17 +2245,19 @@
   "type": "Feature",
   "id": "node/8294483386",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Aussen an der Wand",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/8294483386"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2393845,
-      47.3816552
+      8.2393847,
+      47.3816553
     ]
   }
 },
@@ -14652,6 +14654,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Dottikon",
     "phone": "+41566166100",
     "source": "local_knowledge, defikarte.ch",
@@ -14660,8 +14663,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2371577,
-      47.3810628
+      8.2371578,
+      47.381063
     ]
   }
 },
@@ -14676,6 +14679,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Dottikon",
     "phone": "+41566166100",
     "source": "local_knowledge, defikarte.ch",
@@ -14684,8 +14688,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2414414,
-      47.3852894
+      8.2414412,
+      47.3852895
     ]
   }
 },

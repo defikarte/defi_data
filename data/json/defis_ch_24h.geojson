@@ -40774,6 +40774,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/8294483386",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Aussen an der Wand",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/8294483386"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2393847,
+      47.3816553
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8294500539",
   "properties": {
     "access": "yes",
@@ -90105,6 +90125,55 @@
     "coordinates": [
       9.404726,
       46.7210788
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10308251610",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ammerswilerstrasse 2, 5605 Dottikon",
+    "description": "öffentlich zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Dottikon",
+    "phone": "+41566166100",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/10308251610"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2371578,
+      47.381063
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10308262609",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhausstrasse 18, 5605 Dottikon",
+    "description": "öffentlich zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Dottikon",
+    "phone": "+41566166100",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/10308262609"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2414412,
+      47.3852895
     ]
   }
 },
@@ -171577,6 +171646,29 @@
     "coordinates": [
       7.1708739,
       47.1499939
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14209479801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "ARA Sennwald",
+    "description": "immer verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/14209479801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.5169497,
+      47.2599951
     ]
   }
 },

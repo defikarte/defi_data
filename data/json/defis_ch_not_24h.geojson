@@ -41946,24 +41946,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8294483386",
-  "properties": {
-    "defibrillator:location": "Aussen an der Wand",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/8294483386"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2393845,
-      47.3816552
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8300132204",
   "properties": {
     "defibrillator:location": "Im 1. OG bei der Verwaltung",
@@ -102279,53 +102261,6 @@
     "coordinates": [
       6.6078467,
       46.533315
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10308251610",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Ammerswilerstrasse 2, 5605 Dottikon",
-    "description": "öffentlich zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Dottikon",
-    "phone": "+41566166100",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/10308251610"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2371577,
-      47.3810628
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10308262609",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Schulhausstrasse 18, 5605 Dottikon",
-    "description": "öffentlich zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Gemeinde Dottikon",
-    "phone": "+41566166100",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/10308262609"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2414414,
-      47.3852894
     ]
   }
 },
@@ -211632,28 +211567,6 @@
     "coordinates": [
       8.5549157,
       47.4337715
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14209479801",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "ARA Sennwald",
-    "description": "immer verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Gemeinde",
-    "id": "node/14209479801"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.5169474,
-      47.2599968
     ]
   }
 },
