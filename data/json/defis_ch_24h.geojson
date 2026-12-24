@@ -178471,6 +178471,67 @@
       46.4697512
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14518602901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ecole primaire",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14518602901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1831642,
+      45.9943057
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14518607801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Usine électrique FGB",
+    "description": "Devant le bâtiment",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14518607801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1896559,
+      45.9811625
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14518612201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison du Village",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14518612201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.1795957,
+      46.0048891
+    ]
+  }
 }
 ]
 }
