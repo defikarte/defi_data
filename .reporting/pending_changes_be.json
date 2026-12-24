@@ -2307,42 +2307,12 @@
     "lat": 46.9225107,
     "changes": [
       {
-        "label": "Betreiber",
-        "old": null,
-        "new": "Abteilung Bildung Soziales und Sport"
-      },
-      {
         "label": "Telefon",
-        "old": null,
-        "new": "0792003243"
-      },
-      {
-        "label": "Zugang",
-        "old": null,
-        "new": "yes"
-      },
-      {
-        "label": "Öffnungszeiten",
-        "old": null,
-        "new": "24/7"
-      },
-      {
-        "label": "Strasse",
-        "old": null,
-        "new": "Stapfenstrasse 13"
-      },
-      {
-        "label": "PLZ",
-        "old": null,
-        "new": "3098"
-      },
-      {
-        "label": "Ort",
-        "old": null,
-        "new": "Köniz"
+        "old": "0792003243",
+        "new": "+41 79 200 32 43"
       }
     ],
-    "detected_at": "2026-12-23T20:49:42.296073+00:00"
+    "detected_at": "2026-12-24T11:50:25.906195+00:00"
   },
   {
     "key": "node/7001070909",
@@ -2697,37 +2667,12 @@
     "lat": 46.5638822,
     "changes": [
       {
-        "label": "Betreiber",
-        "old": null,
-        "new": "Schilthornbahn"
-      },
-      {
         "label": "Telefon",
-        "old": null,
-        "new": "033 826 00 07"
-      },
-      {
-        "label": "Zugang",
-        "old": null,
-        "new": "permissive"
-      },
-      {
-        "label": "Öffnungszeiten",
-        "old": null,
-        "new": "09:00 - 16:30 Uhr"
-      },
-      {
-        "label": "PLZ",
-        "old": null,
-        "new": "3825"
-      },
-      {
-        "label": "Ort",
-        "old": null,
-        "new": "Mürren"
+        "old": "033 826 00 07",
+        "new": "+41 33 826 00 07"
       }
     ],
-    "detected_at": "2026-12-23T21:51:17.473405+00:00"
+    "detected_at": "2026-12-24T11:50:25.906195+00:00"
   },
   {
     "key": "node/6447441511",
