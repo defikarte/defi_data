@@ -82,16 +82,19 @@
   "type": "Feature",
   "id": "node/2669120577",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Piazze Grande",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/2669120577"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9170614,
-      45.9227955
+      8.9170615,
+      45.9227956
     ]
   }
 },
@@ -118,14 +121,18 @@
   "type": "Feature",
   "id": "node/2768372565",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Porto Communale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/2768372565"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9007999,
+      8.9008,
       45.9308698
     ]
   }
@@ -1299,14 +1306,18 @@
   "type": "Feature",
   "id": "node/4164686872",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Casa comunale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/4164686872"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9200508,
+      8.9200509,
       45.9297268
     ]
   }
@@ -3396,15 +3407,18 @@
   "id": "node/9491874517",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Pedrinate Posta",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9491874517"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.0129837,
-      45.8260716
+      9.0129834,
+      45.8260714
     ]
   }
 },

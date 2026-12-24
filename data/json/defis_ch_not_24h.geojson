@@ -336,23 +336,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/2669120577",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/2669120577"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9170614,
-      45.9227955
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/2734556342",
   "properties": {
     "emergency": "defibrillator",
@@ -367,22 +350,6 @@
     "coordinates": [
       9.1733493,
       47.6506803
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/2768372565",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/2768372565"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9007999,
-      45.9308698
     ]
   }
 },
@@ -1505,22 +1472,6 @@
     "coordinates": [
       8.8821277,
       46.0050686
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/4164686872",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/4164686872"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9200508,
-      45.9297268
     ]
   }
 },
@@ -62718,6 +62669,7 @@
     "addr:postcode": "3400",
     "addr:street": "Kirchbergstrasse",
     "defibrillator:location": "Treppenhaus Gebäude Eingang Südseite",
+    "description": "Anfahrt Naturex AG linkes Gebäude ( Fahne Tabac Trends beachten )",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -69398,8 +69350,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.003539,
-      46.5811398
+      8.0041011,
+      46.5812969
     ]
   }
 },
@@ -70629,6 +70581,7 @@
     "addr:housenumber": "1",
     "addr:postcode": "3006",
     "addr:street": "Jolimontstrasse",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schulhaus Sonnenhof",
@@ -70986,6 +70939,7 @@
     "addr:postcode": "2560",
     "addr:street": "Balainenewg",
     "defibrillator:location": "Turnhalle",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Schule Balainen",
@@ -73240,23 +73194,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9491874517",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/9491874517"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.0129837,
-      45.8260716
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9492020130",
   "properties": {
     "access": "no",
@@ -73507,6 +73444,7 @@
   "type": "Feature",
   "id": "node/9498474636",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Bei Bucherer",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -121351,7 +121289,7 @@
   "type": "Feature",
   "id": "node/10763310489",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "EG, Empfang",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121375,7 +121313,7 @@
   "type": "Feature",
   "id": "node/10763310490",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "1.UG, U130",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121399,7 +121337,7 @@
   "type": "Feature",
   "id": "node/10763310491",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Im UG",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121423,7 +121361,7 @@
   "type": "Feature",
   "id": "node/10763310492",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "3.OG, Korridor G.1, zwischen Büro 302+304",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121447,7 +121385,7 @@
   "type": "Feature",
   "id": "node/10763310493",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "1.OG, Empfang",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121471,7 +121409,7 @@
   "type": "Feature",
   "id": "node/10763310494",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "3.OG, Korridor vor Büro 219",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121541,7 +121479,7 @@
   "type": "Feature",
   "id": "node/10763310498",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Sanizimmer, EG Fertigung",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121565,7 +121503,7 @@
   "type": "Feature",
   "id": "node/10763310499",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Sanizimmer, EG Montage",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121589,7 +121527,7 @@
   "type": "Feature",
   "id": "node/10763310500",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Pausenraum UG",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121613,7 +121551,7 @@
   "type": "Feature",
   "id": "node/10763310501",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Logistik, Hallenbereich",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121637,6 +121575,7 @@
   "type": "Feature",
   "id": "node/10763310502",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Empfang, Haupteingang",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121660,6 +121599,7 @@
   "type": "Feature",
   "id": "node/10763310503",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Stock B, Liftvorplatz Zone West",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -121754,6 +121694,7 @@
   "type": "Feature",
   "id": "node/10763310507",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Rollenlager Seite Allmendstrasse, Lagerbüro",
     "description": "gelber Koffer",
     "emergency": "defibrillator",
@@ -124715,6 +124656,7 @@
   "type": "Feature",
   "id": "node/10770305505",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Eingangsbereich Landi",
     "description": "während Öffnungszeiten",
     "emergency": "defibrillator",
@@ -124931,7 +124873,7 @@
   "type": "Feature",
   "id": "node/10775623105",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Hühnerhubelstrasse 60 -> 5. Stock",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -136007,22 +135949,6 @@
     "coordinates": [
       8.7260485,
       47.4988321
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11091689606",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/11091689606"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0872831,
-      46.7577737
     ]
   }
 },
@@ -161845,14 +161771,14 @@
   "id": "node/12126435502",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Pflegeheim, jetzt Andristmatte, Adelbodenstrasse 25, 3714 Frutigen",
-    "description": "Während den Öffnungszeiten verfügbar. Unmittelbar nach dem Haupteingang rechts.",
+    "defibrillator:location": "nach dem Haupteingang rechts",
+    "description": "Während den Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
     "opening_hours": "Mo-Su 06:30-19:00",
-    "operator": "jetzt Frutigland AG ",
+    "operator": "Frutigland AG",
     "phone": "+41 774859079",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12126435502"
@@ -162218,28 +162144,9 @@
 },
 {
   "type": "Feature",
-  "id": "node/12142882801",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "restaurant zum zimmermann",
-    "description": "beim parkplatz",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12142882801"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.2685047,
-      46.919529
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12143626501",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Empfang Schwimmbad",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -163080,7 +162987,7 @@
   "type": "Feature",
   "id": "node/12167889401",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Empfang, Treppenhaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -163383,6 +163290,7 @@
   "type": "Feature",
   "id": "node/12176276401",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Haupteingang Mitte Gebäude",
     "description": "Nicht 24h zugänglich, da im Gebäude.",
     "emergency": "defibrillator",
@@ -163566,6 +163474,7 @@
   "type": "Feature",
   "id": "node/12185985536",
   "properties": {
+    "access": "permissive",
     "addr:housenumber": "44",
     "addr:street": "Frutigenstrasse",
     "defibrillator:location": "Eingang Buffet",
@@ -175496,26 +175405,6 @@
     "coordinates": [
       7.0793377,
       46.7539502
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12655681301",
-  "properties": {
-    "access": "yes",
-    "check_date": "2025-03-12",
-    "defibrillator:location:fr": "Halle de Gym",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12655681301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0934485,
-      46.7635675
     ]
   }
 },
@@ -194651,7 +194540,9 @@
   "type": "Feature",
   "id": "node/13519107201",
   "properties": {
-    "defibrillator:location": "ZSA Schlossmatt",
+    "access": "permissive",
+    "defibrillator:location": "ZSA Schlossmatt, Erdeschoss",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",

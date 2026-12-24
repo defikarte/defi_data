@@ -668,6 +668,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/2669120577",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Piazze Grande",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/2669120577"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9170615,
+      45.9227956
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/2720821992",
   "properties": {
     "defibrillator:location": "in der ehemaligen Telefonzelle",
@@ -682,6 +702,26 @@
     "coordinates": [
       8.9360315,
       45.9573724
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/2768372565",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Porto Communale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/2768372565"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9008,
+      45.9308698
     ]
   }
 },
@@ -1877,6 +1917,26 @@
     "coordinates": [
       9.0460008,
       45.9003102
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/4164686872",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Casa comunale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/4164686872"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9200509,
+      45.9297268
     ]
   }
 },
@@ -6513,6 +6573,7 @@
   "type": "Feature",
   "id": "node/6564797310",
   "properties": {
+    "access": "yes",
     "addr:city": "Meiringen",
     "addr:housenumber": "10",
     "addr:postcode": "3860",
@@ -52583,8 +52644,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.2739601,
-      46.4453501
+      7.2738805,
+      46.4453107
     ]
   }
 },
@@ -73110,6 +73171,26 @@
     "coordinates": [
       9.5173092,
       47.4782316
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9491874517",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Pedrinate Posta",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/9491874517"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.0129834,
+      45.8260714
     ]
   }
 },
@@ -106381,6 +106462,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/11091689606",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune de Hauterive",
+    "description": "Près de la boîte aux lettres Poste",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11091689606"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.087283,
+      46.7577737
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11093491104",
   "properties": {
     "access": "yes",
@@ -129395,6 +129497,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/12142882801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "beim Parkplatz, Hausecke",
+    "description": "restaurant zum zimmermann",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12142882801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2683738,
+      46.9194847
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12143832701",
   "properties": {
     "access": "yes",
@@ -130282,8 +130405,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4197519,
-      46.9373778
+      7.4198102,
+      46.9373591
     ]
   }
 },
@@ -141743,6 +141866,28 @@
     "coordinates": [
       8.5491417,
       47.3765932
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12655681301",
+  "properties": {
+    "access": "yes",
+    "check_date": "2025-03-12",
+    "defibrillator:location": "Protecion civile",
+    "defibrillator:location:fr": "Halle de Gym",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12655681301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0934484,
+      46.7635675
     ]
   }
 },
@@ -178795,6 +178940,29 @@
     "coordinates": [
       7.5969412,
       46.2205119
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14519367465",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Burgdorf",
+    "addr:postcode": "3400",
+    "addr:street": "Kirchbergstrasse 211",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Naturex AG",
+    "phone": "+41 34 428 54 00",
+    "id": "node/14519367465"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6035287,
+      47.0669212
     ]
   }
 },

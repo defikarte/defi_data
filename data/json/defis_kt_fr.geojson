@@ -3780,14 +3780,19 @@
   "type": "Feature",
   "id": "node/11091689606",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune de Hauterive",
+    "description": "Près de la boîte aux lettres Poste",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11091689606"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0872831,
+      7.087283,
       46.7577737
     ]
   }
@@ -5854,16 +5859,18 @@
   "properties": {
     "access": "yes",
     "check_date": "2025-03-12",
+    "defibrillator:location": "Protecion civile",
     "defibrillator:location:fr": "Halle de Gym",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12655681301"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0934485,
+      7.0934484,
       46.7635675
     ]
   }
