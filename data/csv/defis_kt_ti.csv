@@ -1,6 +1,6 @@
 osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:street,check_date,covered,defibrillator:location,defibrillator:location:de,defibrillator:location:en,description,email,emergency,emergency:phone,fixme,id,image,image:license,indoor,level,location,name,note,opening_hours,operator,phone,ref,source,survey:date,wheelchair
 417175648,node,46.0539008,8.9945017,,,,,,,,,,,,,defibrillator,144,,node/417175648,,,,,,,,,,,,,,
-738927042,node,46.4866565,8.8056112,,,,,,,,,,,,,defibrillator,144,,node/738927042,,,,,,,,,,,,,,
+738927042,node,46.4866564,8.8056111,yes,,,,,,,Ex cabina telefonica,,,,,defibrillator,144,,node/738927042,,,no,,,,,24/7,,,,,,
 2421638144,node,45.9231225,8.9139,yes,,,,,,,"A gauche à la sortie de l'église, contre le mur, à l'extérieur",,,,,defibrillator,144,,node/2421638144,,,no,,,,,24/7,,,,,,
 2464562870,node,46.0059687,8.9655565,yes,,,,,,,,,,,,defibrillator,144,,node/2464562870,,,no,0,,,,24/7,,,,,,yes
 2669120577,node,45.9227955,8.9170614,,,,,,,,,,,,,defibrillator,144,,node/2669120577,,,no,,,,,,,,,,,
@@ -13,7 +13,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 3508258235,node,46.1744947,8.9433339,,,,,,,,,,,,,defibrillator,144,,node/3508258235,,,,,,,,24/7,,,,,,
 3571955217,node,46.1700182,8.7786207,yes,,,,,,booth,cabina telefonica,,,,,defibrillator,144,,node/3571955217,,,no,,,,,24/7,,,,,,
 3657993862,node,45.950207,8.9645033,yes,,,,,,,Piazza Francesco Borromini,,,,,defibrillator,144,,node/3657993862,,,no,,,,,24/7,,,,,,
-3664433041,node,46.3163563,8.4928902,,,,,,,,,,,,,defibrillator,144,,node/3664433041,,,,,,,,,,,,,,
+3664433041,node,46.3163563,8.4928903,yes,,,,,,,Casa comunale,,,,,defibrillator,144,,node/3664433041,,,no,,,,,24/7,,,,,,
 3871020219,node,45.9210669,8.9865757,yes,,,,,,,Piazza Giuseppe Motta,,,,,defibrillator,144,,node/3871020219,File:Piazza Giuseppe Motta 2.jpg,,no,,,,,24/7,,,,,,
 3874234257,node,45.8323639,9.0340719,yes,,,,,,,,,,,,defibrillator,144,,node/3874234257,,,,,,,,,,,,,,
 3918783076,node,45.8613837,9.0079799,,,,,,,,Vicino parcheggi cooperativa,,,,,defibrillator,144,,node/3918783076,,,,,,,,24/7,Fondazione Ticino Cuore,,,,,
@@ -309,7 +309,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 12350515201,node,46.0137662,8.9641625,,,,,,,,"Via Taddei 6, Viganello",,,,,defibrillator,144,,node/12350515201,,,yes,,,,,,Privat,+41919711262,,"local_knowledge, defikarte.ch",,
 12369302201,node,46.036961,8.954822,yes,,,,,,,"Entrata del parcheggio, fermata posta",,,,,defibrillator,144,,node/12369302201,,,no,0,,,,24/7,,,,,,
 12453065801,node,46.1748785,8.8226565,yes,,,,,,,Green SOS post next to the path,,,,,defibrillator,144,,node/12453065801,,,no,,,,,24/7,,,,,,
-12595681701,node,46.4936949,8.8165176,yes,,,,,,,atrio chiesa di Carì,,,24/24h,,defibrillator,144,,node/12595681701,,,no,,,,,24/7,comune di Faido,,,,,
+12595681701,node,46.4936949,8.8165176,yes,,,,,,,atrio chiesa di Carì,,,,,defibrillator,144,,node/12595681701,,,no,,,,,24/7,comune di Faido,,,,,
 12647420945,node,45.9772688,8.9094113,yes,,,,,,,,,,,,defibrillator,144,,node/12647420945,,,no,0,,,,24/7,,,,,,yes
 12694834201,node,46.0009229,8.9245516,,,,,,,,incrocio via dei panora,,,deibrillatore pubblico,,defibrillator,144,,node/12694834201,,,no,,,,,24/7,comune,,,,,
 12697016920,node,45.9993494,8.9483336,permissive,,,,,,,all'entrata alla destra,,,,,defibrillator,144,,node/12697016920,,,yes,0,,,,,LAC,,,,,yes
@@ -367,3 +367,5 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 14292560101,node,46.1249938,8.7088564,yes,,,,,,,6614 Porta,,,Öffentlich zugänglich,,defibrillator,144,,node/14292560101,,,no,,,,,24/7,Gemeinde,,,,,
 14458357701,node,46.1865432,8.8367552,yes,,,,,,,Locarno,,,,,defibrillator,,,node/14458357701,https://back.openaedmap.org/api/v1/photos/view/3kF-NqRS0zy7en_oLOGyXQ.webp,CC0,no,,,,,24/7,,+41 78 967 33 25,,,,
 14490309901,node,46.2402615,8.7072476,,,,,,,,Ex municipio di Moghegno,,,Armadietto con allarme,,defibrillator,144,,node/14490309901,,,no,0,,,,24/7,,,,,,
+14516482601,node,46.4767791,8.8009381,yes,,,,,,,Centro scolastico,,,,,defibrillator,144,,node/14516482601,,,no,,,,,24/7,,,,,,
+14516491101,node,46.2887862,8.4969882,yes,,,,,,,Interno casa comunale,,,,,defibrillator,144,,node/14516491101,,,yes,,,,,24/7,,,,,,

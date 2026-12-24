@@ -17,7 +17,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:country,addr:floor,addr:housenumbe
 8173665988,node,47.5665159,7.6024398,no,,,,,,,,6.60,,"über Alarmzentrale 24h verfügbar, ansonsten während Betriebszeiten",,defibrillator,144,,node/8173665988,yes,,,,,,,,,ETH Zürich,+41 44 342 11 88,,,,,,
 8341301240,node,47.4839217,7.7279459,yes,,,,,,,,Bei Eingang Turnhalle,,nur während Öffnungszeiten verfügbar,,defibrillator,144,,node/8341301240,yes,,,,,,,,,Stadt Liestal,+41 61 927 52 18,,,,,,
 8341301241,node,47.4772369,7.7403992,yes,,,,,,,,"Foyer (Eingangsbereich) Sporthalle Frenke, vor Treppenabgang rechts in 1. Untergeschoss",,nur während Öffnungszeiten verfügbar,,defibrillator,144,,node/8341301241,yes,,,,,,,,,Stadt Liestal,+41 61 927 52 18,,,,,,
-8418047182,node,47.3973166,7.6917776,,,,,,,,,,,,,defibrillator,144,,node/8418047182,,,,,,,,,,,,,,,,,
+8418047182,node,47.3973161,7.6917788,yes,,,,,,,,Reigoldswil Dorfplatz,,Bei dein Infotafeln /neben Postfächern unter dem Dach,,defibrillator,144,,node/8418047182,no,,,,,,,,24/7,,,,,,,,
 8418047183,node,47.3901512,7.6964748,,,,,,,,,,,,,defibrillator,144,,node/8418047183,,,,,,,,,,,,,,,,,
 8446759518,node,47.4974822,7.5921123,yes,,,,,,,,Sportplatz Weihermatt Ecken Egertenstrasse,,,,defibrillator,144,,node/8446759518,no,,0,,,,,,24/7,"Gemeinde Reinach, Hauptstrasse 10, 4153 Reinach BL",+41 61 511 60 00,,,,,,
 8446778417,node,47.5065269,7.6018915,yes,,,,,,,,Tramstation Surbaum,,,,defibrillator,144,,node/8446778417,no,,0,,,,,,24/7,"Gemeinde Reinach, Hauptstrasse 10, 4153 Reinach BL",+41 61 511 60 00,,,,,,
@@ -699,3 +699,4 @@ Sichtbar von der Strasse aus.",,defibrillator,144,,node/9075763717,no,,,,,,,,24/
 14483892269,node,47.554576,7.6012625,yes,,,,,,,2026-12-12,An der Wand des Ganges bei den Toiletten.,,,,defibrillator,,,node/14483892269,yes,,0,,,,,,Tu-Su 11:00-18:00,Kunstmuseum Basel,,,,,,,
 14511725301,node,47.5015022,7.5604085,permissive,,,,,,,,"Stiftung Blumenrain, Alters- und Pflegeheim",,"EG, rechts neben Empfang",bzm@blumenrain.ch,defibrillator,144,,node/14511725301,yes,,0,,,,,,Mo - Su 8:00 - 20:00,Stiftung Blumenrain,+41 61 725 25 25,,,,,,
 14511728601,node,47.4860263,7.5464991,permissive,,,,,,,,Stiftung Blumenrain,,"Eingangsbereich, links nach den Glastüren",bzm@blumenrain.ch,defibrillator,144,,node/14511728601,yes,,0,,,,,,Mo - Su 8:00 - 20:00,Stiftung Blumenrain,+41 61 725 25 25,,,,,,
+14514768301,node,47.4695043,7.5967623,yes,,,,,,,,"Trammschlaufe, Endstation 11er, strassenseitig",,,,defibrillator,144,,node/14514768301,no,,,,,,,,,,,,,,,,

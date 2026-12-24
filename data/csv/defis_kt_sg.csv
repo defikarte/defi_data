@@ -191,7 +191,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:country,addr:housenumber,addr:plac
 7863755983,node,47.4773765,9.0339106,yes,,,,,,,,,,beim rechten Eingang Schulhaus an der Wand,,,AED ist 24h verfügbar,,,defibrillator,144,node/7863755983,,,,,,,,,,,24/7,,,,,,,,,,
 7863755984,node,47.4782304,9.0333688,yes,,,,,,,,,,"An der Aussenwand Turnhalle, beim Geräteschopf",,,AED ist 24h verfügbar,,,defibrillator,144,node/7863755984,,,,,,,,,,,24/7,,,,,,,,,,
 7863766185,node,47.4669806,9.0491375,yes,,,,,,,,2025-08-08,,Haupteingang Schulverwaltung neben Bancomat,,,AED ist 24h verfügbar,,,defibrillator,144,node/7863766185,,,no,,,,,,,,24/7,,,,,,,,,,
-7863766186,node,47.4631337,9.0417199,yes,,,,,,,,,,Haupteingang Stadtsaal,,,AED ist 24h verfügbar,,,defibrillator,144,node/7863766186,,,no,,,,,,,,24/7,,,,,,,,,,
+7863766186,node,47.4631337,9.0417199,yes,,,,,,,,2026-12-23,,Haupteingang Stadtsaal,,,AED ist 24h verfügbar,,,defibrillator,144,node/7863766186,,,no,,,,,,,,24/7,,,,,,,,,,
 7863766187,node,47.4755423,9.0365486,yes,,,,,,,,,,Beim Haupteingang Gemeindehaus,,,AED ist 24h verfügbar,,,defibrillator,144,node/7863766187,,,no,,,,,,,,24/7,,,,,,,,,,
 7863766188,node,47.4755546,9.0640064,yes,,,,,,,,,,Aussenwand bei Turnhalle,,,AED ist 24h verfügbar,,,defibrillator,144,node/7863766188,,,,,,,,,,,24/7,,,,,,,,,,
 7863906856,node,47.3028914,9.0845641,permissive,,,,,,,,,,Schalterbereich der Gemeindeverwaltung,,,während Öffnungszeiten verfügbar,,sicherheit@sg.ch,defibrillator,144,node/7863906856,,,yes,,,,0,,,,"Mo-Th 08:00-11:30, 13:30-17:00, Fr 08:00-11:30, 13:30-16:00",Kanton St.Gallen Staatskanzlei,,,+41 58 229 29 08,,,,,,
