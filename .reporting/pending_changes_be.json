@@ -1640,12 +1640,12 @@
     "lat": 47.0672728,
     "changes": [
       {
-        "label": "Zugang",
-        "old": "yes",
-        "new": "permissive"
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Anfahrt Naturex AG linkes Gebäude ( Fahne Tabac Trends beachten )"
       }
     ],
-    "detected_at": "2026-12-21T21:50:41.696174+00:00"
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
   },
   {
     "key": "node/9207275554",
@@ -2890,5 +2890,494 @@
       }
     ],
     "detected_at": "2026-12-24T08:48:33.748800+00:00"
+  },
+  {
+    "key": "node/10763310489",
+    "name": "Bedag Informatik AG",
+    "has_name": true,
+    "detail": "EG, Empfang",
+    "address": null,
+    "lon": 7.4398,
+    "lat": 46.95443,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310490",
+    "name": "Bedag Informatik AG",
+    "has_name": true,
+    "detail": "1.UG, U130",
+    "address": null,
+    "lon": 7.43982,
+    "lat": 46.9546,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310491",
+    "name": "Bedag Informatik AG",
+    "has_name": true,
+    "detail": "Im UG",
+    "address": null,
+    "lon": 7.43976,
+    "lat": 46.95507,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310492",
+    "name": "Bedag Informatik AG",
+    "has_name": true,
+    "detail": "3.OG, Korridor G.1, zwischen Büro 302+304",
+    "address": null,
+    "lon": 7.43617,
+    "lat": 46.94563,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310493",
+    "name": "Bedag Informatik AG",
+    "has_name": true,
+    "detail": "1.OG, Empfang",
+    "address": null,
+    "lon": 7.43612,
+    "lat": 46.94546,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310494",
+    "name": "Bedag Informatik AG",
+    "has_name": true,
+    "detail": "3.OG, Korridor vor Büro 219",
+    "address": null,
+    "lon": 7.43636,
+    "lat": 46.94562,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310498",
+    "name": "Bystronic Laser AG",
+    "has_name": true,
+    "detail": "Sanizimmer, EG Fertigung",
+    "address": null,
+    "lon": 7.69304,
+    "lat": 47.19183,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310499",
+    "name": "Bystronic Laser AG",
+    "has_name": true,
+    "detail": "Sanizimmer, EG Montage",
+    "address": null,
+    "lon": 7.69374,
+    "lat": 47.19205,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310500",
+    "name": "Bystronic Laser AG",
+    "has_name": true,
+    "detail": "Pausenraum UG",
+    "address": null,
+    "lon": 7.69408,
+    "lat": 47.19213,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310501",
+    "name": "Bystronic Laser AG",
+    "has_name": true,
+    "detail": "Logistik, Hallenbereich",
+    "address": null,
+    "lon": 7.69261,
+    "lat": 47.1925,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310502",
+    "name": "Eidgenössische Finanzmarktaufsicht FINMA",
+    "has_name": true,
+    "detail": "Empfang, Haupteingang",
+    "address": null,
+    "lon": 7.433,
+    "lat": 46.94716,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310503",
+    "name": "Eidgenössische Finanzmarktaufsicht FINMA",
+    "has_name": true,
+    "detail": "Stock B, Liftvorplatz Zone West",
+    "address": null,
+    "lon": 7.43339,
+    "lat": 46.94717,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10763310507",
+    "name": "Simplex AG Bern",
+    "has_name": true,
+    "detail": "Rollenlager Seite Allmendstrasse, Lagerbüro",
+    "address": null,
+    "lon": 7.46272,
+    "lat": 47.00342,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10770305505",
+    "name": "Landi",
+    "has_name": false,
+    "detail": "Eingangsbereich Landi",
+    "address": null,
+    "lon": 8.1722728,
+    "lat": 46.7283514,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10775623105",
+    "name": "Unternehmen: Arthrex Swiss AG",
+    "has_name": false,
+    "detail": "Hühnerhubelstrasse 60 -> 5. Stock",
+    "address": null,
+    "lon": 7.4958783,
+    "lat": 46.9041534,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/12126435502",
+    "name": "Frutigland AG",
+    "has_name": false,
+    "detail": "nach dem Haupteingang rechts",
+    "address": null,
+    "lon": 7.6429546,
+    "lat": 46.5846893,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "jetzt Frutigland AG ",
+        "new": "Frutigland AG"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Pflegeheim, jetzt Andristmatte, Adelbodenstrasse 25, 3714 Frutigen",
+        "new": "nach dem Haupteingang rechts"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Während den Öffnungszeiten verfügbar. Unmittelbar nach dem Haupteingang rechts.",
+        "new": "Während den Öffnungszeiten verfügbar"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/12142882801",
+    "name": "beim Parkplatz, Hausecke",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.2683738,
+    "lat": 46.9194847,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "restaurant zum zimmermann",
+        "new": "beim Parkplatz, Hausecke"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "beim parkplatz",
+        "new": "restaurant zum zimmermann"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/12143626501",
+    "name": "Empfang Schwimmbad",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.8236175,
+    "lat": 47.2446219,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/12167889401",
+    "name": "Pflege und Betreuung Schwarzenburgerland",
+    "has_name": false,
+    "detail": "Empfang, Treppenhaus",
+    "address": null,
+    "lon": 7.3400111,
+    "lat": 46.8144306,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/12176276401",
+    "name": "Immobilien Stadt Bern",
+    "has_name": false,
+    "detail": "Haupteingang Mitte Gebäude",
+    "address": null,
+    "lon": 7.4219886,
+    "lat": 46.9354377,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/12185985536",
+    "name": "Lifetec AG",
+    "has_name": false,
+    "detail": "Eingang Buffet",
+    "address": "Frutigenstrasse 44",
+    "lon": 7.6251858,
+    "lat": 46.7485076,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/13519107201",
+    "name": "Schule Schlossmatt",
+    "has_name": false,
+    "detail": "ZSA Schlossmatt, Erdeschoss",
+    "address": null,
+    "lon": 7.5571257,
+    "lat": 46.8756393,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "ZSA Schlossmatt",
+        "new": "ZSA Schlossmatt, Erdeschoss"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/6564797310",
+    "name": "Ghelma AG",
+    "has_name": false,
+    "detail": null,
+    "address": "Liechtenenstrasse 10, 3860 Meiringen",
+    "lon": 8.1728216,
+    "lat": 46.7286276,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/9367107205",
+    "name": "Jungfraubahn",
+    "has_name": false,
+    "detail": "Station Eigerwand",
+    "address": null,
+    "lon": 8.0041011,
+    "lat": 46.5812969,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "46.581140,8.003539",
+        "new": "46.581297,8.004101"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/9376215945",
+    "name": "Schulhaus Sonnenhof",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Jolimontstrasse 1, 3006 Bern",
+    "lon": 7.4709746,
+    "lat": 46.9425854,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/9392889964",
+    "name": "Schule Balainen",
+    "has_name": false,
+    "detail": "Turnhalle",
+    "address": "Balainenewg 25, 2560 Nidau",
+    "lon": 7.238266,
+    "lat": 47.1231982,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/9498474636",
+    "name": "Bucherer SA",
+    "has_name": false,
+    "detail": "Bei Bucherer",
+    "address": null,
+    "lon": 7.6284921,
+    "lat": 46.7607177,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-24T20:49:44.829144+00:00"
   }
 ]
