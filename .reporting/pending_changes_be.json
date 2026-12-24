@@ -2918,5 +2918,32 @@
       }
     ],
     "detected_at": "2026-12-23T21:51:17.473405+00:00"
+  },
+  {
+    "key": "node/8734513571",
+    "name": "St Ursula Kirche",
+    "has_name": false,
+    "detail": "Next to hall door, outside. Currently defective, waiting new pads",
+    "address": "Jubiläumsplatz 2, 3005 Bern",
+    "lon": 7.4533769,
+    "lat": 46.9398488,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": null,
+        "new": "Next to hall door, outside. Currently defective, waiting new pads"
+      },
+      {
+        "label": "Stockwerk",
+        "old": null,
+        "new": "0"
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "no"
+      }
+    ],
+    "detected_at": "2026-12-24T08:48:33.748800+00:00"
   }
 ]
