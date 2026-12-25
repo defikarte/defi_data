@@ -609,6 +609,7 @@
     "contact:emergency": "144",
     "contact:phone": "+41 31 3288700",
     "defibrillator:location": "AED im Erdgeschoss, rechts neben Eingang an der Wand im Empfangsraum. Zugang via Haupteingang Bubenbergplatz. Bitte Öffnungszeiten beachten.",
+    "description": ". Bitte Öffnungszeiten beachten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "image_1": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Burgerspital_Bubenbergplatz_Bern.jpg/800px-Burgerspital_Bubenbergplatz_Bern.jpg",
@@ -5427,6 +5428,7 @@
   "type": "Feature",
   "id": "node/6527751658",
   "properties": {
+    "access": "permissive",
     "description": "Manual ramp available to get into the building.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -35716,6 +35718,7 @@
   "type": "Feature",
   "id": "node/7908632207",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Kassenbereich Migros (Erdgeschoss)",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -53523,8 +53526,8 @@
   "type": "Feature",
   "id": "node/8852669266",
   "properties": {
-    "access": "yes",
-    "defibrillator:location": "Wenn man den Haupteingang vom Waisenhausplatz aus (einziger zugänglicher Eingang) bei der NMS benützt, den Gang geradeaus läuft und dann am Ende des Flurs auf der linken Seite hängt an der Wand der Defibrillator (ca. vis-à-vis von den Toiletten).",
+    "access": "permissive",
+    "defibrillator:location": "Haupteingang vom Waisenhausplatz aus (einziger zugänglicher Eingang), den Gang geradeaus und dann am Ende des Flurs auf der linken Seite an der Wand (ca. vis-à-vis von den Toiletten).",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -53877,7 +53880,7 @@
   "type": "Feature",
   "id": "node/8865680197",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Bernmobil Büro, 2. Stock",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -54095,7 +54098,7 @@
   "id": "node/8869295823",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "In corridor left behind entrance area / Im Gang hinter Eingangsbereich links",
+    "defibrillator:location": "Im Gang hinter Eingangsbereich links / In corridor left behind entrance area",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -75726,6 +75729,7 @@
   "type": "Feature",
   "id": "node/9562073960",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Im Gebäude, beim Kaffeeautomat",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -85496,7 +85500,7 @@
   "type": "Feature",
   "id": "node/9917843259",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -101589,7 +101593,9 @@
   "type": "Feature",
   "id": "node/10268722279",
   "properties": {
-    "defibrillator:location": "Im Pickwick's Pub nach Eingangsschleuse rechts",
+    "access": "permissive",
+    "defibrillator:location": "nach Eingangsschleuse rechts",
+    "description": "Im Pickwick's Pub",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -141437,7 +141443,7 @@
   "type": "Feature",
   "id": "node/11368751769",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Zentweg 9, 3. OG, neben dem Eingang auf der rechten Seite (zwischen Damen-Toilette und Putzraum) - hängt gut ersichtlich im Eingangsbereich!",
     "description": "während den Öffnungszeiten verfügbar.",
     "emergency": "defibrillator",
@@ -175258,6 +175264,7 @@
   "type": "Feature",
   "id": "node/12655528601",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Monbijoustrasse 68",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -186040,6 +186047,7 @@
   "type": "Feature",
   "id": "node/13120736901",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Haupteingang Alterszentrum Riggishof",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -190740,6 +190748,7 @@
   "type": "Feature",
   "id": "node/13324020701",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Effingerhaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -190974,6 +190983,7 @@
   "type": "Feature",
   "id": "node/13338117201",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Gottfried-Ischer-Weg 11",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -191038,6 +191048,7 @@
   "type": "Feature",
   "id": "node/13340875901",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Dossenhütte SAC",
     "description": "Während der Bewartungszeit Juni- September",
     "emergency": "defibrillator",

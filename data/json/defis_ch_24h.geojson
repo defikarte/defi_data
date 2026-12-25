@@ -1050,9 +1050,10 @@
   "type": "Feature",
   "id": "node/3531534217",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "contact:emergency": "144",
-    "defibrillator:location": "AED im Erdgeschoss, rechts an der Wand im Empfangsraum. Zugang via Haupteingang Murtenstrasse mit Gegensprechanlage. Bitte Öffnungszeiten beachten.",
+    "defibrillator:location": "im Erdgeschoss, rechts an der Wand im Empfangsraum,Haupteingang Murtenstrasse mit Gegensprechanlage",
+    "description": "Bitte Öffnungszeiten beachten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "image_1": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/20150520_SanPol_Zugang_DSC05200.JPG/800px-20150520_SanPol_Zugang_DSC05200.JPG",
@@ -14365,7 +14366,7 @@
     "addr:postcode": "3600",
     "addr:street": "Frohsinnweg",
     "check_date": "2026-06-29",
-    "defibrillator:location": "Feuerwehr Thun",
+    "defibrillator:location": "Bei Tankstelle auf der Südseite des Gebäudes",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -14375,8 +14376,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6219458,
-      46.7572099
+      7.6219304,
+      46.7569908
     ]
   }
 },
@@ -55657,8 +55658,8 @@
   "id": "node/8848329917",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Raiffeisenbank, Lehngasse 16, 3812 Wilderswil",
-    "description": "In hellgrüner Metallbox aussen neben Geldautomat",
+    "defibrillator:location": "In hellgrüner Metallbox aussen neben Geldautomat",
+    "description": "Raiffeisenbank",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -129988,8 +129989,7 @@
   "id": "node/12153524501",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "BKW Energie AG, Schüpbachstrasse 22, 3543 Emmenmatt, neben Eingang, rechts",
-    "description": "öffentlich zugänglich, neben Eingang, rechts",
+    "defibrillator:location": "BKW Energie AG, neben Eingang, rechts",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -130140,29 +130140,6 @@
     "coordinates": [
       9.5694458,
       46.9860712
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12159412701",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Elektro Feuz 6197 Schangnau",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "Samariterverein Schangnau",
-    "phone": "+41344933610",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12159412701"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.734375,
-      46.7172687
     ]
   }
 },
@@ -131323,7 +131300,7 @@
   "id": "node/12207222001",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Grunachen 13c 6197 Schangnau",
+    "defibrillator:location": "Elektro Feuz 6197 Schangnau",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -151033,8 +151010,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3323111,
-      47.065358
+      7.3320849,
+      47.0652503
     ]
   }
 },

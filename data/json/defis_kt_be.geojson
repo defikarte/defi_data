@@ -339,6 +339,7 @@
     "contact:emergency": "144",
     "contact:phone": "+41 31 3288700",
     "defibrillator:location": "AED im Erdgeschoss, rechts neben Eingang an der Wand im Empfangsraum. Zugang via Haupteingang Bubenbergplatz. Bitte Öffnungszeiten beachten.",
+    "description": ". Bitte Öffnungszeiten beachten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "image_1": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Burgerspital_Bubenbergplatz_Bern.jpg/800px-Burgerspital_Bubenbergplatz_Bern.jpg",
@@ -475,9 +476,10 @@
   "type": "Feature",
   "id": "node/3531534217",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "contact:emergency": "144",
-    "defibrillator:location": "AED im Erdgeschoss, rechts an der Wand im Empfangsraum. Zugang via Haupteingang Murtenstrasse mit Gegensprechanlage. Bitte Öffnungszeiten beachten.",
+    "defibrillator:location": "im Erdgeschoss, rechts an der Wand im Empfangsraum,Haupteingang Murtenstrasse mit Gegensprechanlage",
+    "description": "Bitte Öffnungszeiten beachten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "image_1": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/20150520_SanPol_Zugang_DSC05200.JPG/800px-20150520_SanPol_Zugang_DSC05200.JPG",
@@ -3802,6 +3804,7 @@
   "type": "Feature",
   "id": "node/6527751658",
   "properties": {
+    "access": "permissive",
     "description": "Manual ramp available to get into the building.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -20372,7 +20375,7 @@
     "addr:postcode": "3600",
     "addr:street": "Frohsinnweg",
     "check_date": "2026-06-29",
-    "defibrillator:location": "Feuerwehr Thun",
+    "defibrillator:location": "Bei Tankstelle auf der Südseite des Gebäudes",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -20382,8 +20385,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6219458,
-      46.7572099
+      7.6219304,
+      46.7569908
     ]
   }
 },
@@ -28494,6 +28497,7 @@
   "type": "Feature",
   "id": "node/7908632207",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Kassenbereich Migros (Erdgeschoss)",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -32927,8 +32931,8 @@
   "id": "node/8848329917",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Raiffeisenbank, Lehngasse 16, 3812 Wilderswil",
-    "description": "In hellgrüner Metallbox aussen neben Geldautomat",
+    "defibrillator:location": "In hellgrüner Metallbox aussen neben Geldautomat",
+    "description": "Raiffeisenbank",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -32986,8 +32990,8 @@
   "type": "Feature",
   "id": "node/8852669266",
   "properties": {
-    "access": "yes",
-    "defibrillator:location": "Wenn man den Haupteingang vom Waisenhausplatz aus (einziger zugänglicher Eingang) bei der NMS benützt, den Gang geradeaus läuft und dann am Ende des Flurs auf der linken Seite hängt an der Wand der Defibrillator (ca. vis-à-vis von den Toiletten).",
+    "access": "permissive",
+    "defibrillator:location": "Haupteingang vom Waisenhausplatz aus (einziger zugänglicher Eingang), den Gang geradeaus und dann am Ende des Flurs auf der linken Seite an der Wand (ca. vis-à-vis von den Toiletten).",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -33008,7 +33012,7 @@
   "type": "Feature",
   "id": "node/8865680197",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Bernmobil Büro, 2. Stock",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -33093,7 +33097,7 @@
   "id": "node/8869295823",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "In corridor left behind entrance area / Im Gang hinter Eingangsbereich links",
+    "defibrillator:location": "Im Gang hinter Eingangsbereich links / In corridor left behind entrance area",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -38598,6 +38602,7 @@
   "type": "Feature",
   "id": "node/9562073960",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Im Gebäude, beim Kaffeeautomat",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -40091,7 +40096,7 @@
   "type": "Feature",
   "id": "node/9917843259",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Verkaufsfläche LIDL",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -42140,7 +42145,9 @@
   "type": "Feature",
   "id": "node/10268722279",
   "properties": {
-    "defibrillator:location": "Im Pickwick's Pub nach Eingangsschleuse rechts",
+    "access": "permissive",
+    "defibrillator:location": "nach Eingangsschleuse rechts",
+    "description": "Im Pickwick's Pub",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -49148,7 +49155,7 @@
   "type": "Feature",
   "id": "node/11368751769",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Zentweg 9, 3. OG, neben dem Eingang auf der rechten Seite (zwischen Damen-Toilette und Putzraum) - hängt gut ersichtlich im Eingangsbereich!",
     "description": "während den Öffnungszeiten verfügbar.",
     "emergency": "defibrillator",
@@ -53445,8 +53452,7 @@
   "id": "node/12153524501",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "BKW Energie AG, Schüpbachstrasse 22, 3543 Emmenmatt, neben Eingang, rechts",
-    "description": "öffentlich zugänglich, neben Eingang, rechts",
+    "defibrillator:location": "BKW Energie AG, neben Eingang, rechts",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -53486,29 +53492,6 @@
     "coordinates": [
       7.2955978,
       47.1410517
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12159412701",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Elektro Feuz 6197 Schangnau",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "Samariterverein Schangnau",
-    "phone": "+41344933610",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12159412701"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.734375,
-      46.7172687
     ]
   }
 },
@@ -53769,7 +53752,7 @@
   "id": "node/12207222001",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Grunachen 13c 6197 Schangnau",
+    "defibrillator:location": "Elektro Feuz 6197 Schangnau",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -57192,6 +57175,7 @@
   "type": "Feature",
   "id": "node/12655528601",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Monbijoustrasse 68",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -59386,6 +59370,7 @@
   "type": "Feature",
   "id": "node/13120736901",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Haupteingang Alterszentrum Riggishof",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -59446,8 +59431,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3323111,
-      47.065358
+      7.3320849,
+      47.0652503
     ]
   }
 },
@@ -60455,6 +60440,7 @@
   "type": "Feature",
   "id": "node/13324020701",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Effingerhaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -60575,6 +60561,7 @@
   "type": "Feature",
   "id": "node/13338117201",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Gottfried-Ischer-Weg 11",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -60597,6 +60584,7 @@
   "type": "Feature",
   "id": "node/13340875901",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Dossenhütte SAC",
     "description": "Während der Bewartungszeit Juni- September",
     "emergency": "defibrillator",
