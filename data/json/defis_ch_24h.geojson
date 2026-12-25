@@ -143541,6 +143541,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/12731894612",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Outside, facing the playground",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12731894612"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9612202,
+      46.2599472
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12732093402",
   "properties": {
     "access": "yes",
