@@ -77912,6 +77912,7 @@
   "id": "node/8080529366",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-25",
     "defibrillator:location": "Haupteingang, rechts an der Wand",
     "description": "während Schulbetrieb verfügbar",
     "emergency": "defibrillator",
@@ -77932,6 +77933,7 @@
   "id": "node/8080529367",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-25",
     "defibrillator:location": "Haupteingang, links an der Wand",
     "description": "während Schulbetrieb verfügbar",
     "emergency": "defibrillator",
