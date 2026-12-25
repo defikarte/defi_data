@@ -3,9 +3,9 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 738927042,node,46.4866564,8.8056111,yes,,,,,,,Ex cabina telefonica,,,,,defibrillator,144,,node/738927042,,,no,,,,,24/7,,,,,,
 2421638144,node,45.9231225,8.9139,yes,,,,,,,"A gauche à la sortie de l'église, contre le mur, à l'extérieur",,,,,defibrillator,144,,node/2421638144,,,no,,,,,24/7,,,,,,
 2464562870,node,46.0059687,8.9655565,yes,,,,,,,,,,,,defibrillator,144,,node/2464562870,,,no,0,,,,24/7,,,,,,yes
-2669120577,node,45.9227955,8.9170614,,,,,,,,,,,,,defibrillator,144,,node/2669120577,,,no,,,,,,,,,,,
+2669120577,node,45.9227956,8.9170615,yes,,,,,,,Piazze Grande,,,,,defibrillator,144,,node/2669120577,,,no,,,,,24/7,,,,,,
 2720821992,node,45.9573724,8.9360315,,,,,,,,in der ehemaligen Telefonzelle,,,,,defibrillator,144,,node/2720821992,,,no,,,,,24/7,,,,,,
-2768372565,node,45.9308698,8.9007999,,,,,,,,,,,,,defibrillator,144,,node/2768372565,,,,,,,,,,,,,,
+2768372565,node,45.9308698,8.9008,yes,,,,,,,Porto Communale,,,,,defibrillator,144,,node/2768372565,,,no,,,,,24/7,,,,,,
 3046388525,node,46.1536773,8.781504,yes,,,,,,,Parco giochi via Muraccio,,,,,defibrillator,144,,node/3046388525,,,no,,,,,24/7,,,,,,
 3111033506,node,46.0033886,8.9518913,,,,,,,,"Accessible, on street.",,,,,defibrillator,144,,node/3111033506,,,no,,,,,,,,,,,
 3193178039,node,46.093704,8.8243193,yes,,,,,,,An der Hausfassade,,,,,defibrillator,144,,node/3193178039,,,no,,,,,24/7,SUSPI,,,,,
@@ -66,7 +66,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 4131430498,node,45.9075286,9.0015418,,,,,,,,Parcheggi,,,,,defibrillator,144,,node/4131430498,,,no,,,,,24/7,Fondazione Ticino Cuore,,,,,
 4131430499,node,45.9003102,9.0460008,yes,,,,,,,Esterno negozio,,,,,defibrillator,144,,node/4131430499,,,no,,,,,24/7,Fondazione Ticino Cuore,,,,,yes
 4162994703,node,46.0050686,8.8821277,,,,,,,,"On the outside, close to the street.",,,,,defibrillator,144,,node/4162994703,,,no,,,,,,,,,,,
-4164686872,node,45.9297268,8.9200508,,,,,,,,,,,,,defibrillator,144,,node/4164686872,,,,,,,,,,,,,,
+4164686872,node,45.9297268,8.9200509,yes,,,,,,,Casa comunale,,,,,defibrillator,144,,node/4164686872,,,no,,,,,24/7,,,,,,
 4351219239,node,46.181129,8.8509344,,,,,,,,,,,,,defibrillator,144,,node/4351219239,,,no,,,,,,,,,,,
 4499021417,node,46.1777092,8.8638961,,,,,,,,"si trova in via centro sportivo,di fianco al albo comunale",,,,,defibrillator,144,,node/4499021417,,,no,0,,,,24/7,,,,,,yes
 4499078766,node,46.1867271,8.8507854,yes,,,,,,,,,,,,defibrillator,144,,node/4499078766,,,no,0,,,,24/7,,,,,,yes
@@ -173,7 +173,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 9317853521,node,46.1406743,8.9163228,,,,,,,,In der Krankenabteilung,,,"Während Öffnungszeiten, zum Teil auch ausserhalb Öffnungszeiten über die Tel.-Nummer erreichbar",,defibrillator,144,,node/9317853521,,,yes,,,,,Mo-Fr 08:00-16:00,Krankenabteilung Monte Ceneri (Militär),+41584698050,,,,
 9370114417,node,46.1355365,8.8249953,yes,,,,,,,kleines Häuschen,,,,,defibrillator,144,,node/9370114417,,,no,,,,,24/7,,,,,,
 9388573185,node,45.9703451,8.8733122,yes,,,,,,,Neben dem Eingang des Fussballfeld,,,,,defibrillator,144,,node/9388573185,,,no,,,,,24/7,,,,,,limited
-9491874517,node,45.8260716,9.0129837,yes,,,,,,,,,,,,defibrillator,144,,node/9491874517,,,,,,,,,,,,,,
+9491874517,node,45.8260714,9.0129834,yes,,,,,,,Pedrinate Posta,,,,,defibrillator,144,,node/9491874517,,,no,,,,,24/7,,,,,,
 9498474639,node,46.0012708,8.949354,,,,,,,,Bei Bucherer,,,,,defibrillator,144,,node/9498474639,,,yes,,,,,Mo-Fr 10:00-18:30; Sa 10:00-18:00,Bucherer SA,,,,,
 9498474640,node,46.1704956,8.7991355,,,,,,,,Bei Bucherer,,,,,defibrillator,144,,node/9498474640,,,yes,,,,,Mo-Fr 10:00-19:00; Sa 09:00-17:00,Bucherer SA,,,,,
 9563481048,node,46.0112144,8.9547595,yes,,,,,,,"In the street, attached to a column",,,,,defibrillator,144,,node/9563481048,,,no,0,,,,24/7,,,,,,yes
@@ -294,7 +294,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 11999186569,node,45.928285,8.9773071,yes,,,,,,,Neben Rezepion,,,Aussen am Gebäude angebracht,,defibrillator,144,,node/11999186569,,,no,0,,,,24/7,Camping Monte Generoso,+41916498333,,,,
 12000959669,node,46.0128135,8.9332325,,,,,,,,Coop,,,Ausserhalb vom Gebäude,,defibrillator,144,,node/12000959669,,,no,0,,,,24/7,Coop,,,,,
 12040241669,node,46.1674857,8.8507245,yes,,,,,,,Bademeisterhäuschen;aussen bei Eingang,,,,,defibrillator,144,,node/12040241669,,,no,0,,,,24/7,CLM,,,,,
-12094913433,node,46.122981,8.7136095,yes,,,,,,,,,,,,defibrillator,144,,node/12094913433,,,,0,,,,24/7,,,,,,
+12094913433,node,46.122981,8.7136096,yes,,,,,,,Nuovo Centro Nautico,,,,,defibrillator,144,,node/12094913433,,,no,0,,,,24/7,,,,,,
 12103149740,node,46.173292,9.0079461,,,,,,,,Nei pressi della scuola elementare lato rivolto verso la rotonda,,,,,defibrillator,144,,node/12103149740,,,no,,,,,,,,,,,
 12144708911,node,46.4908016,8.736996,,,,,,2024-08-29,,"House nr 16, facing petrol station",,,,,defibrillator,144,,node/12144708911,,,no,0,House nr 16,,,24/7,,,,,,
 12185790310,node,46.2223013,8.8586038,yes,,,,,,,Under the roof right in front of the entrance.,,,,,defibrillator,144,,node/12185790310,,,no,0,,,,24/7,,,,,,yes
@@ -369,3 +369,4 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 14490309901,node,46.2402615,8.7072476,,,,,,,,Ex municipio di Moghegno,,,Armadietto con allarme,,defibrillator,144,,node/14490309901,,,no,0,,,,24/7,,,,,,
 14516482601,node,46.4767791,8.8009381,yes,,,,,,,Centro scolastico,,,,,defibrillator,144,,node/14516482601,,,no,,,,,24/7,,,,,,
 14516491101,node,46.2887862,8.4969882,yes,,,,,,,Interno casa comunale,,,,,defibrillator,144,,node/14516491101,,,yes,,,,,24/7,,,,,,
+14519376102,node,46.1211311,8.7125718,yes,,,,,,,Pompieri Brissago,,,,,defibrillator,144,,node/14519376102,,,no,,,,,24/7,,,,,,

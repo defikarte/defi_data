@@ -53,7 +53,7 @@ osm_id,osm_type,lat,lon,access,access:conditional,access:note,addr:city,addr:cou
 7720904257,node,46.8159361,10.3367085,yes,,,,,,,,,,,,Direkt innerhalb neben Haupteingang.,,,Öffentlich zugänglich,,defibrillator,,144,,,node/7720904257,,,yes,,,,,,24/7,,,,,,,,,
 7720904258,node,46.7962329,10.3030568,yes,,,,,,,,,,,,Hallenbad Quadras,,,während Öffnungszeiten verfügbar,,defibrillator,,144,,,node/7720904258,,,,,,,,,,,,,,,,,,
 7720904259,node,46.7991873,10.3015387,yes,,,,,,,,,,,,Im Altersheim,,,Öffentlich zugänglich,,defibrillator,,144,,,node/7720904259,,,,,,,,,24/7,,,,,,,,,
-7720904260,node,46.7975715,10.3015307,yes,,,,,,,,,,,,Bogn Engiadina,,,während Öffnungszeiten verfügbar,,defibrillator,,144,,,node/7720904260,,,,,,,,,,,,,,,,,,
+7720904260,node,46.7975715,10.3015307,yes,,,,,,,,,,,,Bogn Engiadina,,,,,defibrillator,,144,,,node/7720904260,,,yes,,,,,,Mo-Su 08:00-21:45,,,,,,,,,
 7720904261,node,46.7972547,10.2991636,yes,,,,,,,,,,,,Am Gebäude angebracht,,,Öffentlich zugänglich,,defibrillator,,144,,,node/7720904261,,,,,,,,,24/7,,,,,,,,,
 7720904262,node,46.7965744,10.2951014,yes,,,,,,,,,,,,Sportanlage Trü,,,während Öffnungszeiten verfügbar,,defibrillator,,144,,,node/7720904262,,,yes,,,,,,,,,,,,,,,
 7720904263,node,46.7913042,10.2967644,yes,,,,,,,,,,,,Am Gebäude angebracht,,,Eishalle Gurlaina,,defibrillator,,144,,,node/7720904263,,,,,,,,,24/7,,,,,,,,,
@@ -88,7 +88,7 @@ Rechte Hauswand, neben Briefkasten",,,,,defibrillator,,144,,,node/7746283991,,,n
 7746283998,node,46.8328041,9.6115701,yes,,,,,,,,,,,,Beim Gemeindehaus,,,,,defibrillator,,144,,,node/7746283998,,,,,,,,,24/7,Gemeinde,,,,,,,,
 7746284888,node,46.6113141,9.1767226,yes,,,,,,,,,,,,Strassenlaterne,,,,,defibrillator,,144,,,node/7746284888,,,no,,,,,,24/7,First Responder+ Vals,,,,,,,,
 7851621653,node,46.6000975,9.9612691,yes,,,,,,,,,,,,"Beim Eingang, Seite Strasse",,,,,defibrillator,,144,,,node/7851621653,,,no,,,,,,24/7,Gemeinde Zuoz,,,,,,,,yes
-7863551413,node,46.5521555,9.3196683,,,,,,,,,,,,,bei der Postauto Haltestelle,,,AEF Öffentlich 24h verfügbar,,defibrillator,,144,,,node/7863551413,,,no,,,,,,24/7,,,,,,,,,
+7863551413,node,46.5521558,9.3196678,,,,,,,,,,,,,bei der Postauto Haltestelle,,,,,defibrillator,,144,,,node/7863551413,,,no,,,,,,24/7,,,,,,,,,
 7863553059,node,46.6727848,8.8582094,yes,,,,,,,,,,,,Beim Prima an der Ecke,,,AED Öffentlich 24h verfügbar,,defibrillator,,144,,,node/7863553059,,,no,,0,,,,24/7,Gemeinde,,,,,,,,limited
 7865091251,node,46.8568695,9.5306115,yes,,,,,,,,,,,,Im Active Fitness 1. Stock,,,während Öffnungszeiten verfügbar,,defibrillator,,144,,,node/7865091251,,,,,,,,,,,,,,,,,,
 7889304004,node,46.6386474,9.4153284,yes,,,,,,,,,2024-05-25,,,Beim Parkplatz links im öffentlichen WC,,,,,defibrillator,,144,,,node/7889304004,,,yes,,,,,,24/7,First Responder Schams,,,,,,,,
@@ -623,9 +623,7 @@ LTS1450",,,Grüner Kasten / Koffer Gelb,,defibrillator,,144,,,node/12079982986,,
 12093072266,node,46.4288573,9.7632414,yes,,,,,,,,,,,,"1.OG Im Gemeindehaus, im Treppenhaus vor dem Gemeindebüroschalter 1443 LTM",,,Oranger Koffer,,defibrillator,,144,,,node/12093072266,,,yes,,1,,,,,Lifetec AG Schweiz,,,+41 800 122 144,,144LTM,,,
 12093119853,node,46.4346622,9.7547518,yes,,,,,,,,,,,,An WC-Häuschen bei Kirche San Lurench,,,Grüner Kasten / Oranger Koffer,,defibrillator,,144,,,node/12093119853,,,no,,0,,,,24/7,Lifetec AG Schweiz,,,+41 800 122 144,,1444LTS,,,
 12093128971,node,46.4136482,9.7648191,yes,,,,,,,,,,,,An Hausfassade Strassenseitig 1445LTS,,,Grüner Kasten / Oranger Koffer,,defibrillator,,144,,,node/12093128971,,,no,,0,,,,24/7,Lifetec AG Schweiz,,,+41 800 122 144,7514,1445LTS,,,
-12093245333,node,46.4326212,9.7727508,yes,,,,,31,,Via Pas-chs,,,,,"Neben Kassenautomat von Parkplatz.
-Furtschellas Talstation
-1447LTS",,,Grüner Kasten / Oranger Koffer,,defibrillator,,144,,,node/12093245333,,,no,,0,,,,,Lifetec AG Schweiz,,,+41 800 122 144,7514,1447LTS,,,
+12093245333,node,46.4326219,9.7727519,yes,,,,,31,,Via Pas-chs,,,,,Neben Kassenautomat von Parkplatz. Furtschellas Talstation 1447LTS,,,Grüner Kasten / Oranger Koffer,,defibrillator,,144,,,node/12093245333,,,no,,0,,,,24/7,Lifetec AG Schweiz,,,+41 800 122 144,7514,1447LTS,,,
 12093258806,node,46.4410878,9.7755361,yes,,,,,,,Via Riva d'Lej,,,,,An Fassade von Clubhaus (Parkplatzseitig). Beach Club Sils 1448 LTS,,,Grüner Kasten / Oranger Koffer,,defibrillator,,144,,,node/12093258806,,,no,,0,,,,24/7,Lifetec AG Schweiz,,,+41 800 122 144,7514,1448 LTS,,,
 12112044497,node,46.5298839,9.8783554,yes,,,,,,,,,,,,Ehemals Ticketautomat bei den Parkplätzen,,,Oranger Koffer,,defibrillator,,144,,,node/12112044497,,,no,,0,,,,24/7,Lifetec AG,,,+41 800 122 144,7503,1454LTS,,,
 12141775601,node,46.8617013,9.5261805,,,,,,,,,,,,,"Belmontstrasse 1, 9.Stock",,,Während Öffnungszeiten verfügbar,,defibrillator,,144,,,node/12141775601,,,yes,,,,,,"Mo-Fr 08:00-12:00, 13:00-17:00",Medisyn SA,,,+41 58 400 14 50,,,,,
