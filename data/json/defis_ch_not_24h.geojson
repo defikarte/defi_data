@@ -48311,27 +48311,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8602206179",
-  "properties": {
-    "defibrillator:location": "Im Treppenhaus auf höhe Hochparterre",
-    "description": "Tagsüber frei verfügbar, Nachts via Hauptnummer",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "operator": "Spital Uster - Medizintechnik",
-    "phone": "+41 44 911 11 11",
-    "id": "node/8602206179"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.7228334,
-      47.3537844
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8603436717",
   "properties": {
     "defibrillator:location": "Hertistrasse 19",

@@ -49293,6 +49293,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/8602206179",
+  "properties": {
+    "defibrillator:location": "Im Treppenhaus auf höhe Hochparterre",
+    "description": "Tagsüber frei verfügbar, Nachts via Hauptnummer",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Spital Uster - Medizintechnik",
+    "phone": "+41 44 911 11 11",
+    "id": "node/8602206179"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7228334,
+      47.3537842
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8602255717",
   "properties": {
     "access": "yes",
@@ -148076,8 +148098,8 @@
   "type": "Feature",
   "id": "node/12987616001",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Gemeindehaus Aussenwand Haupteingang",
-    "description": "24 / 7 verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -148090,8 +148112,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7214062,
-      47.3093075
+      8.7214065,
+      47.309308
     ]
   }
 },
