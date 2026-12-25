@@ -242105,6 +242105,7 @@
   "id": "node/11081491934",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-25",
     "defibrillator:location": "Neben den Mülleimern, zwischen Gleis 1 und dem Restaurant gegenüber. Runder Plastikkasten an weisser Wand hängend.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
