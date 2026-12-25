@@ -3754,5 +3754,78 @@
       }
     ],
     "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/13598014701",
+    "name": "Jörg AG",
+    "has_name": false,
+    "detail": "Lorraineweg 7 3315 Kräiligen Bei Eingang Massage Ostseite",
+    "address": null,
+    "lon": 7.5378066,
+    "lat": 47.1398877,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-25T20:49:41.975738+00:00"
+  },
+  {
+    "key": "node/14282887001",
+    "name": "Gemeinde Zuzwil",
+    "has_name": false,
+    "detail": "Gemeindeverwaltung, Oberdorf 12, 3303 Zuzwil,, linke Gebäudeecke neben Verwaltungseingang",
+    "address": null,
+    "lon": 7.4694854,
+    "lat": 47.0521279,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-25T20:49:41.975738+00:00"
+  },
+  {
+    "key": "node/14513236001",
+    "name": "Neben Schaufenster",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.6402306,
+    "lat": 46.9060682,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-25T20:49:41.975738+00:00"
+  },
+  {
+    "key": "node/9695336517",
+    "name": "Seraina Aschwanden",
+    "has_name": false,
+    "detail": "neben Eingang",
+    "address": null,
+    "lon": 7.6622236,
+    "lat": 47.2593343,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-25T20:49:41.975738+00:00"
   }
 ]
