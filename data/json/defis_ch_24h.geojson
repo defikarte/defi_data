@@ -63079,6 +63079,8 @@
   "type": "Feature",
   "id": "node/9148386151",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Feuerwehrlokal",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -63089,7 +63091,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6531786,
+      7.6531787,
       47.313124
     ]
   }
@@ -77556,6 +77558,27 @@
     "coordinates": [
       8.4815137,
       47.0169547
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9695336517",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "neben Eingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Seraina Aschwanden",
+    "id": "node/9695336517"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6622236,
+      47.2593343
     ]
   }
 },
@@ -105666,6 +105689,30 @@
 },
 {
   "type": "Feature",
+  "id": "node/11044039205",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Werkhof, Dorfschürplatz",
+    "description": "Öffentlich zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Niederrohrdorf, Bauamt",
+    "phone": "+41 56 496 25 73",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11044039205"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3044517,
+      47.4230353
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11046345905",
   "properties": {
     "access": "yes",
@@ -113795,6 +113842,29 @@
     "coordinates": [
       8.7646652,
       47.4833158
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11414417469",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindeverwaltung Eppenberg-Wöschnau neben Eingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Einwohnergemeinde Eppenberg-Wöschnau",
+    "phone": "+41 62 849 77 08",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11414417469"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0264461,
+      47.3773787
     ]
   }
 },
@@ -135043,6 +135113,36 @@
     "coordinates": [
       8.5838789,
       47.4423114
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12382929302",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Rohr b. Olten",
+    "addr:country": "CH",
+    "addr:housenumber": "9",
+    "addr:postcode": "4655",
+    "addr:street": "Schaffmattstrasse",
+    "defibrillator:location": "Bushäuschen Schafmattstrasse",
+    "description": "Grüner Kasten",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Lifetec AG",
+    "phone": "+41800122144",
+    "ref": "1504LTS",
+    "id": "node/12382929302"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.9548848,
+      47.4094303
     ]
   }
 },
@@ -158871,6 +158971,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/13598014701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Lorraineweg 7 3315 Kräiligen Bei Eingang Massage Ostseite",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Jörg AG",
+    "phone": "+41 32 665 38 30",
+    "id": "node/13598014701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5378066,
+      47.1398877
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13602964501",
   "properties": {
     "access": "yes",
@@ -159439,6 +159561,30 @@
     "coordinates": [
       8.3607572,
       46.965948
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13630021801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Chauffeur Raum",
+    "description": "Immer verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Hörmann Schweiz AG",
+    "phone": "+41 62 388 60 60",
+    "id": "node/13630021801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7131037,
+      47.2805382
     ]
   }
 },
@@ -171905,6 +172051,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/14231613801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sportzentrum Bechburg",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/14231613801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7227842,
+      47.285673
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14233144301",
   "properties": {
     "access": "yes",
@@ -172499,6 +172666,30 @@
     "coordinates": [
       9.1347281,
       47.3616027
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14282887001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindeverwaltung, Oberdorf 12, 3303 Zuzwil,, linke Gebäudeecke neben Verwaltungseingang",
+    "description": "Immer Verfügbar",
+    "email": "gemeinde@zuzwil-be.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Zuzwil",
+    "phone": "+41 31 761 02 23",
+    "id": "node/14282887001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4694854,
+      47.0521279
     ]
   }
 },
@@ -178563,6 +178754,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/14513236001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Neben Schaufenster",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14513236001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6402306,
+      46.9060682
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/14514276301",
   "properties": {
     "defibrillator:location": "Gebäude Handlung Windisch, links vom Eingang",
@@ -178628,6 +178839,26 @@
     "coordinates": [
       7.6495477,
       46.6930147
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14514768301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Trammschlaufe, Endstation 11er, strassenseitig",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14514768301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5967629,
+      47.4695045
     ]
   }
 },

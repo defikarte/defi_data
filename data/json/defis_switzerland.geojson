@@ -125683,6 +125683,8 @@
   "type": "Feature",
   "id": "node/9148386151",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Feuerwehrlokal",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -125693,7 +125695,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6531786,
+      7.6531787,
       47.313124
     ]
   }
@@ -157243,14 +157245,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Seraina Aschwanden",
     "id": "node/9695336517"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6622231,
-      47.259335
+      7.6622236,
+      47.2593343
     ]
   }
 },
@@ -240455,6 +240458,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Niederrohrdorf, Bauamt",
     "phone": "+41 56 496 25 73",
     "source": "local_knowledge, defikarte.ch",
@@ -256555,10 +256559,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Gemeindeverwaltung Eppenberg-Wöschnau neben Eingang",
-    "description": "während 24h/7 Tagen verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Einwohnergemeinde Eppenberg-Wöschnau",
     "phone": "+41 62 849 77 08",
     "source": "local_knowledge, defikarte.ch",
@@ -303731,6 +303735,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Lifetec AG",
     "phone": "+41800122144",
     "ref": "1504LTS",
@@ -303739,8 +303744,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9548801,
-      47.4094319
+      7.9548848,
+      47.4094303
     ]
   }
 },
@@ -355074,6 +355079,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Jörg AG",
     "phone": "+41 32 665 38 30",
     "id": "node/13598014701"
@@ -355081,8 +355087,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.537808,
-      47.139889
+      7.5378066,
+      47.1398877
     ]
   }
 },
@@ -356514,6 +356520,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Hörmann Schweiz AG",
     "phone": "+41 62 388 60 60",
     "id": "node/13630021801"
@@ -356521,8 +356528,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7131034,
-      47.2805385
+      7.7131037,
+      47.2805382
     ]
   }
 },
@@ -383697,17 +383704,19 @@
   "type": "Feature",
   "id": "node/14231613801",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Sportzentrum Bechburg",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/14231613801"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7227843,
+      7.7227842,
       47.285673
     ]
   }
@@ -384843,6 +384852,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Zuzwil",
     "phone": "+41 31 761 02 23",
     "id": "node/14282887001"
@@ -384850,8 +384860,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4694868,
-      47.0521273
+      7.4694854,
+      47.0521279
     ]
   }
 },
@@ -402297,16 +402307,18 @@
   "type": "Feature",
   "id": "node/14513236001",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Neben Schaufenster",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14513236001"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6402307,
+      7.6402306,
       46.9060682
     ]
   }
@@ -402390,13 +402402,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14514768301"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5967623,
-      47.4695043
+      7.5967629,
+      47.4695045
     ]
   }
 },

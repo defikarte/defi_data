@@ -1854,6 +1854,8 @@
   "type": "Feature",
   "id": "node/9148386151",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Feuerwehrlokal",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -1864,7 +1866,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6531786,
+      7.6531787,
       47.313124
     ]
   }
@@ -6596,10 +6598,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Gemeindeverwaltung Eppenberg-Wöschnau neben Eingang",
-    "description": "während 24h/7 Tagen verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Einwohnergemeinde Eppenberg-Wöschnau",
     "phone": "+41 62 849 77 08",
     "source": "local_knowledge, defikarte.ch",
@@ -8473,6 +8475,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Lifetec AG",
     "phone": "+41800122144",
     "ref": "1504LTS",
@@ -8481,8 +8484,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9548801,
-      47.4094319
+      7.9548848,
+      47.4094303
     ]
   }
 },
@@ -10410,6 +10413,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Hörmann Schweiz AG",
     "phone": "+41 62 388 60 60",
     "id": "node/13630021801"
@@ -10417,8 +10421,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7131034,
-      47.2805385
+      7.7131037,
+      47.2805382
     ]
   }
 },
@@ -11131,17 +11135,19 @@
   "type": "Feature",
   "id": "node/14231613801",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Sportzentrum Bechburg",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/14231613801"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7227843,
+      7.7227842,
       47.285673
     ]
   }

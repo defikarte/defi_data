@@ -11029,13 +11029,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14514768301"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5967623,
-      47.4695043
+      7.5967629,
+      47.4695045
     ]
   }
 }

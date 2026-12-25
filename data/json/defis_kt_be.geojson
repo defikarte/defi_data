@@ -39133,14 +39133,15 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Seraina Aschwanden",
     "id": "node/9695336517"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6622231,
-      47.259335
+      7.6622236,
+      47.2593343
     ]
   }
 },
@@ -61544,6 +61545,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Jörg AG",
     "phone": "+41 32 665 38 30",
     "id": "node/13598014701"
@@ -61551,8 +61553,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.537808,
-      47.139889
+      7.5378066,
+      47.1398877
     ]
   }
 },
@@ -65619,6 +65621,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Zuzwil",
     "phone": "+41 31 761 02 23",
     "id": "node/14282887001"
@@ -65626,8 +65629,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4694868,
-      47.0521273
+      7.4694854,
+      47.0521279
     ]
   }
 },
@@ -68105,16 +68108,18 @@
   "type": "Feature",
   "id": "node/14513236001",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Neben Schaufenster",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14513236001"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6402307,
+      7.6402306,
       46.9060682
     ]
   }

@@ -20071,6 +20071,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Niederrohrdorf, Bauamt",
     "phone": "+41 56 496 25 73",
     "source": "local_knowledge, defikarte.ch",
