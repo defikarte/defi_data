@@ -196398,25 +196398,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13604731627",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Dans le couloir d'entrée",
-    "emergency": "defibrillator",
-    "indoor": "yes",
-    "level": "0",
-    "id": "node/13604731627"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.7077017,
-      46.6922007
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13607535501",
   "properties": {
     "access": "private",

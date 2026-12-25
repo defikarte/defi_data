@@ -348481,8 +348481,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3554754,
-      47.4354295
+      8.3555769,
+      47.4354003
     ]
   }
 },
@@ -355269,16 +355269,18 @@
   "id": "node/13604731627",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Dans le couloir d'entrée",
+    "defibrillator:location": "Ecole, Dans le couloir d'entrée",
     "emergency": "defibrillator",
-    "indoor": "yes",
+    "emergency:phone": "144",
+    "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/13604731627"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.7077017,
+      6.7077018,
       46.6922007
     ]
   }
@@ -402937,6 +402939,209 @@
     "coordinates": [
       8.7125718,
       46.1211311
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521167701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Administration Communale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14521167701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7973103,
+      46.6687921
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521189201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Dans hall d'entrée de l'ancien collège",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14521189201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6924052,
+      46.6935262
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521194401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Maison Communale, visible dès qu'on entre",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14521194401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6839412,
+      46.7240557
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521199801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune de Boulens",
+    "description": "A gauche de l'entrée",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14521199801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7199429,
+      46.6816695
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521206801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Pilier public A côté du panneau d'informations officielles",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14521206801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7352031,
+      46.690525
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521211701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Administration Communale Sous le couvert à gauche",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14521211701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7230039,
+      46.7118056
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521214301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Fontaine / Panneau d'informations",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14521214301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7368368,
+      46.7158588
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521218301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ancien Collège",
+    "description": "Devant la porte d'entrée",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14521218301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7432196,
+      46.7296431
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521228901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sous le porche entrée principale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14521228901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7151501,
+      46.7442467
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521235801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Administration Communale",
+    "description": "Monter l'escalier puis derrière porte principale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14521235801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6972312,
+      46.7813329
     ]
   }
 }
