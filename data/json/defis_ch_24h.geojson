@@ -4946,6 +4946,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/6442457038",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Dans une malette contre le mur de la gare",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Swiss Vapeur Parc",
+    "id": "node/6442457038"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8569802,
+      46.3848351
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/6447441511",
   "properties": {
     "access": "yes",
@@ -7435,6 +7456,26 @@
     "coordinates": [
       7.6768914,
       46.6892507
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/6576230066",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sur le mur des toilettes",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/6576230066"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8674792,
+      46.3146263
     ]
   }
 },
@@ -78394,8 +78435,10 @@
   "id": "node/9741988578",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Arrêt du bus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "id": "node/9741988578"
   },
@@ -101267,6 +101310,26 @@
     "coordinates": [
       8.4847866,
       47.7477046
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10860312764",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "contre le mur nord du centre scolaire, au niveau de la route cantonale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10860312764"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8542006,
+      46.3838718
     ]
   }
 },
@@ -147694,6 +147757,47 @@
 },
 {
   "type": "Feature",
+  "id": "node/12966587515",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Banque cantonale",
+    "description": "Outside, to the left of the main entrance",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12966587515"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8670995,
+      46.1757703
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12969280439",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Outside on a wall on the main parking area, to the right of the entrance to the ticket office.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12969280439"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.859771,
+      46.1638863
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12969413201",
   "properties": {
     "access": "yes",
@@ -158366,6 +158470,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/13565059801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Toilettes publiques",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/13565059801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8926334,
+      46.2041018
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13569683401",
   "properties": {
     "access": "yes",
@@ -160496,6 +160621,28 @@
     "coordinates": [
       8.2666485,
       47.2134637
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13665654201",
+  "properties": {
+    "access": "yes",
+    "addr:housenumber": "15",
+    "addr:street": "Route de la Fin",
+    "defibrillator:location": "A l’entrée du téléphérique entre les deux portes",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13665654201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8713028,
+      46.1749201
     ]
   }
 },
@@ -168645,6 +168792,7 @@
   "type": "Feature",
   "id": "node/14004506001",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "à côté des boîtes aux lettres",
     "description": "libre",
     "emergency": "defibrillator",
@@ -168656,8 +168804,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.8768007,
-      46.1851716
+      6.876801,
+      46.1851718
     ]
   }
 },
@@ -172182,6 +172330,26 @@
     "coordinates": [
       9.4244128,
       47.4684492
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14240772501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Cavagne",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14240772501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9306323,
+      46.2398357
     ]
   }
 },
@@ -179577,6 +179745,46 @@
     "coordinates": [
       6.6972312,
       46.7813329
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521577101",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sur le bâtiment des pompiers",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14521577101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8879653,
+      46.1945308
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14521618901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sous le couvert, à gauche du panneau public",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14521618901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8701246,
+      46.178845
     ]
   }
 }

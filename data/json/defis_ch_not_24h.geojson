@@ -4440,26 +4440,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6442457038",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Dans une malette contre le mur de la gare",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Swiss Vapeur Parc",
-    "id": "node/6442457038"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.85698,
-      46.3848353
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6445519986",
   "properties": {
     "defibrillator:location": "im Ladenlokal gegenueber Eingang",
@@ -7355,24 +7335,6 @@
     "coordinates": [
       7.8699445,
       46.6647277
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6576230066",
-  "properties": {
-    "defibrillator:location": "Sur le mur des toilettes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/6576230066"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.8674791,
-      46.3146263
     ]
   }
 },
@@ -127075,25 +127037,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10860312764",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "contre le mur nord du centre scolaire, au niveau de la route cantonale",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/10860312764"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.8542005,
-      46.3838718
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10861704205",
   "properties": {
     "defibrillator:location": "Säntisstrasse 45, 9200 Gossau",
@@ -182290,23 +182233,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12966587515",
-  "properties": {
-    "defibrillator:location": "Outside, to the left of the main entrance",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/12966587515"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.8670994,
-      46.1757704
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12966928901",
   "properties": {
     "defibrillator:location": "Eingangsbereich Klausstrasse 10 hinter Reception",
@@ -182394,23 +182320,6 @@
     "coordinates": [
       8.4307426,
       47.2033286
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12969280439",
-  "properties": {
-    "defibrillator:location": "Outside on a wall on the main parking area, to the right of the entrance to the ticket office.",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/12969280439"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.8597701,
-      46.1638837
     ]
   }
 },
@@ -195146,25 +195055,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13565059801",
-  "properties": {
-    "defibrillator:location": "Toilettes publiques",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "id": "node/13565059801"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.8926334,
-      46.2041018
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13567173502",
   "properties": {
     "access": "yes",
@@ -198137,23 +198027,6 @@
     "coordinates": [
       7.1576578,
       46.8076965
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13665654201",
-  "properties": {
-    "addr:housenumber": "15",
-    "addr:street": "Route de la Fin",
-    "emergency": "defibrillator",
-    "id": "node/13665654201"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.8713028,
-      46.1749202
     ]
   }
 },
@@ -211811,24 +211684,6 @@
     "coordinates": [
       8.6093808,
       47.4470996
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14240772501",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Cavagne",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/14240772501"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.9306334,
-      46.2398353
     ]
   }
 },
