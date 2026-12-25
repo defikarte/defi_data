@@ -3379,5 +3379,380 @@
       }
     ],
     "detected_at": "2026-12-24T20:49:44.829144+00:00"
+  },
+  {
+    "key": "node/10268722279",
+    "name": "Pickwick",
+    "has_name": false,
+    "detail": "nach Eingangsschleuse rechts",
+    "address": null,
+    "lon": 7.4385875,
+    "lat": 46.9464478,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Im Pickwick's Pub nach Eingangsschleuse rechts",
+        "new": "nach Eingangsschleuse rechts"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Im Pickwick's Pub"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/11368751769",
+    "name": "ANNAX Schweiz AG (a Wabtec Company)",
+    "has_name": false,
+    "detail": "Zentweg 9, 3. OG, neben dem Eingang auf der rechten Seite (zwischen Damen-Toilette und Putzraum) - hängt gut ersichtlich im Eingangsbereich!",
+    "address": null,
+    "lon": 7.4742705,
+    "lat": 46.9577321,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/12153524501",
+    "name": "BKW Energie AG",
+    "has_name": false,
+    "detail": "BKW Energie AG, neben Eingang, rechts",
+    "address": null,
+    "lon": 7.7475698,
+    "lat": 46.9470818,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "BKW Energie AG, Schüpbachstrasse 22, 3543 Emmenmatt, neben Eingang, rechts",
+        "new": "BKW Energie AG, neben Eingang, rechts"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "öffentlich zugänglich, neben Eingang, rechts",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/12207222001",
+    "name": "Samariterverein Schangnau",
+    "has_name": false,
+    "detail": "Elektro Feuz 6197 Schangnau",
+    "address": null,
+    "lon": 7.8687161,
+    "lat": 46.8320384,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Grunachen 13c 6197 Schangnau",
+        "new": "Elektro Feuz 6197 Schangnau"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/12655528601",
+    "name": "Schweizerische Mobiliar Versicherungsgesellschaft AG",
+    "has_name": false,
+    "detail": "Monbijoustrasse 68",
+    "address": null,
+    "lon": 7.4354589,
+    "lat": 46.9408393,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/13120736901",
+    "name": "Alterszentrum Riggishof",
+    "has_name": false,
+    "detail": "Haupteingang Alterszentrum Riggishof",
+    "address": null,
+    "lon": 7.4776125,
+    "lat": 46.8142947,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/13324020701",
+    "name": "Effingerhaus",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4286421,
+    "lat": 46.9456519,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/13338117201",
+    "name": "Gesamtkirchgemeinde Biel/Bienne",
+    "has_name": false,
+    "detail": "Gottfried-Ischer-Weg 11",
+    "address": null,
+    "lon": 7.2713739,
+    "lat": 47.1471185,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/13340875901",
+    "name": "Dossenhütte SAC",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 8.1695796,
+    "lat": 46.6551319,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/3526784881",
+    "name": "Burgerspital Bern",
+    "has_name": false,
+    "detail": "AED im Erdgeschoss, rechts neben Eingang an der Wand im Empfangsraum. Zugang via Haupteingang Bubenbergplatz. Bitte Öffnungszeiten beachten.",
+    "address": null,
+    "lon": 7.4393732,
+    "lat": 46.9476959,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": ". Bitte Öffnungszeiten beachten"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/3531534217",
+    "name": "Sanitätspolizei der Stadt Bern",
+    "has_name": false,
+    "detail": "im Erdgeschoss, rechts an der Wand im Empfangsraum,Haupteingang Murtenstrasse mit Gegensprechanlage",
+    "address": null,
+    "lon": 7.4141863,
+    "lat": 46.950201,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "AED im Erdgeschoss, rechts an der Wand im Empfangsraum. Zugang via Haupteingang Murtenstrasse mit Gegensprechanlage. Bitte Öffnungszeiten beachten.",
+        "new": "im Erdgeschoss, rechts an der Wand im Empfangsraum,Haupteingang Murtenstrasse mit Gegensprechanlage"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Bitte Öffnungszeiten beachten"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/6527751658",
+    "name": "Praxis Rosius",
+    "has_name": false,
+    "detail": "Manual ramp available to get into the building.",
+    "address": null,
+    "lon": 7.2444279,
+    "lat": 47.1410321,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/6681661584",
+    "name": "Feuerwehr Thun",
+    "has_name": false,
+    "detail": "Bei Tankstelle auf der Südseite des Gebäudes",
+    "address": "Frohsinnweg 5, 3600 Thun",
+    "lon": 7.6219304,
+    "lat": 46.7569908,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Feuerwehr Thun",
+        "new": "Bei Tankstelle auf der Südseite des Gebäudes"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/7908632207",
+    "name": "Kassenbereich Migros (Erdgeschoss)",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4384892,
+    "lat": 46.9475097,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/8848329917",
+    "name": "Gemeinde",
+    "has_name": false,
+    "detail": "In hellgrüner Metallbox aussen neben Geldautomat",
+    "address": null,
+    "lon": 7.8618995,
+    "lat": 46.6622336,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Raiffeisenbank, Lehngasse 16, 3812 Wilderswil",
+        "new": "In hellgrüner Metallbox aussen neben Geldautomat"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "In hellgrüner Metallbox aussen neben Geldautomat",
+        "new": "Raiffeisenbank"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/8852669266",
+    "name": "Schule NMS Bern",
+    "has_name": false,
+    "detail": "Haupteingang vom Waisenhausplatz aus (einziger zugänglicher Eingang), den Gang geradeaus und dann am Ende des Flurs auf der linken Seite an…",
+    "address": null,
+    "lon": 7.4449781,
+    "lat": 46.9497688,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Wenn man den Haupteingang vom Waisenhausplatz aus (einziger zugänglicher Eingang) bei der NMS benützt, den Gang geradeaus läuft und dann am Ende des Flurs auf der linken Seite hängt an der Wand der Defibrillator (ca. vis-à-vis von den Toiletten).",
+        "new": "Haupteingang vom Waisenhausplatz aus (einziger zugänglicher Eingang), den Gang geradeaus und dann am Ende des Flurs auf der linken Seite an der Wand (ca. vis-à-vis von den Toiletten)."
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/8865680197",
+    "name": "Bernmobil",
+    "has_name": false,
+    "detail": "Bernmobil Büro, 2. Stock",
+    "address": null,
+    "lon": 7.4398409,
+    "lat": 46.9472476,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/8869295823",
+    "name": "Im Gang hinter Eingangsbereich links / In corridor left behind entrance area",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4362894,
+    "lat": 46.9418384,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "In corridor left behind entrance area / Im Gang hinter Eingangsbereich links",
+        "new": "Im Gang hinter Eingangsbereich links / In corridor left behind entrance area"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/9562073960",
+    "name": "Im Gebäude, beim Kaffeeautomat",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.7015716,
+    "lat": 47.2805956,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
+  },
+  {
+    "key": "node/9917843259",
+    "name": "LIDL Schweiz",
+    "has_name": false,
+    "detail": "Verkaufsfläche LIDL",
+    "address": null,
+    "lon": 7.4405823,
+    "lat": 46.9476243,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-25T17:51:19.728203+00:00"
   }
 ]
