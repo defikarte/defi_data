@@ -35734,6 +35734,7 @@
   "id": "node/7863766187",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-26",
     "defibrillator:location": "Beim Haupteingang Gemeindehaus",
     "description": "AED ist 24h verfügbar",
     "emergency": "defibrillator",
