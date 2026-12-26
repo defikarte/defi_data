@@ -1326,9 +1326,12 @@
   "type": "Feature",
   "id": "node/4351219239",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Chiosco Comunale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/4351219239"
   },
   "geometry": {
@@ -1617,17 +1620,19 @@
   "type": "Feature",
   "id": "node/6689642658",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Outside the building, on a wall",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/6689642658"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.859779,
-      46.1809501
+      8.8597789,
+      46.1809503
     ]
   }
 },
@@ -2120,6 +2125,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "campingplatz",
     "id": "node/8728635217"
   },
@@ -2127,7 +2133,7 @@
     "type": "Point",
     "coordinates": [
       8.8442637,
-      46.1746191
+      46.174619
     ]
   }
 },

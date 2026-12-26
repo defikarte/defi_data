@@ -2006,6 +2006,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/4351219239",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Chiosco Comunale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/4351219239"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8509344,
+      46.181129
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/4393108726",
   "properties": {
     "defibrillator:location": "Neben der Kasse",
@@ -12216,6 +12236,7 @@
     "addr:housenumber": "25",
     "addr:postcode": "3098",
     "addr:street": "Stapfenstrasse",
+    "defibrillator:location": "Durchgang rechts an Wand",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -12226,8 +12247,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.417022,
-      46.9220441
+      7.4167863,
+      46.9222116
     ]
   }
 },
@@ -15726,6 +15747,26 @@
     "coordinates": [
       7.6747794,
       46.69132
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/6689642658",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Outside the building, on a wall",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/6689642658"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8597789,
+      46.1809503
     ]
   }
 },
@@ -51734,6 +51775,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/8728635217",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Waschhaus",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "campingplatz",
+    "id": "node/8728635217"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8442637,
+      46.174619
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8728645192",
   "properties": {
     "access": "yes",
@@ -57644,8 +57706,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5114566,
-      47.0083236
+      7.5114979,
+      47.0086421
     ]
   }
 },
@@ -175051,7 +175113,7 @@
   "type": "Feature",
   "id": "node/14411687001",
   "properties": {
-    "access": "private",
+    "access": "yes",
     "defibrillator:location": "Ökologiegebäude aussen",
     "description": "An der Fassade",
     "email": "jva.witzwil@be.ch",

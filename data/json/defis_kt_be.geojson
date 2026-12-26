@@ -1363,9 +1363,16 @@
   "type": "Feature",
   "id": "node/4753150761",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Eingangsbereich",
+    "email": "sicherheit@unibe.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 07:30-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
     "id": "node/4753150761"
   },
   "geometry": {
@@ -1551,6 +1558,7 @@
   "type": "Feature",
   "id": "node/4774892294",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Bei Einkaufswagen der Migros, 1. Etage.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -15973,6 +15981,7 @@
     "addr:housenumber": "25",
     "addr:postcode": "3098",
     "addr:street": "Stapfenstrasse",
+    "defibrillator:location": "Durchgang rechts an Wand",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -15983,8 +15992,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.417022,
-      46.9220441
+      7.4167863,
+      46.9222116
     ]
   }
 },
@@ -28503,7 +28512,7 @@
   "type": "Feature",
   "id": "node/7908403873",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "In der Nähe des östlichen Eingangs",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -28610,24 +28619,6 @@
     "coordinates": [
       8.0963428,
       46.7494355
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8108711304",
-  "properties": {
-    "defibrillator:location": "Durchgang rechts an Wand",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/8108711304"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4167868,
-      46.922209
     ]
   }
 },
@@ -33247,8 +33238,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5114566,
-      47.0083236
+      7.5114979,
+      47.0086421
     ]
   }
 },
@@ -33616,7 +33607,7 @@
   "id": "node/9006190805",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Inside mall, next to P5/P7 exit ground floor / Im Einkaufszentrum neben Ausgang P5/P7, EG",
+    "defibrillator:location": "Im Einkaufszentrum neben Ausgang P5/P7, EG / Inside mall, next to P5/P7 exit ground floor",
     "description": "Mall opening times / Öffnungszeiten Einkaufszentrum",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -58637,7 +58628,7 @@
   "type": "Feature",
   "id": "node/12969046601",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Coop Verkaufsstelle Bern-Bethlehem",
     "description": "Standort im EG vis-ä-vis Kiosk, während Öffnungzeiten verfügbar",
     "emergency": "defibrillator",
@@ -59020,7 +59011,7 @@
   "type": "Feature",
   "id": "node/13057498701",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Pfister Center",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -60235,7 +60226,7 @@
   "type": "Feature",
   "id": "node/13283021901",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Werkstatt neben Glasaufzug",
     "description": "ja",
     "emergency": "defibrillator",
@@ -60259,7 +60250,7 @@
   "type": "Feature",
   "id": "node/13301919101",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Retaurant Dampfzentrale, bei WCs neben Zigarettenautomat",
     "description": "Wärend Öffnungszeiten Restaurant",
     "emergency": "defibrillator",
@@ -60332,7 +60323,7 @@
   "type": "Feature",
   "id": "node/13316692701",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Haupteingang Kunstmuseum Bern, links vom Museumsshop",
     "description": "während den Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -66424,7 +66415,7 @@
   "type": "Feature",
   "id": "node/14411687001",
   "properties": {
-    "access": "private",
+    "access": "yes",
     "defibrillator:location": "Ökologiegebäude aussen",
     "description": "An der Fassade",
     "email": "jva.witzwil@be.ch",
@@ -67161,31 +67152,6 @@
     "coordinates": [
       7.4291745,
       46.9510113
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14442468301",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Wohlenstrasse 50a, 3032 Bern",
-    "description": "Eingangsbereich",
-    "email": "sicherheit@unibe.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Fr 07:30-18:00",
-    "operator": "Universität Bern",
-    "phone": "+41 31 684 81 11",
-    "id": "node/14442468301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3975925,
-      46.9670903
     ]
   }
 },
