@@ -3827,5 +3827,409 @@
       }
     ],
     "detected_at": "2026-12-25T20:49:41.975738+00:00"
+  },
+  {
+    "key": "node/11274416069",
+    "name": "Probst Maveg",
+    "has_name": false,
+    "detail": "Zwischengang Linker Eingang",
+    "address": null,
+    "lon": 7.3069878,
+    "lat": 47.0867735,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Firma",
+        "new": "Probst Maveg"
+      },
+      {
+        "label": "Telefon",
+        "old": "+41323870808",
+        "new": "+41 32 387 08 08"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Probst Maveg zwischengang Linker eingang",
+        "new": "Zwischengang Linker Eingang"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/11287818969",
+    "name": "Einwohnergemeinde Scheuren",
+    "has_name": false,
+    "detail": "rechts neben Haupteingangstüre",
+    "address": null,
+    "lon": 7.3172423,
+    "lat": 47.1316662,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Gemeindeverwaltung Scheuren, Hauptstrasse 56, 2556 Scheuren (rechts neben Haupteingangstüre)",
+        "new": "rechts neben Haupteingangstüre"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Im Freien und immer zugänglich",
+        "new": "Gemeindeverwaltung Scheuren, Hauptstrasse 56, 2556 Scheuren"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/11310705269",
+    "name": "Gemeindeverwaltung Lüscherz",
+    "has_name": false,
+    "detail": "Gemeindehaus, Eingang Mehrzwecksaal",
+    "address": null,
+    "lon": 7.1550071,
+    "lat": 47.0455485,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Gemeindeverwaltung Lüscherz"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 32 338 12 27"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "immer öffentlich zugänglich ",
+        "new": "immer öffentlich zugänglich"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/12107731475",
+    "name": "Drahtseilbahn Marzili-Stadt Bern AG",
+    "has_name": false,
+    "detail": "Bei der Kasse, Bern DMB",
+    "address": null,
+    "lon": 7.4421994,
+    "lat": 46.9459444,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "private",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/4753150750",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "H Birrlihus EG Raum 004",
+    "address": null,
+    "lon": 7.445508,
+    "lat": 46.953684,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Universität Bern"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 684 81 11"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Mo-Fr 07:30-18:00"
+      },
+      {
+        "label": "Stockwerk",
+        "old": null,
+        "new": "0"
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/4753150767",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Nach Eingang rechts an Wand bei Liften",
+    "address": null,
+    "lon": 7.4293626,
+    "lat": 46.9526284,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Universität Bern"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 684 81 11"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Mo-Fr 07:30-18:00"
+      },
+      {
+        "label": "Stockwerk",
+        "old": null,
+        "new": "0"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/4753150768",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Treppe unter Sukkulentenhaus",
+    "address": null,
+    "lon": 7.4453423,
+    "lat": 46.9535643,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Universität Bern"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 684 81 11"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Mo-Fr 08:00-17:00"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Treppe unter Sukkulentenhaus"
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/4754554077",
+    "name": "Schweizerische Bundensbahnen AG",
+    "has_name": false,
+    "detail": "First Floor, inside",
+    "address": null,
+    "lon": 7.4297874,
+    "lat": 46.9456379,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "private",
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/6565920760",
+    "name": "Turnhalle Chabismoos",
+    "has_name": false,
+    "detail": "Im Eingangsbereich der grossen Turnhalle",
+    "address": "Kupfergasse 56, 3800 Matten bei Interlaken",
+    "lon": 7.8721068,
+    "lat": 46.6816478,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Im Eingangsbereich der grossen Turnhalle - Geöffnet während Schulzeiten (0.30-12:00 / 13.30-22.00) Zu Ferienzeiten nur teilweise geöffnet",
+        "new": "Im Eingangsbereich der grossen Turnhalle"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Geöffnet während Schulzeiten (0.30-12:00 / 13.30-22.00) Zu Ferienzeiten nur teilweise geöffnet"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/6637423595",
+    "name": "Mosimann Holzbau AG",
+    "has_name": false,
+    "detail": "links beim Eingang",
+    "address": "Freiburgstrasse 792, 3173 Oberwangen",
+    "lon": 7.3608641,
+    "lat": 46.9095376,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Der Defibrillator befindet sich links beim Eingang und ist nur zu den Öffnungszeiten verfügbar",
+        "new": "links beim Eingang"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "nur zu den Öffnungszeiten verfügbar"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/6689134308",
+    "name": "Schule Gotthelf, Sporthalle",
+    "has_name": false,
+    "detail": null,
+    "address": "Sustenstrasse 2, 3604 Thun",
+    "lon": 7.6187046,
+    "lat": 46.7380451,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "46.737699,7.618608",
+        "new": "46.738045,7.618705"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/6689477382",
+    "name": "Gemeindeverwaltung Amsoldingen",
+    "has_name": false,
+    "detail": "an der Bushaltestelle",
+    "address": "Dorfstrasse 35, 3633 Amsoldingen",
+    "lon": 7.5799429,
+    "lat": 46.7271582,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "AED während 24h verfügbar, an der Bushaltestelle",
+        "new": "an der Bushaltestelle"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/6997169222",
+    "name": "Gemeindezentrum Lötschberg Spiez",
+    "has_name": false,
+    "detail": "Treppenhaus",
+    "address": "Stockhornstrasse 1, 3700 Spiez",
+    "lon": 7.6752933,
+    "lat": 46.689982,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "46.690318,7.675324",
+        "new": "46.689982,7.675293"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/7028082366",
+    "name": "Hinter Eingangstüre links an Wand-Enter through door and you see it on your lef…",
+    "has_name": false,
+    "detail": null,
+    "address": "Stauffacherstrasse 130a, 3014 Bern",
+    "lon": 7.4651915,
+    "lat": 46.9688652,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Enter through door and you see it on your left mounted on the wall",
+        "new": "Hinter Eingangstüre links an Wand-Enter through door and you see it on your left mounted on the wall"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/8151924543",
+    "name": "Alters und Pflegeheim Tilia Köniz",
+    "has_name": false,
+    "detail": "vor den Liften auf der linken Seite im Korridor",
+    "address": "Tulpenweg 120, 3098 Köniz",
+    "lon": 7.4046725,
+    "lat": 46.9239619,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Standort des Defibrillators + Ambubeutel Wenn man vor den Liften steht, auf der linken Seite im Korridor.",
+        "new": "vor den Liften auf der linken Seite im Korridor"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Defibrillator + Ambubeutel"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/8728490404",
+    "name": "Hotel Moxy Bern Expo",
+    "has_name": false,
+    "detail": "Links von der Reception, befestigt an Geschirrrückgabe",
+    "address": "Gardistrasse 4, 3014 Bern",
+    "lon": 7.4646685,
+    "lat": 46.968361,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/9367107206",
+    "name": "Wengernalpbahn AG",
+    "has_name": false,
+    "detail": "am Bahnhofgebäude zum Gleis.",
+    "address": "Alpiglen, 3818 Grindelwald",
+    "lon": 8.001771,
+    "lat": 46.599999,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "AED am Bahnhofgebäude zum Gleis.",
+        "new": "am Bahnhofgebäude zum Gleis."
+      }
+    ],
+    "detected_at": "2026-12-26T18:49:21.674513+00:00"
   }
 ]
