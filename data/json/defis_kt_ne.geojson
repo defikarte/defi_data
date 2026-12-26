@@ -1834,16 +1834,19 @@
   "type": "Feature",
   "id": "node/12806727737",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle de Gym. A droite dans le sas entrée principale côté sud",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "opening_hours": "24/7",
     "id": "node/12806727737"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.6646793,
-      47.0167263
+      6.6646805,
+      47.016727
     ]
   }
 },
@@ -2755,6 +2758,27 @@
     "coordinates": [
       6.9321464,
       46.9908269
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14522580201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune de la Brévine",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "A droite dans petit sas entrée principale côté sud",
+    "id": "node/14522580201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6072514,
+      46.9798239
     ]
   }
 }

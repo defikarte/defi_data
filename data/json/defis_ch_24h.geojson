@@ -144624,6 +144624,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/12806727737",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salle de Gym. A droite dans le sas entrée principale côté sud",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/12806727737"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6646805,
+      47.016727
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12809561201",
   "properties": {
     "defibrillator:location": "Clausen Kran AG, offene Halle",
@@ -179805,6 +179825,27 @@
     "coordinates": [
       6.9195917,
       46.4860044
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14522580201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune de la Brévine",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "A droite dans petit sas entrée principale côté sud",
+    "id": "node/14522580201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6072514,
+      46.9798239
     ]
   }
 }

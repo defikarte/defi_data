@@ -178612,23 +178612,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12806727737",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "id": "node/12806727737"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.6646793,
-      47.0167263
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12806876101",
   "properties": {
     "access": "no",
@@ -212390,8 +212373,8 @@
   "id": "node/14303646401",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Frauenfelderstrasse 10, 8266 Steckborn",
-    "description": "Immer verfügbar",
+    "defibrillator:location": "Hafen Steckborn",
+    "description": "dieser Eingezeichnete AED existiert nicht, er wurde vom Betreiber am falschen Standort eingezeichnet .",
     "email": "praesidium@schule-steckborn.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
