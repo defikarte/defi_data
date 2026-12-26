@@ -4924,5 +4924,239 @@
       }
     ],
     "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12969046601",
+    "name": "Coop Genossenschaft",
+    "has_name": false,
+    "detail": "Coop Verkaufsstelle Bern-Bethlehem",
+    "address": null,
+    "lon": 7.4281311,
+    "lat": 46.9439738,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/13057498701",
+    "name": "Möbel Pfister AG",
+    "has_name": false,
+    "detail": "Pfister Center",
+    "address": null,
+    "lon": 7.5732601,
+    "lat": 47.0784151,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/13283021901",
+    "name": "Norm Aufzüge AG",
+    "has_name": false,
+    "detail": "Werkstatt neben Glasaufzug",
+    "address": null,
+    "lon": 7.33148,
+    "lat": 46.955256,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/13301919101",
+    "name": "Kulturbetrieb Dampfzentrale",
+    "has_name": false,
+    "detail": "Retaurant Dampfzentrale, bei WCs neben Zigarettenautomat",
+    "address": null,
+    "lon": 7.4442079,
+    "lat": 46.9406645,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/13316692701",
+    "name": "Kunstmuseum Bern",
+    "has_name": false,
+    "detail": "Haupteingang Kunstmuseum Bern, links vom Museumsshop",
+    "address": null,
+    "lon": 7.4435384,
+    "lat": 46.9509811,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/14411687001",
+    "name": "JVA Witzwil",
+    "has_name": false,
+    "detail": "Ökologiegebäude aussen",
+    "address": null,
+    "lon": 7.058453,
+    "lat": 46.9871608,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "private",
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/4753150761",
+    "name": "Universität Bern",
+    "has_name": false,
+    "detail": "Eingangsbereich",
+    "address": null,
+    "lon": 7.397578,
+    "lat": 46.967064,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Universität Bern"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 684 81 11"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Mo-Fr 07:30-18:00"
+      },
+      {
+        "label": "Stockwerk",
+        "old": null,
+        "new": "0"
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/4774892294",
+    "name": "Bei Einkaufswagen der Migros, 1. Etage.",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.2528012,
+    "lat": 47.1316127,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/6638770711",
+    "name": "Kirche St. Josef Köniz",
+    "has_name": false,
+    "detail": "Durchgang rechts an Wand",
+    "address": "Stapfenstrasse 25, 3098 Köniz",
+    "lon": 7.4167863,
+    "lat": 46.9222116,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "46.922044,7.417022",
+        "new": "46.922212,7.416786"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": null,
+        "new": "Durchgang rechts an Wand"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/7908403873",
+    "name": "In der Nähe des östlichen Eingangs",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.8353123,
+    "lat": 46.5572794,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/8909965344",
+    "name": "Armee",
+    "has_name": false,
+    "detail": "Militärbaracke Schiessplatz Sand",
+    "address": null,
+    "lon": 7.5114979,
+    "lat": 47.0086421,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "47.008324,7.511457",
+        "new": "47.008642,7.511498"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/9006190805",
+    "name": "Im Einkaufszentrum neben Ausgang P5/P7, EG / Inside mall, next to P5/P7 exit gr…",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4935582,
+    "lat": 47.0160793,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Inside mall, next to P5/P7 exit ground floor / Im Einkaufszentrum neben Ausgang P5/P7, EG",
+        "new": "Im Einkaufszentrum neben Ausgang P5/P7, EG / Inside mall, next to P5/P7 exit ground floor"
+      }
+    ],
+    "detected_at": "2026-12-26T20:49:13.767777+00:00"
   }
 ]
