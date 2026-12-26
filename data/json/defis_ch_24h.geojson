@@ -179788,6 +179788,25 @@
       46.178845
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14522482501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sur la façade",
+    "emergency": "defibrillator",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14522482501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.9195917,
+      46.4860044
+    ]
+  }
 }
 ]
 }
