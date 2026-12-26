@@ -4231,5 +4231,698 @@
       }
     ],
     "detected_at": "2026-12-26T18:49:21.674513+00:00"
+  },
+  {
+    "key": "node/10763310488",
+    "name": "AG für Abfallverwertung AVAG",
+    "has_name": true,
+    "detail": "Bürogebäude im EG bei Stempeluhr",
+    "address": null,
+    "lon": 7.56238,
+    "lat": 46.8197,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/11291131869",
+    "name": "International Biomedical AG",
+    "has_name": false,
+    "detail": "In den Büroräumlichkeiten der International Biomedical AG",
+    "address": null,
+    "lon": 7.5860167,
+    "lat": 46.7746823,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/11308060469",
+    "name": "Wandfluh Produktions AG",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.6531374,
+    "lat": 46.5893941,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Firma",
+        "new": "Wandfluh Produktions AG"
+      },
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/11330732169",
+    "name": "reaplus",
+    "has_name": false,
+    "detail": "im Eingang, gleich nach der ersten Türe rechts",
+    "address": null,
+    "lon": 7.4695746,
+    "lat": 46.8763907,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Kirchengemeindehaus im Eingang",
+        "new": "im Eingang, gleich nach der ersten Türe rechts"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "gleich nach der ersten Türe rechts",
+        "new": "Kirchengemeindehaus"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/11336192174",
+    "name": "BSI Bern",
+    "has_name": false,
+    "detail": "im Eingang bei Garderobe",
+    "address": null,
+    "lon": 7.4325852,
+    "lat": 46.9521433,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Firma",
+        "new": "BSI Bern"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "BSI Bern, im Eingang bei Garderobe",
+        "new": "im Eingang bei Garderobe"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/11392677369",
+    "name": "Kraftakt AG, Bernapark 28, 3066 Stettlen",
+    "has_name": false,
+    "detail": "Am Pfeiler rechts neben der Empfangstheke",
+    "address": null,
+    "lon": 7.5131872,
+    "lat": 46.9607563,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Kraftakt SportHub (Fitness Studio)",
+        "new": "Am Pfeiler rechts neben der Empfangstheke"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Am Pfeiler rechts neben der Empfangstheke",
+        "new": null
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/11886100169",
+    "name": "Überbauungsgenossenschaft Murifeld",
+    "has_name": false,
+    "detail": "Eingang Betriebszentrale",
+    "address": null,
+    "lon": 7.4817459,
+    "lat": 46.9390094,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/11899208869",
+    "name": "Stockhornbahn AG",
+    "has_name": false,
+    "detail": "Im Vorraum der Bahn, zwischen Perron und Restaurant, Ostseite",
+    "address": null,
+    "lon": 7.5378983,
+    "lat": 46.6934843,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Bergstation Stockhornbahn",
+        "new": "Im Vorraum der Bahn, zwischen Perron und Restaurant, Ostseite"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Im Vorraum der Bahn, zwischen Perron und Restaurant, Ostseite",
+        "new": "Bergstation Stockhornbahn"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12304939001",
+    "name": "Einwohnergemeinde Radelfingen",
+    "has_name": false,
+    "detail": "Eingang zum Hunde Ferienhof",
+    "address": null,
+    "lon": 7.2696662,
+    "lat": 46.9801769,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Hunde Ferienhof Oberruntigen 173",
+        "new": "Eingang zum Hunde Ferienhof"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Eingang zum Hunde Ferienhof",
+        "new": "Hunde Ferienhof Oberruntigen 173"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12361829401",
+    "name": "Verband öffentliche Sicherheit Untere Emme",
+    "has_name": false,
+    "detail": "Schulhaus Wiler, Eingang zum alten Schulhaus",
+    "address": null,
+    "lon": 7.5618788,
+    "lat": 47.1498219,
+    "changes": [
+      {
+        "label": "Stockwerk",
+        "old": null,
+        "new": "0"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12444317401",
+    "name": "HG Kräiligen-Bätterkinden",
+    "has_name": false,
+    "detail": "Clubhaus Hornusser Kräiligen-Bätterkinden",
+    "address": null,
+    "lon": 7.5440377,
+    "lat": 47.1510065,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "HG Kräiligen-Bätterkinden"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Hornusser Clubhaus",
+        "new": "Clubhaus Hornusser Kräiligen-Bätterkinden"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Immer zugönglich"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12638561001",
+    "name": "Gemeinde Kriechenwil",
+    "has_name": false,
+    "detail": "Gemeindehaus, Fassade Eingangstür / neben Anschlagebrett",
+    "address": null,
+    "lon": 7.2193617,
+    "lat": 46.9098636,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Gemeinde Kriechenwil"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41317478975"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12645957971",
+    "name": "Links neben der Treppe",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4135685,
+    "lat": 46.9726902,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12655273701",
+    "name": "Schweizerische Mobiliar Versicherungsgesellschaft AG",
+    "has_name": false,
+    "detail": "Bundesgasse 35",
+    "address": null,
+    "lon": 7.438029,
+    "lat": 46.9456932,
+    "changes": [
+      {
+        "label": "Stockwerk",
+        "old": null,
+        "new": "0"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12702121801",
+    "name": "HE-ARC",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.0028058,
+    "lat": 47.1551119,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12712992447",
+    "name": "Eingangsbereich Mobiliar",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4179741,
+    "lat": 46.9264662,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12729724476",
+    "name": "Migros",
+    "has_name": false,
+    "detail": "Innerhalb des Gebäudes direkt links neben dem Hauptausgang.",
+    "address": null,
+    "lon": 7.4659546,
+    "lat": 46.9413776,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12736422101",
+    "name": "Berner Kantonalbank AG",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.2468513,
+    "lat": 47.1363226,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12736424601",
+    "name": "Berner Kantonalbank AG",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.6301551,
+    "lat": 46.7561956,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12762477888",
+    "name": "Kirchgemeinde Muri-Gümligen",
+    "has_name": false,
+    "detail": "EG Gang",
+    "address": null,
+    "lon": 7.4897834,
+    "lat": 46.9352652,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "private",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/12778843901",
+    "name": "Gemeinde Biglen",
+    "has_name": false,
+    "detail": "bei Haupteingang",
+    "address": null,
+    "lon": 7.6259367,
+    "lat": 46.9288893,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Turnhalle Biglen",
+        "new": "bei Haupteingang"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "bei Haupteingang",
+        "new": "Turnhalle Biglen"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/13067408702",
+    "name": "Prominis GmbH",
+    "has_name": false,
+    "detail": "Hinter Gebäude unter Zufahrt",
+    "address": null,
+    "lon": 7.4475449,
+    "lat": 47.0205105,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/13551265201",
+    "name": "Einwohnergemeinde Saanen",
+    "has_name": false,
+    "detail": "Bei Haupteingang rechts",
+    "address": null,
+    "lon": 7.265892,
+    "lat": 46.4906346,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "ehem. Spital Saanen: Bei Haupteingang rechts",
+        "new": "Bei Haupteingang rechts"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Bei Haupteingang rechts",
+        "new": "ehem. Spital Saanen"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/6532311688",
+    "name": "Genossenschaft Migros Aare",
+    "has_name": false,
+    "detail": "Migros",
+    "address": "Bernstrasse 33, 3360 Herzogenbuchsee",
+    "lon": 7.7035379,
+    "lat": 47.1866217,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Genossenschaft Migros Aare"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/6563215249",
+    "name": "Schwimmbad Langnau",
+    "has_name": false,
+    "detail": "im Schwimmbad",
+    "address": "Schützenweg 2, 3550 Langnau im Emmental",
+    "lon": 7.7993349,
+    "lat": 46.9374917,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/6636650005",
+    "name": "Gemeinde, Zehntenspycher",
+    "has_name": false,
+    "detail": "Zehntenspycher",
+    "address": "Kirchweg 5, 3507 Biglen",
+    "lon": 7.6275388,
+    "lat": 46.9286222,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "August bis Juni jederzeit, Zehntenspycher",
+        "new": "Zehntenspycher"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "August bis Juni jederzeit"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/6637275859",
+    "name": "Feuerwehr Wohlensee Nord - TLF Uettligen",
+    "has_name": false,
+    "detail": "7x24h für jede/n Angehörige/n der Feuerwehr zugänglich",
+    "address": "Ahornweg 7, 3043 Uettligen",
+    "lon": 7.3830924,
+    "lat": 46.9881766,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": "24/7",
+        "new": null
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "7x24h für jede/n Angehörige/n der Feuerwehr zugänglich",
+        "new": null
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "7x24h für jede/n Angehörige/n der Feuerwehr zugänglich"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/7001070905",
+    "name": "First Responder Hasliberg",
+    "has_name": false,
+    "detail": "in der offenen Garage an der Wand",
+    "address": "539c, 6086 Hasliberg-Reuti",
+    "lon": 8.2130943,
+    "lat": 46.7327347,
+    "changes": [
+      {
+        "label": "Hausnummer",
+        "old": "539e",
+        "new": "539c"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/8602600454",
+    "name": "Reformierte Kirche Belp-Belpberg-Toffen",
+    "has_name": false,
+    "detail": "Links neben der Eingangstüre",
+    "address": "Dorfstrasse 34, 3123 Belp",
+    "lon": 7.4999638,
+    "lat": 46.8908791,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/8658574517",
+    "name": "KKM",
+    "has_name": false,
+    "detail": "Kernkraftwerk Mühleberg",
+    "address": null,
+    "lon": 7.2705192,
+    "lat": 46.9700451,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/8872030226",
+    "name": "Berner Kantonalbank AG",
+    "has_name": false,
+    "detail": "Geradeaus beim Haupteingang rechts neben dem Lift bei Treppen nach unten, links an der Wand im Empfangsbüro.",
+    "address": null,
+    "lon": 7.4197902,
+    "lat": 46.9310744,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Berner Kantonalbank",
+        "new": "Berner Kantonalbank AG"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 31 666 13 13"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "Mo-Fr 07:00 - 18:00"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "während der Öffnungszeiten verfügbar"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/9417953232",
+    "name": "Praxis Busche",
+    "has_name": false,
+    "detail": "im EG in der Apotheke in der Praxis",
+    "address": null,
+    "lon": 7.3828789,
+    "lat": 46.988207,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/9473358617",
+    "name": "Landblick AG",
+    "has_name": false,
+    "detail": "Beitenwil 140, 3113 Rubigen",
+    "address": null,
+    "lon": 7.5587346,
+    "lat": 46.9123772,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
+  },
+  {
+    "key": "node/9526599452",
+    "name": "Ultima Gstaad",
+    "has_name": false,
+    "detail": "im Eingangsbereich",
+    "address": null,
+    "lon": 7.2854666,
+    "lat": 46.4656541,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "46.465630,7.284990",
+        "new": "46.465654,7.285467"
+      }
+    ],
+    "detected_at": "2026-12-26T19:50:03.317051+00:00"
   }
 ]
