@@ -16015,6 +16015,25 @@
       46.4860044
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14523319902",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Caisse Migros",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "id": "node/14523319902"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.960824,
+      46.3264495
+    ]
+  }
 }
 ]
 }
