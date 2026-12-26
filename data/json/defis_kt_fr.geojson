@@ -1354,13 +1354,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9863392517"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1975407,
-      46.9404963
+      7.1975408,
+      46.9404962
     ]
   }
 },

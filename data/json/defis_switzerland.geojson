@@ -164830,13 +164830,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9863392517"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1975407,
-      46.9404963
+      7.1975408,
+      46.9404962
     ]
   }
 },
@@ -403279,6 +403280,67 @@
     "coordinates": [
       7.6735963,
       46.4941391
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14523886501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Extérieur du bâtiment scolaire",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14523886501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5262061,
+      46.2561063
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14523894401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ma Pharmacie de Chalais",
+    "description": "Couloir dans un caisson en bois",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14523894401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5084187,
+      46.2652826
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14523906301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "sur la façade du kiosque, en face de Migros Partenaire",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14523906301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4951362,
+      46.2612677
     ]
   }
 }

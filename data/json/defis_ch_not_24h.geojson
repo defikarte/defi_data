@@ -83687,26 +83687,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9863392517",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Altes Feuerwehrlokal",
-    "description": "Aussenfassade",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9863392517"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1975407,
-      46.9404963
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9863464518",
   "properties": {
     "access": "yes",
