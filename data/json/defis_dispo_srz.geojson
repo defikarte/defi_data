@@ -25198,6 +25198,7 @@
     "description": "nur während Öffnungszeit",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "fixme": "Migros hat das Geschoss verlassen, z.Zt. im Umbau",
     "indoor": "yes",
     "level": "1",
     "opening_hours": "Mo-Sa 09:00-20:00",
