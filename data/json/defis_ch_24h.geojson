@@ -10587,7 +10587,8 @@
     "addr:housenumber": "5",
     "addr:postcode": "3507",
     "addr:street": "Kirchweg",
-    "defibrillator:location": "August bis Juni jederzeit, Zehntenspycher",
+    "defibrillator:location": "Zehntenspycher",
+    "description": "August bis Juni jederzeit",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -11610,31 +11611,6 @@
     "coordinates": [
       7.4635307,
       46.9965518
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6637275859",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Uettligen",
-    "addr:housenumber": "7",
-    "addr:postcode": "3043",
-    "addr:street": "Ahornweg",
-    "defibrillator:location": "7x24h für jede/n Angehörige/n der Feuerwehr zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "opening_hours": "24/7",
-    "operator": "Feuerwehr Wohlensee Nord - TLF Uettligen",
-    "phone": "+41 31 829 23 84",
-    "id": "node/6637275859"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3830924,
-      46.9881766
     ]
   }
 },
@@ -19669,8 +19645,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3392392,
-      47.1389756
+      7.339216,
+      47.1390362
     ]
   }
 },
@@ -20477,7 +20453,7 @@
   "properties": {
     "access": "yes",
     "addr:city": "Hasliberg-Reuti",
-    "addr:housenumber": "539e",
+    "addr:housenumber": "539c",
     "addr:place": "Jutenbühl",
     "addr:postcode": "6086",
     "defibrillator:location": "in der offenen Garage an der Wand",
@@ -20491,8 +20467,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2129951,
-      46.7326165
+      8.2130943,
+      46.7327347
     ]
   }
 },
@@ -49381,6 +49357,7 @@
   "type": "Feature",
   "id": "node/8602600454",
   "properties": {
+    "access": "yes",
     "addr:city": "Belp",
     "addr:country": "CH",
     "addr:housenumber": "34",
@@ -50023,6 +50000,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/8635945817",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Scuole Elementari, Sant' Antonino",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/8635945817"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9738345,
+      46.1535974
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8636063917",
   "properties": {
     "access": "yes",
@@ -50378,6 +50375,7 @@
   "type": "Feature",
   "id": "node/8658574517",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Kernkraftwerk Mühleberg",
     "description": "Bei Betriebswache melden",
     "emergency": "defibrillator",
@@ -73991,8 +73989,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.2849897,
-      46.4656297
+      7.2854666,
+      46.4656541
     ]
   }
 },
@@ -111530,8 +111528,8 @@
   "id": "node/11330732169",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Kirchengemeindehaus im Eingang",
-    "description": "gleich nach der ersten Türe rechts",
+    "defibrillator:location": "im Eingang, gleich nach der ersten Türe rechts",
+    "description": "Kirchengemeindehaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -122887,6 +122885,7 @@
   "type": "Feature",
   "id": "node/11886100169",
   "properties": {
+    "access": "yes",
     "description": "Eingang Betriebszentrale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -123501,8 +123500,8 @@
   "id": "node/11899208869",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Bergstation Stockhornbahn",
-    "description": "Im Vorraum der Bahn, zwischen Perron und Restaurant, Ostseite",
+    "defibrillator:location": "Im Vorraum der Bahn, zwischen Perron und Restaurant, Ostseite",
+    "description": "Bergstation Stockhornbahn",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -133268,8 +133267,8 @@
   "type": "Feature",
   "id": "node/12304939001",
   "properties": {
-    "defibrillator:location": "Hunde Ferienhof Oberruntigen 173",
-    "description": "Eingang zum Hunde Ferienhof",
+    "defibrillator:location": "Eingang zum Hunde Ferienhof",
+    "description": "Hunde Ferienhof Oberruntigen 173",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -134616,6 +134615,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "level": "0",
     "opening_hours": "24/7",
     "operator": "Verband öffentliche Sicherheit Untere Emme",
     "phone": "+41796736457",
@@ -137775,11 +137775,15 @@
   "type": "Feature",
   "id": "node/12444317401",
   "properties": {
-    "defibrillator:location": "Hornusser Clubhaus",
+    "access": "yes",
+    "defibrillator:location": "Clubhaus Hornusser Kräiligen-Bätterkinden",
+    "description": "Immer zugönglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "HG Kräiligen-Bätterkinden",
+    "source": "local_knowledge, defikarte.ch",
     "id": "node/12444317401"
   },
   "geometry": {
@@ -141783,6 +141787,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/12638561001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindehaus, Fassade Eingangstür / neben Anschlagebrett",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Kriechenwil",
+    "phone": "+41317478975",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/12638561001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2193617,
+      46.9098636
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12638902001",
   "properties": {
     "defibrillator:location": "bâtiment rose entrée gauche",
@@ -141905,6 +141932,7 @@
   "type": "Feature",
   "id": "node/12645957971",
   "properties": {
+    "access": "yes",
     "covered": "yes",
     "defibrillator:location": "Links neben der Treppe",
     "emergency": "defibrillator",
@@ -142196,28 +142224,6 @@
     "coordinates": [
       9.0759409,
       47.0893758
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12657305901",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Schulhausstrasse 29",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "opening_hours": "24/7",
-    "operator": "öffentliche Sicherheit untere Emme",
-    "id": "node/12657305901"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5620935,
-      47.1496107
     ]
   }
 },
@@ -144379,8 +144385,8 @@
   "id": "node/12778843901",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Turnhalle Biglen",
-    "description": "bei Haupteingang",
+    "defibrillator:location": "bei Haupteingang",
+    "description": "Turnhalle Biglen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -149782,6 +149788,31 @@
 },
 {
   "type": "Feature",
+  "id": "node/13067408702",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Hinter Gebäude unter Zufahrt",
+    "description": "Draussen, immer erreichbar.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Prominis GmbH",
+    "phone": "+41 33 533 73 74",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/13067408702"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4475449,
+      47.0205105
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13068307402",
   "properties": {
     "access": "yes",
@@ -151210,29 +151241,6 @@
     "coordinates": [
       9.2041343,
       47.329701
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13123276101",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Gemeindehaus Kriechenwil, Gemeindehausstrasse 4, 3179 Kriechenwil",
-    "description": "Neben Schaukasten auf Eingangsseite. Aussen angebracht, immer Verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "opening_hours": "24/7",
-    "operator": "Gemeinde Kriechenwil",
-    "phone": "+41317478975",
-    "id": "node/13123276101"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.2193672,
-      46.9098551
     ]
   }
 },
@@ -158427,8 +158435,8 @@
   "id": "node/13551265201",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "ehem. Spital Saanen: Bei Haupteingang rechts",
-    "description": "Bei Haupteingang rechts",
+    "defibrillator:location": "Bei Haupteingang rechts",
+    "description": "ehem. Spital Saanen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -179938,6 +179946,74 @@
     "coordinates": [
       8.432103,
       47.199595
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14523547491",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Rubigen",
+    "addr:postcode": "3113",
+    "addr:street": "Beitenwil 150",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "BETRADI AG",
+    "id": "node/14523547491"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5603233,
+      46.9123585
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14523547492",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Wimmis",
+    "addr:postcode": "3752",
+    "addr:street": "Schlossgasse 6",
+    "defibrillator:location": "Lifteingang Schloss",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Schloss Wimmis; Waldabteilung Alpen",
+    "id": "node/14523547492"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6346175,
+      46.6723939
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14523547493",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Kandersteg",
+    "addr:postcode": "3718",
+    "addr:street": "Innere Dorfstrasse 10",
+    "defibrillator:location": "Auf der linken Seite vom Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Alt sein können, Altersheim Schweizerhof",
+    "id": "node/14523547493"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6735963,
+      46.4941391
     ]
   }
 }

@@ -5507,6 +5507,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "opening_hours": "Mo-Th 08:00-19:00, Fr 08:00-21:00; Sa 07:30-17:00",
+    "operator": "Genossenschaft Migros Aare",
     "phone": "+41 58 567 79 30",
     "id": "node/6532311688"
   },
@@ -5894,6 +5895,7 @@
     "addr:postcode": "3550",
     "addr:street": "Schützenweg",
     "defibrillator:location": "im Schwimmbad",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -10994,6 +10996,30 @@
     "coordinates": [
       7.3850918,
       46.9871223
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/6637275859",
+  "properties": {
+    "access": "permissive",
+    "addr:city": "Uettligen",
+    "addr:housenumber": "7",
+    "addr:postcode": "3043",
+    "addr:street": "Ahornweg",
+    "description": "7x24h für jede/n Angehörige/n der Feuerwehr zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "operator": "Feuerwehr Wohlensee Nord - TLF Uettligen",
+    "phone": "+41 31 829 23 84",
+    "id": "node/6637275859"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3830924,
+      46.9881766
     ]
   }
 },
@@ -16718,8 +16744,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4364585,
-      46.9479436
+      7.4364573,
+      46.9479375
     ]
   }
 },
@@ -48822,25 +48848,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8635945817",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Scuole Elementari, Sant'\tAntonino",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/8635945817"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9738337,
-      46.1535972
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8636700915",
   "properties": {
     "access": "yes",
@@ -54170,11 +54177,16 @@
   "type": "Feature",
   "id": "node/8872030226",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Geradeaus beim Haupteingang rechts neben dem Lift bei Treppen nach unten, links an der Wand im Empfangsbüro.",
+    "description": "während der Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "operator": "Berner Kantonalbank",
+    "opening_hours": "Mo-Fr 07:00 - 18:00",
+    "operator": "Berner Kantonalbank AG",
+    "phone": "+41 31 666 13 13",
+    "source": "local_knowledge, defikarte.ch",
     "id": "node/8872030226"
   },
   "geometry": {
@@ -71604,6 +71616,7 @@
   "type": "Feature",
   "id": "node/9417953232",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "im EG in der Apotheke in der Praxis",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -72764,6 +72777,7 @@
   "type": "Feature",
   "id": "node/9473358617",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Beitenwil 140, 3113 Rubigen",
     "description": "Während den Öffnungszeiten",
     "emergency": "defibrillator",
@@ -121155,7 +121169,7 @@
   "type": "Feature",
   "id": "node/10763310488",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Bürogebäude im EG bei Stempeluhr",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -139821,6 +139835,7 @@
   "type": "Feature",
   "id": "node/11291131869",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "In den Büroräumlichkeiten der International Biomedical AG",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -140181,14 +140196,14 @@
   "type": "Feature",
   "id": "node/11308060469",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Wandfluh Produktions AG",
     "description": "7:30-17:00",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "operator": "Firma",
+    "operator": "Wandfluh Produktions AG",
     "id": "node/11308060469"
   },
   "geometry": {
@@ -140662,14 +140677,15 @@
   "type": "Feature",
   "id": "node/11336192174",
   "properties": {
-    "defibrillator:location": "BSI Bern, im Eingang bei Garderobe",
+    "access": "permissive",
+    "defibrillator:location": "im Eingang bei Garderobe",
     "description": "Während Öffnungszeiten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
     "opening_hours": "Mo-Fr 07:30-17:30",
-    "operator": "Firma",
+    "operator": "BSI Bern",
     "phone": "+41799193009",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/11336192174"
@@ -142051,8 +142067,8 @@
   "type": "Feature",
   "id": "node/11392677369",
   "properties": {
-    "defibrillator:location": "Kraftakt SportHub (Fitness Studio)",
-    "description": "Am Pfeiler rechts neben der Empfangstheke",
+    "access": "permissive",
+    "defibrillator:location": "Am Pfeiler rechts neben der Empfangstheke",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -161342,8 +161358,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4363256,
-      46.947833
+      7.4363244,
+      46.9478391
     ]
   }
 },
@@ -170720,28 +170736,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12491933405",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Clubhaus Hornusser Kräiligen-Bätterkinden",
-    "description": "Immer zugönglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "HG Kräiligen-Bätterkinden",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12491933405"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5441849,
-      47.1510317
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12491947902",
   "properties": {
     "defibrillator:location": "Sporthalle Kreuzbleiche",
@@ -174554,26 +174548,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12638561001",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Gemeindehaus, Fassade Eingangstür / neben Anschlagebrett",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12638561001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.2193855,
-      46.909812
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12638828601",
   "properties": {
     "access": "private",
@@ -175074,6 +175048,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "level": "0",
     "opening_hours": "Mo-Fr 07:00 - 17:30",
     "operator": "Schweizerische Mobiliar Versicherungsgesellschaft AG",
     "phone": "+41796225693",
@@ -175083,32 +175058,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4380177,
-      46.9456883
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12655300001",
-  "properties": {
-    "defibrillator:location": "Bundesgasse 35",
-    "description": "während Öffnungszeiten verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Fr 07:00 - 17:30",
-    "operator": "Schweizerische Mobiliar Versicherungsgesellschaft AG",
-    "phone": "+41796225693",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12655300001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.438007,
-      46.9456846
+      7.438029,
+      46.9456932
     ]
   }
 },
@@ -176281,6 +176232,7 @@
   "type": "Feature",
   "id": "node/12702121801",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "HE-ARC",
     "description": "disponible aux heures d'ouverture, 1er etage, coulour près ascenseur orange",
     "emergency": "defibrillator",
@@ -176508,6 +176460,7 @@
   "type": "Feature",
   "id": "node/12712992447",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Eingangsbereich Mobiliar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -176856,7 +176809,7 @@
   "type": "Feature",
   "id": "node/12729724476",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Innerhalb des Gebäudes direkt links neben dem Hauptausgang.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -176944,30 +176897,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12736409902",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Bürogebäude Berner Kantonalbank AG",
-    "description": "während der Öffnungszeiten verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "opening_hours": "Mo-Fr 07:00 - 18:00",
-    "operator": "Berner Kantonalbank AG",
-    "phone": "+41 31 666 13 13",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12736409902"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4198592,
-      46.9310556
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12736416302",
   "properties": {
     "access": "yes",
@@ -176994,7 +176923,7 @@
   "type": "Feature",
   "id": "node/12736422101",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Berner Kantonalbank AG",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -177018,7 +176947,7 @@
   "type": "Feature",
   "id": "node/12736424601",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Berner Kantonalbank AG",
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -177990,7 +177919,7 @@
   "type": "Feature",
   "id": "node/12762477888",
   "properties": {
-    "access": "private",
+    "access": "permissive",
     "defibrillator:location": "EG Gang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -184615,30 +184544,6 @@
     "coordinates": [
       7.4157286,
       46.9476066
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13067408702",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Hinter Gebäude unter Zufahrt",
-    "description": "Draussen, immer erreichbar.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Prominis GmbH",
-    "phone": "+41 33 533 73 74",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/13067408702"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4475449,
-      47.0205105
     ]
   }
 },

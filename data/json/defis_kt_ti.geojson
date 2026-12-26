@@ -2019,17 +2019,18 @@
   "id": "node/8635945817",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Scuole Elementari, Sant'\tAntonino",
+    "defibrillator:location": "Scuole Elementari, Sant' Antonino",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/8635945817"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9738337,
-      46.1535972
+      8.9738345,
+      46.1535974
     ]
   }
 },
