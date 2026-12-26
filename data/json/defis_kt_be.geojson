@@ -1168,9 +1168,16 @@
   "type": "Feature",
   "id": "node/4753150750",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "H Birrlihus EG Raum 004",
+    "email": "sicherheit@unibe.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 07:30-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
     "id": "node/4753150750"
   },
   "geometry": {
@@ -1475,10 +1482,16 @@
   "type": "Feature",
   "id": "node/4753150767",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Nach Eingang rechts an Wand bei Liften",
+    "email": "sicherheit@unibe.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Fr 07:30-18:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
     "id": "node/4753150767"
   },
   "geometry": {
@@ -1493,8 +1506,15 @@
   "type": "Feature",
   "id": "node/4753150768",
   "properties": {
+    "access": "permissive",
+    "description": "Treppe unter Sukkulentenhaus",
+    "email": "sicherheit@unibe.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "operator": "Universität Bern",
+    "phone": "+41 31 684 81 11",
     "id": "node/4753150768"
   },
   "geometry": {
@@ -1509,7 +1529,7 @@
   "type": "Feature",
   "id": "node/4754554077",
   "properties": {
-    "access": "private",
+    "access": "yes",
     "defibrillator:location": "First Floor, inside",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -6459,7 +6479,8 @@
     "addr:housenumber": "56",
     "addr:postcode": "3800",
     "addr:street": "Kupfergasse",
-    "defibrillator:location": "Im Eingangsbereich der grossen Turnhalle - Geöffnet während Schulzeiten (0.30-12:00 / 13.30-22.00) Zu Ferienzeiten nur teilweise geöffnet",
+    "defibrillator:location": "Im Eingangsbereich der grossen Turnhalle",
+    "description": "Geöffnet während Schulzeiten (0.30-12:00 / 13.30-22.00) Zu Ferienzeiten nur teilweise geöffnet",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Turnhalle Chabismoos",
@@ -6863,8 +6884,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.8366726,
-      46.6934941
+      7.8365695,
+      46.6935408
     ]
   }
 },
@@ -15160,7 +15181,8 @@
     "addr:housenumber": "792",
     "addr:postcode": "3173",
     "addr:street": "Freiburgstrasse",
-    "defibrillator:location": "Der Defibrillator befindet sich links beim Eingang und ist nur zu den Öffnungszeiten verfügbar",
+    "defibrillator:location": "links beim Eingang",
+    "description": "nur zu den Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "Mo-Fr 07:00-11:45,13:00-17:15",
@@ -21007,8 +21029,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.7147567,
-      46.7158915
+      7.714799,
+      46.7157032
     ]
   }
 },
@@ -21978,8 +22000,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6186078,
-      46.7376992
+      7.6187046,
+      46.7380451
     ]
   }
 },
@@ -22443,7 +22465,7 @@
     "addr:postcode": "3633",
     "addr:street": "Dorfstrasse",
     "check_date": "2026-01-02",
-    "defibrillator:location": "AED während 24h verfügbar, an der Bushaltestelle",
+    "defibrillator:location": "an der Bushaltestelle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -25246,8 +25268,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6753241,
-      46.690318
+      7.6752933,
+      46.689982
     ]
   }
 },
@@ -26376,12 +26398,13 @@
   "type": "Feature",
   "id": "node/7028082366",
   "properties": {
+    "access": "permissive",
     "addr:city": "Bern",
     "addr:country": "CH",
     "addr:housenumber": "130a",
     "addr:postcode": "3014",
     "addr:street": "Stauffacherstrasse",
-    "defibrillator:location": "Enter through door and you see it on your left mounted on the wall",
+    "defibrillator:location": "Hinter Eingangstüre links an Wand-Enter through door and you see it on your left mounted on the wall",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "id": "node/7028082366"
@@ -29011,7 +29034,8 @@
     "addr:housenumber": "120",
     "addr:postcode": "3098",
     "addr:street": "Tulpenweg",
-    "defibrillator:location": "Standort des Defibrillators + Ambubeutel Wenn man vor den Liften steht, auf der linken Seite im Korridor.",
+    "defibrillator:location": "vor den Liften auf der linken Seite im Korridor",
+    "description": "Defibrillator + Ambubeutel",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -30964,7 +30988,7 @@
   "type": "Feature",
   "id": "node/8728490404",
   "properties": {
-    "access": "permissive",
+    "access": "yes",
     "addr:city": "Bern",
     "addr:housenumber": "4",
     "addr:postcode": "3014",
@@ -35050,7 +35074,7 @@
     "addr:country": "CH",
     "addr:postcode": "3818",
     "addr:street": "Alpiglen",
-    "defibrillator:location": "AED am Bahnhofgebäude zum Gleis.",
+    "defibrillator:location": "am Bahnhofgebäude zum Gleis.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -48501,14 +48525,14 @@
   "id": "node/11274416069",
   "properties": {
     "access": "no",
-    "defibrillator:location": "Probst Maveg zwischengang Linker eingang",
+    "defibrillator:location": "Zwischengang Linker Eingang",
     "description": "Nur während öffnungszeiten Verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "operator": "Firma",
-    "phone": "+41323870808",
+    "operator": "Probst Maveg",
+    "phone": "+41 32 387 08 08",
     "id": "node/11274416069"
   },
   "geometry": {
@@ -48594,8 +48618,8 @@
   "id": "node/11287818969",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Gemeindeverwaltung Scheuren, Hauptstrasse 56, 2556 Scheuren (rechts neben Haupteingangstüre)",
-    "description": "Im Freien und immer zugänglich",
+    "defibrillator:location": "rechts neben Haupteingangstüre",
+    "description": "Gemeindeverwaltung Scheuren, Hauptstrasse 56, 2556 Scheuren",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -48710,11 +48734,13 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Gemeindehaus, Eingang Mehrzwecksaal",
-    "description": "immer öffentlich zugänglich ",
+    "description": "immer öffentlich zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Gemeindeverwaltung Lüscherz",
+    "phone": "+41 32 338 12 27",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/11310705269"
   },
@@ -53006,7 +53032,7 @@
   "type": "Feature",
   "id": "node/12107731475",
   "properties": {
-    "access": "private",
+    "access": "permissive",
     "defibrillator:location": "Bei der Kasse, Bern DMB",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -67079,31 +67105,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14442315601",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Altenbergrain 21, 3013 Bern",
-    "description": "Birrlihus, EG Raum 004",
-    "email": "sicherheit@unibe.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Fr 07:30-18:00",
-    "operator": "Universität Bern",
-    "phone": "+41 31 684 81 11",
-    "id": "node/14442315601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4453179,
-      46.9536097
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14442317501",
   "properties": {
     "access": "permissive",
@@ -67640,55 +67641,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/14442661501",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Freiestrasse 3, 3012 Bern",
-    "description": "Haupteingang",
-    "email": "sicherheit@unibe.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "Mo-Fr 07:30-18:00",
-    "operator": "Universität Bern",
-    "phone": "+41 31 684 81 11",
-    "id": "node/14442661501"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4294432,
-      46.9525615
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14442688901",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Altenbergrain 21, 3013 Bern",
-    "description": "Treppe unter Sukkulentenhaus",
-    "email": "sicherheit@unibe.ch",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "opening_hours": "Mo-Fr 08:00-17:00",
-    "operator": "Universität Bern",
-    "phone": "+41 31 684 81 11",
-    "id": "node/14442688901"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4453754,
-      46.9536006
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/14442751401",
   "properties": {
     "access": "yes",
@@ -68217,6 +68169,53 @@
     "coordinates": [
       7.6035287,
       47.0669212
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14523473677",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Gümligen",
+    "addr:postcode": "3073",
+    "addr:street": "Worbstrasse 201A",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Polizeiwache Gümligen",
+    "phone": "+41 31 638 80 00",
+    "id": "node/14523473677"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5042298,
+      46.9341665
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14523473678",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Oberburg",
+    "addr:postcode": "3414",
+    "addr:street": "Lochbachstrasse 50",
+    "defibrillator:location": "bei Rampe , Warenannahme",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "BLS AG Werkstatten Oberburg",
+    "phone": "+41 58 327 51 51",
+    "id": "node/14523473678"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6336919,
+      47.0357003
     ]
   }
 }

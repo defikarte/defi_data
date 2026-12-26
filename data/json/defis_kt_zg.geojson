@@ -10424,6 +10424,28 @@
       47.1894714
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14523546202",
+  "properties": {
+    "defibrillator:location": "Garage, 2. Reihe",
+    "description": "Angemacht an der Wand mittels Halterung ohne Box",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "-2",
+    "opening_hours": "24/7",
+    "operator": "Privatperson",
+    "id": "node/14523546202"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.432103,
+      47.199595
+    ]
+  }
 }
 ]
 }

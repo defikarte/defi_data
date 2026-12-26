@@ -11432,6 +11432,27 @@
       47.1708539
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14523473676",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gebäude Front vis a vis Buswartehäuschen beim Bahnhof",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "phone": "032 422 08 10",
+    "id": "node/14523473676"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5264314,
+      47.163325
+    ]
+  }
 }
 ]
 }
