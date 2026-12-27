@@ -101146,23 +101146,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10261265627",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "id": "node/10261265627"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.9443993,
-      46.1496448
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10262989309",
   "properties": {
     "access": "yes",
@@ -182838,24 +182821,6 @@
     "coordinates": [
       9.5633733,
       46.9572451
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12997331962",
-  "properties": {
-    "check_date": "2025-07-13",
-    "emergency": "defibrillator",
-    "level": "-1",
-    "location": "In access tunnel to the FART platform",
-    "id": "node/12997331962"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.8020923,
-      46.1725934
     ]
   }
 },

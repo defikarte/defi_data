@@ -40173,8 +40173,11 @@
   "type": "Feature",
   "id": "node/8171444951",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centro sportivo Gambarogno",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "id": "node/8171444951"
   },
@@ -40182,7 +40185,7 @@
     "type": "Point",
     "coordinates": [
       8.8814217,
-      46.1516671
+      46.1516687
     ]
   }
 },
@@ -59073,7 +59076,7 @@
   "id": "node/8967730029",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Süielplatz",
+    "defibrillator:location": "Parco giochi",
     "description": "draussen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -59085,7 +59088,7 @@
     "type": "Point",
     "coordinates": [
       8.8939171,
-      46.1504794
+      46.1504793
     ]
   }
 },
@@ -89088,6 +89091,26 @@
     "coordinates": [
       8.4873743,
       47.1971092
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10261265627",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Cabina centrale elettrica",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10261265627"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9443993,
+      46.1496448
     ]
   }
 },
@@ -149032,6 +149055,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/12997331962",
+  "properties": {
+    "access": "yes",
+    "check_date": "2025-07-13",
+    "defibrillator:location": "Ferrovia sotterranea",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "-1",
+    "location": "In access tunnel to the FART platform",
+    "opening_hours": "24/7",
+    "id": "node/12997331962"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8020927,
+      46.1725926
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12998712001",
   "properties": {
     "access": "yes",
@@ -180746,6 +180792,106 @@
     "coordinates": [
       8.0268689,
       46.6209064
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14527064601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centro Scolastico entrada principale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14527064601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9249846,
+      46.149227
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14527084701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "SUPSI scuola Dimitri",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14527084701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7317895,
+      46.1861368
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14527094701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Palestra polivalente",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14527094701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.729901,
+      46.180694
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14527102301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Parete del magazzino comunale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14527102301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7205177,
+      46.1838119
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14527104401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Campo di calcio",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14527104401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.71291,
+      46.1799362
     ]
   }
 }
