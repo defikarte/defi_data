@@ -173191,30 +173191,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12603349001",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Sporthalle F draussen neben dem Eingang",
-    "description": "immer verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Sekundarschule Embrach",
-    "phone": "+4179 845 29 82",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12603349001"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5978156,
-      47.5049863
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12603659501",
   "properties": {
     "access": "permissive",
