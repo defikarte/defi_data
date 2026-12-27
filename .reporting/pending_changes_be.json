@@ -3776,18 +3776,18 @@
     "key": "node/14282887001",
     "name": "Gemeinde Zuzwil",
     "has_name": false,
-    "detail": "Gemeindeverwaltung, Oberdorf 12, 3303 Zuzwil,, linke Gebäudeecke neben Verwaltungseingang",
+    "detail": "linke Gebäudeecke neben Verwaltungseingang",
     "address": null,
-    "lon": 7.4694854,
-    "lat": 47.0521279,
+    "lon": 7.4693293,
+    "lat": 47.0521143,
     "changes": [
       {
-        "label": "Öffnungszeiten",
-        "old": null,
-        "new": "24/7"
+        "label": "Standortbeschreibung",
+        "old": "Gemeindeverwaltung, Oberdorf 12, 3303 Zuzwil,, linke Gebäudeecke neben Verwaltungseingang",
+        "new": "linke Gebäudeecke neben Verwaltungseingang"
       }
     ],
-    "detected_at": "2026-12-25T20:49:41.975738+00:00"
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
   },
   {
     "key": "node/14513236001",
@@ -5158,5 +5158,439 @@
       }
     ],
     "detected_at": "2026-12-26T20:49:13.767777+00:00"
+  },
+  {
+    "key": "node/10068616772",
+    "name": "Gemeindeverwaltung Worb",
+    "has_name": false,
+    "detail": "ehemaliges Feuerwehrmagazin",
+    "address": "Beitenwilstrasse 47, 3075 Vielbringen b. Worb",
+    "lon": 7.5487065,
+    "lat": 46.9154542,
+    "changes": [
+      {
+        "label": "Strasse",
+        "old": "Beitenwilstrasse 47",
+        "new": "Beitenwilstrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "47"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/10277608909",
+    "name": "FC Täuffelen",
+    "has_name": false,
+    "detail": "Clubhaus FC Täuffelen",
+    "address": null,
+    "lon": 7.1925506,
+    "lat": 47.0644017,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "47.064042,7.192118",
+        "new": "47.064402,7.192551"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/10653239805",
+    "name": "Gemeinde",
+    "has_name": false,
+    "detail": "sekundarstufe 1",
+    "address": null,
+    "lon": 7.5779187,
+    "lat": 46.8425758,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "gemeinde",
+        "new": "Gemeinde"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/10668334305",
+    "name": "U. Hauenstein AG",
+    "has_name": false,
+    "detail": "Werkstatt UG",
+    "address": null,
+    "lon": 7.6305306,
+    "lat": 46.7701228,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "no",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/10763310454",
+    "name": "OLZ AG",
+    "has_name": true,
+    "detail": "Am Empfang 2. Stock",
+    "address": null,
+    "lon": 7.44598,
+    "lat": 46.948,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/10763310457",
+    "name": "Volvo Group (Schweiz) AG, Zweigniederlassung Truck Center",
+    "has_name": true,
+    "detail": "Reparaturhalle hinterste Ecke",
+    "address": null,
+    "lon": 7.43589,
+    "lat": 47.03008,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/10763310458",
+    "name": "ASKOMA AG",
+    "has_name": true,
+    "detail": "An Wand im Paketlager",
+    "address": null,
+    "lon": 7.75571,
+    "lat": 47.21604,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/10763310459",
+    "name": "Schweizerische Eidgenossenschaft / GS-VBS",
+    "has_name": true,
+    "detail": "Im Eingangsbereich der Bibliothek",
+    "address": null,
+    "lon": 7.46295,
+    "lat": 46.95918,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/13382787701",
+    "name": "Les Fils d'Henri Frei SA",
+    "has_name": false,
+    "detail": "Les Fils d’Henri Frei SA",
+    "address": null,
+    "lon": 7.3463767,
+    "lat": 47.2426522,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Les Fils d'Henri Frei SA"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "032 497 93 66"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/13443623301",
+    "name": "Commune",
+    "has_name": false,
+    "detail": "Devant la porte d'entrée principale",
+    "address": null,
+    "lon": 7.1484642,
+    "lat": 47.1961887,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Halles de gymnastique de Corgémont",
+        "new": "Devant la porte d'entrée principale"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Devant la porte d'entrée principale",
+        "new": "Halles de gymnastique de Corgémont"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/14308413199",
+    "name": "Zürcherholz GmbH",
+    "has_name": true,
+    "detail": "Zürcherholz GmbH Korridor Zimmerei-Schreinerei",
+    "address": "Waldheimstrasse 15, 3072 Ostermundigen",
+    "lon": 7.4880497,
+    "lat": 46.9512652,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/14335547001",
+    "name": "8lab physio8 perform8 pilates Biel Bienne",
+    "has_name": false,
+    "detail": "Oberer Quai 51",
+    "address": null,
+    "lon": 7.2522165,
+    "lat": 47.1398157,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/14442941301",
+    "name": "M. Burkhard AG",
+    "has_name": false,
+    "detail": "M.Burkhard AG",
+    "address": "Aarbord 32e, 3628 Uttigen",
+    "lon": 7.569847,
+    "lat": 46.7985641,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "M. Burkhard AG"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Aarbord"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "32e"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3628"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Uttigen"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/3491105652",
+    "name": "AED in Kasten an der Wand im Gebäudeinnern. Im 1. Stock, links neben Eingang De…",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.444988,
+    "lat": 46.9485068,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/6516448971",
+    "name": "Bernerland Bank AG",
+    "has_name": false,
+    "detail": "Bancomat_Raum",
+    "address": null,
+    "lon": 7.7895708,
+    "lat": 47.2126897,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": "Mo-Su 05:00-24:00",
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/6532311689",
+    "name": "Bernerland Bank",
+    "has_name": false,
+    "detail": "Bancomat_Raum",
+    "address": "Bahnhofstrasse 2, 3360 Herzogenbuchsee",
+    "lon": 7.7043208,
+    "lat": 47.1875424,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/6565920762",
+    "name": "Seniorenpark Weissenau",
+    "has_name": false,
+    "detail": "In der Cafetaria (Eingangsbereich)",
+    "address": "Weissenaustrasse 39, 3800 Unterseen",
+    "lon": 7.8428937,
+    "lat": 46.679443,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "In der Cafetaria (Eingangsbereich) - Für Personal 24h verfügbar / Für Aussenstehend: ab 20:00 Uhr an der Nachtglocke klingeln.",
+        "new": "In der Cafetaria (Eingangsbereich)"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Für Personal 24h verfügbar / Für Aussenstehend: ab 20:00 Uhr an der Nachtglocke klingeln."
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/6688231259",
+    "name": "Feuerwehr Sigriswil",
+    "has_name": false,
+    "detail": "aussen am Feuerwehrmagazin Gunten",
+    "address": "Schönbergstrasse 1, 3654 Gunten",
+    "lon": 7.7020295,
+    "lat": 46.71339,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h verfügbar, aussen am Feuerwehrmagazin Gunten",
+        "new": "aussen am Feuerwehrmagazin Gunten"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/6688231261",
+    "name": "Feuerwehr Sigriswil",
+    "has_name": false,
+    "detail": "aussen am Feuerwehrmagazin Merligen",
+    "address": "Seestrasse 283, 3658 Sigriswil",
+    "lon": 7.7377311,
+    "lat": 46.6975825,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "24h verfügbar, aussen am Feuerwehrmagazin Merligen",
+        "new": "aussen am Feuerwehrmagazin Merligen"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/7158754755",
+    "name": "Kassenbereich Selfscanning-Kassen, Richtung Migros-Ausgang",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4449358,
+    "lat": 46.9482516,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/8481817682",
+    "name": "B. Heer AG",
+    "has_name": false,
+    "detail": "Beim Empfang",
+    "address": null,
+    "lon": 7.2912171,
+    "lat": 47.0637046,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
+  },
+  {
+    "key": "node/9529311041",
+    "name": "Wengernalp Bahnen",
+    "has_name": false,
+    "detail": "AED befindet sich Perron seitig beim Gleis 1.",
+    "address": null,
+    "lon": 8.023495,
+    "lat": 46.6224936,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": "zu Betriebszeiten",
+        "new": null
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "zu Betriebszeiten"
+      }
+    ],
+    "detected_at": "2026-12-27T18:50:03.604808+00:00"
   }
 ]
