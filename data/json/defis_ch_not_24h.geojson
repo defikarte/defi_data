@@ -515,7 +515,7 @@
   "type": "Feature",
   "id": "node/3491105652",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "contact:addr": "Marktgasse 44, 3011 Bern",
     "defibrillator:location": "AED in Kasten an der Wand im Gebäudeinnern. Im 1. Stock, links neben Eingang Denner. Zugang via Rolltreppe Marktgasse. Bitte Öffnungszeiten beachten.",
     "emergency": "defibrillator",
@@ -4997,28 +4997,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6516448971",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "Bancomat_Raum",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "opening_hours": "Mo-Su 05:00-24:00",
-    "operator": "Bernerland Bank AG",
-    "phone": "+41 34 432 37 37",
-    "id": "node/6516448971"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.7895708,
-      47.2126897
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6516448972",
   "properties": {
     "access": "permissive",
@@ -5514,7 +5492,7 @@
   "type": "Feature",
   "id": "node/6532311689",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Herzogenbuchsee",
     "addr:housenumber": "2",
     "addr:postcode": "3360",
@@ -16978,6 +16956,7 @@
   "type": "Feature",
   "id": "node/7158754755",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Kassenbereich Selfscanning-Kassen, Richtung Migros-Ausgang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -43351,7 +43330,7 @@
   "type": "Feature",
   "id": "node/8481817682",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Beim Empfang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -74050,12 +74029,12 @@
   "type": "Feature",
   "id": "node/9529311041",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "AED befindet sich Perron seitig beim Gleis 1.",
+    "description": "zu Betriebszeiten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
-    "opening_hours": "zu Betriebszeiten",
     "operator": "Wengernalp Bahnen",
     "phone": "+41 33 828 79 36",
     "id": "node/9529311041"
@@ -106086,7 +106065,7 @@
   "type": "Feature",
   "id": "node/10668334305",
   "properties": {
-    "access": "no",
+    "access": "permissive",
     "defibrillator:location": "Werkstatt UG",
     "description": "Während Geschäfts-Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -120348,6 +120327,7 @@
   "type": "Feature",
   "id": "node/10763310454",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Am Empfang 2. Stock",
     "description": "gelber Koffer",
     "emergency": "defibrillator",
@@ -120419,6 +120399,7 @@
   "type": "Feature",
   "id": "node/10763310457",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Reparaturhalle hinterste Ecke",
     "description": "oranger Koffer",
     "emergency": "defibrillator",
@@ -120442,6 +120423,7 @@
   "type": "Feature",
   "id": "node/10763310458",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "An Wand im Paketlager",
     "description": "In weissem Kasten",
     "emergency": "defibrillator",
@@ -120465,6 +120447,7 @@
   "type": "Feature",
   "id": "node/10763310459",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Im Eingangsbereich der Bibliothek",
     "description": "In weissem Kasten",
     "emergency": "defibrillator",
@@ -212135,7 +212118,7 @@
   "type": "Feature",
   "id": "node/14308413199",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "addr:city": "Ostermundigen",
     "addr:housenumber": "15",
     "addr:postcode": "3072",
@@ -212807,6 +212790,7 @@
   "type": "Feature",
   "id": "node/14335547001",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Oberer Quai 51",
     "description": "1. OG im Treppenhaus",
     "emergency": "defibrillator",
@@ -216333,25 +216317,6 @@
     "coordinates": [
       7.4245777,
       46.9502672
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14442941301",
-  "properties": {
-    "defibrillator:location": "M.Burkhard AG",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "id": "node/14442941301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.569847,
-      46.7985641
     ]
   }
 },

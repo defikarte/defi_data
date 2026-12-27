@@ -5552,6 +5552,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/6516448971",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bancomat_Raum",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "operator": "Bernerland Bank AG",
+    "phone": "+41 34 432 37 37",
+    "id": "node/6516448971"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.7895708,
+      47.2126897
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/6516960948",
   "properties": {
     "access": "yes",
@@ -7151,7 +7173,8 @@
     "addr:housenumber": "39",
     "addr:postcode": "3800",
     "addr:street": "Weissenaustrasse",
-    "defibrillator:location": "In der Cafetaria (Eingangsbereich) - Für Personal 24h verfügbar / Für Aussenstehend: ab 20:00 Uhr an der Nachtglocke klingeln.",
+    "defibrillator:location": "In der Cafetaria (Eingangsbereich)",
+    "description": "Für Personal 24h verfügbar / Für Aussenstehend: ab 20:00 Uhr an der Nachtglocke klingeln.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -14705,7 +14728,7 @@
     "addr:postcode": "3654",
     "addr:street": "Schönbergstrasse",
     "check_date": "2025-06-12",
-    "defibrillator:location": "24h verfügbar, aussen am Feuerwehrmagazin Gunten",
+    "defibrillator:location": "aussen am Feuerwehrmagazin Gunten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -14758,7 +14781,7 @@
     "addr:postcode": "3658",
     "addr:street": "Seestrasse",
     "check_date": "2025-08-02",
-    "defibrillator:location": "24h verfügbar, aussen am Feuerwehrmagazin Merligen",
+    "defibrillator:location": "aussen am Feuerwehrmagazin Merligen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -22839,8 +22862,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.2433051,
-      47.0697333
+      7.2434483,
+      47.0697235
     ]
   }
 },
@@ -52026,6 +52049,7 @@
     "addr:housenumber": "71",
     "addr:postcode": "2740",
     "addr:street": "Quartier de la Verrerie",
+    "defibrillator:location": "Dans l'allée qui mène derrière le showroom Peugoet / Citroën",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
@@ -84554,8 +84578,9 @@
   "properties": {
     "access": "yes",
     "addr:city": "Vielbringen b. Worb",
+    "addr:housenumber": "47",
     "addr:postcode": "3075",
-    "addr:street": "Beitenwilstrasse 47",
+    "addr:street": "Beitenwilstrasse",
     "defibrillator:location": "ehemaliges Feuerwehrmagazin",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -89556,8 +89581,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1921182,
-      47.0640417
+      7.1925506,
+      47.0644017
     ]
   }
 },
@@ -92616,8 +92641,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5646237,
-      46.7710632
+      7.5644053,
+      46.7710738
     ]
   }
 },
@@ -93968,7 +93993,7 @@
     "image:license": "CC0",
     "indoor": "no",
     "opening_hours": "24/7",
-    "operator": "gemeinde",
+    "operator": "Gemeinde",
     "id": "node/10653239805"
   },
   "geometry": {
@@ -116132,8 +116157,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.708484,
-      46.7174776
+      7.7082765,
+      46.7174573
     ]
   }
 },
@@ -156395,6 +156420,8 @@
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Les Fils d'Henri Frei SA",
+    "phone": "032 497 93 66",
     "id": "node/13382787701"
   },
   "geometry": {
@@ -157408,8 +157435,8 @@
   "id": "node/13443623301",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Halles de gymnastique de Corgémont",
-    "description": "Devant la porte d'entrée principale",
+    "defibrillator:location": "Devant la porte d'entrée principale",
+    "description": "Halles de gymnastique de Corgémont",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -157420,8 +157447,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1484654,
-      47.1961196
+      7.1484642,
+      47.1961887
     ]
   }
 },
@@ -173198,7 +173225,7 @@
   "id": "node/14282887001",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Gemeindeverwaltung, Oberdorf 12, 3303 Zuzwil,, linke Gebäudeecke neben Verwaltungseingang",
+    "defibrillator:location": "linke Gebäudeecke neben Verwaltungseingang",
     "description": "Immer Verfügbar",
     "email": "gemeinde@zuzwil-be.ch",
     "emergency": "defibrillator",
@@ -173212,8 +173239,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4694854,
-      47.0521279
+      7.4693293,
+      47.0521143
     ]
   }
 },
@@ -175851,6 +175878,31 @@
     "coordinates": [
       7.4259379,
       46.9566864
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14442941301",
+  "properties": {
+    "addr:city": "Uttigen",
+    "addr:housenumber": "32e",
+    "addr:postcode": "3628",
+    "addr:street": "Aarbord",
+    "defibrillator:location": "M.Burkhard AG",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "M. Burkhard AG",
+    "id": "node/14442941301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.569847,
+      46.7985641
     ]
   }
 },
@@ -180380,6 +180432,31 @@
     "coordinates": [
       7.4951362,
       46.2612677
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14525974731",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Grindelwald",
+    "addr:housenumber": "67",
+    "addr:postcode": "3818",
+    "addr:street": "Grundstrasse",
+    "defibrillator:location": "Hauswand strassenseitig",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Werkhof Grindelwald",
+    "phone": "+41 33 854 14 14",
+    "id": "node/14525974731"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0268689,
+      46.6209064
     ]
   }
 }

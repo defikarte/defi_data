@@ -108,6 +108,7 @@
     "addr:housenumber": "71",
     "addr:postcode": "2740",
     "addr:street": "Quartier de la Verrerie",
+    "defibrillator:location": "Dans l'allée qui mène derrière le showroom Peugoet / Citroën",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "24/7",
