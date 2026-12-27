@@ -82848,6 +82848,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/9977406117",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Kiosk Seebad Mammern Moosackerstrasse 1",
+    "description": "Offener Gebäudebereich gegen See",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/9977406117"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9082545,
+      47.6444646
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9979914116",
   "properties": {
     "access": "yes",
@@ -83812,6 +83833,26 @@
     "coordinates": [
       9.0556017,
       47.1275663
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10021553017",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Fussballplatz FC Wülflingen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10021553017"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.6905369,
+      47.5195791
     ]
   }
 },
@@ -93255,6 +93296,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/10611954505",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Windfang beim Kundeneingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/10611954505"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.6132088,
+      47.4257528
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10614233786",
   "properties": {
     "access": "yes",
@@ -94226,6 +94287,29 @@
     "coordinates": [
       8.7617589,
       47.6739195
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10669505820",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "im Innenhof hinzer dem Haus Wilerstrasse 22",
+    "description": "jeder Zeit Verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Kradolfer Gipserhandwerk",
+    "phone": "+41716263080",
+    "id": "node/10669505820"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.1074957,
+      47.5627858
     ]
   }
 },
@@ -102290,6 +102374,29 @@
     "coordinates": [
       10.1264495,
       46.2582355
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10907222505",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Auto Bickel BMW",
+    "description": "Vor Haupteingang links",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Unbekannt, vermutlich Auto Bickel",
+    "id": "node/10907222505"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.0935965,
+      47.5691011
     ]
   }
 },
@@ -127987,6 +128094,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/12061237369",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Kernen AG, Istighoferstrasse 1, 9215 Buhwil",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Politische Gemeinde Kradolf-Schönenberg",
+    "phone": "+41 58 346 90 20",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/12061237369"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.165017,
+      47.5283184
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12062755869",
   "properties": {
     "access": "yes",
@@ -138771,6 +138901,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/12500545203",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bushaltestelle, Wartehäuschen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Märstetten",
+    "phone": "+41 71 658 60 08",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/12500545203"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.0846741,
+      47.5879022
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12500904801",
   "properties": {
     "access": "yes",
@@ -139822,6 +139975,26 @@
     "coordinates": [
       8.4838666,
       47.1925748
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12543198675",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Neben dem Eingang, unter der Überdachung.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12543198675"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7125672,
+      47.5281855
     ]
   }
 },
@@ -163936,6 +164109,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/13763137502",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Beachvolleyballhalle",
+    "description": "Immer zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Alle",
+    "id": "node/13763137502"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.29129,
+      47.5580844
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13763212708",
   "properties": {
     "access": "yes",
@@ -179952,7 +180148,7 @@
     "emergency:phone": "144",
     "opening_hours": "24/7",
     "operator": "Gemeinde",
-    "phone": "032 422 08 10",
+    "phone": "+41 32 422 08 10",
     "id": "node/14523473676"
   },
   "geometry": {

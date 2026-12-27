@@ -5479,13 +5479,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9977406117"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9082551,
-      47.6444647
+      8.9082545,
+      47.6444646
     ]
   }
 },
@@ -10355,6 +10356,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Kradolfer Gipserhandwerk",
     "phone": "+41716263080",
     "id": "node/10669505820"
@@ -10363,7 +10365,7 @@
     "type": "Point",
     "coordinates": [
       9.1074957,
-      47.5627854
+      47.5627858
     ]
   }
 },
@@ -11233,14 +11235,15 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Unbekannt, vermutlich Auto Bickel",
     "id": "node/10907222505"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.0935967,
-      47.5691013
+      9.0935965,
+      47.5691011
     ]
   }
 },
@@ -13454,6 +13457,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Politische Gemeinde Kradolf-Schönenberg",
     "phone": "+41 58 346 90 20",
     "source": "local_knowledge, defikarte.ch",
@@ -14104,10 +14108,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Bushaltestelle, Wartehäuschen",
-    "description": "24/7",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Märstetten",
     "phone": "+41 71 658 60 08",
     "source": "local_knowledge, defikarte.ch",
@@ -15678,14 +15682,15 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Alle",
     "id": "node/13763137502"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.2912912,
-      47.5580832
+      9.29129,
+      47.5580844
     ]
   }
 },

@@ -44356,13 +44356,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10021553017"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.6905357,
-      47.5195783
+      8.6905369,
+      47.5195791
     ]
   }
 },
@@ -84558,17 +84559,19 @@
   "type": "Feature",
   "id": "node/12543198675",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Neben dem Eingang, unter der Überdachung.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12543198675"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
       8.7125672,
-      47.5281856
+      47.5281855
     ]
   }
 },
