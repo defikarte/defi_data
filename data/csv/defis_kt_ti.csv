@@ -67,7 +67,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 4131430499,node,45.9003102,9.0460008,yes,,,,,,,Esterno negozio,,,,,defibrillator,144,,node/4131430499,,,no,,,,,24/7,Fondazione Ticino Cuore,,,,,yes
 4162994703,node,46.0050686,8.8821277,,,,,,,,"On the outside, close to the street.",,,,,defibrillator,144,,node/4162994703,,,no,,,,,,,,,,,
 4164686872,node,45.9297268,8.9200509,yes,,,,,,,Casa comunale,,,,,defibrillator,144,,node/4164686872,,,no,,,,,24/7,,,,,,
-4351219239,node,46.181129,8.8509344,,,,,,,,,,,,,defibrillator,144,,node/4351219239,,,no,,,,,,,,,,,
+4351219239,node,46.181129,8.8509344,yes,,,,,,,Chiosco Comunale,,,,,defibrillator,144,,node/4351219239,,,no,,,,,24/7,,,,,,
 4499021417,node,46.1777092,8.8638961,,,,,,,,"si trova in via centro sportivo,di fianco al albo comunale",,,,,defibrillator,144,,node/4499021417,,,no,0,,,,24/7,,,,,,yes
 4499078766,node,46.1867271,8.8507854,yes,,,,,,,,,,,,defibrillator,144,,node/4499078766,,,no,0,,,,24/7,,,,,,yes
 5074133017,node,46.2594372,8.837986,,,,,,,,An der Außenwand,,,,,defibrillator,144,,node/5074133017,,,no,,,,,24/7,,,,,,
@@ -82,7 +82,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 6177297273,node,46.1885488,8.8398306,yes,,,,,2026-09-24,,,,,,,defibrillator,144,,node/6177297273,,,no,,,,,24/7,,,,,,
 6425234749,node,45.8719326,8.9861807,,,,,,,,fuori al ingreso ,,,,,defibrillator,144,,node/6425234749,,,yes,,,,,,,,,,,
 6638279372,node,45.9336272,8.9714997,yes,,,,,,,Casa Comunale,,,,,defibrillator,144,,node/6638279372,,,no,,,,,24/7,,,,,,
-6689642658,node,46.1809501,8.859779,,,,,,,,"Outside the building, on a wall",,,,,defibrillator,144,,node/6689642658,,,no,,,,,,,,,,,
+6689642658,node,46.1809503,8.8597789,yes,,,,,,,"Outside the building, on a wall",,,,,defibrillator,144,,node/6689642658,,,no,,,,,24/7,,,,,,
 6763683719,node,46.3392392,8.6076239,,,,,,,,In front of the Post-Building right of the Bus Stop,,,,,defibrillator,144,,node/6763683719,,,no,,,,,24/7,,,,,,
 6929658784,node,46.0237648,8.8563472,,,,,,,,,,,,,defibrillator,144,,node/6929658784,,,,,,,,,,,,,,
 7283302487,node,46.0048885,8.9470139,yes,,,,,,,Accanto alla macchina automatica Selecta tra il binario 1 e l'uscita della stazione.,,Next to the Selecta snack vending machine between track 1 and the exit of the station.,,,defibrillator,144,,node/7283302487,,,no,0,,,,24/7,,,,,,yes
@@ -103,12 +103,12 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 8522070175,node,46.1627132,8.7426268,,,,,,,,,,,,,defibrillator,144,,node/8522070175,,,,,,,,24/7,,,,,,
 8574112527,node,46.2286277,8.7199038,yes,,,,,,,All'entrata del comune,,,,,defibrillator,144,,node/8574112527,,,yes,,,,,24/7,Commune,+41 91 649 74 37,,,,
 8588875208,node,46.178222,8.8414529,yes,,,,,,,"Outside, on the left side of the entrance",,,,,defibrillator,144,,node/8588875208,,,no,,,,,24/7,,,,,,
-8635945817,node,46.1535972,8.9738337,yes,,,,,,,"Scuole Elementari, Sant'	Antonino",,,,,defibrillator,144,,node/8635945817,,,no,,,,,,,,,,,
+8635945817,node,46.1535974,8.9738345,yes,,,,,,,"Scuole Elementari, Sant' Antonino",,,,,defibrillator,144,,node/8635945817,,,no,,,,,24/7,,,,,,
 8660576017,node,45.9957539,8.8090989,yes,,,,,,,Monteggio,,,beim grossen Parkplatz,,defibrillator,144,,node/8660576017,,,no,,,,,24/7,,,,,,
 8673304572,node,46.0198506,8.9838309,,,,,,,,,,,,,defibrillator,144,,node/8673304572,,,,,,,,,,,,,,
 8690598517,node,46.144647,8.7273613,yes,,,,,,,Sala Consiglio,,,,,defibrillator,144,,node/8690598517,,,no,,,,,24/7,,,,,,
 8694138617,node,46.2107699,8.8481089,yes,,,,,,,Casa Comunale,,,,,defibrillator,144,,node/8694138617,,,no,,,,,24/7,,,,,,
-8728635217,node,46.1746191,8.8442637,yes,,,,,,,Waschhaus,,,,,defibrillator,144,,node/8728635217,,,no,,,,,,campingplatz,,,,,
+8728635217,node,46.174619,8.8442637,yes,,,,,,,Waschhaus,,,,,defibrillator,144,,node/8728635217,,,no,,,,,24/7,campingplatz,,,,,
 8792403073,node,45.9687879,8.8599422,yes,,,,,,,sulla facciata dell'edificio,,,,,defibrillator,144,,node/8792403073,,,no,,,,,24/7,,,,,,limited
 8820989186,node,45.870062,8.9886561,yes,,,,,,,neben der Unterführung,,,,,defibrillator,144,,node/8820989186,,,no,,,,,24/7,,,,,,no
 8840856419,node,46.1772508,8.9166639,yes,,,,,,,Primarschulhaus Cugnasco Gerra,,,,,defibrillator,144,,node/8840856419,,,no,,,,,24/7,,,,,,

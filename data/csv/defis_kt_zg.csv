@@ -471,3 +471,4 @@ EG, Ausgang Richtung Metalli beim Lift zum Gleis 3",,defibrillator,144,node/7568
 14472875701,node,47.1788186,8.4500981,private,,,,,,,,Tiefgarage St. Jakob FZ Erich Herzog,Verstaut im Fahrzeug,,defibrillator,144,node/14472875701,,,yes,,0,,,,,Privatperson,,+41 79 279 26 64,,,,,
 14495377302,node,47.156998,8.5189998,yes,,,,,,,,"Restaurant Guggital, Zugerbergstrasse 46, 6300 Zug",öffentlich,sicherheit@stadtzug.ch,defibrillator,144,node/14495377302,,,no,,0,,,,24/7,"Stadtverwaltung Zug, Abteilung Sicherheit und Verkehr",,+41 58 728 99 00,,,,,
 14503480502,node,47.1894714,8.4891117,permissive,,,,,,,,Erdgeschoss im Bürobereich,,info.hba@zg.ch,defibrillator,144,node/14503480502,,,yes,,0,,,,,Hochbauamt Kanton Zug,,+41 41 594 54 00,,,,,
+14523546202,node,47.199595,8.432103,,,,,,,,,"Garage, 2. Reihe",Angemacht an der Wand mittels Halterung ohne Box,,defibrillator,144,node/14523546202,,,yes,,-2,,,,24/7,Privatperson,,,,,,,
