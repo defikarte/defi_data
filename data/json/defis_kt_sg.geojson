@@ -1846,13 +1846,14 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Berg",
     "id": "node/7721108995"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.4101237,
+      9.410124,
       47.4866765
     ]
   }
@@ -20057,10 +20058,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Gemeindehaus",
-    "description": "jederzeit verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Berg",
     "phone": "+41715238800",
     "source": "local_knowledge, defikarte.ch",
@@ -20069,7 +20070,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.4038827,
+      9.4038838,
       47.4858237
     ]
   }
@@ -24852,12 +24853,13 @@
   "id": "node/12284951601",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Kirchplatz 4, 9425 Thal ",
-    "description": "Steht das ganze Jahr zur Verfügung ",
+    "defibrillator:location": "Kirchplatz 4, 9425 Thal",
+    "description": "Steht das ganze Jahr zur Verfügung",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Thal",
     "phone": "+41718861030",
     "source": "local_knowledge, defikarte.ch",
@@ -26735,6 +26737,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/12770373216"
   },
   "geometry": {
@@ -32808,6 +32811,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Schulgemeinde Balgach",
     "phone": "+41 71 552 36 36",
     "id": "node/14212030901"
@@ -32815,8 +32819,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.6049952,
-      47.4081411
+      9.6049958,
+      47.4081415
     ]
   }
 },
@@ -32830,6 +32834,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Schulgemeinde Balgach",
     "phone": "+41 71 552 36 36",
     "id": "node/14212033501"
@@ -32837,8 +32842,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.6094633,
-      47.4083245
+      9.6094644,
+      47.4083249
     ]
   }
 },

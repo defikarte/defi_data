@@ -32504,6 +32504,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/7721108995",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Der Defi hängt draussen vis à vis Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Berg",
+    "id": "node/7721108995"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.410124,
+      47.4866765
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/7721254381",
   "properties": {
     "access": "yes",
@@ -88582,6 +88604,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/10240188778",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "links neben dem Eingangstor",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Schwimmbad",
+    "phone": "+41 71 422 21 44",
+    "id": "node/10240188778"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.2358387,
+      47.4900876
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10240188779",
   "properties": {
     "access": "yes",
@@ -102990,6 +103034,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/10925669105",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeindehaus",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Berg",
+    "phone": "+41715238800",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/10925669105"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.4038838,
+      47.4858237
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10925679707",
   "properties": {
     "access": "yes",
@@ -113102,6 +113169,28 @@
     "coordinates": [
       8.8359314,
       47.5974566
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11373245869",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Nordseite Feuerwehrdepot",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Feuerwehrzweckverband Thur-Seebach",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/11373245869"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8318008,
+      47.5803399
     ]
   }
 },
@@ -132859,6 +132948,31 @@
 },
 {
   "type": "Feature",
+  "id": "node/12284951601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Kirchplatz 4, 9425 Thal",
+    "description": "Steht das ganze Jahr zur Verfügung",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Thal",
+    "phone": "+41718861030",
+    "source": "local_knowledge, defikarte.ch",
+    "id": "node/12284951601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.5683837,
+      47.4652942
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/12284958901",
   "properties": {
     "access": "yes",
@@ -144659,6 +144773,27 @@
     "coordinates": [
       6.3416466,
       46.4824846
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12770373216",
+  "properties": {
+    "access": "yes",
+    "check_date": "2025-04-20",
+    "defibrillator:location": "an der Gebäudefassade aussen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/12770373216"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.3370401,
+      47.5176989
     ]
   }
 },
@@ -160389,6 +160524,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/13642570202",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Aussen am Gebäude",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/13642570202"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.3599821,
+      47.5031186
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13644929601",
   "properties": {
     "access": "yes",
@@ -172479,6 +172635,52 @@
     "coordinates": [
       8.2376047,
       46.8933635
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14212030901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Berg, neben dem Haupteingang",
+    "description": "immer verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Schulgemeinde Balgach",
+    "phone": "+41 71 552 36 36",
+    "id": "node/14212030901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.6049958,
+      47.4081415
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14212033501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Breite, Haupteingang",
+    "description": "immer erreichbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Schulgemeinde Balgach",
+    "phone": "+41 71 552 36 36",
+    "id": "node/14212033501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.6094644,
+      47.4083249
     ]
   }
 },

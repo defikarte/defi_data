@@ -9196,6 +9196,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Schwimmbad",
     "phone": "+41 71 422 21 44",
     "id": "node/10240188778"
@@ -9204,7 +9205,7 @@
     "type": "Point",
     "coordinates": [
       9.2358387,
-      47.4900877
+      47.4900876
     ]
   }
 },
@@ -12231,11 +12232,12 @@
   "id": "node/11373245869",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Nordseite Feuerwehrdepot ",
+    "defibrillator:location": "Nordseite Feuerwehrdepot",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
-    "operator": "Feuerwehrzweckverband Thur-Seebach ",
+    "opening_hours": "24/7",
+    "operator": "Feuerwehrzweckverband Thur-Seebach",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/11373245869"
   },
@@ -15569,18 +15571,20 @@
   "type": "Feature",
   "id": "node/13642570202",
   "properties": {
-    "defibrillator:location": "aussen, am Gebäude",
+    "access": "yes",
+    "defibrillator:location": "Aussen am Gebäude",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/13642570202"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.3599822,
-      47.5031187
+      9.3599821,
+      47.5031186
     ]
   }
 },
