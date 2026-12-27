@@ -2419,18 +2419,19 @@
   "id": "node/9553744417",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Gemeinde Walterswil ",
-    "description": "Immer verfügbar ",
+    "defibrillator:location": "Gemeinde Walterswil",
+    "description": "Immer verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
-    "operator": "Gemeinde ",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
     "id": "node/9553744417"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9716955,
+      7.9716942,
       47.3292593
     ]
   }
@@ -2440,19 +2441,20 @@
   "id": "node/9553858117",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "salzhaus Walterswil, visavis St. Urs",
-    "description": "Immer verfügbar ",
+    "defibrillator:location": "Salzhaus Walterswil, visavis St. Urs",
+    "description": "Immer verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
-    "operator": "Gemeinde ",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
     "id": "node/9553858117"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9599283,
-      47.3240724
+      7.9599273,
+      47.324076
     ]
   }
 },

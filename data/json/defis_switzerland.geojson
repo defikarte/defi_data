@@ -149977,18 +149977,19 @@
   "id": "node/9553744417",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Gemeinde Walterswil ",
-    "description": "Immer verfügbar ",
+    "defibrillator:location": "Gemeinde Walterswil",
+    "description": "Immer verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
-    "operator": "Gemeinde ",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
     "id": "node/9553744417"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9716955,
+      7.9716942,
       47.3292593
     ]
   }
@@ -150107,19 +150108,20 @@
   "id": "node/9553858117",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "salzhaus Walterswil, visavis St. Urs",
-    "description": "Immer verfügbar ",
+    "defibrillator:location": "Salzhaus Walterswil, visavis St. Urs",
+    "description": "Immer verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
-    "operator": "Gemeinde ",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
     "id": "node/9553858117"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9599283,
-      47.3240724
+      7.9599273,
+      47.324076
     ]
   }
 },
@@ -232726,10 +232728,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Tiefgarage seite Nordweg",
-    "description": "Jederzeit",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Nordweg",
     "phone": "+41 79 946 74 84",
     "id": "node/10939649505"
@@ -232737,8 +232739,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0503739,
-      47.3444598
+      8.0503714,
+      47.3444607
     ]
   }
 },
@@ -319353,13 +319355,14 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/12704175642"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0376465,
-      47.3649579
+      8.037647,
+      47.3649574
     ]
   }
 },
@@ -403394,6 +403397,28 @@
     "coordinates": [
       8.0268689,
       46.6209064
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14526588601",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Mensa BFH Burgdorf",
+    "description": "Eingang der Mensa, rechte Seite",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "BFH Bern/Stiftung Intact",
+    "id": "node/14526588601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6212302,
+      47.0570162
     ]
   }
 }

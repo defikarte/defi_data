@@ -19269,10 +19269,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Tiefgarage seite Nordweg",
-    "description": "Jederzeit",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Nordweg",
     "phone": "+41 79 946 74 84",
     "id": "node/10939649505"
@@ -19280,8 +19280,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0503739,
-      47.3444598
+      8.0503714,
+      47.3444607
     ]
   }
 },
@@ -27431,13 +27431,14 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "id": "node/12704175642"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.0376465,
-      47.3649579
+      8.037647,
+      47.3649574
     ]
   }
 },

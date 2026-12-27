@@ -75271,27 +75271,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9553744417",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Gemeinde Walterswil ",
-    "description": "Immer verfügbar ",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde ",
-    "id": "node/9553744417"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.9716955,
-      47.3292593
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9553753819",
   "properties": {
     "defibrillator:location": "Valiant Bank (24)",
@@ -75355,27 +75334,6 @@
     "coordinates": [
       8.1224021,
       46.8906972
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9553858117",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "salzhaus Walterswil, visavis St. Urs",
-    "description": "Immer verfügbar ",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde ",
-    "id": "node/9553858117"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.9599283,
-      47.3240724
     ]
   }
 },
@@ -129646,28 +129604,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10939649505",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Tiefgarage seite Nordweg",
-    "description": "Jederzeit",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Nordweg",
-    "phone": "+41 79 946 74 84",
-    "id": "node/10939649505"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.0503739,
-      47.3444598
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10941847006",
   "properties": {
     "defibrillator:location": "Kinder- und Jugendlagerhaus Camp Rock, Eingang rechts bei Garderobe",
@@ -176003,26 +175939,6 @@
     "coordinates": [
       8.7226458,
       47.3583564
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12704175642",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "In dem überdeckten Bereich links an der Wand vor der Eingangstüre zu dem Gebäude",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "id": "node/12704175642"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.0376465,
-      47.3649579
     ]
   }
 },
@@ -222935,6 +222851,28 @@
     "coordinates": [
       6.960824,
       46.3264495
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14526588601",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Mensa BFH Burgdorf",
+    "description": "Eingang der Mensa, rechte Seite",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "BFH Bern/Stiftung Intact",
+    "id": "node/14526588601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6212302,
+      47.0570162
     ]
   }
 }

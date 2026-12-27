@@ -74706,6 +74706,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/9553744417",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gemeinde Walterswil",
+    "description": "Immer verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/9553744417"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.9716942,
+      47.3292593
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9553776436",
   "properties": {
     "defibrillator:location": "Turnhalle Tormatt",
@@ -74742,6 +74764,28 @@
     "coordinates": [
       8.6711875,
       46.7918386
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9553858117",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Salzhaus Walterswil, visavis St. Urs",
+    "description": "Immer verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/9553858117"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.9599273,
+      47.324076
     ]
   }
 },
@@ -103074,6 +103118,28 @@
     "coordinates": [
       6.8141301,
       46.4700589
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10939649505",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Tiefgarage seite Nordweg",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Nordweg",
+    "phone": "+41 79 946 74 84",
+    "id": "node/10939649505"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.0503714,
+      47.3444607
     ]
   }
 },
@@ -143335,6 +143401,27 @@
     "coordinates": [
       7.5974349,
       46.7910768
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/12704175642",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "In dem überdeckten Bereich links an der Wand vor der Eingangstüre zu dem Gebäude",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "id": "node/12704175642"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.037647,
+      47.3649574
     ]
   }
 },

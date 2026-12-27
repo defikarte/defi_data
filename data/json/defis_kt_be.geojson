@@ -68205,6 +68205,28 @@
       46.6209064
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14526588601",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Mensa BFH Burgdorf",
+    "description": "Eingang der Mensa, rechte Seite",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "operator": "BFH Bern/Stiftung Intact",
+    "id": "node/14526588601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6212302,
+      47.0570162
+    ]
+  }
 }
 ]
 }
