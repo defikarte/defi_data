@@ -110678,6 +110678,7 @@
   "id": "node/11274717369",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-27",
     "defibrillator:location": "Eingang Regionalpolizei",
     "description": "Haupteingang im EG - Untere Grabenstrasse 30",
     "emergency": "defibrillator",
