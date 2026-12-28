@@ -177714,28 +177714,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12801919601",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Hauptgebäude Hufschmiede Dalchenhof",
-    "description": "immer verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Pferdeklinik und Hufschmiede Dalchenhof",
-    "phone": "+41627519221",
-    "id": "node/12801919601"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.9390406,
-      47.2721864
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12803801001",
   "properties": {
     "access": "permissive",

@@ -498,6 +498,7 @@
   "type": "Feature",
   "id": "node/5028745025",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Neben Bäckerei Steiners",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -518,6 +519,7 @@
   "type": "Feature",
   "id": "node/5028745126",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Links aussen am Eingang des Museums, im grünen Metallkasten an der Wand.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -530,7 +532,7 @@
     "type": "Point",
     "coordinates": [
       8.781445,
-      47.3641984
+      47.364198
     ]
   }
 },
@@ -538,6 +540,7 @@
   "type": "Feature",
   "id": "node/5028810923",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Dorfsaal Chesselhuus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -559,8 +562,8 @@
   "id": "node/5028826022",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "gleich neben dem Eingang der Tankstelle",
-    "description": "24h öffentlich zugänglich",
+    "defibrillator:location": "Seegarage Kläui",
+    "description": "gleich neben dem Eingang der Tankstelle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -571,8 +574,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7857176,
-      47.3652665
+      8.7857178,
+      47.3652667
     ]
   }
 },
@@ -596,6 +599,7 @@
   "type": "Feature",
   "id": "node/5030710122",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Gemeindehaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -607,8 +611,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7826874,
-      47.367158
+      8.7826876,
+      47.3671578
     ]
   }
 },
@@ -841,6 +845,7 @@
   "type": "Feature",
   "id": "node/5343239855",
   "properties": {
+    "access": "yes",
     "addr:city": "Pfäffikon ZH",
     "addr:housenumber": "7",
     "addr:postcode": "8330",
@@ -858,8 +863,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7838032,
-      47.3674592
+      8.7838034,
+      47.3674594
     ]
   }
 },
@@ -867,6 +872,7 @@
   "type": "Feature",
   "id": "node/5390805722",
   "properties": {
+    "access": "yes",
     "bicycle": "yes",
     "defibrillator:location": "Schulhaus Obermatt",
     "emergency": "defibrillator",
@@ -890,6 +896,7 @@
   "type": "Feature",
   "id": "node/5397732423",
   "properties": {
+    "access": "yes",
     "check_date": "2025-11-29",
     "defibrillator:location": "Schulhaus Mettlen Unter Vordach",
     "emergency": "defibrillator",
@@ -967,6 +974,7 @@
   "type": "Feature",
   "id": "node/5661079523",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Altes Schulhaus Hermatswil",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -978,8 +986,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8277923,
-      47.3949785
+      8.8277936,
+      47.3949794
     ]
   }
 },
@@ -13636,14 +13644,15 @@
     "description": "draussen links neben dem Worbighallen Eingang im ZOLL Defi Kasten. (Turnhalle)",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "id": "node/7934179898"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.6127372,
-      47.5773393
+      8.6127368,
+      47.577339
     ]
   }
 },
@@ -33158,7 +33167,6 @@
     "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Gemeinde Pfäffikon",
-    "phone": "+41 76 472 27 09",
     "id": "node/9284402017"
   },
   "geometry": {
@@ -95056,6 +95064,7 @@
   "type": "Feature",
   "id": "node/13342558209",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Wertstoffsammelstelle Schanz",
     "description": "An der Aussenwand neben der Einfahrt",
     "emergency": "defibrillator",
@@ -95068,8 +95077,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.768537,
-      47.3651573
+      8.7685369,
+      47.3651572
     ]
   }
 },
@@ -98895,6 +98904,7 @@
   "type": "Feature",
   "id": "node/13731804901",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Gerätelokal Wallikon, bei Liegenschaft Höhenstrasse 10, Pfäffikon",
     "description": "an Aussenfassade ehemaliges Feuerwehr Gerätelokal angebracht",
     "email": "michael.sigg@pfaeffikon.ch",
@@ -98910,8 +98920,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8058443,
-      47.3793157
+      8.8058424,
+      47.3793149
     ]
   }
 },

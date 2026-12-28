@@ -27675,6 +27675,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Pferdeklinik und Hufschmiede Dalchenhof",
     "phone": "+41627519221",
     "id": "node/12801919601"
@@ -27682,7 +27683,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9390406,
+      7.9390383,
       47.2721864
     ]
   }
