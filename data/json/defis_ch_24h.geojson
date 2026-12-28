@@ -55563,6 +55563,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/8841553922",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus",
+    "description": "Frei zugänglich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/8841553922"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2669665,
+      47.2912489
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8841763417",
   "properties": {
     "access": "yes",
@@ -78949,6 +78971,29 @@
     "coordinates": [
       9.2978225,
       47.4102716
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/9767158619",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Bahnhofstrasse 5",
+    "description": "Bei Treppenaufgang Büro aussen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Stampfli Medical AG",
+    "phone": "+41566679333",
+    "id": "node/9767158619"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.2460734,
+      47.3089633
     ]
   }
 },
