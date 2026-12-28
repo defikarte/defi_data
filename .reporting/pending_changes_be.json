@@ -435,5 +435,39 @@
       }
     ],
     "detected_at": "2026-12-28T13:50:46.274761+00:00"
+  },
+  {
+    "key": "node/14499184471",
+    "name": "Lifetec AG",
+    "has_name": false,
+    "detail": "Auto Marti AG",
+    "address": "Gygerweg 12, 3700 Spiez",
+    "lon": 7.6639726,
+    "lat": 46.6841925,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": "Mo bis fr: 07:00-12:00 13:00-18:00 sa 09:00-13:00",
+        "new": "Mo-Fr 07:00-12:00, 13:00-18:00; Sa 09:00-13:00"
+      }
+    ],
+    "detected_at": "2026-12-28T15:48:57.873546+00:00"
+  },
+  {
+    "key": "node/5704149038",
+    "name": "Schilthornbahn",
+    "has_name": false,
+    "detail": "In the stairway from railway platform to restaurant.",
+    "address": "3825 Mürren",
+    "lon": 7.8891126,
+    "lat": 46.5638822,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": "09:00 - 16:30 Uhr",
+        "new": "09:00-16:30"
+      }
+    ],
+    "detected_at": "2026-12-28T15:48:57.873546+00:00"
   }
 ]
