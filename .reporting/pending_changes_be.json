@@ -120,5 +120,320 @@
       }
     ],
     "detected_at": "2026-12-28T12:50:56.172352+00:00"
+  },
+  {
+    "key": "node/11889383748",
+    "name": "Reckmätteli / Gemeinde Ittigen",
+    "has_name": false,
+    "detail": "Im Durchgang zwischen Restaurant und Vereinsgebäude",
+    "address": "Arastrasse 7, 3063 Ittigen",
+    "lon": 7.4581857,
+    "lat": 46.9773967,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Reckmätteli / Gemeinde Ittigen"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41796797853"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Im Durchgang zwischen Restaurant und Vereinsgebäude.",
+        "new": "Im Durchgang zwischen Restaurant und Vereinsgebäude"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Arastrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "7"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3063"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Ittigen"
+      }
+    ],
+    "detected_at": "2026-12-28T13:50:46.274761+00:00"
+  },
+  {
+    "key": "node/11907140169",
+    "name": "Kieser Bern",
+    "has_name": false,
+    "detail": "im Studio Kieser Bern",
+    "address": null,
+    "lon": 7.4365693,
+    "lat": 46.945095,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-28T13:50:46.274761+00:00"
+  },
+  {
+    "key": "node/12396750501",
+    "name": "Sportplatz Brienz",
+    "has_name": false,
+    "detail": "Clubhaus",
+    "address": null,
+    "lon": 8.0559063,
+    "lat": 46.7568788,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Sportplatz Brienz"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-28T13:50:46.274761+00:00"
+  },
+  {
+    "key": "node/13155140301",
+    "name": "Gemeindeverwaltung Uttigen",
+    "has_name": false,
+    "detail": "untere Eingangstüre",
+    "address": null,
+    "lon": 7.5720584,
+    "lat": 46.795065,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Kirchgemeindehaus Uttigen, untere Eingangstüre",
+        "new": "untere Eingangstüre"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "öffentlich",
+        "new": "Kirchgemeindehaus Uttigen"
+      }
+    ],
+    "detected_at": "2026-12-28T13:50:46.274761+00:00"
+  },
+  {
+    "key": "node/13157790301",
+    "name": "Gemeindehaus Köniz",
+    "has_name": false,
+    "detail": "Aussen reschts vom Haupteingang",
+    "address": null,
+    "lon": 7.4136695,
+    "lat": 46.922745,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Gemeindehaus Köniz"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "0319709549"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Gemeindeverwaltung Köniz",
+        "new": "Aussen reschts vom Haupteingang"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "Aussen reschts vom Haupteingang",
+        "new": "Gemeindeverwaltung Köniz"
+      }
+    ],
+    "detected_at": "2026-12-28T13:50:46.274761+00:00"
+  },
+  {
+    "key": "node/13551264001",
+    "name": "Einwohnergemeinde Saanen, Abteilung Liegenschaften",
+    "has_name": false,
+    "detail": "Süd, Eingang vom Parkplatz",
+    "address": null,
+    "lon": 7.2610334,
+    "lat": 46.4870782,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "46.487149,7.260531",
+        "new": "46.487078,7.261033"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Schulanlage Saanen",
+        "new": "Süd, Eingang vom Parkplatz"
+      }
+    ],
+    "detected_at": "2026-12-28T13:50:46.274761+00:00"
+  },
+  {
+    "key": "node/5273189897",
+    "name": "Kraftwerk Felsenau",
+    "has_name": false,
+    "detail": "Aussen an Gebäudewand befestigt",
+    "address": "Felsenaustrasse 53, 3004 Bern",
+    "lon": 7.4394164,
+    "lat": 46.969276,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Kraftwerk Felsenau"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Felsenaustrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "53"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3004"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Bern"
+      }
+    ],
+    "detected_at": "2026-12-28T13:50:46.274761+00:00"
+  },
+  {
+    "key": "node/6661448686",
+    "name": "Gemeinde Münsingen",
+    "has_name": false,
+    "detail": "Aussenfassade des Garderobengebäudes der Sportanlage Sandreutenen.",
+    "address": "Sandreutenenweg 4, 3110 Münsingen",
+    "lon": 7.5498329,
+    "lat": 46.8682863,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "no",
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "An der Aussenfassade des Garderobengebäudes der Sportanlage Sandreutenen.",
+        "new": "Aussenfassade des Garderobengebäudes der Sportanlage Sandreutenen."
+      }
+    ],
+    "detected_at": "2026-12-28T13:50:46.274761+00:00"
+  },
+  {
+    "key": "node/8821114006",
+    "name": "Gemeinde Wangen an der Aare",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.6550991,
+    "lat": 47.2352686,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "pper"
+      }
+    ],
+    "detected_at": "2026-12-28T13:50:46.274761+00:00"
+  },
+  {
+    "key": "node/8908204213",
+    "name": "Schloss Kulturhof",
+    "has_name": false,
+    "detail": "Eingang Li, WC-Anlage, Schüür",
+    "address": "Muhlernstrasse 11, 3098 Köniz",
+    "lon": 7.4144897,
+    "lat": 46.9206963,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "46.920934,7.414581",
+        "new": "46.920696,7.414490"
+      },
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Schloss Kulturhof"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 319724646"
+      },
+      {
+        "label": "Zugang",
+        "old": "private",
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Linker Teil Aussenwand Schlossschüür",
+        "new": "Eingang Li, WC-Anlage, Schüür"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Muhlernstrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "11"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3098"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Köniz"
+      }
+    ],
+    "detected_at": "2026-12-28T13:50:46.274761+00:00"
   }
 ]
