@@ -3,7 +3,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 6635063458,node,47.2716436,7.3630229,yes,Moutier,111,2740,Rue Industrielle,,,A la réception du bâtiment administratif,,,defibrillator,144,node/6635063458,,,,24/7,Tornos SA,+41 32 494 44 44,,,
 6635063460,node,47.2775905,7.3730833,permissive,Moutier,21,2740,Viaduc,,,,,,defibrillator,144,node/6635063460,,,,"Mo-Fr 06:45-12:00, 12:45-16:00",Michel Imhof SA,+41 32 493 31 04,,,
 8728595876,node,47.2805841,7.3727754,permissive,Moutier,30,2740,Rue du Château,,,,,,defibrillator,144,node/8728595876,,,,"Mo-Th 08:30-11:30, 14:00-17:30, Fr 08:30-11:30, 14:00-17:00, Sa 09:00-11:00",Polizeiwache Moutier,+41 31 638 80 00,,,
-8728645201,node,47.265808,7.3581304,yes,Moutier,71,2740,Quartier de la Verrerie,,,,,,defibrillator,144,node/8728645201,,,,24/7,Precidec Sàrl,+41 32 493 58 62,,,
+8728645201,node,47.265808,7.3581304,yes,Moutier,71,2740,Quartier de la Verrerie,,,Dans l'allée qui mène derrière le showroom Peugoet / Citroën,,,defibrillator,144,node/8728645201,,,,24/7,Precidec Sàrl,+41 32 493 58 62,,,
 8851322139,node,47.3287145,7.4751753,yes,,,,,,,,,,defibrillator,144,node/8851322139,,,,24/7,,,,,no
 9157207016,node,47.33448,7.20558,yes,Glovelier,,2855,,,,,,,defibrillator,144,node/9157207016,,,,24/7,Fondation RéaJura Cœur,+41 79 414 74 11,,,
 9157256917,node,47.3392182,7.244935,yes,Bassecourt,,2854,,,,,,,defibrillator,144,node/9157256917,,,,24/7,Fondation RéaJura Cœur,+41 79 414 74 11,,,
