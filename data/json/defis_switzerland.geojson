@@ -41049,7 +41049,7 @@
     "addr:housenumber": "14a",
     "addr:postcode": "3038",
     "addr:street": "Lindachstrasse",
-    "defibrillator:location": "Im Eingangsbereich / Garderobe vor den Toiletten befindet sich der AED",
+    "defibrillator:location": "Im Eingangsbereich / Garderobe vor den Toiletten",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
