@@ -469,5 +469,252 @@
       }
     ],
     "detected_at": "2026-12-28T15:48:57.873546+00:00"
+  },
+  {
+    "key": "node/13381330401",
+    "name": "Einwohnergemeinde Meiringen",
+    "has_name": false,
+    "detail": "Beim öffentlichen WC, unterhalb des grossen Parkplatzes der Bergbahnen Meiringen–Hasliberg.",
+    "address": null,
+    "lon": 8.1909588,
+    "lat": 46.7243246,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Skaterhalle, Alpbachsäge 2, 3860 Meiringen. Beim öffentlichen WC, unterhalb des grossen Parkplatzes der Bergbahnen Meiringen–Hasliberg.",
+        "new": "Beim öffentlichen WC, unterhalb des grossen Parkplatzes der Bergbahnen Meiringen–Hasliberg."
+      },
+      {
+        "label": "Beschreibung",
+        "old": "24/7 zugänglich",
+        "new": "Skaterhalle"
+      }
+    ],
+    "detected_at": "2026-12-28T18:48:46.374024+00:00"
+  },
+  {
+    "key": "node/13613963101",
+    "name": "Büchi Bauunternehmung AG",
+    "has_name": false,
+    "detail": "Eingang Büro",
+    "address": null,
+    "lon": 7.4507362,
+    "lat": 46.959282,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": "Firma",
+        "new": "Büchi Bauunternehmung AG"
+      }
+    ],
+    "detected_at": "2026-12-28T18:48:46.374024+00:00"
+  },
+  {
+    "key": "node/13665080401",
+    "name": "Erlebniswelt Seeteufel",
+    "has_name": false,
+    "detail": "Spielhalle",
+    "address": null,
+    "lon": 7.3184913,
+    "lat": 47.1115869,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "yes",
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-28T18:48:46.374024+00:00"
+  },
+  {
+    "key": "node/13677297701",
+    "name": "Adolf Künzi AG",
+    "has_name": false,
+    "detail": "Bürogebäude, innen beim Eingang",
+    "address": null,
+    "lon": 7.4014305,
+    "lat": 46.913835,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Bindenhausstr. 42d: Bürogebäude, innen beim Eingang",
+        "new": "Bürogebäude, innen beim Eingang"
+      }
+    ],
+    "detected_at": "2026-12-28T18:48:46.374024+00:00"
+  },
+  {
+    "key": "node/13697703529",
+    "name": "Hochschule der Künste Bern",
+    "has_name": false,
+    "detail": "Nach Seiteneingang rechts",
+    "address": "Fellerstrasse 11, 3027 Bern",
+    "lon": 7.3916151,
+    "lat": 46.9466999,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Hochschule der Künste Bern"
+      },
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Fellerstrasse 11"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3027"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Bern"
+      }
+    ],
+    "detected_at": "2026-12-28T18:48:46.374024+00:00"
+  },
+  {
+    "key": "node/6564797291",
+    "name": "Hallenbad Meiringen",
+    "has_name": false,
+    "detail": "Hallenbad im Eingangsbereich",
+    "address": "Pfrundmattenstrasse 2, 3860 Meiringen",
+    "lon": 8.1873431,
+    "lat": 46.7289208,
+    "changes": [
+      {
+        "label": "Standort",
+        "old": "46.729078,8.187064",
+        "new": "46.728921,8.187343"
+      }
+    ],
+    "detected_at": "2026-12-28T18:48:46.374024+00:00"
+  },
+  {
+    "key": "node/6564797296",
+    "name": "Kraftwerke Oberhasli AG (KWO)",
+    "has_name": false,
+    "detail": "24/7 von Juni bis Okt. verfügbar in Aussenkasten;Dez. bis März Hotel Réception",
+    "address": "Hotel Hospiz Grimsel Nollen, 3864 Guttannen",
+    "lon": 8.3320681,
+    "lat": 46.5714575,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      }
+    ],
+    "detected_at": "2026-12-28T18:48:46.374024+00:00"
+  },
+  {
+    "key": "node/6624539150",
+    "name": "emmental Versicherung",
+    "has_name": false,
+    "detail": "im 1. Stock",
+    "address": "Dorstrasse 1a, 3550 Langnau",
+    "lon": 7.7839295,
+    "lat": 46.9407966,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Zu Büroöffnungszeiten verfügbar, im 1. Stock",
+        "new": "im 1. Stock"
+      },
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zu Büroöffnungszeiten verfügbar"
+      }
+    ],
+    "detected_at": "2026-12-28T18:48:46.374024+00:00"
+  },
+  {
+    "key": "node/6638770698",
+    "name": "Energie Wasser Bern",
+    "has_name": false,
+    "detail": "Haupteingang",
+    "address": "Stöckackerstrasse 33, 3001 Bern",
+    "lon": 7.4050616,
+    "lat": 46.9459227,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": "permissive",
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": "Mo-Fr 07:30-17:00",
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": "Haupteingang geschlossen, Klingel vor Ort",
+        "new": "Haupteingang"
+      }
+    ],
+    "detected_at": "2026-12-28T18:48:46.374024+00:00"
+  },
+  {
+    "key": "node/8151924541",
+    "name": "gibb Berufsfachschule Bern",
+    "has_name": false,
+    "detail": "Haupteingang, Korridor",
+    "address": null,
+    "lon": 7.3937868,
+    "lat": 46.9469445,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Tagsüber"
+      }
+    ],
+    "detected_at": "2026-12-28T18:48:46.374024+00:00"
+  },
+  {
+    "key": "node/9373986249",
+    "name": "Turnhalle Philosophenweg",
+    "has_name": false,
+    "detail": "Zeitweise öffentlich",
+    "address": "Philosphenweg 22, 3007 Bern",
+    "lon": 7.4288129,
+    "lat": 46.9425601,
+    "changes": [
+      {
+        "label": "Beschreibung",
+        "old": null,
+        "new": "Zeitweise öffentlich"
+      },
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Philosphenweg 22"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3007"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Bern"
+      }
+    ],
+    "detected_at": "2026-12-28T18:48:46.374024+00:00"
   }
 ]
