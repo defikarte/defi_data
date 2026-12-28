@@ -3550,7 +3550,7 @@
     "defibrillator:location": "In the stairway from railway platform to restaurant.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "opening_hours": "09:00 - 16:30 Uhr",
+    "opening_hours": "09:00-16:30",
     "operator": "Schilthornbahn",
     "phone": "+41 33 826 00 07",
     "id": "node/5704149038"
@@ -80532,23 +80532,6 @@
     "coordinates": [
       8.4001663,
       47.4028689
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9726750163",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9726750163"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0449739,
-      46.1325673
     ]
   }
 },
@@ -192017,24 +192000,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13438997645",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Outside Denner supermarket entrance",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13438997645"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0391115,
-      46.1348421
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13439188301",
   "properties": {
     "access": "yes",
@@ -216027,7 +215992,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "3",
-    "opening_hours": "Mo-Fr 7:30 - 17:00",
+    "opening_hours": "Mo-Fr 07:30-17:00",
     "operator": "Meier Tobler",
     "phone": "+41 81 720 41 41",
     "id": "node/14461011101"
@@ -221628,7 +221593,7 @@
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "indoor": "yes",
-    "opening_hours": "Mo-Sa 09.00-20.00",
+    "opening_hours": "Mo-Sa 09:00-20:00",
     "operator": "Migros",
     "id": "node/14486235364"
   },
@@ -221955,7 +221920,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo bis fr: 07:00-12:00 13:00-18:00 sa 09:00-13:00",
+    "opening_hours": "Mo-Fr 07:00-12:00, 13:00-18:00; Sa 09:00-13:00",
     "operator": "Lifetec AG",
     "phone": "0800122144",
     "ref": "1527LTM",
@@ -222097,7 +222062,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "MO-FR 08:00-20:00; SA-SU 08:00-12:00",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 08:00-12:00",
     "operator": "Physio- und Trainingszentrum Entlebuch",
     "phone": "+41 41 480 08 08",
     "id": "node/14505706001"
@@ -222249,7 +222214,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo - Su 8:00 - 20:00",
+    "opening_hours": "Mo-Su 08:00-20:00",
     "operator": "Stiftung Blumenrain",
     "phone": "+41 61 725 25 25",
     "id": "node/14511725301"
@@ -222274,7 +222239,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo - Su 8:00 - 20:00",
+    "opening_hours": "Mo-Su 08:00-20:00",
     "operator": "Stiftung Blumenrain",
     "phone": "+41 61 725 25 25",
     "id": "node/14511728601"
@@ -222299,7 +222264,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo - Su 8:00 - 20:00",
+    "opening_hours": "Mo-Su 08:00-20:00",
     "operator": "Stiftung Blumenrain",
     "phone": "+41 61 725 25 25",
     "id": "node/14511735501"
@@ -222320,7 +222285,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Dec-Mar 8:30-16:00",
+    "opening_hours": "Dec-Mar 08:30-16:00",
     "operator": "Bergbahnen Brigels",
     "phone": "+41 81 920 14 34",
     "id": "node/14512300201"
@@ -222419,6 +222384,26 @@
     "coordinates": [
       7.6212302,
       47.0570162
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528405101",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "SEIC Télédis",
+    "description": "horaires de bureau",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "id": "node/14528405101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0427979,
+      46.1315401
     ]
   }
 }

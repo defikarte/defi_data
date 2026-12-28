@@ -25108,7 +25108,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "MO-FR 08:00-20:00; SA-SU 08:00-12:00",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 08:00-12:00",
     "operator": "Physio- und Trainingszentrum Entlebuch",
     "phone": "+41 41 480 08 08",
     "id": "node/14505706001"

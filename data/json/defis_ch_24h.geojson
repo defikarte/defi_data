@@ -78442,6 +78442,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/9726750163",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre Sportif du Trient, à côté du skate park",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/9726750163"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0449739,
+      46.1325674
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9730014217",
   "properties": {
     "access": "yes",
@@ -157825,6 +157845,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/13438997645",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Outside Denner supermarket entrance",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13438997645"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0391116,
+      46.134842
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13439807502",
   "properties": {
     "access": "yes",
@@ -181583,6 +181623,66 @@
     "coordinates": [
       8.1472127,
       46.3990118
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528396601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sur un mât d'éclairage public. Entre Gueuroz 11 et Gueuroz 15",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14528396601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0389814,
+      46.1258909
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528477701",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune de Salvan A l'extérieur du bâtiment",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14528477701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0204672,
+      46.1202948
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528477702",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sous le préau de l'entrée du centre scolaire, au niveau de la Crêche, façade sud",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14528477702"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0201501,
+      46.1190519
     ]
   }
 }

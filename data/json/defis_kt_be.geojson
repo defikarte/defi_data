@@ -2153,7 +2153,7 @@
     "defibrillator:location": "In the stairway from railway platform to restaurant.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "opening_hours": "09:00 - 16:30 Uhr",
+    "opening_hours": "09:00-16:30",
     "operator": "Schilthornbahn",
     "phone": "+41 33 826 00 07",
     "id": "node/5704149038"
@@ -67834,7 +67834,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Mo bis fr: 07:00-12:00 13:00-18:00 sa 09:00-13:00",
+    "opening_hours": "Mo-Fr 07:00-12:00, 13:00-18:00; Sa 09:00-13:00",
     "operator": "Lifetec AG",
     "phone": "0800122144",
     "ref": "1527LTM",

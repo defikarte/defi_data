@@ -32409,7 +32409,7 @@
     "description": "während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "indoor": "yes",
-    "opening_hours": "Mo-Sa 09.00-20.00",
+    "opening_hours": "Mo-Sa 09:00-20:00",
     "operator": "Migros",
     "id": "node/14486235364"
   },

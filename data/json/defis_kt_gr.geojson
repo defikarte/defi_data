@@ -17902,7 +17902,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "3",
-    "opening_hours": "Mo-Fr 7:30 - 17:00",
+    "opening_hours": "Mo-Fr 07:30-17:00",
     "operator": "Meier Tobler",
     "phone": "+41 81 720 41 41",
     "id": "node/14461011101"
@@ -17944,7 +17944,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
-    "opening_hours": "Dec-Mar 8:30-16:00",
+    "opening_hours": "Dec-Mar 08:30-16:00",
     "operator": "Bergbahnen Brigels",
     "phone": "+41 81 920 14 34",
     "id": "node/14512300201"

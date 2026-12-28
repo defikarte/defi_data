@@ -15794,7 +15794,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo - Su 8:00 - 20:00",
+    "opening_hours": "Mo-Su 08:00-20:00",
     "operator": "Stiftung Blumenrain",
     "phone": "+41 61 725 25 25",
     "id": "node/14511725301"
@@ -15819,7 +15819,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "Mo - Su 8:00 - 20:00",
+    "opening_hours": "Mo-Su 08:00-20:00",
     "operator": "Stiftung Blumenrain",
     "phone": "+41 61 725 25 25",
     "id": "node/14511728601"
