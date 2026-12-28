@@ -709,13 +709,14 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/8521981892"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6870491,
-      47.1611994
+      7.6870501,
+      47.1611969
     ]
   }
 },

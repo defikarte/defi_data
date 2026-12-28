@@ -39856,6 +39856,7 @@
   "type": "Feature",
   "id": "node/9873879204",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Bahnhof Müntschemier &gt; Creabeton Haupteinfahrt &gt; ca. 200m nach Schranke &gt; rechte Seite gekennzeichneter Sanitätsraum",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -40618,6 +40619,7 @@
   "type": "Feature",
   "id": "node/9995133717",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "AED prive , possibilite de me joindre par tel , si present je me deplace avec l’AED a votre rencontre",
     "description": "AED prive , possibilite de me joindre par tel , si present je me deplace avec l’AED a votre rencontre",
     "emergency": "defibrillator",
@@ -40641,8 +40643,8 @@
   "id": "node/9999113417",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Nussbaumstr 36a",
-    "description": "im Hof",
+    "defibrillator:location": "im Hof",
+    "description": "Nussbaumstr 36a",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -46307,8 +46309,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4580352,
-      47.0165764
+      7.4580543,
+      47.016661
     ]
   }
 },
@@ -49937,6 +49939,10 @@
   "id": "node/11483561090",
   "properties": {
     "access": "yes",
+    "addr:city": "Kandersteg",
+    "addr:housenumber": "39",
+    "addr:postcode": "3718",
+    "addr:street": "Aeussere Dorfstrasse",
     "defibrillator:location": "Aussenfassade vor Arztpraxis",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -55041,6 +55047,7 @@
   "type": "Feature",
   "id": "node/12361619802",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Im Gebäude - Beim Empfang geradeaus",
     "description": "nur während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -68225,6 +68232,55 @@
     "coordinates": [
       7.6212302,
       47.0570162
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14527918600",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Frutigen",
+    "addr:housenumber": "25",
+    "addr:postcode": "3714",
+    "addr:street": "Schwandistrasse",
+    "defibrillator:location": "Bei der Rampe (Tor 4) am rechten Ende des Besucherparkplatzes",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Bucher Hydraulics Frutigen",
+    "phone": "+41 33 672 61 98",
+    "id": "node/14527918600"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6595895,
+      46.5914008
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14527918701",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Bern",
+    "addr:postcode": "3006",
+    "addr:street": "Höheweg 17",
+    "defibrillator:location": "Links neben der Eingangstüre",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "institut bau + energie ag",
+    "phone": "031 357 53 17",
+    "id": "node/14527918701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4177916,
+      46.9738033
     ]
   }
 }

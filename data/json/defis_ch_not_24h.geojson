@@ -43628,25 +43628,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8521981892",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Unter dem Vordach. Von aussen sichtbar.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/8521981892"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6870491,
-      47.1611994
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8522220118",
   "properties": {
     "access": "no",
@@ -83776,6 +83757,7 @@
   "type": "Feature",
   "id": "node/9873879204",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Bahnhof Müntschemier &gt; Creabeton Haupteinfahrt &gt; ca. 200m nach Schranke &gt; rechte Seite gekennzeichneter Sanitätsraum",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -167683,6 +167665,7 @@
   "type": "Feature",
   "id": "node/12361619802",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "Im Gebäude - Beim Empfang geradeaus",
     "description": "nur während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",

@@ -10446,6 +10446,31 @@
       47.199595
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14527882201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Blasenbergstrasse 15 (Restaurant Genuss Galerie Rötel)",
+    "description": "An Hausfassade Seite Parkplätze",
+    "email": "sicherheit@stadtzug.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Stadt Zug Fachbereich Sicherheit und Verkehr",
+    "phone": "+41 58 728 99 00",
+    "id": "node/14527882201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5261906,
+      47.1648377
+    ]
+  }
 }
 ]
 }

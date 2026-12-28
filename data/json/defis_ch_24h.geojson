@@ -45703,6 +45703,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/8521981892",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Unter dem Vordach. Von aussen sichtbar.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/8521981892"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6870501,
+      47.1611969
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8522070175",
   "properties": {
     "emergency": "defibrillator",
@@ -83489,6 +83509,7 @@
   "type": "Feature",
   "id": "node/9995133717",
   "properties": {
+    "access": "permissive",
     "defibrillator:location": "AED prive , possibilite de me joindre par tel , si present je me deplace avec l’AED a votre rencontre",
     "description": "AED prive , possibilite de me joindre par tel , si present je me deplace avec l’AED a votre rencontre",
     "emergency": "defibrillator",
@@ -83556,8 +83577,8 @@
   "id": "node/9999113417",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Nussbaumstr 36a",
-    "description": "im Hof",
+    "defibrillator:location": "im Hof",
+    "description": "Nussbaumstr 36a",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -101045,8 +101066,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4580352,
-      47.0165764
+      7.4580543,
+      47.016661
     ]
   }
 },
@@ -115741,6 +115762,10 @@
   "id": "node/11483561090",
   "properties": {
     "access": "yes",
+    "addr:city": "Kandersteg",
+    "addr:housenumber": "39",
+    "addr:postcode": "3718",
+    "addr:street": "Aeussere Dorfstrasse",
     "defibrillator:location": "Aussenfassade vor Arztpraxis",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -180937,6 +180962,80 @@
     "coordinates": [
       8.71291,
       46.1799362
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14527882201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Blasenbergstrasse 15 (Restaurant Genuss Galerie Rötel)",
+    "description": "An Hausfassade Seite Parkplätze",
+    "email": "sicherheit@stadtzug.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Stadt Zug Fachbereich Sicherheit und Verkehr",
+    "phone": "+41 58 728 99 00",
+    "id": "node/14527882201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.5261906,
+      47.1648377
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14527918600",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Frutigen",
+    "addr:housenumber": "25",
+    "addr:postcode": "3714",
+    "addr:street": "Schwandistrasse",
+    "defibrillator:location": "Bei der Rampe (Tor 4) am rechten Ende des Besucherparkplatzes",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Bucher Hydraulics Frutigen",
+    "phone": "+41 33 672 61 98",
+    "id": "node/14527918600"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6595895,
+      46.5914008
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14527918701",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Bern",
+    "addr:postcode": "3006",
+    "addr:street": "Höheweg 17",
+    "defibrillator:location": "Links neben der Eingangstüre",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "institut bau + energie ag",
+    "phone": "031 357 53 17",
+    "id": "node/14527918701"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4177916,
+      46.9738033
     ]
   }
 }
