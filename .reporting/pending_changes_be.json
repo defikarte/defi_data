@@ -716,5 +716,22 @@
       }
     ],
     "detected_at": "2026-12-28T18:48:46.374024+00:00"
+  },
+  {
+    "key": "node/7553557593",
+    "name": "Pfrundhaus, Kirchgemeinde Kirchlindach",
+    "has_name": false,
+    "detail": "Im Eingangsbereich / Garderobe vor den Toiletten",
+    "address": "Lindachstrasse 14a, 3038 Kirchlindach",
+    "lon": 7.4136596,
+    "lat": 46.9995337,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Im Eingangsbereich / Garderobe vor den Toiletten befindet sich der AED",
+        "new": "Im Eingangsbereich / Garderobe vor den Toiletten"
+      }
+    ],
+    "detected_at": "2026-12-28T20:49:10.434021+00:00"
   }
 ]
