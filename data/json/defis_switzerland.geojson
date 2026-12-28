@@ -6276,19 +6276,25 @@
   "type": "Feature",
   "id": "node/5273189897",
   "properties": {
+    "access": "yes",
+    "addr:city": "Bern",
+    "addr:housenumber": "53",
+    "addr:postcode": "3004",
+    "addr:street": "Felsenaustrasse",
     "defibrillator:location": "Aussen an Gebäudewand befestigt",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Kraftwerk Felsenau",
     "support": "wall",
     "id": "node/5273189897"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4393951,
-      46.9692623
+      7.4394164,
+      46.969276
     ]
   }
 },
@@ -27017,15 +27023,16 @@
   "type": "Feature",
   "id": "node/6661448686",
   "properties": {
-    "access": "no",
+    "access": "yes",
     "addr:city": "Münsingen",
     "addr:housenumber": "4",
     "addr:postcode": "3110",
     "addr:street": "Sandreutenenweg",
-    "defibrillator:location": "An der Aussenfassade des Garderobengebäudes der Sportanlage Sandreutenen.",
+    "defibrillator:location": "Aussenfassade des Garderobengebäudes der Sportanlage Sandreutenen.",
     "description": "Der AED ist während den Renovierungsarbeiten des Garderobengebäudes nicht verfügbar.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Münsingen",
     "id": "node/6661448686"
   },
@@ -49280,16 +49287,20 @@
   "type": "Feature",
   "id": "node/7637818465",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Primarschulhaus",
     "description": "rechts beim Eingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "name": "Primarschulhaus",
+    "opening_hours": "24/7",
     "id": "node/7637818465"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7276474,
+      8.7276473,
       46.8722739
     ]
   }
@@ -106236,7 +106247,7 @@
   "type": "Feature",
   "id": "node/8821114006",
   "properties": {
-    "access": "yes",
+    "access": "pper",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -112362,18 +112373,25 @@
   "type": "Feature",
   "id": "node/8908204213",
   "properties": {
-    "access": "private",
-    "defibrillator:location": "Linker Teil Aussenwand Schlossschüür",
+    "access": "yes",
+    "addr:city": "Köniz",
+    "addr:housenumber": "11",
+    "addr:postcode": "3098",
+    "addr:street": "Muhlernstrasse",
+    "defibrillator:location": "Eingang Li, WC-Anlage, Schüür",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Schloss Kulturhof",
+    "phone": "+41 319724646",
     "id": "node/8908204213"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.4145808,
-      46.9209336
+      7.4144897,
+      46.9206963
     ]
   }
 },
@@ -278046,11 +278064,17 @@
   "id": "node/11889383748",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Im Durchgang zwischen Restaurant und Vereinsgebäude.",
+    "addr:city": "Ittigen",
+    "addr:housenumber": "7",
+    "addr:postcode": "3063",
+    "addr:street": "Arastrasse",
+    "defibrillator:location": "Im Durchgang zwischen Restaurant und Vereinsgebäude",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Reckmätteli / Gemeinde Ittigen",
+    "phone": "+41796797853",
     "id": "node/11889383748"
   },
   "geometry": {
@@ -279568,7 +279592,7 @@
   "type": "Feature",
   "id": "node/11907140169",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "im Studio Kieser Bern",
     "email": "bern@kieser-training.com",
     "emergency": "defibrillator",
@@ -304440,10 +304464,13 @@
   "type": "Feature",
   "id": "node/12396750501",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Clubhaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Sportplatz Brienz",
     "id": "node/12396750501"
   },
   "geometry": {
@@ -338549,8 +338576,8 @@
   "id": "node/13155140301",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Kirchgemeindehaus Uttigen, untere Eingangstüre",
-    "description": "öffentlich",
+    "defibrillator:location": "untere Eingangstüre",
+    "description": "Kirchgemeindehaus Uttigen",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -338644,12 +338671,14 @@
   "id": "node/13157790301",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Gemeindeverwaltung Köniz",
-    "description": "Aussen reschts vom Haupteingang",
+    "defibrillator:location": "Aussen reschts vom Haupteingang",
+    "description": "Gemeindeverwaltung Köniz",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
+    "operator": "Gemeindehaus Köniz",
+    "phone": "0319709549",
     "id": "node/13157790301"
   },
   "geometry": {
@@ -347114,22 +347143,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13364094755",
-  "properties": {
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13364094755"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3613763,
-      46.915911
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13365799501",
   "properties": {
     "defibrillator:location": "Bâtiment vert du quartier étage supérieur",
@@ -353359,7 +353372,7 @@
   "id": "node/13551264001",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Schulanlage Saanen",
+    "defibrillator:location": "Süd, Eingang vom Parkplatz",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -353372,8 +353385,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.260531,
-      46.4871487
+      7.2610334,
+      46.4870782
     ]
   }
 },
@@ -403623,6 +403636,344 @@
     "coordinates": [
       7.4177916,
       46.9738033
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217675",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Därstetten",
+    "addr:housenumber": "354b",
+    "addr:postcode": "3763",
+    "addr:street": "Hüseli",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Gemeindeverwaltung Därstetten",
+    "id": "node/14528217675"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4970071,
+      46.6578103
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217676",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Wabern",
+    "addr:housenumber": "198",
+    "addr:postcode": "3084",
+    "addr:street": "Kirchstrasse",
+    "defibrillator:location": "Neubau «Zündhölzli», Ganztagesschule, Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Schulhaus Wabern Dorf «Zündhölzli»",
+    "id": "node/14528217676"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4477164,
+      46.929222
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217677",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Gasel",
+    "addr:housenumber": "145",
+    "addr:postcode": "3144",
+    "addr:street": "Mengestorfstrasse",
+    "defibrillator:location": "Sportbereich Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Schule Mengestorf",
+    "id": "node/14528217677"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3827693,
+      46.8988791
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217678",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Niederscherli",
+    "addr:housenumber": "6",
+    "addr:postcode": "3145",
+    "addr:street": "Bodengässli",
+    "defibrillator:location": "Eingang neue Turnhalle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Schule Sternenberg, Niederscherli",
+    "id": "node/14528217678"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3908628,
+      46.8879932
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217679",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Niederwangen",
+    "addr:housenumber": "131",
+    "addr:postcode": "3172",
+    "addr:street": "Papillonallee",
+    "defibrillator:location": "Turnhallenbereich, Eingang Fussballplatz",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Schule Niederwangen Ried",
+    "id": "node/14528217679"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3858164,
+      46.925328
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217680",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Oberwangen",
+    "addr:housenumber": "24",
+    "addr:postcode": "3173",
+    "addr:street": "Feldackerstrasse",
+    "defibrillator:location": "Mehrzweckraum Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Schule Oberwangen",
+    "id": "node/14528217680"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3590117,
+      46.9137619
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217681",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Bern",
+    "addr:housenumber": "18",
+    "addr:postcode": "3001",
+    "addr:street": "Sulgeneckstrasse",
+    "defibrillator:location": "Im gedeckten Eingangsbereich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Energie Wasser Bern Sulgeneckstrasse",
+    "phone": "+41 31 321 33 12",
+    "id": "node/14528217681"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4379752,
+      46.9445433
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217682",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Mittelhäusern",
+    "addr:housenumber": "23",
+    "addr:postcode": "3147",
+    "addr:street": "Hubelhüsistrasse",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Schulhaus Mittelhäusern",
+    "phone": "+41 319793839",
+    "id": "node/14528217682"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3694495,
+      46.8746443
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217683",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Buchholterberg",
+    "addr:housenumber": "22",
+    "addr:postcode": "3615",
+    "addr:street": "Dorf",
+    "defibrillator:location": "Velounterstand direkt neben Hauptstraße",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Kirchgemeinde Buchholterberg",
+    "id": "node/14528217683"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6966801,
+      46.8285279
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217684",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Matten",
+    "addr:postcode": "3773",
+    "addr:street": "Fermel 632",
+    "defibrillator:location": "altes Schulhaus",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Schulhaus Fermel",
+    "id": "node/14528217684"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4482461,
+      46.5208475
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217685",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Thun",
+    "addr:housenumber": "1",
+    "addr:postcode": "3600",
+    "addr:street": "Schlossberg",
+    "defibrillator:location": "Innenhof des Schlosses",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Schloss Thun, Schlosshof",
+    "id": "node/14528217685"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6300275,
+      46.7598726
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217686",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Riffenmatt",
+    "addr:housenumber": "56d",
+    "addr:postcode": "3156",
+    "addr:street": "Sahlen",
+    "defibrillator:location": "Berger Holzbau AG",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Berger Holzbau AG",
+    "phone": "+41 79 543 73 86",
+    "id": "node/14528217686"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.33801,
+      46.7633546
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217687",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Bern",
+    "addr:housenumber": "73",
+    "addr:postcode": "3006",
+    "addr:street": "Bürglenstrasse",
+    "defibrillator:location": "Bildungszentrum Schosshalde",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "UW Schosshalde / Energie Wasser Bern",
+    "phone": "+41 31 321 33 12",
+    "id": "node/14528217687"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4722318,
+      46.9480372
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528217689",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Aarberg",
+    "addr:housenumber": "1a",
+    "addr:postcode": "3270",
+    "addr:street": "Bifangweg",
+    "defibrillator:location": "draussen vor Hauseingang der Pflegeschule",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Kinder- und Jugendpraxis Arche/ Spital Aarberg",
+    "phone": "+41 79 447 64 99",
+    "id": "node/14528217689"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2802142,
+      47.0490081
     ]
   }
 }

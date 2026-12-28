@@ -148,16 +148,20 @@
   "type": "Feature",
   "id": "node/7637818465",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Primarschulhaus",
     "description": "rechts beim Eingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "name": "Primarschulhaus",
+    "opening_hours": "24/7",
     "id": "node/7637818465"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.7276474,
+      8.7276473,
       46.8722739
     ]
   }

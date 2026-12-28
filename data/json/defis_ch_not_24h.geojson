@@ -13421,30 +13421,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/6661448686",
-  "properties": {
-    "access": "no",
-    "addr:city": "Münsingen",
-    "addr:housenumber": "4",
-    "addr:postcode": "3110",
-    "addr:street": "Sandreutenenweg",
-    "defibrillator:location": "An der Aussenfassade des Garderobengebäudes der Sportanlage Sandreutenen.",
-    "description": "Der AED ist während den Renovierungsarbeiten des Garderobengebäudes nicht verfügbar.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "operator": "Gemeinde Münsingen",
-    "id": "node/6661448686"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5498329,
-      46.8682863
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/6661466166",
   "properties": {
     "access": "private",
@@ -22197,24 +22173,6 @@
     "coordinates": [
       8.08193,
       47.17954
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/7637818465",
-  "properties": {
-    "description": "rechts beim Eingang",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "name": "Primarschulhaus",
-    "id": "node/7637818465"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.7276474,
-      46.8722739
     ]
   }
 },
@@ -51465,7 +51423,7 @@
   "type": "Feature",
   "id": "node/8821114006",
   "properties": {
-    "access": "yes",
+    "access": "pper",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -54597,25 +54555,6 @@
     "coordinates": [
       7.5600346,
       47.1682654
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8908204213",
-  "properties": {
-    "access": "private",
-    "defibrillator:location": "Linker Teil Aussenwand Schlossschüür",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/8908204213"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.4145808,
-      46.9209336
     ]
   }
 },
@@ -155073,7 +155012,7 @@
   "type": "Feature",
   "id": "node/11907140169",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "im Studio Kieser Bern",
     "email": "bern@kieser-training.com",
     "emergency": "defibrillator",
@@ -168503,24 +168442,6 @@
     "coordinates": [
       8.342578,
       47.0833005
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12396750501",
-  "properties": {
-    "defibrillator:location": "Clubhaus",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/12396750501"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.0559063,
-      46.7568788
     ]
   }
 },
@@ -190812,22 +190733,6 @@
     "coordinates": [
       6.1296889,
       46.1825332
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13364094755",
-  "properties": {
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13364094755"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3613763,
-      46.915911
     ]
   }
 },
