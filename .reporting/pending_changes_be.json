@@ -1,1 +1,107 @@
-[]
+[
+  {
+    "key": "node/11483561090",
+    "name": "Arztpraxis Kandersteg",
+    "has_name": false,
+    "detail": "Aussenfassade vor Arztpraxis",
+    "address": "Aeussere Dorfstrasse 39, 3718 Kandersteg",
+    "lon": 7.6738957,
+    "lat": 46.496908,
+    "changes": [
+      {
+        "label": "Strasse",
+        "old": null,
+        "new": "Aeussere Dorfstrasse"
+      },
+      {
+        "label": "Hausnummer",
+        "old": null,
+        "new": "39"
+      },
+      {
+        "label": "PLZ",
+        "old": null,
+        "new": "3718"
+      },
+      {
+        "label": "Ort",
+        "old": null,
+        "new": "Kandersteg"
+      }
+    ],
+    "detected_at": "2026-12-28T10:50:11.072470+00:00"
+  },
+  {
+    "key": "node/12361619802",
+    "name": "Halter AG Frutigen",
+    "has_name": false,
+    "detail": "Im Gebäude - Beim Empfang geradeaus",
+    "address": null,
+    "lon": 7.6601046,
+    "lat": 46.5913879,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-28T10:50:11.072470+00:00"
+  },
+  {
+    "key": "node/9873879204",
+    "name": "Creabeton- Materiaux AG / Standort Müntschemier / Kontaktperson Volker Singenho…",
+    "has_name": false,
+    "detail": "Bahnhof Müntschemier &gt; Creabeton Haupteinfahrt &gt; ca. 200m nach Schranke &gt; rechte Seite gekennzeichneter Sanitätsraum",
+    "address": null,
+    "lon": 7.1386228,
+    "lat": 46.9944746,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-28T10:50:11.072470+00:00"
+  },
+  {
+    "key": "node/9995133717",
+    "name": "privat",
+    "has_name": false,
+    "detail": "AED prive , possibilite de me joindre par tel , si present je me deplace avec l’AED a votre rencontre",
+    "address": null,
+    "lon": 7.007534,
+    "lat": 47.1560281,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-28T10:50:11.072470+00:00"
+  },
+  {
+    "key": "node/9999113417",
+    "name": "Siedlung Baumgarten",
+    "has_name": false,
+    "detail": "im Hof",
+    "address": null,
+    "lon": 7.4677291,
+    "lat": 46.9536239,
+    "changes": [
+      {
+        "label": "Standortbeschreibung",
+        "old": "Nussbaumstr 36a",
+        "new": "im Hof"
+      },
+      {
+        "label": "Beschreibung",
+        "old": "im Hof",
+        "new": "Nussbaumstr 36a"
+      }
+    ],
+    "detected_at": "2026-12-28T10:50:11.072470+00:00"
+  }
+]
