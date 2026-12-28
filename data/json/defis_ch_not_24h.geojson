@@ -92776,23 +92776,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10066918175",
-  "properties": {
-    "defibrillator:location": "Just after the toll booth on the left",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/10066918175"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.1934946,
-      45.8993402
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10068469904",
   "properties": {
     "access": "permissive",
@@ -162976,25 +162959,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12208526840",
-  "properties": {
-    "defibrillator:location": "Kehrichtsammelstelle, Bushaltestelle Fäld",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Fäld",
-    "id": "node/12208526840"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2121205,
-      46.3688279
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12210449001",
   "properties": {
     "access": "yes",
@@ -205182,41 +205146,6 @@
     "coordinates": [
       9.5507212,
       46.9178486
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14001033621",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/14001033621"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.154604,
-      46.4065731
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14001033627",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Neben Informationstafel “Pfarrei Ernen” beim Eingang des Friedhofs",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/14001033627"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.144074,
-      46.3984568
     ]
   }
 },

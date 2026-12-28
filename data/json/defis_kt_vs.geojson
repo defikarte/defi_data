@@ -2603,16 +2603,19 @@
   "type": "Feature",
   "id": "node/10066918175",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Just after the toll booth on the left",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/10066918175"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.1934946,
-      45.8993402
+      7.1934945,
+      45.8993401
     ]
   }
 },
@@ -4831,17 +4834,19 @@
   "type": "Feature",
   "id": "node/12208526840",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Kehrichtsammelstelle, Bushaltestelle Fäld",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Fäld",
     "id": "node/12208526840"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.2121205,
+      8.2121203,
       46.3688279
     ]
   }
@@ -6991,14 +6996,17 @@
   "id": "node/14001033621",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Patrizia Kummer Platz",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14001033621"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.154604,
+      8.1546041,
       46.4065731
     ]
   }
@@ -7010,14 +7018,16 @@
     "access": "yes",
     "defibrillator:location": "Neben Informationstafel “Pfarrei Ernen” beim Eingang des Friedhofs",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/14001033627"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.144074,
-      46.3984568
+      8.1440744,
+      46.3984565
     ]
   }
 },
@@ -8139,6 +8149,26 @@
     "coordinates": [
       7.4951362,
       46.2612677
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528260801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Eingang zum Wohngebäude – Eingangstüre ist immer offen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14528260801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.1472127,
+      46.3990118
     ]
   }
 }
