@@ -203691,23 +203691,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13979975830",
-  "properties": {
-    "defibrillator:location": "outside at the corner",
-    "emergency": "defibrillator",
-    "indoor": "no",
-    "id": "node/13979975830"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      10.4044113,
-      46.601343
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13980117701",
   "properties": {
     "defibrillator:location": "Realgymnasium Rämibühl, 1. Stock, gegenüber Hausmeisterloge, bei Zimmer 518",

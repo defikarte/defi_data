@@ -64255,6 +64255,7 @@
     "description": "Öffentlich zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "id": "node/7720904261"
   },
@@ -64446,14 +64447,15 @@
     "description": "Öffentlich zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "id": "node/7720904270"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      10.1513246,
-      46.7756541
+      10.1513243,
+      46.775654
     ]
   }
 },
@@ -372743,9 +372745,12 @@
   "type": "Feature",
   "id": "node/13979975830",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "outside at the corner",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13979975830"
   },
   "geometry": {
