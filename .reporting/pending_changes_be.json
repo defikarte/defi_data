@@ -103,5 +103,22 @@
       }
     ],
     "detected_at": "2026-12-28T10:50:11.072470+00:00"
+  },
+  {
+    "key": "node/13382787701",
+    "name": "Les Fils d'Henri Frei SA",
+    "has_name": false,
+    "detail": "Les Fils d’Henri Frei SA",
+    "address": null,
+    "lon": 7.3463767,
+    "lat": 47.2426522,
+    "changes": [
+      {
+        "label": "Telefon",
+        "old": "032 497 93 66",
+        "new": "+41 32 497 93 66"
+      }
+    ],
+    "detected_at": "2026-12-28T12:50:56.172352+00:00"
   }
 ]
