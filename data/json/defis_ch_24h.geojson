@@ -6396,6 +6396,7 @@
   "type": "Feature",
   "id": "node/6564797296",
   "properties": {
+    "access": "yes",
     "addr:city": "Guttannen",
     "addr:postcode": "3864",
     "addr:street": "Hotel Hospiz Grimsel Nollen",
@@ -12203,6 +12204,31 @@
     "coordinates": [
       8.9714997,
       45.9336272
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/6638770698",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Bern",
+    "addr:housenumber": "33",
+    "addr:postcode": "3001",
+    "addr:street": "Stöckackerstrasse",
+    "defibrillator:location": "Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Energie Wasser Bern",
+    "phone": "+41 31 321 33 12",
+    "id": "node/6638770698"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4050616,
+      46.9459227
     ]
   }
 },
@@ -123387,8 +123413,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5042998,
-      46.9355187
+      7.5043177,
+      46.9355959
     ]
   }
 },
@@ -156877,8 +156903,8 @@
   "id": "node/13381330401",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Skaterhalle, Alpbachsäge 2, 3860 Meiringen. Beim öffentlichen WC, unterhalb des grossen Parkplatzes der Bergbahnen Meiringen–Hasliberg.",
-    "description": "24/7 zugänglich",
+    "defibrillator:location": "Beim öffentlichen WC, unterhalb des grossen Parkplatzes der Bergbahnen Meiringen–Hasliberg.",
+    "description": "Skaterhalle",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -181683,6 +181709,30 @@
     "coordinates": [
       7.0201501,
       46.1190519
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528903554",
+  "properties": {
+    "access": "yes",
+    "addr:city": "Bienne",
+    "addr:housenumber": "55",
+    "addr:postcode": "2502",
+    "addr:street": "Bahnhofstrasse",
+    "defibrillator:location": "Aussen an Eingang Apotheke Regio Pharm Zentralplatz (Apotheke / Pharmacie 55 )",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "24/7",
+    "operator": "Regio Pharm",
+    "id": "node/14528903554"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2462751,
+      47.136503
     ]
   }
 }

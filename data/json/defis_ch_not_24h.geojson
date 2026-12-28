@@ -6074,8 +6074,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.1870644,
-      46.7290785
+      8.1873431,
+      46.7289208
     ]
   }
 },
@@ -6624,12 +6624,9 @@
   "type": "Feature",
   "id": "node/6565869515",
   "properties": {
-    "access": "yes",
-    "addr:city": "Jungfraujoch",
-    "addr:place": "Station",
-    "addr:postcode": "3801",
+    "access": "permissive",
     "defibrillator:location": "Eis Gateway, links neben Drehtür, an der Wand.",
-    "description": "Nur während Betriebszeiten",
+    "description": "Während den Betriebsöffnungszeiten zugänglich.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
@@ -7582,7 +7579,8 @@
     "addr:housenumber": "1a",
     "addr:postcode": "3550",
     "addr:street": "Dorstrasse",
-    "defibrillator:location": "Zu Büroöffnungszeiten verfügbar, im 1. Stock",
+    "defibrillator:location": "im 1. Stock",
+    "description": "Zu Büroöffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "Mo-Fr 07:30-12:00,13:15-17:00",
@@ -11286,31 +11284,6 @@
     "coordinates": [
       7.4149623,
       46.9264212
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6638770698",
-  "properties": {
-    "access": "permissive",
-    "addr:city": "Bern",
-    "addr:housenumber": "33",
-    "addr:postcode": "3001",
-    "addr:street": "Stöckackerstrasse",
-    "defibrillator:location": "Haupteingang geschlossen, Klingel vor Ort",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "opening_hours": "Mo-Fr 07:30-17:00",
-    "operator": "Energie Wasser Bern",
-    "phone": "+41 31 321 33 12",
-    "id": "node/6638770698"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.405083,
-      46.9458154
     ]
   }
 },
@@ -40071,6 +40044,7 @@
     "access": "permissive",
     "addr:full": "Beerhaus, Bümplizstrasse 45, 3027 Bern",
     "defibrillator:location": "Haupteingang, Korridor",
+    "description": "Tagsüber",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "gibb Berufsfachschule Bern",
@@ -69563,6 +69537,10 @@
   "id": "node/9373986249",
   "properties": {
     "access": "permissive",
+    "addr:city": "Bern",
+    "addr:postcode": "3007",
+    "addr:street": "Philosphenweg 22",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "operator": "Turnhalle Philosophenweg",
@@ -195514,7 +195492,7 @@
     "indoor": "yes",
     "level": "0",
     "opening_hours": "Mo-Fr 07:30-12:00, 13:00-17:00",
-    "operator": "Firma",
+    "operator": "Büchi Bauunternehmung AG",
     "phone": "+41 31 331 56 56",
     "id": "node/13613963101"
   },
@@ -197124,7 +197102,7 @@
   "type": "Feature",
   "id": "node/13665080401",
   "properties": {
-    "access": "yes",
+    "access": "permissive",
     "defibrillator:location": "Spielhalle",
     "description": "Während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
@@ -197444,7 +197422,7 @@
   "id": "node/13677297701",
   "properties": {
     "access": "permissive",
-    "defibrillator:location": "Bindenhausstr. 42d: Bürogebäude, innen beim Eingang",
+    "defibrillator:location": "Bürogebäude, innen beim Eingang",
     "description": "Während Öffnungszeiten verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -197876,9 +197854,15 @@
   "type": "Feature",
   "id": "node/13697703529",
   "properties": {
+    "access": "permissive",
+    "addr:city": "Bern",
+    "addr:postcode": "3027",
+    "addr:street": "Fellerstrasse 11",
     "defibrillator:location": "Nach Seiteneingang rechts",
+    "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "indoor": "yes",
+    "operator": "Hochschule der Künste Bern",
     "id": "node/13697703529"
   },
   "geometry": {
@@ -222404,6 +222388,30 @@
     "coordinates": [
       7.0427979,
       46.1315401
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14528903553",
+  "properties": {
+    "access": "permissive",
+    "addr:city": "Moutier",
+    "addr:postcode": "2740",
+    "addr:street": "Rue du Château 30",
+    "description": "Zeitweise öffentlich",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "opening_hours": "Mo-Do 8.30 - 11.30 , 14 – 17.30 ; Fr 8.30–11.30 , 14–17 ; Sa 9–11",
+    "operator": "Polizeiwache Moutier",
+    "phone": "+41 31 638 80 00",
+    "id": "node/14528903553"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3727754,
+      47.2805841
     ]
   }
 }
