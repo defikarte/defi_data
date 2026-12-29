@@ -733,5 +733,22 @@
       }
     ],
     "detected_at": "2026-12-28T20:49:10.434021+00:00"
+  },
+  {
+    "key": "node/6564797303",
+    "name": "Kraftwerke Oberhasli AG (KWO)",
+    "has_name": false,
+    "detail": "Hotel Handeck: Hausecke Talseite in Aussenkasten Verfügbar Juni - Oktober!",
+    "address": "Grimselpassstrasse, 3864 Guttannen",
+    "lon": 8.3080322,
+    "lat": 46.6120337,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "permissive"
+      }
+    ],
+    "detected_at": "2026-12-29T09:48:50.844536+00:00"
   }
 ]
