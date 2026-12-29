@@ -12710,6 +12710,7 @@
   "type": "Feature",
   "id": "node/6564797303",
   "properties": {
+    "access": "permissive",
     "addr:city": "Guttannen",
     "addr:postcode": "3864",
     "addr:street": "Grimselpassstrasse",
