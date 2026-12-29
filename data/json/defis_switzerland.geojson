@@ -338702,7 +338702,7 @@
     "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Gemeindehaus Köniz",
-    "phone": "0319709549",
+    "phone": "+41 31 970 95 49",
     "id": "node/13157790301"
   },
   "geometry": {
@@ -403670,7 +403670,7 @@
     "emergency:phone": "144",
     "opening_hours": "24/7",
     "operator": "institut bau + energie ag",
-    "phone": "031 357 53 17",
+    "phone": "+41 31 357 53 17",
     "id": "node/14527918701"
   },
   "geometry": {
