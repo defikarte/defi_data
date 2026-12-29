@@ -244,27 +244,12 @@
     "lat": 46.922745,
     "changes": [
       {
-        "label": "Betreiber",
-        "old": null,
-        "new": "Gemeindehaus Köniz"
-      },
-      {
         "label": "Telefon",
-        "old": null,
-        "new": "0319709549"
-      },
-      {
-        "label": "Standortbeschreibung",
-        "old": "Gemeindeverwaltung Köniz",
-        "new": "Aussen reschts vom Haupteingang"
-      },
-      {
-        "label": "Beschreibung",
-        "old": "Aussen reschts vom Haupteingang",
-        "new": "Gemeindeverwaltung Köniz"
+        "old": "0319709549",
+        "new": "+41 31 970 95 49"
       }
     ],
-    "detected_at": "2026-12-28T13:50:46.274761+00:00"
+    "detected_at": "2026-12-29T12:50:20.655550+00:00"
   },
   {
     "key": "node/13551264001",
@@ -750,5 +735,22 @@
       }
     ],
     "detected_at": "2026-12-29T09:48:50.844536+00:00"
+  },
+  {
+    "key": "node/14527918701",
+    "name": "institut bau + energie ag",
+    "has_name": false,
+    "detail": "Links neben der Eingangstüre",
+    "address": "Höheweg 17, 3006 Bern",
+    "lon": 7.4177916,
+    "lat": 46.9738033,
+    "changes": [
+      {
+        "label": "Telefon",
+        "old": "031 357 53 17",
+        "new": "+41 31 357 53 17"
+      }
+    ],
+    "detected_at": "2026-12-29T12:50:20.655550+00:00"
   }
 ]
