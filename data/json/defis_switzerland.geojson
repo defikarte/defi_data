@@ -390852,14 +390852,15 @@
   "type": "Feature",
   "id": "node/14431232501",
   "properties": {
-    "access": "permissive",
+    "access": "yes",
     "defibrillator:location": "Sporrengasse 3a",
-    "description": "Im Notfall läuten oder anrufen für Herausgabe des AED",
+    "description": "AED-Schrank seitlich an der Garagenwand beim Parkplatz. Alarmgesichert und Plombiert",
     "email": "helios@net-grafix.ch",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "indoor": "yes",
+    "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Privatperson",
     "phone": "+41 77 230 22 88",
     "id": "node/14431232501"
@@ -390867,8 +390868,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8873705,
-      47.5886371
+      8.8875066,
+      47.5886455
     ]
   }
 },
