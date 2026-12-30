@@ -13741,6 +13741,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "3",
+    "opening_hours": "24/7",
     "operator": "Glacier 3000 AG",
     "phone": "+41244920977",
     "id": "node/13506704801"
@@ -13748,8 +13749,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.2045968,
-      46.3268506
+      7.2045958,
+      46.3268536
     ]
   }
 },

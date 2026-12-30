@@ -268302,7 +268302,7 @@
     "indoor": "yes",
     "level": "0",
     "name": "Mercedes-Benz Automobil AG, Zweigniederlassung Thun",
-    "opening_hours": "Mo-Fr 07:00-18:00 Sa 09:00-17:00",
+    "opening_hours": "Mo-Fr 07:00-18:00, Sa 09:00-17:00",
     "operator": "Lifetec AG Schweiz",
     "phone": "+41 800 122 144",
     "id": "node/11733555267"
@@ -269733,7 +269733,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
-    "opening_hours": "Mo-Th 07:30-12:00, 13:15-17:45 Fr07:30-12:00, 13:15-17:00 SA 08:00-12:00",
+    "opening_hours": "Mo-Th 07:30-12:00,13:15-17:45; Fr 07:30-12:00,13:15-17:00; Sa 08:00-12:00",
     "operator": "Lifetec AG Schweiz",
     "phone": "+41 800 122 144",
     "id": "node/11741436782"
@@ -351705,6 +351705,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "3",
+    "opening_hours": "24/7",
     "operator": "Glacier 3000 AG",
     "phone": "+41244920977",
     "id": "node/13506704801"
@@ -351712,8 +351713,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.2045968,
-      46.3268506
+      7.2045958,
+      46.3268536
     ]
   }
 },
@@ -372502,17 +372503,19 @@
   "type": "Feature",
   "id": "node/13974799501",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Morgartenstrasse",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13974799501"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.449534,
-      46.9421824
+      7.4495338,
+      46.9421825
     ]
   }
 },

@@ -158751,6 +158751,30 @@
 },
 {
   "type": "Feature",
+  "id": "node/13506704801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Gebäude Botta, Restaurant Le3",
+    "description": "immer verfügbar",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "3",
+    "opening_hours": "24/7",
+    "operator": "Glacier 3000 AG",
+    "phone": "+41244920977",
+    "id": "node/13506704801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.2045958,
+      46.3268536
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13506709201",
   "properties": {
     "access": "yes",
@@ -168982,6 +169006,26 @@
     "coordinates": [
       8.5528087,
       47.4160892
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13974799501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Morgartenstrasse",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/13974799501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.4495338,
+      46.9421825
     ]
   }
 },
