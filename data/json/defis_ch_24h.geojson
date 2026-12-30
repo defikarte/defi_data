@@ -129946,31 +129946,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12122822401",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Heilbachrain 22",
-    "description": "bei Kehrichtraum",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "opening_hours": "24/7",
-    "operator": "STOWE Heilbachrain",
-    "phone": "+41 79 415 76 47",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12122822401"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3164654,
-      47.0752551
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12122861301",
   "properties": {
     "access": "yes",
@@ -180380,31 +180355,6 @@
     "coordinates": [
       7.0863607,
       46.0798594
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/14516306893",
-  "properties": {
-    "access": "yes",
-    "addr:city": "Burgäschi",
-    "addr:housenumber": "26",
-    "addr:postcode": "4556",
-    "addr:street": "Hauptstrasse",
-    "defibrillator:location": "neben Restaurant, aussenerhalb Eingang Kasse Strandbad",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "opening_hours": "24/7",
-    "operator": "Strandbad Burgäschisee",
-    "phone": "+41 62 955 70 80",
-    "id": "node/14516306893"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6712177,
-      47.1708539
     ]
   }
 },
