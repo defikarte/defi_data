@@ -752,5 +752,61 @@
       }
     ],
     "detected_at": "2026-12-29T12:50:20.655550+00:00"
+  },
+  {
+    "key": "node/11733555267",
+    "name": "Mercedes-Benz Automobil AG, Zweigniederlassung Thun",
+    "has_name": true,
+    "detail": "Durchgang zu Werkstatt 1241 LTM",
+    "address": null,
+    "lon": 7.6266354,
+    "lat": 46.7383902,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": "Mo-Fr 07:00-18:00 Sa 09:00-17:00",
+        "new": "Mo-Fr 07:00-18:00, Sa 09:00-17:00"
+      }
+    ],
+    "detected_at": "2026-12-30T21:50:38.771789+00:00"
+  },
+  {
+    "key": "node/11741436782",
+    "name": "Lifetec AG Schweiz",
+    "has_name": false,
+    "detail": "Autohaus von Känel AG Spiezstrasse 22 An Metallsäule vor Tankstelle Strassenseitig 1302LTS",
+    "address": null,
+    "lon": 7.6517797,
+    "lat": 46.5948097,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": "Mo-Th 07:30-12:00, 13:15-17:45 Fr07:30-12:00, 13:15-17:00 SA 08:00-12:00",
+        "new": "Mo-Th 07:30-12:00,13:15-17:45; Fr 07:30-12:00,13:15-17:00; Sa 08:00-12:00"
+      }
+    ],
+    "detected_at": "2026-12-30T21:50:38.771789+00:00"
+  },
+  {
+    "key": "node/13974799501",
+    "name": "Morgartenstrasse",
+    "has_name": false,
+    "detail": null,
+    "address": null,
+    "lon": 7.4495338,
+    "lat": 46.9421825,
+    "changes": [
+      {
+        "label": "Zugang",
+        "old": null,
+        "new": "yes"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2026-12-30T21:50:38.771789+00:00"
   }
 ]
