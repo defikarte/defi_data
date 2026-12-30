@@ -10638,7 +10638,7 @@
   "id": "node/12466601321",
   "properties": {
     "access": "customers",
-    "defibrillator:location": "Dans la déchèterie",
+    "defibrillator:location": "Dans le bureau de la déchèterie",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "opening_hours": "Mo,We,Fr 13:30-17:30; Tu,Th 09:30-12:00,13:30-17:30; Sa 09:00-16:00",
@@ -10648,8 +10648,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.8390783,
-      46.4664076
+      6.8391258,
+      46.4664045
     ]
   }
 },
