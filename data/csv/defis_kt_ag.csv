@@ -590,7 +590,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:country,addr:housenumber,addr:post
 9917843270,node,47.4769152,8.3081166,yes,,,,,,,,,Verkaufsfläche LIDL,,während Öffnungszeiten verfügbar,,defibrillator,144,,node/9917843270,,yes,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
 9917843271,node,47.3682374,8.3797909,yes,,,,,,,,,Verkaufsfläche LIDL,,während Öffnungszeiten verfügbar,,defibrillator,144,,node/9917843271,,yes,,,,,,,Mo-Sa 07:30-20:00,LIDL Schweiz,,,+41716278074,,,,,,
 9917843276,node,47.4210699,8.3693417,yes,,,,,,,,,Verkaufsfläche LIDL,,während Öffnungszeiten verfügbar,,defibrillator,144,,node/9917843276,,yes,,,,,,,Mo-Sa 08:00-20:00,Lidl Schweiz,,,+41716278074,,,,,,
-9917843279,node,47.4007521,8.0649058,yes,,,,,,,2026-09-26,,Verkaufsfläche LIDL,,während Öffnungszeiten verfügbar,,defibrillator,144,,node/9917843279,,yes,wlan,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
+9917843279,node,47.4007374,8.0649028,yes,,,,,,,2026-09-26,,Verkaufsfläche LIDL,,während Öffnungszeiten verfügbar,,defibrillator,144,,node/9917843279,,yes,wlan,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
 9917843303,node,47.3049789,7.9287694,yes,,,,,,,,,Verkaufsfläche LIDL,,während Öffnungszeiten verfügbar,,defibrillator,144,,node/9917843303,,yes,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
 9917843305,node,47.4051269,8.1729463,yes,,,,,,,,,Verkaufsfläche LIDL,,während Öffnungszeiten verfügbar,,defibrillator,144,,node/9917843305,,yes,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
 9917845038,node,47.3872417,8.1356482,yes,,,,,,,,,Verkaufsfläche LIDL,,während Öffnungszeiten verfügbar,,defibrillator,144,,node/9917845038,,yes,,,,,,,,LIDL Schweiz,,,+41716278074,,,,,,
