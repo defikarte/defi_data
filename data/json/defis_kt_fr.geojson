@@ -4723,7 +4723,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "name": "Leatech SA",
-    "opening_hours": "Mo-Fr 08:00-19:00 Sa 08:00-16:00",
+    "opening_hours": "Mo-Fr 08:00-19:00,Sa 08:00-16:00",
     "operator": "Lifetec AG Schweiz",
     "phone": "+41 800 122 144",
     "ref": "1375LTM",

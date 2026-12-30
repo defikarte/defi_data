@@ -31350,6 +31350,7 @@
     "defibrillator:location": "Beim Gemeindehaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Samariterverein Bonaduz/Rhäzüns",
     "id": "node/7660813513"
@@ -158361,6 +158362,27 @@
     "coordinates": [
       7.8388895,
       47.3328253
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/13475668901",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Quadra, Eingang Mehrzweckhalle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde Cazis",
+    "id": "node/13475668901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      9.4323944,
+      46.7190754
     ]
   }
 },

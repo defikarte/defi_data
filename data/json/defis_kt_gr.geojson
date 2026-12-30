@@ -712,6 +712,7 @@
     "defibrillator:location": "Beim Gemeindehaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Samariterverein Bonaduz/Rhäzüns",
     "id": "node/7660813513"
@@ -16408,6 +16409,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Cazis",
     "id": "node/13475668901"
   },

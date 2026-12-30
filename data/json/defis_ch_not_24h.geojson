@@ -153714,7 +153714,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "name": "Leatech SA",
-    "opening_hours": "Mo-Fr 08:00-19:00 Sa 08:00-16:00",
+    "opening_hours": "Mo-Fr 08:00-19:00,Sa 08:00-16:00",
     "operator": "Lifetec AG Schweiz",
     "phone": "+41 800 122 144",
     "ref": "1375LTM",
@@ -192535,26 +192535,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13475668901",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Schulhaus Quadra, Eingang Mehrzweckhalle",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Gemeinde Cazis",
-    "id": "node/13475668901"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.4323944,
-      46.7190754
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13475872701",
   "properties": {
     "defibrillator:location": "Sportzentrum Dea",
@@ -221982,7 +221962,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "5:30 - 20:00",
+    "opening_hours": "05:30-20:00",
     "operator": "Post IMS",
     "id": "node/14507939801"
   },
@@ -222315,7 +222295,7 @@
     "description": "Zeitweise öffentlich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
-    "opening_hours": "Mo-Do 8.30 - 11.30 , 14 – 17.30 ; Fr 8.30–11.30 , 14–17 ; Sa 9–11",
+    "opening_hours": "Mo-Th 08:30-11:30,14:00-17:30;Fr 08:30-11:30, 14:00-17:00 ; Sa 09:00-11:00",
     "operator": "Polizeiwache Moutier",
     "phone": "+41 31 638 80 00",
     "id": "node/14528903553"

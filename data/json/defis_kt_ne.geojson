@@ -2749,7 +2749,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
-    "opening_hours": "5:30 - 20:00",
+    "opening_hours": "05:30-20:00",
     "operator": "Post IMS",
     "id": "node/14507939801"
   },
