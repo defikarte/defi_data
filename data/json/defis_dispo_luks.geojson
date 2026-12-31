@@ -17541,11 +17541,13 @@
   "id": "node/8890548217",
   "properties": {
     "access": "no",
+    "check_date": "2026-12-31",
     "defibrillator:location": "SOS Pistenrettung",
     "description": "während Bahnbetrieb",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "level": "0",
     "operator": "Frutt Bahnen",
     "id": "node/8890548217"
   },
