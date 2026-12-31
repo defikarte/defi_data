@@ -130148,25 +130148,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10976347858",
-  "properties": {
-    "access": "permissive",
-    "defibrillator:location": "A côté de l'entrée / Next to entrance",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "wheelchair": "no",
-    "id": "node/10976347858"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.3095282,
-      46.0312059
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10976347859",
   "properties": {
     "access": "no",
@@ -130348,25 +130329,6 @@
     "coordinates": [
       8.4871423,
       47.3790352
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/10978232233",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Dehors / Outside",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "wheelchair": "limited",
-    "id": "node/10978232233"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.2642199,
-      46.0511124
     ]
   }
 },

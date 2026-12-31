@@ -104349,6 +104349,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/10976347858",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "A côté de l'entrée / Next to entrance",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Usine FMM Fionnay",
+    "wheelchair": "no",
+    "id": "node/10976347858"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.3095285,
+      46.0312058
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/10976995005",
   "properties": {
     "access": "yes",
@@ -104368,6 +104390,28 @@
     "coordinates": [
       7.4127347,
       47.1762095
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/10978232233",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "WC Public près de l'école",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Commune de Lourtier",
+    "wheelchair": "limited",
+    "id": "node/10978232233"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.26422,
+      46.0511124
     ]
   }
 },
