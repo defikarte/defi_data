@@ -404100,6 +404100,56 @@
       47.136503
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14536783101",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Luftseilbahn Engelberg - Fürenalp Talstation",
+    "description": "Talstation Fürenalp",
+    "email": "info@fuerenalp.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "1",
+    "opening_hours": "Mo - Su 9:00 - 17:00",
+    "operator": "Luftseilbahn Engelberg - Fürenalp AG",
+    "phone": "+41 41 637 20 94",
+    "id": "node/14536783101"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4491891,
+      46.8017707
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14536786801",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Bergrestaurant Fürenalp",
+    "description": "Bergrestaurant Fürenalp",
+    "email": "restaurant@fuerenalp.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "Mo-Su 9:00 - 17:00",
+    "operator": "Luftseilbahn Engelberg - Fürenalp AG",
+    "phone": "+41 41 637 39 49",
+    "id": "node/14536786801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.4681912,
+      46.801103
+    ]
+  }
 }
 ]
 }
