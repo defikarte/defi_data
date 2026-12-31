@@ -1460,24 +1460,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/4162994703",
-  "properties": {
-    "defibrillator:location": "On the outside, close to the street.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/4162994703"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.8821277,
-      46.0050686
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/4313408793",
   "properties": {
     "defibrillator:location": "Attached to pillar in the middle of the Ibis lobby, just inside the main entrance.",
@@ -15550,22 +15532,6 @@
     "coordinates": [
       7.1554987,
       46.7931714
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/6929658784",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/6929658784"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.8563472,
-      46.0237648
     ]
   }
 },
@@ -137717,24 +137683,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11235314812",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11235314812"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.8572894,
-      46.0099285
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11235321637",
   "properties": {
     "defibrillator:location": "Standort direkt beim Eingang in die Werkstatt",
@@ -141043,24 +140991,6 @@
     "coordinates": [
       8.7444198,
       47.2056738
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11380248619",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/11380248619"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.8798583,
-      45.9870429
     ]
   }
 },

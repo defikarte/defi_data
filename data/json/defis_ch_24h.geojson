@@ -1923,6 +1923,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/4162994703",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "On the outside, close to the street.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/4162994703"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8821278,
+      46.0050688
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/4164686872",
   "properties": {
     "access": "yes",
@@ -16164,6 +16184,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/6929658784",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Funivia Monte Lema",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/6929658784"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8563472,
+      46.0237648
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/6976909939",
   "properties": {
     "access": "yes",
@@ -21390,6 +21430,7 @@
   "id": "node/7198542160",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-31",
     "defibrillator:location": "A côté de l'entrée",
     "emergency": "defibrillator",
     "emergency:phone": "144",
@@ -110157,6 +110198,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/11235314812",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Novaggio Posta",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11235314812"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8572893,
+      46.0099285
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11235990052",
   "properties": {
     "access": "yes",
@@ -113525,6 +113586,26 @@
     "coordinates": [
       8.4081566,
       47.2813566
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11380248619",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Municipo di Neggio",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/11380248619"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8798583,
+      45.9870429
     ]
   }
 },

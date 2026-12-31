@@ -1288,17 +1288,19 @@
   "type": "Feature",
   "id": "node/4162994703",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "On the outside, close to the street.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/4162994703"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8821277,
-      46.0050686
+      8.8821278,
+      46.0050688
     ]
   }
 },
@@ -1659,8 +1661,12 @@
   "type": "Feature",
   "id": "node/6929658784",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Funivia Monte Lema",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/6929658784"
   },
   "geometry": {
@@ -5475,15 +5481,17 @@
   "id": "node/11235314812",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Novaggio Posta",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11235314812"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8572894,
+      8.8572893,
       46.0099285
     ]
   }
@@ -5617,9 +5625,11 @@
   "id": "node/11380248619",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Municipo di Neggio",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/11380248619"
   },
   "geometry": {

@@ -1161,6 +1161,7 @@
   "id": "node/7198542160",
   "properties": {
     "access": "yes",
+    "check_date": "2026-12-31",
     "defibrillator:location": "A côté de l'entrée",
     "emergency": "defibrillator",
     "emergency:phone": "144",
