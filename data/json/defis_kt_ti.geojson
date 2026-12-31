@@ -2843,6 +2843,7 @@
   "id": "node/8894783063",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Ex ufficio postale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -2852,8 +2853,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.9504384,
-      46.5025137
+      8.9504403,
+      46.5025132
     ]
   }
 },
@@ -7746,6 +7747,46 @@
     "coordinates": [
       8.8408309,
       46.4509464
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14538139801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Posteggio coperto",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14538139801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8814293,
+      46.4132037
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14538142001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Casa Comunale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14538142001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.9205301,
+      46.3703869
     ]
   }
 }
