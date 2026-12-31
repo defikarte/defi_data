@@ -101,26 +101,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/2062222792",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Aussenwand vor Eingang Feuerwehr rechts.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "operator": "Gemeinde Niederhelfenschwil",
-    "wheelchair": "yes",
-    "id": "node/2062222792"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      9.1878182,
-      47.4774965
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/2152618072",
   "properties": {
     "defibrillator:location": "Unterseehalle Berlingen",
@@ -108297,26 +108277,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10743125583",
-  "properties": {
-    "access": "permissive",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "wheelchair": "yes",
-    "id": "node/10743125583"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.8773968,
-      46.4020084
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10743451825",
   "properties": {
     "access": "yes",
@@ -159866,29 +159826,6 @@
     "coordinates": [
       7.0957576,
       46.9746563
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/12091020469",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Schulhaus Rebwiesen",
-    "description": "Draussen",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Stadt Winterthur",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12091020469"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.7057799,
-      47.4947493
     ]
   }
 },

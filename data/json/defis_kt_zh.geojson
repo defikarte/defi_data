@@ -59337,6 +59337,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Stadt Winterthur",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12091020469"
@@ -59345,7 +59346,7 @@
     "type": "Point",
     "coordinates": [
       8.7057799,
-      47.4947493
+      47.4947494
     ]
   }
 },

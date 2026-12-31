@@ -4706,18 +4706,20 @@
   "type": "Feature",
   "id": "node/10743125583",
   "properties": {
-    "access": "permissive",
+    "access": "yes",
+    "defibrillator:location": "Ufficio postale vicino alle caselle postale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "24/7",
     "wheelchair": "yes",
     "id": "node/10743125583"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.8773968,
+      8.8773969,
       46.4020084
     ]
   }
@@ -7644,6 +7646,106 @@
     "coordinates": [
       8.71291,
       46.1799362
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14538090801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sala Multiuso Piotta",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14538090801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.6720622,
+      46.5138479
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14538099802",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ex Casa comunale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14538099802"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7880449,
+      46.4889468
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14538101601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Casa Comunale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14538101601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.7815046,
+      46.4934314
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14538122301",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Fermata Bus ex cabina telefonica",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14538122301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8249488,
+      46.4755196
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14538129001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Ex Casa Comunale",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14538129001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.8408309,
+      46.4509464
     ]
   }
 }

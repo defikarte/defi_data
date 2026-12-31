@@ -61,6 +61,8 @@
     "defibrillator:location": "Aussenwand vor Eingang Feuerwehr rechts.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Gemeinde Niederhelfenschwil",
     "wheelchair": "yes",
     "id": "node/2062222792"
@@ -68,7 +70,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      9.1878182,
+      9.1878181,
       47.4774965
     ]
   }
