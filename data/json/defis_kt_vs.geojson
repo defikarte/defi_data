@@ -8259,6 +8259,23 @@
       46.1190519
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14538861226",
+  "properties": {
+    "defibrillator:location": "Rez de chaussée, vers les escaliers",
+    "emergency": "defibrillator",
+    "indoor": "yes",
+    "id": "node/14538861226"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6286579,
+      46.3739345
+    ]
+  }
 }
 ]
 }
