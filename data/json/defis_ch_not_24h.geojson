@@ -95813,30 +95813,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10185369838",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Links beim Eingangsbereich",
-    "description": "immer verfügbar \n24/7",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Politische Gemeinde Rüschlikon",
-    "phone": "+41 44 724 72 50",
-    "ref": "Sportplatzhaus Feldimoostrasse 10",
-    "id": "node/10185369838"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5454915,
-      47.3063422
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10185369839",
   "properties": {
     "defibrillator:location": "Eingangsbereich Trakt T (Seite Pauseplatz)",
@@ -190722,26 +190698,6 @@
     "coordinates": [
       7.5331919,
       46.7869527
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/13370783401",
-  "properties": {
-    "defibrillator:location": "Tennis Club Rüschlikon",
-    "description": "Immer zugänglich",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Tennis Club Rüschlikon",
-    "id": "node/13370783401"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.5411249,
-      47.2986405
     ]
   }
 },

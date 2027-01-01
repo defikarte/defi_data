@@ -8990,6 +8990,7 @@
     "defibrillator:location": "An Aussenwand",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
     "wheelchair": "limited",
@@ -8998,8 +8999,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3873403,
-      47.3909155
+      8.38734,
+      47.3909157
     ]
   }
 },
@@ -182680,11 +182681,11 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Links beim Eingangsbereich",
-    "description": "immer verfügbar \n24/7",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Politische Gemeinde Rüschlikon",
     "phone": "+41 44 724 72 50",
     "ref": "Sportplatzhaus Feldimoostrasse 10",
@@ -182693,8 +182694,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5454915,
-      47.3063422
+      8.5454911,
+      47.3063426
     ]
   }
 },
@@ -347542,19 +347543,21 @@
   "type": "Feature",
   "id": "node/13370783401",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Tennis Club Rüschlikon",
     "description": "Immer zugänglich",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Tennis Club Rüschlikon",
     "id": "node/13370783401"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.5411249,
-      47.2986405
+      8.5411245,
+      47.2986414
     ]
   }
 },

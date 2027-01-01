@@ -360,6 +360,7 @@
     "defibrillator:location": "An Aussenwand",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "level": "0",
     "opening_hours": "24/7",
     "wheelchair": "limited",
@@ -368,8 +369,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.3873403,
-      47.3909155
+      8.38734,
+      47.3909157
     ]
   }
 },
