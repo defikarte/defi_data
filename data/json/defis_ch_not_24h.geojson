@@ -3365,24 +3365,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/5522790039",
-  "properties": {
-    "defibrillator:location": "Draussen, an der Wand neben dem Aufenthaltsraum. Ist beleuchtet.",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/5522790039"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.523567,
-      47.1981005
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/5523221438",
   "properties": {
     "emergency": "defibrillator",
@@ -54462,27 +54444,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/8906909118",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Tennisclub Gerlafingen",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "Tennisclub Gerlafingen",
-    "phone": "+41792398828",
-    "id": "node/8906909118"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5600346,
-      47.1682654
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/8911187817",
   "properties": {
     "access": "yes",
@@ -65395,25 +65356,6 @@
     "coordinates": [
       8.0200758,
       47.1866605
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9248384206",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Vor Bankeingang",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "source": "survey",
-    "id": "node/9248384206"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5609297,
-      47.1826843
     ]
   }
 },
@@ -134858,23 +134800,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/11070734578",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "fixme": "Bitte Ort präzisieren. Existenz laut https://www.nau.ch/ort/solothurn/offentliche-defibrillatoren-in-gerlafingen-installiert-66180020",
-    "id": "node/11070734578"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.5814936,
-      47.1717818
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/11071334205",
   "properties": {
     "defibrillator:location": "Coop Schlosspark",
@@ -154201,94 +154126,6 @@
     "coordinates": [
       8.2802613,
       47.062184
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11889719971",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Raiffeisenbank Nunningen Vorraum",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "yes",
-    "level": "0",
-    "operator": "Gemeinde",
-    "phone": "+41617950000",
-    "id": "node/11889719971"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.618845,
-      47.393095
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11889739472",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Sportplatzgebäude Seite Rasen",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Gemeinde",
-    "phone": "+41617950000",
-    "id": "node/11889739472"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6319458,
-      47.3949676
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11889739670",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Hofackerhalle Eingang ost",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Gemeinde",
-    "phone": "+41617950000",
-    "id": "node/11889739670"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6205407,
-      47.3942388
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/11889744969",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Alters und Pflegeheim neben Haupteingang",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "level": "0",
-    "operator": "Alters- und Pflegeheim Stäglen",
-    "phone": "+41617955050",
-    "id": "node/11889744969"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.6157848,
-      47.3943055
     ]
   }
 },

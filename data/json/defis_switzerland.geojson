@@ -7029,17 +7029,19 @@
   "type": "Feature",
   "id": "node/5522790039",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Draussen, an der Wand neben dem Aufenthaltsraum. Ist beleuchtet.",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/5522790039"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.523567,
-      47.1981005
+      7.5235671,
+      47.1981006
     ]
   }
 },
@@ -112384,6 +112386,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "Tennisclub Gerlafingen",
     "phone": "+41792398828",
     "id": "node/8906909118"
@@ -112391,8 +112394,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5600346,
-      47.1682654
+      7.5600341,
+      47.1682652
     ]
   }
 },
@@ -133435,14 +133438,16 @@
     "defibrillator:location": "Vor Bankeingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "source": "survey",
     "id": "node/9248384206"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5609297,
-      47.1826843
+      7.56093,
+      47.1826844
     ]
   }
 },
@@ -135682,7 +135687,6 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Feuerwehrmagazin",
-    "description": "24/365",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -135693,8 +135697,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6899331,
-      47.4609472
+      7.6899308,
+      47.4609458
     ]
   }
 },
@@ -242047,16 +242051,22 @@
   "type": "Feature",
   "id": "node/11070734578",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Kirchacker",
+    "description": "Aufgang Turnhalle Westseite",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "fixme": "Bitte Ort präzisieren. Existenz laut https://www.nau.ch/ort/solothurn/offentliche-defibrillatoren-in-gerlafingen-installiert-66180020",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
     "id": "node/11070734578"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.5814936,
-      47.1717818
+      7.5814945,
+      47.1717826
     ]
   }
 },
@@ -278167,6 +278177,7 @@
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "phone": "+41617950000",
     "id": "node/11889719971"
@@ -278174,8 +278185,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.618845,
-      47.393095
+      7.6188456,
+      47.3930947
     ]
   }
 },
@@ -278189,6 +278200,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "phone": "+41617950000",
     "id": "node/11889739472"
@@ -278196,8 +278208,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6319458,
-      47.3949676
+      7.6319468,
+      47.3949649
     ]
   }
 },
@@ -278211,6 +278223,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "phone": "+41617950000",
     "id": "node/11889739670"
@@ -278233,6 +278246,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Alters- und Pflegeheim Stäglen",
     "phone": "+41617955050",
     "id": "node/11889744969"

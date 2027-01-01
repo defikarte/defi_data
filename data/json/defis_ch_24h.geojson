@@ -3665,6 +3665,26 @@
 },
 {
   "type": "Feature",
+  "id": "node/5522790039",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Draussen, an der Wand neben dem Aufenthaltsraum. Ist beleuchtet.",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/5522790039"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5235671,
+      47.1981006
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/5536021478",
   "properties": {
     "emergency": "defibrillator",
@@ -57918,6 +57938,28 @@
 },
 {
   "type": "Feature",
+  "id": "node/8906909118",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Tennisclub Gerlafingen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Tennisclub Gerlafingen",
+    "phone": "+41792398828",
+    "id": "node/8906909118"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5600341,
+      47.1682652
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/8908204213",
   "properties": {
     "access": "yes",
@@ -68032,6 +68074,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/9248384206",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Vor Bankeingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "source": "survey",
+    "id": "node/9248384206"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.56093,
+      47.1826844
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/9254406117",
   "properties": {
     "access": "yes",
@@ -68897,7 +68960,6 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Feuerwehrmagazin",
-    "description": "24/365",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -68908,8 +68970,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.6899331,
-      47.4609472
+      7.6899308,
+      47.4609458
     ]
   }
 },
@@ -107190,6 +107252,29 @@
 },
 {
   "type": "Feature",
+  "id": "node/11070734578",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Schulhaus Kirchacker",
+    "description": "Aufgang Turnhalle Westseite",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "fixme": "Bitte Ort präzisieren. Existenz laut https://www.nau.ch/ort/solothurn/offentliche-defibrillatoren-in-gerlafingen-installiert-66180020",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "id": "node/11070734578"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.5814945,
+      47.1717826
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/11070879605",
   "properties": {
     "access": "yes",
@@ -123951,6 +124036,98 @@
     "coordinates": [
       7.9148124,
       46.5841713
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11889719971",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Raiffeisenbank Nunningen Vorraum",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "phone": "+41617950000",
+    "id": "node/11889719971"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6188456,
+      47.3930947
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11889739472",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sportplatzgebäude Seite Rasen",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "phone": "+41617950000",
+    "id": "node/11889739472"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6319468,
+      47.3949649
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11889739670",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Hofackerhalle Eingang ost",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Gemeinde",
+    "phone": "+41617950000",
+    "id": "node/11889739670"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6205407,
+      47.3942388
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/11889744969",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Alters und Pflegeheim neben Haupteingang",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "level": "0",
+    "opening_hours": "24/7",
+    "operator": "Alters- und Pflegeheim Stäglen",
+    "phone": "+41617955050",
+    "id": "node/11889744969"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.6157848,
+      47.3943055
     ]
   }
 },
