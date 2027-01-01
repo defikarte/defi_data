@@ -169531,6 +169531,8 @@
     "defibrillator:location": "Dans le bureau de la déchèterie",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
+    "level": "0",
     "opening_hours": "Mo,We,Fr 13:30-17:30; Tu,Th 09:30-12:00,13:30-17:30; Sa 09:00-16:00",
     "operator": "Ville de Vevey",
     "id": "node/12466601321"
