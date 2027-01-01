@@ -171,9 +171,9 @@ Horaires accès",node/9210122062,yes,0,,,,,,,,,,,,,,,,,,,,,,
 10944507838,node,46.1575271,7.2085708,permissive,,,,,,,,Dans le hall d'entrée / In entrance hall,,,,defibrillator,144,,node/10944507838,yes,,,,,,,,,,,,,,,,,,,,,,,yes
 10944507839,node,46.107697,7.0836492,yes,,,,,,,,Dans la reception (selon horaires) / In hotel lobby (during opening hours),,,,defibrillator,144,,node/10944507839,yes,0,,,,,07:00-22:00,,,,,,,,,,,,,,,,,yes
 10967794604,node,46.2559154,7.9234412,yes,,,,,,,,Right next to the entrance,,,,defibrillator,144,,node/10967794604,no,,,,,,24/7,,,,,,,,,,,,,,,,,
-10976347858,node,46.0312059,7.3095282,permissive,,,,,,,,A côté de l'entrée / Next to entrance,,,,defibrillator,144,,node/10976347858,,,,,,,,,,,,,,,,,,,,,,,,no
+10976347858,node,46.0312058,7.3095285,yes,,,,,,,,A côté de l'entrée / Next to entrance,,,,defibrillator,144,,node/10976347858,no,,,,,,24/7,Usine FMM Fionnay,,,,,,,,,,,,,,,,no
 10976347859,node,45.9996874,7.3504982,no,,,,,,,,Dans la centrale électrique,,,,defibrillator,144,,node/10976347859,yes,-1,,,,,,,,,,,,,,,,,,,,,,no
-10978232233,node,46.0511124,7.2642199,yes,,,,,,,,Dehors / Outside,,,,defibrillator,144,,node/10978232233,,,,,,,,,,,,,,,,,,,,,,,,limited
+10978232233,node,46.0511124,7.26422,yes,,,,,,,,WC Public près de l'école,,,,defibrillator,144,,node/10978232233,no,,,,,,24/7,Commune de Lourtier,,,,,,,,,,,,,,,,limited
 10981353699,node,46.0936129,7.2333082,yes,,,,,,,,Terrasse Médran café,,,,defibrillator,144,,node/10981353699,no,,,,,,24/7,,,,,,,,,,,,,,,,,yes
 11043620889,node,46.082184,7.9566582,no,,,,,,,,In Empfangshalle / Inside entrance hall,,,,defibrillator,144,,node/11043620889,yes,,,,,,,,,,,,,,,,,,,,,,,
 11063043005,node,46.3439916,6.8338966,yes,,,,,,,,Draussen an der Wand beim öffentlichen WC,,,,defibrillator,144,,node/11063043005,no,0,,,,,24/7,Lac de Tanay?,,,,,,,,,,,,,,,,

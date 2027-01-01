@@ -65,7 +65,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 4131430497,node,45.9052919,8.9721898,yes,,,,,,,Parcheggio,,,,,defibrillator,144,,node/4131430497,,,,,,,,24/7,Fondazione Ticino Cuore,,,,,
 4131430498,node,45.9075286,9.0015418,,,,,,,,Parcheggi,,,,,defibrillator,144,,node/4131430498,,,no,,,,,24/7,Fondazione Ticino Cuore,,,,,
 4131430499,node,45.9003102,9.0460008,yes,,,,,,,Esterno negozio,,,,,defibrillator,144,,node/4131430499,,,no,,,,,24/7,Fondazione Ticino Cuore,,,,,yes
-4162994703,node,46.0050686,8.8821277,,,,,,,,"On the outside, close to the street.",,,,,defibrillator,144,,node/4162994703,,,no,,,,,,,,,,,
+4162994703,node,46.0050688,8.8821278,yes,,,,,,,"On the outside, close to the street.",,,,,defibrillator,144,,node/4162994703,,,no,,,,,24/7,,,,,,
 4164686872,node,45.9297268,8.9200509,yes,,,,,,,Casa comunale,,,,,defibrillator,144,,node/4164686872,,,no,,,,,24/7,,,,,,
 4351219239,node,46.181129,8.8509344,yes,,,,,,,Chiosco Comunale,,,,,defibrillator,144,,node/4351219239,,,no,,,,,24/7,,,,,,
 4499021417,node,46.1777092,8.8638961,,,,,,,,"si trova in via centro sportivo,di fianco al albo comunale",,,,,defibrillator,144,,node/4499021417,,,no,0,,,,24/7,,,,,,yes
@@ -84,7 +84,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 6638279372,node,45.9336272,8.9714997,yes,,,,,,,Casa Comunale,,,,,defibrillator,144,,node/6638279372,,,no,,,,,24/7,,,,,,
 6689642658,node,46.1809503,8.8597789,yes,,,,,,,"Outside the building, on a wall",,,,,defibrillator,144,,node/6689642658,,,no,,,,,24/7,,,,,,
 6763683719,node,46.3392392,8.6076239,,,,,,,,In front of the Post-Building right of the Bus Stop,,,,,defibrillator,144,,node/6763683719,,,no,,,,,24/7,,,,,,
-6929658784,node,46.0237648,8.8563472,,,,,,,,,,,,,defibrillator,144,,node/6929658784,,,,,,,,,,,,,,
+6929658784,node,46.0237648,8.8563472,yes,,,,,,,Funivia Monte Lema,,,,,defibrillator,144,,node/6929658784,,,no,,,,,24/7,,,,,,
 7283302487,node,46.0048885,8.9470139,yes,,,,,,,Accanto alla macchina automatica Selecta tra il binario 1 e l'uscita della stazione.,,Next to the Selecta snack vending machine between track 1 and the exit of the station.,,,defibrillator,144,,node/7283302487,,,no,0,,,,24/7,,,,,,yes
 7638069888,node,46.0162287,8.9409614,,,,,,,,Next to bus shelter,,,,,defibrillator,144,,node/7638069888,,,no,,,,,24/7,,,,,,
 7717033908,node,46.0038168,8.9496406,,,,,,,,über dem Postkasten neben WC Anlage,,,,,defibrillator,144,,node/7717033908,,,,,,,,24/7,,,,,,
@@ -144,7 +144,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 8894783060,node,46.4827776,8.9351631,yes,,,,,,,,,,,,defibrillator,144,,node/8894783060,,,no,,,,,24/7,,,,,,
 8894783061,node,46.557253,8.9375254,yes,,,,,,,,,,,,defibrillator,144,,node/8894783061,,,no,,,,,24/7,,,,,,
 8894783062,node,46.5293239,8.9356978,yes,,,,,,,A fianco della fermata,,,,,defibrillator,144,,node/8894783062,,,no,0,,,,24/7,,,,,,yes
-8894783063,node,46.5025137,8.9504384,yes,,,,,,,,,,,,defibrillator,144,,node/8894783063,,,no,,,,,24/7,,,,,,
+8894783063,node,46.5025132,8.9504403,yes,,,,,,,Ex ufficio postale,,,,,defibrillator,144,,node/8894783063,,,no,,,,,24/7,,,,,,
 8894783064,node,46.4886607,8.950862,yes,,,,,,,,,,,,defibrillator,144,,node/8894783064,,,no,,,,,24/7,,,,,,
 8894783065,node,46.4549363,8.9386266,yes,,,,,,,sul muro verso la strada cantonale,,,,,defibrillator,144,,node/8894783065,,,no,0,,,,24/7,,,,,,yes
 8894783066,node,46.4392913,8.952637,yes,,,,,,,Gebäude neben Apotheke,,,,,defibrillator,144,,node/8894783066,,,no,,,,,24/7,,,,,,
@@ -235,7 +235,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 10701414705,node,46.1749533,8.8558014,,,,,,,,"Centro Commerciale Tenero, accanto alla Farmacia Coop Vitality",,,available while store is open,,defibrillator,144,,node/10701414705,,,yes,1,,,,Mo-Sa 08:00-18:30,Shopping Center,+41917352803,,"local_knowledge, defikarte.ch",,
 10716549829,node,46.0203112,8.9580677,yes,,,,,,,,,,,,defibrillator,144,,node/10716549829,,,no,0,,,,24/7,,,,,,yes
 10726533305,node,46.2738169,8.6819691,yes,,,,,2026-04-13,,"Giumaglio, casa comunale",,,an der Wand am Haus,,defibrillator,144,,node/10726533305,,,no,0,,,,24/7,Gemeinde,,,,,
-10743125583,node,46.4020084,8.8773968,permissive,,,,,,,,,,,,defibrillator,144,,node/10743125583,,,yes,0,,,,,,,,,,yes
+10743125583,node,46.4020084,8.8773969,yes,,,,,,,Ufficio postale vicino alle caselle postale,,,,,defibrillator,144,,node/10743125583,,,yes,0,,,,24/7,,,,,,yes
 10755705560,node,45.9893391,8.8203014,yes,,,,,,,,,,,,defibrillator,144,,node/10755705560,,,,0,,,,24/7,,,,,,yes
 10763310196,node,46.00782,8.95121,,,,,,,,Empfang,,,oranger Koffer,,defibrillator,144,,node/10763310196,,,yes,,,Walder Wyss AG,,Mo-Fr 08:00-17:30,Lifetec AG Schweiz,+41 800 122 144,,,,
 10763310197,node,46.16712,8.79768,no,,,,,,,Rechts vom Empfang,,,oranger Koffer,,defibrillator,144,,node/10763310197,,,yes,,,AON Schweiz AG,,,Lifetec AG Schweiz,+41 800 122 144,,,,
@@ -271,14 +271,14 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 11201507837,node,45.9873865,8.8347907,yes,,,,,,,telefonkabine,,,gut beleuchtet,,defibrillator,144,,node/11201507837,,,no,,,,,24/7,gemeinde,,,,,
 11201507838,node,45.9926935,8.8379444,yes,,,,,,,telefonkabine,,,gut beleuchtet,,defibrillator,144,,node/11201507838,,,no,,,,,24/7,gemeinde,,,,,
 11232627681,node,46.3820985,9.0232569,,,,,,,,Aussenwand,,,,,defibrillator,144,,node/11232627681,,,no,,,,,24/7,,,,,,
-11235314812,node,46.0099285,8.8572894,yes,,,,,,,,,,,,defibrillator,144,,node/11235314812,,,no,,,,,,,,,,,
+11235314812,node,46.0099285,8.8572893,yes,,,,,,,Novaggio Posta,,,,,defibrillator,144,,node/11235314812,,,no,,,,,24/7,,,,,,
 11246288337,node,46.1754752,8.8444736,yes,,,,,,,Rezeption Camping,,,seitlich an der Rezeption,,defibrillator,144,,node/11246288337,,,no,0,,,,24/7,Campingplatz,,,,,
 11250623637,node,46.1788692,8.8499478,yes,,,,,,,Casa comunale,,,Eingang,,defibrillator,144,,node/11250623637,,,no,0,,,,24/7,,,,,,
 11250997137,node,46.1935659,8.7846225,yes,,,,,,,Talstation Cimetta,,,Links neben Treppe die zum Eingang der Station führt,,defibrillator,144,,node/11250997137,,,no,0,,,,24/7,Cardada impianti turistici SA,+41917353030,,,,
 11259494530,node,46.0109535,8.9579681,,,,,,,,,,,,,defibrillator,144,,node/11259494530,,,yes,,,,,,,,,,,
 11259494531,node,46.0116375,8.9607115,,,,,,,,,,,,,defibrillator,144,,node/11259494531,,,no,,,,,,,,,,,
 11348061870,node,46.1712743,8.8077307,yes,,,,,,,Kreuzung Viale Verbano Rabissale,,,Beim Gehweg an der Verzweigung,,defibrillator,144,,node/11348061870,,,no,,,,,24/7,,,,,,
-11380248619,node,45.9870429,8.8798583,yes,,,,,,,,,,,,defibrillator,144,,node/11380248619,,,no,,,,,,,,,,,
+11380248619,node,45.9870429,8.8798583,yes,,,,,,,Municipo di Neggio,,,,,defibrillator,144,,node/11380248619,,,no,,,,,24/7,,,,,,
 11393479769,node,45.845894,9.0156448,,,,,,,,"Via al Ponte 1, 6834 Morbio Inferiore",,,während der Öffnungszeiten verfügbar,,defibrillator,144,,node/11393479769,,,yes,1,,,,Mo-Fr 07:30 -17:00,Lactalis Suisse SA,+41 91 986 30 20,,"local_knowledge, defikarte.ch",,
 11500045650,node,45.9280207,8.9386693,yes,,,,,,,Post Brusino-Arsizio,,,zugänglich an Aussenwand,,defibrillator,144,,node/11500045650,,,no,,,,,24/7,,,,,,
 11528212169,node,45.9645005,8.8860673,yes,,,,,,,"Via Meriggi 54, 6987 Caslano, direkt anfangs Parkplatz",,,,,defibrillator,144,,node/11528212169,,,no,,,,,24/7,SUSV - Schweizer Unterwasser-Sport-Verband,+41313014343,,"local_knowledge, defikarte.ch",,
@@ -375,3 +375,10 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 14527094701,node,46.180694,8.729901,yes,,,,,,,Palestra polivalente,,,,,defibrillator,144,,node/14527094701,,,no,,,,,24/7,,,,,,
 14527102301,node,46.1838119,8.7205177,yes,,,,,,,Parete del magazzino comunale,,,,,defibrillator,144,,node/14527102301,,,no,,,,,24/7,,,,,,
 14527104401,node,46.1799362,8.71291,yes,,,,,,,Campo di calcio,,,,,defibrillator,144,,node/14527104401,,,no,,,,,24/7,,,,,,
+14538090801,node,46.5138479,8.6720622,yes,,,,,,,Sala Multiuso Piotta,,,,,defibrillator,144,,node/14538090801,,,no,,,,,24/7,,,,,,
+14538099802,node,46.4889468,8.7880449,yes,,,,,,,Ex Casa comunale,,,,,defibrillator,144,,node/14538099802,,,no,,,,,24/7,,,,,,
+14538101601,node,46.4934314,8.7815046,yes,,,,,,,Casa Comunale,,,,,defibrillator,144,,node/14538101601,,,yes,,,,,24/7,,,,,,
+14538122301,node,46.4755196,8.8249488,yes,,,,,,,Fermata Bus ex cabina telefonica,,,,,defibrillator,144,,node/14538122301,,,no,,,,,24/7,,,,,,
+14538129001,node,46.4509464,8.8408309,yes,,,,,,,Ex Casa Comunale,,,,,defibrillator,144,,node/14538129001,,,yes,,,,,24/7,,,,,,
+14538139801,node,46.4132037,8.8814293,yes,,,,,,,Posteggio coperto,,,,,defibrillator,144,,node/14538139801,,,no,,,,,24/7,,,,,,
+14538142001,node,46.3703869,8.9205301,yes,,,,,,,Casa Comunale,,,,,defibrillator,144,,node/14538142001,,,no,,,,,24/7,,,,,,

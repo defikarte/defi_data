@@ -64,7 +64,7 @@ osm_id,osm_type,lat,lon,access,check_date,defibrillator:location,description,ema
 8839390917,node,46.8875454,8.243651,yes,2026-06-23,WC Minigolfanlage,,,defibrillator,144,node/8839390917,no,,,24/7,Gemeinde Sarnen,,,
 8883892418,node,46.8976654,8.2331156,yes,,Postfächer,,,defibrillator,144,node/8883892418,no,,,24/7,Gemeinde Sarnen,+41799616241,,
 8883909317,node,46.8810942,8.224794,yes,,Haltestelle,,,defibrillator,144,node/8883909317,no,,,24/7,Gemeinde Sarnen,+41799616241,,
-8890548217,node,46.7757086,8.2689345,no,,SOS Pistenrettung,während Bahnbetrieb,,defibrillator,144,node/8890548217,yes,,,,Frutt Bahnen,,,
+8890548217,node,46.7757086,8.2689345,no,2026-12-31,SOS Pistenrettung,während Bahnbetrieb,,defibrillator,144,node/8890548217,yes,0,,,Frutt Bahnen,,,
 8890548218,node,46.7776168,8.2906338,customers,,Berghotel Bonistock,im Eingang,,defibrillator,144,node/8890548218,yes,0,,24/7,Berghotel Bonistock,+41 79 961 62 41,,limited
 8890632218,node,46.8391967,8.1766006,no,,Mehrzweckhalle,bei den WC,,defibrillator,144,node/8890632218,yes,,,,Gemeinde Giswil,+41 79 961 62 41,,
 8900458840,node,46.9220836,8.2622565,yes,,Links vom Eingang,,,defibrillator,144,node/8900458840,no,,,24/7,Gemeinde Sarnen,,,
@@ -153,3 +153,5 @@ im Haupteingang,","Klingel benutzen, wenn jemand da ist, helfen wir gerne",,defi
 13817689801,node,46.7872552,8.1583317,,,"Stiftung Betagtenheim, Eyhuis, neben Lieferanteneingang",,,defibrillator,144,node/13817689801,no,0,,24/7,"Stiftung Betagtenheim Lungern, Eyhuis",,,
 14162388102,node,46.8960388,8.2451334,permissive,,"Dorfplatz 8, Rathaus, Sarnen",Während der Öffnungszeiten verfügbar Mo-Fr 8-12 / 13.30-17h,staatskanzlei@ow.ch,defibrillator,144,node/14162388102,yes,1,,,Kanton Obwalden,+41 41 666 63 12,,
 14211584201,node,46.8933635,8.2376047,yes,,"Bergstrasse 3, 6060 Sarnen; Frontseite",24,seelsorgrraum@kg-sarnen.ch,defibrillator,144,node/14211584201,no,0,,24/7,"Kath. Kirchgemeinde Sarnen, Pfarrgässli 4, 6060 Sarnen",+41 41 662 40 20,,
+14536783101,node,46.8017707,8.4491891,permissive,,Luftseilbahn Engelberg - Fürenalp Talstation,Talstation Fürenalp,info@fuerenalp.ch,defibrillator,144,node/14536783101,yes,1,,Mo - Su 9:00 - 17:00,Luftseilbahn Engelberg - Fürenalp AG,+41 41 637 20 94,,
+14536786801,node,46.801103,8.4681912,permissive,,Bergrestaurant Fürenalp,Bergrestaurant Fürenalp,restaurant@fuerenalp.ch,defibrillator,144,node/14536786801,yes,0,,Mo-Su 9:00 - 17:00,Luftseilbahn Engelberg - Fürenalp AG,+41 41 637 39 49,,
