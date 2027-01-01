@@ -808,5 +808,22 @@
       }
     ],
     "detected_at": "2026-12-30T21:50:38.771789+00:00"
+  },
+  {
+    "key": "node/14109181701",
+    "name": "Gemeinde",
+    "has_name": false,
+    "detail": "Friedhof Lengnau, Emil Schiblistrasse 1 (vor dem Haupteingang der Abdankungshalle im Aussenbereich)",
+    "address": null,
+    "lon": 7.3683031,
+    "lat": 47.178443,
+    "changes": [
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      }
+    ],
+    "detected_at": "2027-01-01T23:49:45.106153+00:00"
   }
 ]
