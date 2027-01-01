@@ -404333,6 +404333,108 @@
       46.3739345
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14539017201",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Viteos SA",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14539017201"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7446111,
+      47.0547206
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14539022401",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Centre les billodes",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14539022401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7426851,
+      47.058515
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14539024901",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Fondation de la resistence",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "Mo-Su 07:00-20:00",
+    "id": "node/14539024901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7449372,
+      47.056586
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14539027601",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Musée des beaux arts",
+    "description": "Contre le mur vers les 4 premières marches des escaliers",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14539027601"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7505343,
+      47.0591316
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14539039501",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Collège de Girardet",
+    "description": "Contre le mur de l'école vers le parking",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14539039501"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7623611,
+      47.064623
+    ]
+  }
 }
 ]
 }

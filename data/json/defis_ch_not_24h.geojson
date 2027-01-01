@@ -222120,6 +222120,26 @@
       46.3739345
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14539024901",
+  "properties": {
+    "access": "permissive",
+    "defibrillator:location": "Fondation de la resistence",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "Mo-Su 07:00-20:00",
+    "id": "node/14539024901"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7449372,
+      47.056586
+    ]
+  }
 }
 ]
 }
