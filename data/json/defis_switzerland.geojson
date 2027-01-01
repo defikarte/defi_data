@@ -126426,6 +126426,7 @@
     "defibrillator:location": "façade entrepot",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Fondation RéaJura Cœur",
     "phone": "+41 79 414 74 11",
@@ -126434,8 +126435,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0775399,
-      47.39831
+      7.0775396,
+      47.3983093
     ]
   }
 },
@@ -127396,9 +127397,10 @@
     "access": "yes",
     "addr:city": "Porrentruy",
     "addr:postcode": "2900",
-    "defibrillator:location": "Vers l'entrée",
+    "defibrillator:location": "Centre sportif vers l'entrée",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Fondation RéaJura Cœur",
     "phone": "+41 79 414 74 11",
@@ -127407,7 +127409,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0743929,
+      7.0743928,
       47.4146979
     ]
   }
@@ -378903,6 +378905,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "phone": "+41 32 654 71 01",
     "id": "node/14109181701"
@@ -378910,7 +378913,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3683027,
+      7.3683031,
       47.178443
     ]
   }

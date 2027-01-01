@@ -64715,6 +64715,7 @@
     "emergency:phone": "144",
     "indoor": "no",
     "level": "0",
+    "opening_hours": "24/7",
     "operator": "Gemeinde",
     "phone": "+41 32 654 71 01",
     "id": "node/14109181701"
@@ -64722,7 +64723,7 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.3683027,
+      7.3683031,
       47.178443
     ]
   }
