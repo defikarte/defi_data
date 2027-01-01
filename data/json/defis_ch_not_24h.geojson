@@ -186415,22 +186415,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13196729971",
-  "properties": {
-    "access": "yes",
-    "emergency": "defibrillator",
-    "id": "node/13196729971"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.0484412,
-      47.3082287
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13197015801",
   "properties": {
     "access": "permissive",
@@ -194453,8 +194437,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9100197,
-      46.6900324
+      6.9100181,
+      46.6900313
     ]
   }
 },

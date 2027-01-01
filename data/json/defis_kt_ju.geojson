@@ -944,9 +944,10 @@
     "access": "yes",
     "addr:city": "Saint-Brais",
     "addr:postcode": "2364",
-    "defibrillator:location": "extérieur",
+    "defibrillator:location": "À droite de l'entrée principale",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Fondation RéaJura Cœur",
     "phone": "+41 79 414 74 11",
@@ -955,8 +956,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.112393,
-      47.305462
+      7.1123929,
+      47.3054618
     ]
   }
 },
@@ -3202,6 +3203,7 @@
     "defibrillator:location": "Banque Cantonale face au bacomat",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Fondation RéaJura Cœur",
     "phone": "+41 79 414 74 11",
@@ -4210,14 +4212,19 @@
   "id": "node/13196729971",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Façade est du magasin",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Commune de Soubey",
     "id": "node/13196729971"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.0484412,
-      47.3082287
+      7.0484591,
+      47.3082195
     ]
   }
 },
@@ -4408,6 +4415,26 @@
     "coordinates": [
       7.3727754,
       47.2805841
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14540326801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Skater Hockey Buix à droite de la porte de la salle",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14540326801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.0238406,
+      47.4748728
     ]
   }
 }
