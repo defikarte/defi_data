@@ -50408,6 +50408,7 @@
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
+    "level": "0",
     "operator": "Amavita Apotheke / Jutta Rix",
     "id": "node/8733870883"
   },
