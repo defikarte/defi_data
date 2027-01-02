@@ -6738,6 +6738,7 @@
   "id": "node/7637818615",
   "properties": {
     "access": "yes",
+    "check_date": "2027-01-02",
     "defibrillator:location": "Melchsee-Frutt (alte Bergstation)",
     "description": "bei Infobüro",
     "emergency": "defibrillator",
