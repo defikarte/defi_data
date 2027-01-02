@@ -825,5 +825,47 @@
       }
     ],
     "detected_at": "2027-01-01T23:49:45.106153+00:00"
+  },
+  {
+    "key": "node/13159329211",
+    "name": "Camping Lazy Rancho",
+    "has_name": false,
+    "detail": "Camping Lazy Rancho Adults Only",
+    "address": null,
+    "lon": 7.8296259,
+    "lat": 46.6843999,
+    "changes": [
+      {
+        "label": "Betreiber",
+        "old": null,
+        "new": "Camping Lazy Rancho"
+      },
+      {
+        "label": "Telefon",
+        "old": null,
+        "new": "+41 78 244 47 47"
+      },
+      {
+        "label": "Öffnungszeiten",
+        "old": null,
+        "new": "24/7"
+      },
+      {
+        "label": "Standortbeschreibung",
+        "old": null,
+        "new": "Camping Lazy Rancho Adults Only"
+      },
+      {
+        "label": "Stockwerk",
+        "old": "0",
+        "new": null
+      },
+      {
+        "label": "Innenbereich",
+        "old": null,
+        "new": "no"
+      }
+    ],
+    "detected_at": "2027-01-02T11:50:03.414344+00:00"
   }
 ]
