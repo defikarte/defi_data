@@ -149992,16 +149992,19 @@
   "type": "Feature",
   "id": "node/9553547982",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Schulhaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9553547982"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9573684,
-      47.1618372
+      7.9573631,
+      47.1618388
     ]
   }
 },
@@ -150073,15 +150076,18 @@
   "type": "Feature",
   "id": "node/9553753819",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Valiant Bank (24)",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
     "id": "node/9553753819"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9883021,
+      7.9883024,
       47.170106
     ]
   }
@@ -361734,14 +361740,19 @@
   "type": "Feature",
   "id": "node/13718185901",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sur petit bâtiment du funiculaire à gauche",
     "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/13718185901"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      6.9570086,
-      47.0266583
+      6.9570065,
+      47.0266541
     ]
   }
 },
@@ -404547,6 +404558,85 @@
     "coordinates": [
       8.3109409,
       47.0503449
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14543392401",
+  "properties": {
+    "defibrillator:location": "Espace VAL",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "Mo-Su 06:30-20:00",
+    "id": "node/14543392401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6401444,
+      46.9285836
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14543411001",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Geiser Automobiles SA / Secours Formations Sàrl",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14543411001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6347005,
+      46.9210473
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14543420801",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Commune de Rochefort. Sous le couvert entrée du bâtiment",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "id": "node/14543420801"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.8076379,
+      46.9788785
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14543420802",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Collège La Chaux-du-Milieu",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
+    "id": "node/14543420802"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.7029607,
+      47.0143041
     ]
   }
 }

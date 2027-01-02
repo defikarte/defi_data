@@ -75004,40 +75004,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9553547982",
-  "properties": {
-    "defibrillator:location": "Schulhaus",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/9553547982"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.9573684,
-      47.1618372
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9553753819",
-  "properties": {
-    "defibrillator:location": "Valiant Bank (24)",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "id": "node/9553753819"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      7.9883021,
-      47.170106
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9553777640",
   "properties": {
     "defibrillator:location": "Zivilschutz Ausbildungszentrum",
@@ -198125,21 +198091,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13718185901",
-  "properties": {
-    "emergency": "defibrillator",
-    "id": "node/13718185901"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      6.9570086,
-      47.0266583
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13718194301",
   "properties": {
     "access": "yes",
@@ -221885,6 +221836,25 @@
     "coordinates": [
       6.7449372,
       47.056586
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14543392401",
+  "properties": {
+    "defibrillator:location": "Espace VAL",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "Mo-Su 06:30-20:00",
+    "id": "node/14543392401"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      6.6401444,
+      46.9285836
     ]
   }
 }

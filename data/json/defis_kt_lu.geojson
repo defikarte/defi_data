@@ -14692,16 +14692,19 @@
   "type": "Feature",
   "id": "node/9553547982",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Schulhaus",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9553547982"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9573684,
-      47.1618372
+      7.9573631,
+      47.1618388
     ]
   }
 },
@@ -14730,15 +14733,18 @@
   "type": "Feature",
   "id": "node/9553753819",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Valiant Bank (24)",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
+    "opening_hours": "24/7",
     "id": "node/9553753819"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9883021,
+      7.9883024,
       47.170106
     ]
   }
