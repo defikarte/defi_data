@@ -84187,23 +84187,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/9893720056",
-  "properties": {
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "id": "node/9893720056"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.367751,
-      46.9676356
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/9893895967",
   "properties": {
     "access": "private",

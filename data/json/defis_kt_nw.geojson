@@ -1861,16 +1861,19 @@
   "type": "Feature",
   "id": "node/9893720056",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Sportplatz Eichli",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "id": "node/9893720056"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.367751,
-      46.9676356
+      8.3677505,
+      46.9676353
     ]
   }
 },
