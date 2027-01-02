@@ -4885,20 +4885,22 @@
   "type": "Feature",
   "id": "node/10790415605",
   "properties": {
-    "access": "yes",
-    "defibrillator:location": "Baracke auf Besucherparkplatz",
+    "access": "permissive",
+    "defibrillator:location": "Eingang Ost Baracke auf Besucherparkplatz",
+    "description": "Je nach Tageszeit erreichbar oder nach Anmeldung bei Barriere!",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
     "operator": "KKG",
+    "phone": "+41 62 288 20 00",
     "id": "node/10790415605"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9670545,
-      47.3633013
+      7.9670539,
+      47.3633014
     ]
   }
 },

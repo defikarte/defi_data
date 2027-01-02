@@ -25190,6 +25190,25 @@
       47.1799678
     ]
   }
+},
+{
+  "type": "Feature",
+  "id": "node/14542590303",
+  "properties": {
+    "check_date": "2027-01-02",
+    "check_date:opening_hours": "2027-01-02",
+    "emergency": "defibrillator",
+    "level": "-1",
+    "opening_hours": "24/7",
+    "id": "node/14542590303"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3109409,
+      47.0503449
+    ]
+  }
 }
 ]
 }

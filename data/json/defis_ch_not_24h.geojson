@@ -16927,16 +16927,18 @@
   "id": "node/7185174624",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Regionales Schwimmbad Mittleres Wynental",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "opening_hours": "May-Sep 09:00-20:00",
     "id": "node/7185174624"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.1134489,
-      47.319565
+      8.1134462,
+      47.3195632
     ]
   }
 },

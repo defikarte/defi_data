@@ -38374,16 +38374,18 @@
   "id": "node/7185174624",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Regionales Schwimmbad Mittleres Wynental",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "yes",
     "opening_hours": "May-Sep 09:00-20:00",
     "id": "node/7185174624"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.1134489,
-      47.319565
+      8.1134462,
+      47.3195632
     ]
   }
 },
@@ -38430,18 +38432,23 @@
   "id": "node/7185174627",
   "properties": {
     "access": "yes",
+    "defibrillator:location": "Gemeindehaus Oberkulm, Gemeindeverwaltung",
+    "description": "Beim Haupteingang",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "level": "0",
     "opening_hours": "24/7",
+    "operator": "Gemeinde Oberkulm",
+    "phone": "+41 62 768 20 00",
     "wheelchair": "yes",
     "id": "node/7185174627"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.1225007,
-      47.2989492
+      8.1225,
+      47.2989488
     ]
   }
 },
@@ -225076,20 +225083,22 @@
   "type": "Feature",
   "id": "node/10790415605",
   "properties": {
-    "access": "yes",
-    "defibrillator:location": "Baracke auf Besucherparkplatz",
+    "access": "permissive",
+    "defibrillator:location": "Eingang Ost Baracke auf Besucherparkplatz",
+    "description": "Je nach Tageszeit erreichbar oder nach Anmeldung bei Barriere!",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
     "opening_hours": "24/7",
     "operator": "KKG",
+    "phone": "+41 62 288 20 00",
     "id": "node/10790415605"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      7.9670545,
-      47.3633013
+      7.9670539,
+      47.3633014
     ]
   }
 },
@@ -256950,21 +256959,22 @@
   "id": "node/11420242069",
   "properties": {
     "access": "yes",
-    "defibrillator:location": "Haupteingang Altersgeim",
+    "defibrillator:location": "Haupteingang Alterszentrum Mittleres Wynental Oberkulm",
     "description": "Im Eingangsbereich, Links",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "yes",
     "level": "0",
     "opening_hours": "24/7",
-    "operator": "Altersheim",
+    "operator": "Alterszentrum Mittleres Wynental",
+    "phone": "+41 062 768 82 30",
     "id": "node/11420242069"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      8.1171071,
-      47.3057567
+      8.1171075,
+      47.3057569
     ]
   }
 },
@@ -404515,6 +404525,25 @@
     "coordinates": [
       7.830792,
       46.6861419
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14542590303",
+  "properties": {
+    "check_date": "2027-01-02",
+    "check_date:opening_hours": "2027-01-02",
+    "emergency": "defibrillator",
+    "level": "-1",
+    "opening_hours": "24/7",
+    "id": "node/14542590303"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      8.3109409,
+      47.0503449
     ]
   }
 }
