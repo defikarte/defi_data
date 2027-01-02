@@ -153232,6 +153232,30 @@
 },
 {
   "type": "Feature",
+  "id": "node/13159329211",
+  "properties": {
+    "access": "yes",
+    "defibrillator:location": "Camping Lazy Rancho Adults Only",
+    "email": "info@lazyrancho.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Camping Lazy Rancho",
+    "phone": "+41 78 244 47 47",
+    "wheelchair": "yes",
+    "id": "node/13159329211"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.8296259,
+      46.6843999
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/13159485001",
   "properties": {
     "access": "yes",
@@ -182565,6 +182589,29 @@
     "coordinates": [
       7.0238406,
       47.4748728
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14541902001",
+  "properties": {
+    "defibrillator:location": "Camping Lazy Rancho",
+    "description": "An der Aussenseite des Hauptgebäudes, neben dem Eingang zu den Toiletten, Duschen und Allgemeinraum",
+    "email": "info@lazyrancho.ch",
+    "emergency": "defibrillator",
+    "emergency:phone": "144",
+    "indoor": "no",
+    "opening_hours": "24/7",
+    "operator": "Camping Lazy Rancho",
+    "phone": "+41 78 244 47 47",
+    "id": "node/14541902001"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      7.830792,
+      46.6861419
     ]
   }
 }
