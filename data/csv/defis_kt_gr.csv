@@ -518,7 +518,7 @@ Neben Eingang Gemeindeverwaltung
 11411997671,node,46.7543534,9.547097,no,,,,,,,,,,,,Restaurant Buffet,,,Während den Öffnungszeiten verfügbar,,defibrillator,,144,,,node/11411997671,,,yes,,0,,,,,Berghotel Sartons AG,,,+41813841193,,,,,
 11412039369,node,46.7287907,9.5540872,yes,,,,,,,,,,,,EG - Reception Sunstar Hotel,,,während Hotelöffnungszeit,,defibrillator,,144,,,node/11412039369,,,yes,,0,,,,,Sunstar Hotel,,,+41813858888,,,,,
 11419968969,node,46.8133562,9.844449,yes,,,,,,,,,,,,Observatorium Davos,,,,,defibrillator,,144,,,node/11419968969,,,yes,,1,,,,Mo-Fr 08:00-17:00,Observatorium Davos,,,+41814175111,,,,,
-11425423169,node,46.7772576,9.5454424,yes,,,,,,,,,,,,Eingangsbereich Hotel Krone Churwalden,,,während den Öffnungszeiten verfügbar,,defibrillator,,144,,,node/11425423169,,,yes,,0,,,,Mo-Su 06:30-23:00,Hotel Krone Churwalden AG,,,+41 81 552 57 57,,,"local_knowledge, defikarte.ch",,
+11425423169,node,46.7772576,9.5454428,private,,,,,,,,,,,,Ausser Betrieb! - Eingangsbereich Hotel Krone Churwalden,,,Ausser Betrieb,,defibrillator,,144,,,node/11425423169,,,no,,0,,,,Mo-Su 06:30-22:00,Hotel Krone Churwalden AG,,,+41 81 552 57 57,,,"local_knowledge, defikarte.ch",,
 11459282869,node,46.7381391,9.4544897,yes,,,,,,,,,,,,"Wartehaus Postauto, aussen am Gebäude",,,,,defibrillator,,144,,,node/11459282869,,,no,,0,,,,24/7,Gemeinde Domleschg,,,+41 81 650 13 13,,,,,
 11463362672,node,46.6125418,10.3803105,yes,,,,,,,,,,,,Müllhaus Lüsai,,,,,defibrillator,,144,,,node/11463362672,,,no,,,,,,24/7,Samariter Val Müstair,,,+41792869135,,,,,
 11463377269,node,46.6083633,10.3728995,yes,,,,,,,,,,,,Gemeindehaus Fuldera,,,,,defibrillator,,144,,,node/11463377269,,,no,,,,,,24/7,Samariter Val Müstair,,,+41 79 286 91 35,,,"local_knowledge, defikarte.ch",,

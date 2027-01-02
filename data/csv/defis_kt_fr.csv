@@ -332,7 +332,7 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 13591457753,node,46.6890277,6.90933,,,,,,,,,,,,,,,defibrillator,,,,node/13591457753,,,,,,,Défibrillateur,,,,,,,,,,,,
 13591460033,node,46.695688,6.9171659,,,,,,,,,,,,,,,defibrillator,,,,node/13591460033,,,,,,,Défibrillateur,,,,,,,,,,,,
 13591461384,node,46.6946203,6.9029182,,,,,,,,,,,,,,,defibrillator,,,,node/13591461384,,,,,,,Défibrillateur,,,,,,,,,,,,
-13591461831,node,46.6900324,6.9100197,,,,,,,,,,,,,,,defibrillator,,,,node/13591461831,,,,,,,Défibrillateur,,,,,,,,,,,,
+13591461831,node,46.6900313,6.9100181,,,,,,,,,,,,,,,defibrillator,,,,node/13591461831,,,,,,,Défibrillateur,,,,,,,,,,,,
 13591468802,node,46.6903093,6.897735,,,,,,,,,,,,,,,defibrillator,,,,node/13591468802,,,,,,,Défibrillateur,,,,,,,,,,,,
 13591479716,node,46.6510045,6.8975568,,,,,,,,,,,,,,,defibrillator,,,,node/13591479716,,,,,,,Défibrillateur,,,,,,,,,,,,
 13591485292,node,46.6585331,6.8782543,,,,,,,,,,,,,,,defibrillator,,,,node/13591485292,,,,,,,Défibrillateur,,,,,,,,,,,,

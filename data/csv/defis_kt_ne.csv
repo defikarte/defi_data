@@ -124,3 +124,8 @@ osm_id,osm_type,lat,lon,access,addr:city,addr:housenumber,addr:postcode,addr:str
 14441964601,node,46.997274,6.73085,yes,,,,,,,Tertianum Le Martagon Rue de La Prairie 17 Réception entrée,,Pour la nuit de 20h00 à 6h00 il faut sonner pour avoir accès au DAE,info@healthspot.ch,defibrillator,144,node/14441964601,yes,0,,24/7,Health Spot,+41 61 511 92 82,,,,,,,
 14507939801,node,46.9908269,6.9321464,yes,,,,,,,"Postfiliale durch die Schiebetüre, gleich links neben dem Briefkasten",,,,defibrillator,144,node/14507939801,yes,0,,05:30-20:00,Post IMS,,,,,,,,
 14522580201,node,46.9798239,6.6072514,yes,,,,,,,Commune de la Brévine,,,,defibrillator,144,node/14522580201,yes,,,24/7,A droite dans petit sas entrée principale côté sud,,,,,,,,
+14539017201,node,47.0547206,6.7446111,yes,,,,,,,Viteos SA,,,,defibrillator,144,node/14539017201,no,,,24/7,,,,,,,,,
+14539022401,node,47.058515,6.7426851,yes,,,,,,,Centre les billodes,,,,defibrillator,144,node/14539022401,no,,,24/7,,,,,,,,,
+14539024901,node,47.056586,6.7449372,permissive,,,,,,,Fondation de la resistence,,,,defibrillator,144,node/14539024901,yes,,,Mo-Su 07:00-20:00,,,,,,,,,
+14539027601,node,47.0591316,6.7505343,yes,,,,,,,Musée des beaux arts,,Contre le mur vers les 4 premières marches des escaliers,,defibrillator,144,node/14539027601,no,,,24/7,,,,,,,,,
+14539039501,node,47.064623,6.7623611,yes,,,,,,,Collège de Girardet,,Contre le mur de l'école vers le parking,,defibrillator,144,node/14539039501,no,,,24/7,,,,,,,,,
