@@ -485,6 +485,8 @@
   "type": "Feature",
   "id": "node/7574554227",
   "properties": {
+    "access": "yes",
+    "defibrillator:location": "Primarschule Eschenbach",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
@@ -4149,6 +4151,7 @@
   "type": "Feature",
   "id": "node/7637818541",
   "properties": {
+    "access": "yes",
     "defibrillator:location": "Chärnshalle",
     "description": "Beim Eingang Chärnshalle",
     "emergency": "defibrillator",
@@ -21241,10 +21244,10 @@
   "properties": {
     "access": "yes",
     "defibrillator:location": "Hübelistrasse 18, aussen, links neben dem Eingang",
-    "description": "jederzeit verfügbar",
     "emergency": "defibrillator",
     "emergency:phone": "144",
     "indoor": "no",
+    "opening_hours": "24/7",
     "operator": "WELCOME Immobilien AG",
     "source": "local_knowledge, defikarte.ch",
     "id": "node/12412048301"

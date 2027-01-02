@@ -168345,28 +168345,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/12412048301",
-  "properties": {
-    "access": "yes",
-    "defibrillator:location": "Hübelistrasse 18, aussen, links neben dem Eingang",
-    "description": "jederzeit verfügbar",
-    "emergency": "defibrillator",
-    "emergency:phone": "144",
-    "indoor": "no",
-    "operator": "WELCOME Immobilien AG",
-    "source": "local_knowledge, defikarte.ch",
-    "id": "node/12412048301"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      8.2756662,
-      47.085794
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/12413492132",
   "properties": {
     "access": "permissive",
