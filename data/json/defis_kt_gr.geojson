@@ -734,6 +734,7 @@
     "description": "mit Einsatztasche",
     "emergency": "defibrillator",
     "emergency:phone": "144",
+    "indoor": "no",
     "opening_hours": "24/7",
     "operator": "Gemeinde Albula-Alvra",
     "id": "node/7660917214"
